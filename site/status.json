@@ -239,9 +239,9 @@
     "steam_legends_published": true,
     "reforged": "/guides/reforged-install/",
     "steam": "/guides/steam/",
-    "steam_last_public_verified_revision": 356,
+    "steam_last_public_verified_revision": 364,
     "steam_348_published": true,
-    "steam_public_verified_at_utc": "2026-11-30T14:31:48.8164998Z",
+    "steam_public_verified_at_utc": "2026-12-02T20:15:54Z",
     "steam_public_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847139703",
     "steam_original_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848610342",
     "steam_legends_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848616334",
@@ -279,6 +279,23 @@
       "retry_after_header_present": false,
       "bounded_anonymous_attempts_exhausted": true,
       "last_anonymous_verified_revision": 356
+    },
+    "steam_update_364": {
+      "updated_on": "2026-12-02",
+      "guide_sections": {
+        "3848610342": [
+          "9542176",
+          "9542205"
+        ],
+        "3847139703": [
+          "9534796"
+        ],
+        "3848616334": [
+          "9542214"
+        ]
+      },
+      "editor_readback_exact": true,
+      "anonymous_public_status_markers_verified": true
     }
   },
   "latest_change": "/changelog/364.md",

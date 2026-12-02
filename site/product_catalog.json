@@ -1,0 +1,523 @@
+{
+  "checked_on": "2026-12-02",
+  "translation_order": [
+    "original_dlc",
+    "reforged",
+    "legends"
+  ],
+  "products": {
+    "original_dlc": {
+      "name": "Original RU + DLC",
+      "kind": "standalone_translation",
+      "page": "/mods/original/",
+      "guide": "/guides/original/",
+      "target": {
+        "game": "Battle Brothers",
+        "game_version": "1.5.2.3",
+        "content_dlc": "all"
+      },
+      "implementation": {
+        "type": "standalone_text_delta",
+        "translation_base": "ZoG 2.94",
+        "translation_base_author": "ZoG Forum Team",
+        "source_archives": [
+          {
+            "name": "data_014.dat",
+            "sha256": "fc96fb70b3f5c5458899c29e0ce06456d2fe0c7dd0186e2392fe8446c1be3aa1"
+          },
+          {
+            "name": "data_022.dat",
+            "sha256": "c9daa3728a9bfdc9fd9c880d273cf37896753cb15c65a03ef84c2037d2492eba"
+          }
+        ],
+        "sources": {
+          "download": "https://www.zoneofgames.ru/files/5605.html",
+          "guide": "https://steamcommunity.com/sharedfiles/filedetails/?id=927377083"
+        }
+      },
+      "installation": {
+        "separate_profile": true,
+        "python_minimum": "3.10",
+        "requires_exact_source_archives": true,
+        "rejects_mod_zip_files": true,
+        "rollback_target": "ZoG 2.94"
+      },
+      "publication": {
+        "state": "private_test_candidate",
+        "public_release": null,
+        "public_distribution_permissions_complete": false
+      },
+      "private_candidate": {
+        "translation_revision": 363,
+        "installer_package_revision": 363,
+        "installer_code_revision": 359
+      },
+      "coverage": {
+        "edited_positions": 284,
+        "edited_files": 132,
+        "full_corpus_accepted": false
+      },
+      "runtime": {
+        "game_accepted": false,
+        "historical_installer_verification_355": {
+          "scope": "disposable_copies_of_exact_ZoG_2.94_archives",
+          "windows_operations_passed": 11,
+          "linux_operations_passed": 11,
+          "includes_upgrade_from": 345,
+          "rollback_verified": true
+        },
+        "installer_verification": {
+          "package_revision": 363,
+          "installer_code_revision": 359,
+          "scope": "disposable_copies_of_exact_ZoG_2.94_archives",
+          "windows_operations_passed": 11,
+          "includes_upgrade_from": 350,
+          "rollback_verified": true,
+          "windows_gui_actions_passed": 3,
+          "manual_input_verified": false,
+          "system_folder_picker_verified": false,
+          "steamos_verified": false
+        },
+        "historical_installer_verification_359": {
+          "package_revision": 359,
+          "scope": "disposable_copies_of_exact_ZoG_2.94_archives",
+          "linux_operations_passed": 11,
+          "windows_operations_tested_this_package": false,
+          "includes_upgrade_from": 345,
+          "rollback_verified": true,
+          "linux_synthetic_tests_passed": 22,
+          "windows_synthetic_tests_passed": 21,
+          "windows_synthetic_tests_skipped": 1,
+          "independent_package_review_passed": true
+        }
+      }
+    },
+    "reforged": {
+      "name": "Reforged RU",
+      "kind": "standalone_translation",
+      "page": "/mods/reforged/",
+      "guide": "/guides/reforged-install/",
+      "target": {
+        "game": "Battle Brothers",
+        "game_version": "1.5.2.3",
+        "upstream": {
+          "name": "Reforged",
+          "version": "0.9.3",
+          "tag": "0.9.3",
+          "release_url": "https://github.com/Battle-Modders/mod-reforged/releases/tag/0.9.3",
+          "installation_guide_url": "https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide",
+          "commit": "af24b82b6f731e0fab83f8f901b2c59867d0a38d",
+          "assets_version": "0.1.4",
+          "checked_at_utc": "2026-11-30 14:39:37 UTC",
+          "published_at_utc": "2026-08-28T05:12:02Z",
+          "release_metadata_url": "https://api.github.com/repos/Battle-Modders/mod-reforged/releases/latest",
+          "commit_url": "https://github.com/Battle-Modders/mod-reforged/commit/af24b82b6f731e0fab83f8f901b2c59867d0a38d",
+          "development_preview": {
+            "version": "0.9.4-dev.18+eef8051",
+            "commit": "eef8051d8f0562bda2e4b85853fd51495a2d0fe8",
+            "supported": false,
+            "release_metadata_url": "https://api.github.com/repos/Battle-Modders/mod-reforged/releases/tags/dev-latest",
+            "assets_version": "0.1.5-dev.1+769f893"
+          },
+          "required_release_archives": [
+            {
+              "component": "Reforged Core",
+              "version": "0.9.3",
+              "archive": "mod_reforged_core-0.9.3.zip",
+              "bytes": 1299599,
+              "source_sha256": "9ae6f9ddfdd8216725efd744cacd1700cd6ad8919c633d8eaa07b545115cdb15",
+              "hash_basis": "github_release_digest_and_private_source_pin",
+              "author_release_url": "https://github.com/Battle-Modders/mod-reforged/releases/tag/0.9.3"
+            },
+            {
+              "component": "Reforged Assets",
+              "version": "0.1.4",
+              "archive": "mod_reforged_assets-0.1.4.zip",
+              "bytes": 46064079,
+              "source_sha256": "8f57a8ab1e795ad6c44cd68833ce744b68879971df2f30b4554dac3f2aa4f4ff",
+              "hash_basis": "github_release_digest_and_private_source_pin",
+              "author_release_url": "https://github.com/Battle-Modders/mod_reforged_assets/releases/tag/0.1.4"
+            }
+          ]
+        },
+        "content_dlc": "all"
+      },
+      "installation": {
+        "separate_profile": true,
+        "upstream_requirements_url": "https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide",
+        "base_game_translation_separate": true,
+        "localization_dependency_pins": {
+          "public_beta_052_and_private_candidate_354": {
+            "rosetta": "0.5.0",
+            "stdlib": "2.6",
+            "legacy_modding_script_hooks": "required by stdlib 2.6"
+          }
+        },
+        "beta_dependency_sources": "/collections/reforged/",
+        "upstream_required_frameworks": [
+          {
+            "component": "Modern Hooks",
+            "version": "0.7.0",
+            "archive": "mod_modern_hooks-0.7.0.zip",
+            "bytes": 25090,
+            "source_sha256": "921634e1c13a893c527bcf2f1d92e30c87922fc6eb277a8ce31650ecc0883b52",
+            "hash_basis": "github_release_digest_and_private_source_pin",
+            "author_release_url": "https://github.com/MSUTeam/Modern-Hooks/releases/tag/0.7.0"
+          },
+          {
+            "component": "Modding Standards & Utilities",
+            "version": "1.9.0",
+            "archive": "mod_msu-1.9.0.zip",
+            "bytes": 2453031,
+            "source_sha256": "617af64bd4b354408b91f8b8618f94f664491edcd2cf4649b8ad52673c81b37b",
+            "hash_basis": "github_release_digest_and_private_source_pin",
+            "author_release_url": "https://github.com/MSUTeam/MSU/releases/tag/1.9.0"
+          },
+          {
+            "component": "Nested Tooltips Framework",
+            "version": "0.5.6",
+            "archive": "mod_nested_tooltips-0.5.6.zip",
+            "bytes": 37933,
+            "source_sha256": "fb523c802fcd25b2fdd8e5967b21f97af2f119a571f4bbacf1c396817f99dd32",
+            "hash_basis": "github_release_digest_and_private_source_pin",
+            "author_release_url": "https://github.com/MSUTeam/nested-tooltips/releases/tag/0.5.6"
+          },
+          {
+            "component": "Modular Vanilla",
+            "version": "0.9.2",
+            "archive": "mod_modular_vanilla-0.9.2.zip",
+            "bytes": 94197,
+            "source_sha256": "404d06e98fda29f3bd7801f7d6515007baefb8c6536568bac27e63ec78cbbfaa",
+            "hash_basis": "github_release_digest_and_private_source_pin",
+            "author_release_url": "https://github.com/Battle-Modders/mod_modular_vanilla/releases/tag/0.9.2"
+          },
+          {
+            "component": "Dynamic Perks Framework",
+            "version": "0.5.1",
+            "archive": "mod_dynamic_perks-0.5.1.zip",
+            "bytes": 53707,
+            "source_sha256": "7b4c3168f842b7ea42200ec0bf9d3fdd20d079fac94f963c6d8f63013c8ab599",
+            "hash_basis": "github_release_digest_and_private_source_pin",
+            "author_release_url": "https://github.com/Battle-Modders/Dynamic-Perks-Framework/releases/tag/0.5.1"
+          },
+          {
+            "component": "Dynamic Spawns Framework",
+            "version": "0.6.0",
+            "archive": "mod_dynamic_spawns-0.6.0.zip",
+            "bytes": 47359,
+            "source_sha256": "b910bc22a768c686c63072b805a9a1d62110a4775522fba0e973e5e062691906",
+            "hash_basis": "github_release_digest_and_private_source_pin",
+            "author_release_url": "https://github.com/Battle-Modders/Dynamic-Spawns-Framework/releases/tag/0.6.0"
+          },
+          {
+            "component": "Item Tables Framework",
+            "version": "0.1.3",
+            "archive": "mod_item_tables-0.1.3.zip",
+            "bytes": 1901,
+            "source_sha256": "106470ecf1d8a85d1730375cf3bc124c329d29be050f5ac8b47e9495feda441c",
+            "hash_basis": "private_source_pin",
+            "author_release_url": "https://github.com/Battle-Modders/Item-Tables-Framework/releases/tag/0.1.3"
+          },
+          {
+            "component": "Stack Based Skills",
+            "version": "0.5.3",
+            "archive": "mod_stack_based_skills-0.5.3.zip",
+            "bytes": 4429,
+            "source_sha256": "a5cfb8786829e7e78ec34f56015b2a8af9ba56bfd91cf4c59662c056fd2af68e",
+            "hash_basis": "github_release_digest_and_private_source_pin",
+            "author_release_url": "https://github.com/Battle-Modders/stack-based-skills/releases/tag/0.5.3"
+          },
+          {
+            "component": "Unified Perk Descriptions",
+            "version": "0.1.2",
+            "archive": "mod_unified_perk_descriptions-0.1.2.zip",
+            "bytes": 7732,
+            "source_sha256": "90ff0e7b6618fa6d2659846cbe885ee1f4139adcc1cdf1912877591bed11a104",
+            "hash_basis": "private_source_pin",
+            "author_release_url": "https://github.com/Battle-Modders/Unified-Perk-Descriptions/releases/tag/0.1.2"
+          }
+        ],
+        "framework_archive_versions_scope": "versions_selected_in_private_candidate_354_not_beta_game_compatibility_evidence",
+        "newer_runtime_tags_not_selected": {
+          "rosetta": {
+            "tag": "0.5.1",
+            "commit": "8c7e9861beb1fca51a31e7ae4c94e3efe2fef83a",
+            "comparison_url": "https://github.com/Suor/battle-brothers-rosetta/compare/0.5.0...0.5.1"
+          },
+          "stdlib": {
+            "tag": "2.7",
+            "commit": "91528ff0ada03e65a47ee0bf5d75ff76c52c8348",
+            "comparison_url": "https://github.com/Suor/battle-brothers-stdlib/compare/2.6...2.7"
+          }
+        }
+      },
+      "publication": {
+        "state": "public_beta",
+        "public_release": {
+          "version": "0.9.3-52",
+          "release_label": "052",
+          "download_url": "/mod_bbru_reforged_ru-0.9.3-52.zip",
+          "sha256": "51c60fb982c1c82693c39d4392937dcd89942d917873dfdae2a4eb91cda419ec",
+          "bytes": 133995,
+          "release_page": "https://github.com/bouncemonster/battlebrothers-reforged-ru/releases/tag/v0.9.3-52",
+          "game_accepted": false,
+          "excluded_components": [
+            "direct_source_patches",
+            "modified_frameworks",
+            "fonts"
+          ]
+        },
+        "next_release_permissions_complete": false
+      },
+      "private_candidate": {
+        "revision": 363,
+        "availability": "private",
+        "dictionary_pairs": 3854,
+        "source_bindings": 124,
+        "archives": 10,
+        "changed_archives": 3,
+        "changed_members": 6,
+        "unchanged_archives": 7,
+        "independent_review_scope": "scoped_private_composition",
+        "independent_review_passed": true,
+        "full_corpus_accepted": false,
+        "game_acceptance_complete": false,
+        "release_ready": false,
+        "translation_revision": 363
+      },
+      "coverage": {
+        "beta_rules": 3133,
+        "private_dictionary_pairs": 3854,
+        "private_source_bindings": 124,
+        "full_corpus_accepted": false
+      },
+      "runtime": {
+        "game_accepted": false,
+        "private_candidate_installed_in_game": false,
+        "historical_candidate_354_native_checks_passed": 1054
+      }
+    },
+    "legends": {
+      "name": "Legends RU",
+      "kind": "standalone_translation",
+      "page": "/mods/legends/",
+      "guide": "/guides/legends/",
+      "target": {
+        "game": "Battle Brothers",
+        "game_version": "1.5.2.3",
+        "game_source_version_constraint": ">=1.5.2-3,<1.5.3",
+        "content_dlc": "all",
+        "upstream": {
+          "name": "Legends",
+          "version": "19.4.23",
+          "assets_version": "19.4.23",
+          "tag": "19.4.23",
+          "commit": "5bfcfb378d6082a76080fef338fc7cd3ab678361",
+          "release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/19.4.23",
+          "installation_guide_url": "https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide",
+          "registration_source_url": "https://github.com/Battle-Brothers-Legends/Legends-public/blob/19.4.23/scripts/%21mods_preload/register_legends.nut",
+          "release_metadata_url": "https://api.github.com/repos/Battle-Brothers-Legends/Legends-public/releases/440843555",
+          "release_archive_hash_basis": "github_release_api_reported_digests",
+          "required_release_archives": [
+            {
+              "name": "mod_legends-19.4.23.zip",
+              "bytes": 5451084,
+              "sha256": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/19.4.23/mod_legends-19.4.23.zip"
+            },
+            {
+              "name": "mod_legends-assets-19.4.23.zip",
+              "bytes": 357981222,
+              "sha256": "fc5546becd1b7cc909a06e9b7db5b7262dc31ba5c70a7701dddf163e08da1473",
+              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/19.4.23/mod_legends-assets-19.4.23.zip"
+            }
+          ],
+          "published_at_utc": "2026-11-10T20:20:00Z",
+          "checked_on": "2026-11-30"
+        }
+      },
+      "implementation": {
+        "type": "original_translation_from_english",
+        "legacy_russian_translation_required": false
+      },
+      "installation": {
+        "separate_profile": true,
+        "upstream_required_external_mods": [
+          {
+            "name": "Modding Standards & Utilities",
+            "min_version": "1.9.0",
+            "source": "https://github.com/MSUTeam/MSU/releases"
+          },
+          {
+            "name": "Modern Hooks",
+            "source": "https://github.com/MSUTeam/Modern-Hooks/releases"
+          }
+        ],
+        "legacy_modding_script_hooks_bundled_in_legends": true,
+        "upstream_bundled_components": [
+          "mod_events_delayed_fix_legends",
+          "original Mod Hooks"
+        ],
+        "source_profile_dependency_pins": [
+          {
+            "version": "1.9.0",
+            "release_url": "https://github.com/MSUTeam/MSU/releases/tag/1.9.0",
+            "commit": "6967cd1c0ce7663e6f938886e050cec3c5d04e81",
+            "archive": "mod_msu-1.9.0.zip",
+            "publisher_reported_sha256": "617af64bd4b354408b91f8b8618f94f664491edcd2cf4649b8ad52673c81b37b"
+          },
+          {
+            "version": "0.7.0",
+            "release_url": "https://github.com/MSUTeam/Modern-Hooks/releases/tag/0.7.0",
+            "commit": "30a8f9cd4f7aa87605a24c4b589308c53f519652",
+            "archive": "mod_modern_hooks-0.7.0.zip",
+            "publisher_reported_sha256": "921634e1c13a893c527bcf2f1d92e30c87922fc6eb277a8ce31650ecc0883b52"
+          }
+        ]
+      },
+      "publication": {
+        "state": "private_test_candidate",
+        "public_release": null,
+        "own_install_package_available": false,
+        "upstream_distribution_approval_complete": false,
+        "upstream_distribution_policy_url": "https://www.nexusmods.com/battlebrothers/mods/60"
+      },
+      "coverage": {
+        "scope": "private_independent_translation_slices",
+        "full_corpus_accepted": false,
+        "historical_text_entries_361": {
+          "settings_text_entries": 108,
+          "melee_equipment_text_entries": 21
+        },
+        "distinct_source_positions": 410,
+        "additional_positions_from_003": 256
+      },
+      "runtime": {
+        "game_accepted": false,
+        "install_update_rollback_accepted": false
+      },
+      "private_candidate": {
+        "revision": "004",
+        "module_version": "0.1.3",
+        "availability": "private",
+        "distinct_source_positions": 410,
+        "additional_positions_from_003": 256,
+        "game_acceptance_complete": false,
+        "install_update_rollback_accepted": false
+      }
+    },
+    "addon_fixes": {
+      "name": "Фиксы аддонов",
+      "kind": "conditional_fixes",
+      "page": "/fixes/",
+      "publication": {
+        "state": "no_public_release",
+        "public_release": null
+      },
+      "items": [
+        {
+          "id": "modern_hooks_diagnostics_ru",
+          "kind": "required_framework_patch",
+          "profile": "reforged",
+          "defect": "Wrong locale for translated diagnostics and lost original errors when Rosetta is partially initialized.",
+          "applies_when": "Private Reforged localization stack adds the changed Modern Hooks diagnostic messages.",
+          "requires": {
+            "reforged": "0.9.3",
+            "modern_hooks": "0.7.0",
+            "rosetta": "0.5.0"
+          },
+          "source": "https://github.com/MSUTeam/Modern-Hooks/releases/tag/0.7.0",
+          "evidence": {
+            "private_candidate": 354,
+            "native_checks_passed": 1054,
+            "tested_in_game": false
+          },
+          "public_download": null
+        },
+        {
+          "id": "rosetta_msu_slider_labels",
+          "kind": "private_source_bound_text_delta",
+          "profile": "reforged",
+          "defect": "In-place translation of shared slider labels can also change underlying MSU option values.",
+          "applies_when": "Only the selected Rosetta 0.5.0 rosetta/hooks.nut from private Reforged 354 matching the recorded input SHA-256.",
+          "requires": {
+            "reforged": "0.9.3",
+            "msu": "1.9.0",
+            "rosetta": "0.5.0"
+          },
+          "source": "https://github.com/Suor/battle-brothers-rosetta/compare/0.5.0...0.5.1",
+          "evidence": {
+            "source_comparison_checked": true,
+            "private_candidate_case_executed": true,
+            "source_candidate": 354,
+            "member": "rosetta/hooks.nut",
+            "before_sha256": "3e0cc056cbf91dc55f3db3d7a2a6912cea0b5a6ef0510008661393f2911e20c1",
+            "after_sha256": "823aaa5c0df55a513e363cbd705d5d5df58a66de27419b6c0b471cf89311abc9",
+            "native_checks_passed": 2046,
+            "js_checks_passed": 80,
+            "scenarios": 10,
+            "independent_review_passed": true,
+            "tested_in_game": false,
+            "upstream_0_5_1_already_fixed": true
+          },
+          "public_download": null,
+          "integrated_candidate": 363
+        },
+        {
+          "id": "stdlib_loading_bridge",
+          "kind": "localization_runtime_adaptation",
+          "profile": "reforged",
+          "defect": "The registration route of stdlib 2.6 requires the legacy hooks in the current localization profile.",
+          "applies_when": "Investigating the private 2.6 loading bridge or evaluating whether it is needed after a runtime update.",
+          "requires": {
+            "reforged": "0.9.3",
+            "stdlib": "2.6"
+          },
+          "source": "https://github.com/Suor/battle-brothers-stdlib/compare/2.6...2.7",
+          "evidence": {
+            "private_candidate": 354,
+            "replacement_by_stdlib_2_7_verified": false
+          },
+          "public_download": null
+        },
+        {
+          "id": "zog_main_menu_compatibility",
+          "kind": "conditional_compatibility_addon",
+          "profile": "reforged",
+          "applies_when": "Only for the specific Reforged profile using the bound ZoG 2.94 input archives.",
+          "requires": {
+            "reforged": "0.9.3",
+            "zog": "2.94"
+          },
+          "source": "https://www.zoneofgames.ru/files/5605.html",
+          "evidence": {
+            "private_candidate": 354,
+            "manifest_members": 2,
+            "separate_game_acceptance_complete": false,
+            "standalone_issue_and_scope_verified": false
+          },
+          "public_download": null,
+          "purpose": "Adapts the main-menu layout for the selected ZoG base translation."
+        }
+      ],
+      "optional_gameplay_addons_verified": [],
+      "related_typography": {
+        "kind": "visual_profile",
+        "candidate": "Alegreya + Alegreya SC",
+        "optional_independent_install_confirmed": false,
+        "required_in_private_reforged_354_manifest": true,
+        "guide": "/guides/typography/"
+      }
+    },
+    "vanilla_plus": {
+      "name": "Vanilla+",
+      "kind": "addon_collection",
+      "page": "/collections/vanilla-plus/",
+      "base_profile": "original_dlc",
+      "state": "planning",
+      "enabled_addons": [],
+      "public_release": null
+    }
+  },
+  "site_revision": 364
+}

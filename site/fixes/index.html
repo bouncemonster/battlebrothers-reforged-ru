@@ -1,0 +1,29 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Фиксы аддонов и компонентов перевода — Battle Brothers RU</title><meta name="description" content="Статус опциональных аддонов и исправлений компонентов Reforged. Точные версии, условия применения и результаты проверок."><link rel="stylesheet" href="/assets/site.css"></head><body><a class="skip" href="#main">К содержанию</a><header><a class="brand" href="/">BATTLE BROTHERS RU</a><nav aria-label="Разделы сайта"><a href="/mods/">Моды</a><a href="/collections/">Подборки</a><a href="/guides/">Руководства</a><a href="/changelog/">Изменения</a><a href="/releases/">Версии</a></nav></header><main id="main">
+<h1>Фиксы аддонов</h1>
+<p class="lead">Фикс имеет смысл, когда совпадают проблема, профиль игры и версия компонента. Сейчас отдельных публичных фиксов для опциональных игровых аддонов нет.</p>
+
+<h2>Совместимость с ZoG 2.94</h2>
+<p>Для сочетания Reforged 0.9.3 и ZoG 2.94 в закрытом кандидате есть отдельная адаптация главного меню. Она привязана к проверенным исходным архивам ZoG. Симптомы для отдельного применения и игровая установка ещё требуют проверки.</p>
+
+<h2>Исправления библиотек Reforged</h2>
+<p>Modern Hooks, MSU, Dynamic Perks Framework и Unified Perk Descriptions нужны самому Reforged. Rosetta и stdlib нужны русификатору. Для беты 052 используйте авторские файлы в версиях из инструкции.</p>
+<p><a href="/guides/reforged-install/">Инструкция беты 052</a> · <a href="/mods/reforged/#reforged-requirements">Обязательные компоненты Reforged</a></p>
+
+<h3>Диагностика Modern Hooks 0.7.0</h3>
+<p>В закрытом кандидате Reforged 0.9.3 с Rosetta 0.5.0 исправлена диагностика при неполной инициализации переводчика. Русские сообщения показываются при русской локали, а при неполной загрузке остаётся видно исходную ошибку. Пройдено 1 054 целевые проверки исходника. Игровой запуск этой правки ещё предстоит.</p>
+<p><a href="https://github.com/MSUTeam/Modern-Hooks/releases/tag/0.7.0">Исходный выпуск Modern Hooks 0.7.0</a></p>
+
+<h3>Подписи ползунков MSU 1.9.0 и Rosetta 0.5.0</h3>
+<p>При переводе ползунок мог потерять текущий выбор и записать русскую подпись вместо исходного значения. В частном RF363 правка сохраняет исходное значение и переводит подпись для показа. Связку Rosetta, MSU и JavaScript проверили при смене локали. Экран в игре проверяется отдельно.</p>
+<p>На коде Rosetta и MSU 1.9.0 прошли 2 046 проверок Squirrel и 80 проверок JavaScript в десяти сценариях. Запуска в игре и публичного выпуска поправки пока не было. В Rosetta 0.5.1 причина уже устранена авторами. Для публичной беты 052 по-прежнему требуется Rosetta 0.5.0.</p>
+<details><summary>К какому файлу относится поправка</summary><p>Исходный SHA-256 <code>3e0cc056cbf91dc55f3db3d7a2a6912cea0b5a6ef0510008661393f2911e20c1</code>. SHA-256 после исправления <code>823aaa5c0df55a513e363cbd705d5d5df58a66de27419b6c0b471cf89311abc9</code>. Поправка подготовлена отдельно от пакета 354 и применима только к указанному исходному файлу.</p></details>
+<p><a href="https://github.com/Suor/battle-brothers-rosetta/compare/0.5.0...0.5.1">Изменения Rosetta 0.5.0 → 0.5.1</a></p>
+
+<h3>Загрузка stdlib 2.6</h3>
+<p>Текущая конфигурация перевода для Reforged 0.9.3 использует Modding Script Hooks для stdlib 2.6. В закрытом кандидате есть адаптация регистрации stdlib. В версии 2.7 порядок регистрации изменён. Нужно проверить, потребуется ли ему прежняя адаптация при переходе на новую версию.</p>
+<p><a href="https://github.com/Suor/battle-brothers-stdlib/compare/2.6...2.7">Изменения stdlib 2.6 → 2.7</a></p>
+
+<h2>Опциональные аддоны и оформление</h2>
+<p>Совместимость и перевод сторонних игровых аддонов проверяются по конкретным версиям. Фиксы из профиля Reforged требуют отдельных проверок для Legends. Шрифтовой профиль рассматривается отдельно, поскольку в закрытом кандидате Reforged он пока входит в обязательный набор.</p>
+<p><a href="https://github.com/Battle-Modders/mod-reforged/wiki/Mod-Compatibility-and-Recommendations">Рекомендации авторов Reforged по допмодам</a> · <a href="/guides/typography/">Шрифтовой профиль</a> · <a href="/mods/">Каталог переводов</a></p>
+</main><footer>Независимый проект локализации. Battle Brothers — Overhype Studios. Reforged — Battle Modders. Rosetta и stdlib — Suor/hackflow. MSU — MSU Team. Перевод подготовлен с использованием ИИ. <a href="/status.json">Данные о статусе</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847139703">Steam</a>.</footer></body></html>

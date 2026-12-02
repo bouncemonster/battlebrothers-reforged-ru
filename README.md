@@ -1,4 +1,17 @@
-# Русификатор Reforged 0.9.3
+# Battle Brothers RU
+
+Русские локализации для Battle Brothers, Reforged и Legends. Vanilla+ — подборка аддонов и отдельных фиксов для оригинальной игры и DLC.
+
+| Профиль | Текущий статус |
+| --- | --- |
+| [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый кандидат 363 на базе ZoG 2.94. |
+| [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Подготовка списка совместимых аддонов, переводов и фиксов. |
+| [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый кандидат RF363 проходит отдельные проверки. |
+| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Собственный перевод для ядра и assets 19.4.23. Кандидат 004 на закрытой проверке. |
+
+[Сайт проекта](https://bb-reforged-ru.pages.dev/) · [Руководства в Steam](https://bb-reforged-ru.pages.dev/guides/steam/) · [Отдельные фиксы](https://bb-reforged-ru.pages.dev/fixes/) · [Журнал проекта](https://bb-reforged-ru.pages.dev/changelog/)
+
+## Публичная бета Reforged 0.9.3
 
 [Скачать ZIP перевода](https://github.com/bouncemonster/battlebrothers-reforged-ru/releases/download/v0.9.3-52/mod_bbru_reforged_ru-0.9.3-52.zip)
 
@@ -19,3 +32,9 @@ Overhype Studios за Battle Brothers, Battle Modders за Reforged, MSU Team з
 ## Проверка
 
 В словаре 3 133 правила. Все 7 970 сравнений со словарём 051 совпали в Squirrel с оригинальной Rosetta 0.5.0. Этот самостоятельный архив выпущен как бета.
+
+## Сайт и ближайшие работы
+
+Исходники каталога находятся в `site/`. Для Cloudflare Pages возьмите `site/` из выбранного коммита `main` и добавьте в корень подготовленной папки ZIP из [GitHub Release `v0.9.3-52`](https://github.com/bouncemonster/battlebrothers-reforged-ru/releases/tag/v0.9.3-52). Перед загрузкой сверяйте его с `site/releases/SHA256SUMS.txt`.
+
+В первую очередь проверяем изолированный запуск, короткий бой, сохранение и загрузку на каждом профиле. Аддоны Vanilla+ добавляются по одному после сверки версии, порядка загрузки, русских строк и отката. Полный текст, игра, установка и условия распространения принимаются отдельно для каждого выпуска.

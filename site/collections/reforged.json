@@ -1,0 +1,33 @@
+{
+  "profile": "reforged",
+  "version": "0.9.3-52",
+  "type": "manual_dependency_list",
+  "not_steam_workshop_collection": true,
+  "components": [
+    {
+      "name": "Reforged 0.9.3 и его зависимости",
+      "url": "https://github.com/Battle-Modders/mod-reforged/wiki/Installation-Guide",
+      "note": "Инструкция авторов"
+    },
+    {
+      "name": "Rosetta 0.5.0",
+      "url": "https://www.nexusmods.com/battlebrothers/mods/802?tab=files",
+      "note": "Оригинальные файлы"
+    },
+    {
+      "name": "stdlib 2.6",
+      "url": "https://www.nexusmods.com/battlebrothers/mods/676?tab=files",
+      "note": "Оригинальные файлы"
+    },
+    {
+      "name": "Modding Script Hooks",
+      "url": "https://www.nexusmods.com/battlebrothers/mods/42",
+      "note": "Оригинальный компонент для stdlib 2.6"
+    },
+    {
+      "name": "Reforged RU 052",
+      "url": "/mod_bbru_reforged_ru-0.9.3-52.zip",
+      "note": "Локализация проекта"
+    }
+  ]
+}

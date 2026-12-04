@@ -4,10 +4,10 @@
 
 | Профиль | Текущий статус |
 | --- | --- |
-| [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый кандидат 363 на базе ZoG 2.94. |
-| [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Подготовка списка совместимых аддонов, переводов и фиксов. |
-| [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый кандидат RF363 проходит отдельные проверки. |
-| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Собственный перевод для ядра и assets 19.4.23. Кандидат 004 на закрытой проверке. |
+| [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый Original 471 на ZoG 2.94. Установщик и откат проверены в Windows и SteamOS. |
+| [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Закрытый VP2 на Original 452. Установка и откат проверены в Windows и SteamOS. |
+| [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый RF472 прошёл файловый цикл в Windows и SteamOS. |
+| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Собственный перевод для ядра и ресурсов 19.4.23. В закрытом Legends 025 проверен показ кириллицы в Coherent. |
 
 [Сайт проекта](https://bb-reforged-ru.pages.dev/) · [Руководства в Steam](https://bb-reforged-ru.pages.dev/guides/steam/) · [Отдельные фиксы](https://bb-reforged-ru.pages.dev/fixes/) · [Журнал проекта](https://bb-reforged-ru.pages.dev/changelog/)
 

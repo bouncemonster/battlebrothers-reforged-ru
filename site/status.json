@@ -1,6 +1,6 @@
 {
-  "revision": 364,
-  "date": "2026-12-02",
+  "revision": 474,
+  "date": "2026-12-04",
   "public_beta": {
     "profile": "reforged",
     "version": "0.9.3-52",
@@ -14,17 +14,14 @@
     "public_download": "/mod_bbru_reforged_ru-0.9.3-52.zip",
     "public_file_changed": false,
     "private_candidate": {
-      "revision": 363,
+      "revision": 472,
       "availability": "private",
-      "dictionary_pairs": 3854,
-      "source_bindings": 124,
-      "archives": 10,
-      "changed_archives": 3,
-      "changed_members": 6,
-      "unchanged_archives": 7,
-      "independent_review_scope": "scoped_private_composition",
-      "independent_review_passed": true,
-      "full_corpus_accepted": false,
+      "dictionary_pairs": 3867,
+      "archives": 16,
+      "data_archives": 2,
+      "identical_windows_steamos_outputs": 18,
+      "world_tooltip_handler_checks": 228,
+      "rollback_target": "RF461",
       "game_acceptance_complete": false,
       "release_ready": false
     },
@@ -70,12 +67,44 @@
     }
   },
   "original": {
-    "candidate_revision": 363,
+    "candidate_revision": 471,
     "availability": "private",
     "public_download": null,
-    "distinct_changed_text_positions": 284,
-    "changed_members": 132,
-    "installer": {
+    "public_permissions_complete": false,
+    "full_corpus_accepted": false,
+    "game_acceptance_complete": false,
+    "new_deck_runtime_for_this_update": false,
+    "release_ready": false,
+    "independent_review_passed": true,
+    "product_page": "/mods/original/",
+    "historical_editorial_350": {
+      "additional_editorial_defects_fixed": 22,
+      "semantic_correction_after_independent_review": {
+        "revision": 341,
+        "count": 1
+      },
+      "latest_delta_positions": 12,
+      "latest_delta_members": 10,
+      "new_distinct_positions": 11,
+      "previous_positions_refined": 1,
+      "accepted_plan_sha256": "940dafe06fa04460db05f91fce571030bf1f87faa53eb864c1316a7e7eb7c5f7",
+      "held_speech_markup_applied": false
+    },
+    "private_candidate": {
+      "translation_revision": 471,
+      "installer_package_revision": 471,
+      "availability": "private",
+      "duration_substitutions_checked": 58,
+      "duration_fields_changed": 13,
+      "squirrel_checks": 622,
+      "windows_cli_operations": 11,
+      "steamos_cli_operations_in_shared_470_471_cycle": 16,
+      "exact_zog_rollback_verified": true,
+      "same_control_save": true
+    },
+    "historical_363_distinct_changed_text_positions": 284,
+    "historical_363_changed_members": 132,
+    "historical_363_installer": {
       "format": "standalone_text_delta",
       "python_minimum": "3.10",
       "baseline": "ZoG 2.94",
@@ -166,26 +195,13 @@
         "gameplay_tested": false
       }
     },
-    "public_permissions_complete": false,
-    "full_corpus_accepted": false,
-    "game_acceptance_complete": false,
-    "new_deck_runtime_for_this_update": false,
-    "release_ready": false,
-    "independent_review_passed": true,
-    "independent_review_scope": "scoped_private_composition",
-    "product_page": "/mods/original/",
-    "historical_editorial_350": {
-      "additional_editorial_defects_fixed": 22,
-      "semantic_correction_after_independent_review": {
-        "revision": 341,
-        "count": 1
-      },
-      "latest_delta_positions": 12,
-      "latest_delta_members": 10,
-      "new_distinct_positions": 11,
-      "previous_positions_refined": 1,
-      "accepted_plan_sha256": "940dafe06fa04460db05f91fce571030bf1f87faa53eb864c1316a7e7eb7c5f7",
-      "held_speech_markup_applied": false
+    "historical_363_independent_review_scope": "scoped_private_composition",
+    "installer": {
+      "package_revision": 471,
+      "windows_cli_operations_passed": 11,
+      "steamos_shared_470_471_cycle_operations_passed": 16,
+      "rollback_verified": true,
+      "previous_windows_gui_evidence_revision": 419
     }
   },
   "legends": {
@@ -202,21 +218,29 @@
     "full_corpus_accepted": false,
     "game_acceptance_complete": false,
     "release_ready": false,
-    "source_archives_acquired": false,
-    "source_archive_hashes_verified": false,
+    "source_archives_acquired": true,
+    "source_archive_hashes_verified": true,
     "publisher_reported_archive_sha256_available": true,
     "historical_text_entries_361": {
       "settings_text_entries": 108,
       "melee_equipment_text_entries": 21
     },
     "private_candidate": {
-      "revision": "004",
-      "module_version": "0.1.3",
+      "revision": "025",
+      "module_version": "0.1.24",
       "availability": "private",
-      "distinct_source_positions": 410,
-      "additional_positions_from_003": 256,
+      "previous_004_accounted_source_positions": 410,
       "game_acceptance_complete": false,
-      "install_update_rollback_accepted": false
+      "install_update_rollback_accepted": true,
+      "rollback_target": "024",
+      "native_run_473": {
+        "display": "ARZOPA",
+        "viewport": "1920x1080",
+        "cyrillic_visible": true,
+        "commander_subtitle_clipped": true,
+        "script_errors": 0,
+        "graceful_exit": true
+      }
     }
   },
   "typography": {
@@ -296,9 +320,14 @@
       },
       "editor_readback_exact": true,
       "anonymous_public_status_markers_verified": true
+    },
+    "checkpoint_474": {
+      "existing_steam_guide_count": 3,
+      "verified_workshop_collection_ids": [],
+      "catalogue_guides_are_separate_from_workshop_collections": true
     }
   },
-  "latest_change": "/changelog/364.md",
+  "latest_change": "/changelog/474.md",
   "history": {
     "description": "Preserved status315 evidence; runtime flags below belong to earlier candidates.",
     "status_315": {
@@ -635,6 +664,33 @@
       "target_version_selected": true,
       "source_archives_acquired": false,
       "source_archive_hashes_verified": false
+    },
+    "status_364_private_candidates": {
+      "original": 363,
+      "reforged": {
+        "revision": 363,
+        "availability": "private",
+        "dictionary_pairs": 3854,
+        "source_bindings": 124,
+        "archives": 10,
+        "changed_archives": 3,
+        "changed_members": 6,
+        "unchanged_archives": 7,
+        "independent_review_scope": "scoped_private_composition",
+        "independent_review_passed": true,
+        "full_corpus_accepted": false,
+        "game_acceptance_complete": false,
+        "release_ready": false
+      },
+      "legends": {
+        "revision": "004",
+        "module_version": "0.1.3",
+        "availability": "private",
+        "distinct_source_positions": 410,
+        "additional_positions_from_003": 256,
+        "game_acceptance_complete": false,
+        "install_update_rollback_accepted": false
+      }
     }
   },
   "addon_fixes": {
@@ -649,20 +705,39 @@
       "tested_in_game": false,
       "public_download": null,
       "integrated_candidate": 363
+    },
+    "checkpoint_474": {
+      "zog_menu": {
+        "native_scope": "main_menu",
+        "tested_private_candidate": "RF385"
+      },
+      "rosetta_msu_slider": {
+        "verified_in_private_candidate": "RF472",
+        "separate_public_download": null
+      }
     }
   },
   "site_update": {
-    "base_revision": 361,
-    "revision": 364,
-    "kind": "product_status_and_vanilla_plus",
+    "base_revision": 364,
+    "revision": 474,
+    "kind": "verified_interim_status",
     "product_catalog_url": "/product_catalog.json",
     "public_game_release_changed": false
   },
   "vanilla_plus": {
     "page": "/collections/vanilla-plus/",
     "base_profile": "original_dlc",
-    "state": "planning",
+    "state": "private_test_profile",
     "enabled_addons": [],
-    "public_release": null
+    "public_release": null,
+    "private_profile": {
+      "revision": "VP2",
+      "base_candidate": 452,
+      "state": "private_file_cycle_verified",
+      "windows_steamos_profile_states_checked": 11,
+      "settlement_situations": 43,
+      "localized_hint_rows": 96,
+      "native_settlement_tooltip_verified": false
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-02",
+  "checked_on": "2026-12-04",
   "translation_order": [
     "original_dlc",
     "reforged",
@@ -48,14 +48,23 @@
         "public_distribution_permissions_complete": false
       },
       "private_candidate": {
-        "translation_revision": 363,
-        "installer_package_revision": 363,
-        "installer_code_revision": 359
+        "translation_revision": 471,
+        "installer_package_revision": 471,
+        "availability": "private",
+        "duration_substitutions_checked": 58,
+        "duration_fields_changed": 13,
+        "squirrel_checks": 622,
+        "windows_cli_operations": 11,
+        "steamos_cli_operations_in_shared_470_471_cycle": 16,
+        "exact_zog_rollback_verified": true,
+        "same_control_save": true
       },
       "coverage": {
-        "edited_positions": 284,
-        "edited_files": 132,
-        "full_corpus_accepted": false
+        "full_corpus_accepted": false,
+        "historical_candidate_363": {
+          "edited_positions": 284,
+          "edited_files": 132
+        }
       },
       "runtime": {
         "game_accepted": false,
@@ -65,18 +74,6 @@
           "linux_operations_passed": 11,
           "includes_upgrade_from": 345,
           "rollback_verified": true
-        },
-        "installer_verification": {
-          "package_revision": 363,
-          "installer_code_revision": 359,
-          "scope": "disposable_copies_of_exact_ZoG_2.94_archives",
-          "windows_operations_passed": 11,
-          "includes_upgrade_from": 350,
-          "rollback_verified": true,
-          "windows_gui_actions_passed": 3,
-          "manual_input_verified": false,
-          "system_folder_picker_verified": false,
-          "steamos_verified": false
         },
         "historical_installer_verification_359": {
           "package_revision": 359,
@@ -89,7 +86,31 @@
           "windows_synthetic_tests_passed": 21,
           "windows_synthetic_tests_skipped": 1,
           "independent_package_review_passed": true
+        },
+        "historical_installer_verification_363": {
+          "package_revision": 363,
+          "installer_code_revision": 359,
+          "scope": "disposable_copies_of_exact_ZoG_2.94_archives",
+          "windows_operations_passed": 11,
+          "includes_upgrade_from": 350,
+          "rollback_verified": true,
+          "windows_gui_actions_passed": 3,
+          "manual_input_verified": false,
+          "system_folder_picker_verified": false,
+          "steamos_verified": false
+        },
+        "installer_verification": {
+          "package_revision": 471,
+          "windows_cli_operations_passed": 11,
+          "steamos_shared_470_471_cycle_operations_passed": 16,
+          "rollback_verified": true,
+          "previous_windows_gui_evidence_revision": 419
         }
+      },
+      "historical_private_candidate_364": {
+        "translation_revision": 363,
+        "installer_package_revision": 363,
+        "installer_code_revision": 359
       }
     },
     "reforged": {
@@ -270,6 +291,34 @@
         "next_release_permissions_complete": false
       },
       "private_candidate": {
+        "revision": 472,
+        "availability": "private",
+        "dictionary_pairs": 3867,
+        "archives": 16,
+        "data_archives": 2,
+        "identical_windows_steamos_outputs": 18,
+        "world_tooltip_handler_checks": 228,
+        "rollback_target": "RF461",
+        "game_acceptance_complete": false,
+        "release_ready": false
+      },
+      "coverage": {
+        "beta_rules": 3133,
+        "private_dictionary_pairs": 3854,
+        "private_source_bindings": 124,
+        "full_corpus_accepted": false
+      },
+      "runtime": {
+        "game_accepted": false,
+        "private_candidate_installed_in_game": false,
+        "historical_candidate_354_native_checks_passed": 1054,
+        "file_cycle_472": {
+          "output_files": 18,
+          "windows_steamos_equal": true,
+          "rollback_target": "RF461"
+        }
+      },
+      "historical_private_candidate_364": {
         "revision": 363,
         "availability": "private",
         "dictionary_pairs": 3854,
@@ -284,17 +333,6 @@
         "game_acceptance_complete": false,
         "release_ready": false,
         "translation_revision": 363
-      },
-      "coverage": {
-        "beta_rules": 3133,
-        "private_dictionary_pairs": 3854,
-        "private_source_bindings": 124,
-        "full_corpus_accepted": false
-      },
-      "runtime": {
-        "game_accepted": false,
-        "private_candidate_installed_in_game": false,
-        "historical_candidate_354_native_checks_passed": 1054
       }
     },
     "legends": {
@@ -389,14 +427,41 @@
           "settings_text_entries": 108,
           "melee_equipment_text_entries": 21
         },
-        "distinct_source_positions": 410,
-        "additional_positions_from_003": 256
+        "historical_candidate_004": {
+          "distinct_source_positions": 410,
+          "additional_positions_from_003": 256
+        }
       },
       "runtime": {
         "game_accepted": false,
-        "install_update_rollback_accepted": false
+        "install_update_rollback_accepted": true,
+        "native_run_473": {
+          "display": "ARZOPA",
+          "viewport": "1920x1080",
+          "cyrillic_visible": true,
+          "commander_subtitle_clipped": true,
+          "script_errors": 0,
+          "graceful_exit": true
+        }
       },
       "private_candidate": {
+        "revision": "025",
+        "module_version": "0.1.24",
+        "availability": "private",
+        "previous_004_accounted_source_positions": 410,
+        "game_acceptance_complete": false,
+        "install_update_rollback_accepted": true,
+        "rollback_target": "024",
+        "native_run_473": {
+          "display": "ARZOPA",
+          "viewport": "1920x1080",
+          "cyrillic_visible": true,
+          "commander_subtitle_clipped": true,
+          "script_errors": 0,
+          "graceful_exit": true
+        }
+      },
+      "historical_private_candidate_364": {
         "revision": "004",
         "module_version": "0.1.3",
         "availability": "private",
@@ -461,7 +526,8 @@
             "upstream_0_5_1_already_fixed": true
           },
           "public_download": null,
-          "integrated_candidate": 363
+          "integrated_candidate": 363,
+          "also_verified_in_private_candidate": "RF472"
         },
         {
           "id": "stdlib_loading_bridge",
@@ -497,7 +563,8 @@
             "standalone_issue_and_scope_verified": false
           },
           "public_download": null,
-          "purpose": "Adapts the main-menu layout for the selected ZoG base translation."
+          "purpose": "Adapts the main-menu layout for the selected ZoG base translation.",
+          "native_menu_evidence": "RF385"
         }
       ],
       "optional_gameplay_addons_verified": [],
@@ -507,6 +574,16 @@
         "optional_independent_install_confirmed": false,
         "required_in_private_reforged_354_manifest": true,
         "guide": "/guides/typography/"
+      },
+      "checkpoint_474": {
+        "zog_menu": {
+          "native_scope": "main_menu",
+          "tested_private_candidate": "RF385"
+        },
+        "rosetta_msu_slider": {
+          "verified_in_private_candidate": "RF472",
+          "separate_public_download": null
+        }
       }
     },
     "vanilla_plus": {
@@ -514,10 +591,19 @@
       "kind": "addon_collection",
       "page": "/collections/vanilla-plus/",
       "base_profile": "original_dlc",
-      "state": "planning",
+      "state": "private_test_profile",
       "enabled_addons": [],
-      "public_release": null
+      "public_release": null,
+      "private_profile": {
+        "revision": "VP2",
+        "base_candidate": 452,
+        "state": "private_file_cycle_verified",
+        "windows_steamos_profile_states_checked": 11,
+        "settlement_situations": 43,
+        "localized_hint_rows": 96,
+        "native_settlement_tooltip_verified": false
+      }
     }
   },
-  "site_revision": 364
+  "site_revision": 474
 }

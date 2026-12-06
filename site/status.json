@@ -1,6 +1,6 @@
 {
-  "revision": 474,
-  "date": "2026-12-04",
+  "revision": 482,
+  "date": "2026-12-06",
   "public_beta": {
     "profile": "reforged",
     "version": "0.9.3-52",
@@ -226,6 +226,55 @@
       "melee_equipment_text_entries": 21
     },
     "private_candidate": {
+      "revision": "026",
+      "module_version": "0.1.25",
+      "availability": "private",
+      "previous_004_accounted_source_positions": 410,
+      "verification_status": "built_delivery_pending_game_lock",
+      "game_acceptance_complete": false,
+      "install_update_rollback_accepted": false,
+      "rollback_target": "025",
+      "display_fix": {
+        "scope": "commander_tent_subtitle_display_only",
+        "verification_status": "chromium_checked_native_pending",
+        "native_verified": false,
+        "commander_subtitle_clipped": null,
+        "browser_comparison": {
+          "engine": "Chromium",
+          "scope": "header_fixture_baseline_025_and_candidate_026",
+          "viewports": [
+            "1280x800",
+            "1920x1080"
+          ],
+          "guards_passed": 32,
+          "guards_total": 32,
+          "baseline_text_width_px": 810.59375,
+          "candidate_text_width_px": 632.078125,
+          "native_473_clipping_reproduced": false,
+          "native_coherent_verified": false
+        }
+      },
+      "build": {
+        "verified": true,
+        "module": "mod_bbru_legends_ru-19.4.23-0.1.25.zip",
+        "sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+        "bytes": 244112,
+        "archive_members": 21,
+        "changed_members": 2,
+        "unchanged_members": 19,
+        "independent_exact_rebuild_verified": true,
+        "recipe_sha256": "d21d736615064b5301700dfca3eb1e1d596489a35aa9276e247e85d1f4fd5a77"
+      },
+      "delivery": {
+        "state": "pending_game_lock",
+        "staged_on_steam_deck": true,
+        "installed": false,
+        "installed_candidate": "025",
+        "native_run_started": false,
+        "round_complete": false
+      }
+    },
+    "historical_private_candidate_025": {
       "revision": "025",
       "module_version": "0.1.24",
       "availability": "private",
@@ -327,7 +376,7 @@
       "catalogue_guides_are_separate_from_workshop_collections": true
     }
   },
-  "latest_change": "/changelog/474.md",
+  "latest_change": "/changelog/482.md",
   "history": {
     "description": "Preserved status315 evidence; runtime flags below belong to earlier candidates.",
     "status_315": {
@@ -718,9 +767,9 @@
     }
   },
   "site_update": {
-    "base_revision": 364,
-    "revision": 474,
-    "kind": "verified_interim_status",
+    "base_revision": 474,
+    "revision": 482,
+    "kind": "source_fix_built_delivery_pending_game_lock",
     "product_catalog_url": "/product_catalog.json",
     "public_game_release_changed": false
   },

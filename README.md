@@ -7,9 +7,15 @@
 | [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый Original 471 на ZoG 2.94. Установщик и откат проверены в Windows и SteamOS. |
 | [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Закрытый VP2 на Original 452. Установка и откат проверены в Windows и SteamOS. |
 | [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый RF472 прошёл файловый цикл в Windows и SteamOS. |
-| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Собственный перевод для ядра и ресурсов 19.4.23. В закрытом Legends 025 проверен показ кириллицы в Coherent. |
+| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Закрытый Legends 026 (модуль 0.1.25) собран и подготовлен на Steam Deck. В установленном профиле остаётся 025; установка и игровой запуск 026 ожидают освобождения устройства. |
 
 [Сайт проекта](https://bb-reforged-ru.pages.dev/) · [Руководства в Steam](https://bb-reforged-ru.pages.dev/guides/steam/) · [Отдельные фиксы](https://bb-reforged-ru.pages.dev/fixes/) · [Журнал проекта](https://bb-reforged-ru.pages.dev/changelog/)
+
+## Авторская правка Legends 026
+
+[Исходник, рецепт сборки и границы проверки](patches/legends/commander-subtitle/README.md) · [Квитанция доставки](patches/legends/commander-subtitle/delivery-manifest.json) · [Результаты проверок](patches/legends/commander-subtitle/verification.json) · [Правила доставки и завершения раундов](docs/DELIVERY_ROUNDS.md)
+
+Для подзаголовка палатки командира подготовлена более короткая русская строка. Точные байты модуля 026 воспроизведены независимой проверкой. Браузерное сравнение выполнено отдельно от игровой проверки; результат в Coherent пока не подтверждён. Раунд 482 остаётся открытым до установки и проверки этой версии в действующем профиле Steam Deck.
 
 ## Публичная бета Reforged 0.9.3
 
@@ -38,3 +44,15 @@ Overhype Studios за Battle Brothers, Battle Modders за Reforged, MSU Team з
 Исходники каталога находятся в `site/`. Для Cloudflare Pages возьмите `site/` из выбранного коммита `main` и добавьте в корень подготовленной папки ZIP из [GitHub Release `v0.9.3-52`](https://github.com/bouncemonster/battlebrothers-reforged-ru/releases/tag/v0.9.3-52). Перед загрузкой сверяйте его с `site/releases/SHA256SUMS.txt`.
 
 В первую очередь проверяем изолированный запуск, короткий бой, сохранение и загрузку на каждом профиле. Аддоны Vanilla+ добавляются по одному после сверки версии, порядка загрузки, русских строк и отката. Полный текст, игра, установка и условия распространения принимаются отдельно для каждого выпуска.
+
+## Согласованность метрик каталога
+
+После изменения статуса Reforged и перед подготовкой сайта запускайте из корня репозитория (Python 3.10+):
+
+```sh
+python3 tools/verify_reforged_catalog.py
+```
+
+Текущие числа берутся из `products.reforged.private_candidate` в `site/product_catalog.json` и сверяются с `site/status.json`. Дублирующий счётчик `coverage.private_dictionary_pairs` привязан к `coverage.private_candidate_revision`. Исторические 3 854 пары и 124 привязки кандидата 363 сохранены в `historical_private_candidate_364`; новое количество привязок для RF472 не заявлено. Прежнее поле `coverage.private_source_bindings` удалено как не привязанное к актуальному кандидату.
+
+Проверка читает только JSON и объявленную контрольную сумму. Она не скачивает ZIP, не проверяет его байты, не запускает игру и не устанавливает процент полного перевода. Код 0 означает согласованность проверенных метаданных, 1 — расхождение, 2 — недоступный или некорректный вход.

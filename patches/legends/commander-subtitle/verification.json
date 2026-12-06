@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "round": 482,
+  "candidate": "026",
+  "module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+  "scope": "Commander subtitle display only",
+  "source_manifest_sha256": "eb77e8cbd33bf85014fdcb8b6bd79f2babc3abdf5de86b182bc6dd6b87c515a8",
+  "independent_code_review": {
+    "verdict": "approved",
+    "important_findings_resolved": 2,
+    "recipe_sha256": "d21d736615064b5301700dfca3eb1e1d596489a35aa9276e247e85d1f4fd5a77",
+    "updater_fault_scenarios_passed": 9,
+    "native_helper_mock_scenarios_passed": 8,
+    "actual_fuse_or_game_covered_by_mocks": false
+  },
+  "archive": {
+    "members": 21,
+    "changed_members": 2,
+    "byte_identical_members": 19,
+    "crc_pass": true,
+    "independent_reconstruction_same_bytes": true
+  },
+  "chromium": {
+    "viewports": [
+      "1920x1080",
+      "1280x800"
+    ],
+    "candidate_full_text_visible": true,
+    "old_width_px": 810.594,
+    "new_width_px": 632.078,
+    "behavior_guards_passed": 32,
+    "js_errors": 0,
+    "native_473_clipping_reproduced": false,
+    "red_green_acceptance": false,
+    "scope": "Supplementary browser geometry; does not establish Coherent acceptance"
+  },
+  "native": {
+    "status": "pending_game_lock",
+    "verified": false,
+    "viewports": []
+  },
+  "whole_game_acceptance": false
+}

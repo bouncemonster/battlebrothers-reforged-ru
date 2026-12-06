@@ -1,0 +1,10 @@
+--- a/ui/mods/bbru/legends_ru_camp_labels.js
++++ b/ui/mods/bbru/legends_ru_camp_labels.js
+@@ -16 +16 @@
+-            'Выберите палатку и назначьте работников из списка. Самые подходящие указаны первыми.'],
++            'Выберите палатку и назначьте работников. Лучшие — в начале списка.'],
+--- a/scripts/!mods_preload/zzz_bbru_legends_ru.nut
++++ b/scripts/!mods_preload/zzz_bbru_legends_ru.nut
+@@ -14 +14 @@
+-    Version = "0.1.24",
++    Version = "0.1.25",

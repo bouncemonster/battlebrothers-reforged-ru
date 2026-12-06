@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "round": 482,
+  "github_base": "ebcaef9337142f88048f5cd56c806ec646327f23",
+  "upstream_version": "19.4.23",
+  "base_candidate": "025",
+  "base_module_sha256": "0aad9a7aa2a2fea88a42714999b75ce542930ed2d05d6b17d84cf50677111449",
+  "candidate": "026",
+  "version": "0.1.25",
+  "scope": "One Commander subtitle translation and overlay version string",
+  "recipe_sha256": "d21d736615064b5301700dfca3eb1e1d596489a35aa9276e247e85d1f4fd5a77",
+  "patch_sha256": "a52fe02d7e8d4b6fa9289680489f4b4f3b8073123ea24a4c8a1fef499dd5092a",
+  "changed_members": [
+    {
+      "path": "scripts/!mods_preload/zzz_bbru_legends_ru.nut",
+      "before_sha256": "1040d0434dceb22041c058ea18796c2d72248e5e96f1837cb4e518018426a606",
+      "after_sha256": "81a44a6d716e213d0ce633dba570ecacba5ddac68f27c22c6946e77c6518812d",
+      "changed": true,
+      "bytes": 5972
+    },
+    {
+      "path": "ui/mods/bbru/legends_ru_camp_labels.js",
+      "before_sha256": "4d80eed9d67aaf289e4ab0f046b13c9cbcd62d35913dcd995937a3087394bb17",
+      "after_sha256": "4488c29bdb222ea8cffc7d7d21233ae5ec615886a755e30fe9d5e2ea3d431a5c",
+      "changed": true,
+      "bytes": 10984
+    }
+  ],
+  "unchanged_members": 19,
+  "archive_members": 21,
+  "public_payload_included": false,
+  "native_verified_by_this_manifest": false
+}

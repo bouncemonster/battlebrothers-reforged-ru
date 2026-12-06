@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "round": 482,
+  "candidate": "026",
+  "version": "0.1.25",
+  "module": "mod_bbru_legends_ru-19.4.23-0.1.25.zip",
+  "module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+  "module_bytes": 244112,
+  "source_manifest_sha256": "eb77e8cbd33bf85014fdcb8b6bd79f2babc3abdf5de86b182bc6dd6b87c515a8",
+  "local_build_verified": true,
+  "deck_staged_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+  "deck_installed_candidate": "025",
+  "deck_update_completed": false,
+  "state": "pending_game_lock",
+  "native_verified": false
+}

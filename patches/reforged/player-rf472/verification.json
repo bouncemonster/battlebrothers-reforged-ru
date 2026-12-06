@@ -41,5 +41,18 @@
     "verified": false,
     "contract_tooltip_acceptance": false
   },
-  "whole_game_acceptance": false
+  "whole_game_acceptance": false,
+  "round_complete": false,
+  "waiting_for": "free_game_slot",
+  "waiting_observation": {
+    "observation_time_utc": "2026-12-06T09:33:31.213055Z",
+    "process_alive": true,
+    "window_present": true,
+    "shared_lock_held": true
+  },
+  "automatic_resume": {
+    "enabled": true,
+    "mode": "condition_watch",
+    "cadence": "hourly"
+  }
 }

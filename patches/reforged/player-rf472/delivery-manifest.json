@@ -12,5 +12,19 @@
   "installed_candidate": "RF393",
   "qa_instrumentation_included": false,
   "updater_sha256": "31bbbaaf625b18793e95b553d0c97d204c0f9d0da4f5c590d251da3dfd6e9d77",
-  "inputs_sha256": "78dfddabb181e3055a689f59fa8cf5831cf843330535fd64dd92281ee09b7624"
+  "inputs_sha256": "78dfddabb181e3055a689f59fa8cf5831cf843330535fd64dd92281ee09b7624",
+  "round_complete": false,
+  "waiting_for": "free_game_slot",
+  "waiting_observation": {
+    "observation_time_utc": "2026-12-06T09:33:31.213055Z",
+    "process_alive": true,
+    "window_present": true,
+    "shared_lock_held": true
+  },
+  "automatic_resume": {
+    "enabled": true,
+    "mode": "condition_watch",
+    "cadence": "hourly"
+  },
+  "native_run_started": false
 }

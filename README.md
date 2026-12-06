@@ -6,10 +6,18 @@
 | --- | --- |
 | [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый Original 471 на ZoG 2.94. Установщик и откат проверены в Windows и SteamOS. |
 | [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Закрытый VP2 на Original 452. Установка и откат проверены в Windows и SteamOS. |
-| [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый RF472 прошёл файловый цикл в Windows и SteamOS. |
+| [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый RF472 прошёл файловый цикл в Windows и SteamOS. Подготовлено обновление действующего профиля RF393; установка RF472 ожидается. |
 | [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Закрытый Legends 026 (модуль 0.1.25) установлен на Steam Deck. В Coherent при 1920×1080 подзаголовок палатки командира показан полностью. Проверка 1280×800 остаётся открытой. |
 
 [Сайт проекта](https://bb-reforged-ru.pages.dev/) · [Руководства в Steam](https://bb-reforged-ru.pages.dev/guides/steam/) · [Отдельные фиксы](https://bb-reforged-ru.pages.dev/fixes/) · [Журнал проекта](https://bb-reforged-ru.pages.dev/changelog/)
+
+## Обновление закрытого профиля Reforged до RF472
+
+Для существующего игрового профиля подготовлен RF472 с 3 867 русскими парами Rosetta и накопленными исправлениями контрактов, подсказок поселений и составных имён. Обновление заменит два архива из 24; остальные 22 должны остаться побайтно прежними. До подтверждения установки действующий профиль остаётся RF393.
+
+Состояние раунда 483 — подготовлено, установка ожидается. Прежняя загрузка RF472 в проходе 479 подтверждает запуск, но не подсказку предлагаемого городского контракта: тогда курсор был наведён на другой элемент мира. Эта проверка ещё предстоит. Общий процент перевода не измерен.
+
+[Авторский код доставки и точные входы](patches/reforged/player-rf472/) · [Обновление 483](site/changelog/483.md) · [Правила доставки раундов](docs/DELIVERY_ROUNDS.md)
 
 ## Авторская правка Legends 026
 

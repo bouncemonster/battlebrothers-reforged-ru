@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "round": 483,
+  "candidate": "RF472",
+  "previous_candidate": "RF393",
+  "stable_storage_id": "rf393",
+  "state": "prepared",
+  "deck_update_completed": false,
+  "archive_count": 24,
+  "changed_archives": 2,
+  "unchanged_archives": 22,
+  "installed_candidate": "RF393",
+  "qa_instrumentation_included": false,
+  "updater_sha256": "31bbbaaf625b18793e95b553d0c97d204c0f9d0da4f5c590d251da3dfd6e9d77",
+  "inputs_sha256": "78dfddabb181e3055a689f59fa8cf5831cf843330535fd64dd92281ee09b7624"
+}

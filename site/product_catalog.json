@@ -300,7 +300,44 @@
         "world_tooltip_handler_checks": 228,
         "rollback_target": "RF461",
         "game_acceptance_complete": false,
-        "release_ready": false
+        "release_ready": false,
+        "player_delivery": {
+          "round": 483,
+          "state": "prepared",
+          "installation_status": "awaiting_installation",
+          "platform": "SteamOS",
+          "profile_id": "rf393",
+          "previous_candidate": "RF393",
+          "candidate": "RF472",
+          "installed": false,
+          "installed_candidate": "RF393",
+          "archives_total": 24,
+          "changed_archives": 2,
+          "unchanged_archives": 22,
+          "payloads": [
+            {
+              "archive": "mod_reforged_core-0.9.3.zip",
+              "input_alias": "RF472_mod_reforged_core-0.9.3.zip",
+              "sha256": "94f7acf52f921266e7308d1016a76339613642d3f7ddb4576d705119c0b1a2ab",
+              "bytes": 1301150
+            },
+            {
+              "archive": "mod_zzz_bbru_reforged_0.9.3-51.zip",
+              "input_alias": "RF472_mod_zzz_bbru_reforged_0.9.3-51.zip",
+              "sha256": "5b80dfc944d8ee460d4fcb4f8d802540848cf9c6b39b4b34f71d15cfbd6ec072",
+              "bytes": 419325
+            }
+          ],
+          "install_update_rollback_cycle": [],
+          "rollback_restored_exact_metadata": false,
+          "launcher_profile_verification": false,
+          "save_inventory_unchanged": null,
+          "desktop_shortcut_unchanged": null,
+          "other_profiles_unchanged": null,
+          "native_run_started": false,
+          "round_complete": false,
+          "source_repository_path": "patches/reforged/player-rf472/"
+        }
       },
       "coverage": {
         "beta_rules": 3133,
@@ -316,6 +353,59 @@
           "output_files": 18,
           "windows_steamos_equal": true,
           "rollback_target": "RF461"
+        },
+        "player_delivery": {
+          "round": 483,
+          "state": "prepared",
+          "installation_status": "awaiting_installation",
+          "platform": "SteamOS",
+          "profile_id": "rf393",
+          "previous_candidate": "RF393",
+          "candidate": "RF472",
+          "installed": false,
+          "installed_candidate": "RF393",
+          "archives_total": 24,
+          "changed_archives": 2,
+          "unchanged_archives": 22,
+          "payloads": [
+            {
+              "archive": "mod_reforged_core-0.9.3.zip",
+              "input_alias": "RF472_mod_reforged_core-0.9.3.zip",
+              "sha256": "94f7acf52f921266e7308d1016a76339613642d3f7ddb4576d705119c0b1a2ab",
+              "bytes": 1301150
+            },
+            {
+              "archive": "mod_zzz_bbru_reforged_0.9.3-51.zip",
+              "input_alias": "RF472_mod_zzz_bbru_reforged_0.9.3-51.zip",
+              "sha256": "5b80dfc944d8ee460d4fcb4f8d802540848cf9c6b39b4b34f71d15cfbd6ec072",
+              "bytes": 419325
+            }
+          ],
+          "install_update_rollback_cycle": [],
+          "rollback_restored_exact_metadata": false,
+          "launcher_profile_verification": false,
+          "save_inventory_unchanged": null,
+          "desktop_shortcut_unchanged": null,
+          "other_profiles_unchanged": null,
+          "native_run_started": false,
+          "round_complete": false,
+          "source_repository_path": "patches/reforged/player-rf472/"
+        },
+        "native_run_479": {
+          "candidate": "RF472",
+          "cold_load_passed": true,
+          "contract_tooltip_acceptance": false,
+          "observed_surface": "world_tooltip",
+          "required_surface": "town_offered_contract_scroll_or_portrait_bound_to_Contract.Tooltip",
+          "whole_game_accepted": false
+        },
+        "native_run_483": {
+          "candidate": "RF472",
+          "state": "not_started",
+          "scope": "town_offered_contract_tooltip",
+          "actual_viewport": null,
+          "contract_tooltip_acceptance": false,
+          "whole_game_accepted": false
         }
       },
       "historical_private_candidate_364": {
@@ -813,5 +903,5 @@
       }
     }
   },
-  "site_revision": 482
+  "site_revision": 483
 }

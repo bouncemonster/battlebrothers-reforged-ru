@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "round": 483,
+  "candidate": "RF472",
+  "status": "awaiting_installation",
+  "updater_sha256": "31bbbaaf625b18793e95b553d0c97d204c0f9d0da4f5c590d251da3dfd6e9d77",
+  "native_helper_sha256": "3bb38b95c0bacf7ddc844789f1b182524c557deaec56eab0d4521e6df408daa9",
+  "independent_code_review": {
+    "schema": 1,
+    "round": 483,
+    "independent_review_completed": true,
+    "reviewed_updater_sha256": "c9624ee7988116da1abffc3e83e4925db1d924d0c212f02620ad3a74cbd5cceb",
+    "reviewed_native_sha256": "d7eef49a65a8451943dff517a76b942e202b4455b81524f9693af0a8c7ff079a",
+    "final_updater_sha256": "31bbbaaf625b18793e95b553d0c97d204c0f9d0da4f5c590d251da3dfd6e9d77",
+    "final_native_sha256": "3bb38b95c0bacf7ddc844789f1b182524c557deaec56eab0d4521e6df408daa9",
+    "important_findings": 3,
+    "findings_resolved": 3,
+    "red_observed": [
+      "SIGTERM before second payload left mixed version",
+      "second alias collision created first alias and backup",
+      "native hover CLI unavailable"
+    ],
+    "final_checks": {
+      "command": "python -m unittest discover -s bb-round2 -p 'verify_*.py' -v",
+      "passed": 10,
+      "failed": 0,
+      "transaction_checks": 8,
+      "native_dispatch_checks": 2,
+      "game_or_fuse_exercised": false
+    },
+    "capture_decision": "Use guarded Spectacle compositor capture, as established in round482; x11grab can produce white frames under this rendering path. Actual frame validation remains a native gate.",
+    "declined_scope_rulings": [
+      "Actual FUSE, Proton, viewport, contract rendering and three-target delivery are handled in the remaining real-device gates.",
+      "SIGKILL and power-loss recovery are not claimed; exact backups are retained for inspection.",
+      "Existing candidate472 upstream/source checks are reused because the two delivered payload bytes are unchanged."
+    ],
+    "ready_for_guarded_installation": true
+  },
+  "native": {
+    "status": "not_started",
+    "verified": false,
+    "contract_tooltip_acceptance": false
+  },
+  "whole_game_acceptance": false
+}

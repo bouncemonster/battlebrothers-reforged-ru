@@ -1,5 +1,5 @@
 {
-  "revision": 488,
+  "revision": 489,
   "date": "2026-12-06",
   "public_beta": {
     "profile": "reforged",
@@ -417,7 +417,7 @@
   },
   "legends": {
     "availability": "private_test_candidate",
-    "own_translation_from_english": true,
+    "own_translation_from_english": false,
     "selected_upstream_core": "19.4.23",
     "selected_assets": "19.4.23",
     "target_pinned": true,
@@ -437,58 +437,70 @@
       "melee_equipment_text_entries": 21
     },
     "private_candidate": {
-      "revision": "030",
-      "module_version": "0.1.29",
-      "previous_candidate": "029",
+      "revision": "031",
+      "module_version": "0.1.30",
+      "previous_candidate": "030",
       "availability": "private",
-      "scope": "composed_background_tooltip_group_fragments_labels_and_types",
+      "scope": "item_tooltip_titles_and_descriptions",
       "verification_status": "built_vm_verified_native_pending",
       "coverage": {
-        "group_fragment_slots": 194,
-        "group_owners": 112,
-        "distinct_source_texts": 188,
-        "direct_slots": 151,
-        "conditional_slots": 43,
-        "modifier_labels": 33,
-        "background_types": 18,
-        "heading_components": 3,
-        "list_prefix_slots": 5,
-        "empty_list_prefix_slots": 1,
+        "item_tooltip_fields": 1052,
+        "item_classes": 584,
+        "name_fields": 584,
+        "description_fields": 468,
         "full_game_denominator": null
       },
       "build": {
-        "module": "mod_bbru_legends_ru-19.4.23-0.1.29.zip",
-        "sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
-        "bytes": 184622,
-        "archive_members": 29,
+        "sha256": "527da94a6c61a52180b74dae1e2f17310236f15ca548c0ad589eebba65215819",
+        "bytes": 252530,
+        "archive_members": 31,
+        "unchanged_members": 28,
+        "base_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
         "added_members": 2,
         "changed_members": 1,
-        "unchanged_members": 26,
-        "base_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-        "deterministic_rebuild": true
+        "module": "mod_bbru_legends_ru-19.4.23-0.1.30.zip"
       },
       "vm_regression": {
         "platform": "Windows",
-        "pass": true,
-        "compiled": 3,
-        "assertions_passed": 1242,
-        "executed_at_utc": "2026-12-06T14:18:23.548474+00:00",
-        "receipt_sha256": "41e2f19d999a77e12817e6c23ce2644a45e29cb429984ec0799b07e3855a05e4"
+        "passed": true,
+        "compiled": 5,
+        "checks": 3566,
+        "receipt_sha256": "b7b3727450fd2bcef4d264a606adcdfa992162575f6f5da1057bec7236594548",
+        "executed_at_utc": "2026-12-06T15:40:13.217364+00:00"
       },
-      "source_repository_path": "patches/legends/background-tooltips/",
+      "editorial_provenance": {
+        "approved_by_reference_source": {
+          "Original471_delta_on_ZoG2.94": 11,
+          "ZoG2.94": 1041
+        },
+        "editorially_changed": 388,
+        "retained_after_review": 664,
+        "held": 0,
+        "documented_source_inconsistencies": 1
+      },
+      "source_repository_path": "patches/legends/item-tooltips/",
       "rollback_target": "029",
+      "installed": false,
       "install_update_rollback_accepted": false,
       "scoped_runtime_verified": false,
+      "native_game_verified": false,
+      "visual_acceptance": false,
       "game_acceptance_complete": false,
       "whole_game_accepted": false,
       "round_complete": false,
       "delivery": {
-        "round": 488,
+        "round": 489,
         "state": "pending",
-        "candidate": "030",
+        "candidate": "031",
         "installed": false,
         "last_confirmed_installed_candidate": "029",
-        "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938"
+        "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+        "planned_cycle": [
+          "Legends029",
+          "Legends031",
+          "Legends029",
+          "Legends031"
+        ]
       }
     },
     "historical_private_candidate_025": {
@@ -1517,7 +1529,74 @@
         "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
       },
       "visual_acceptance": "partial_main_menu_only"
-    }
+    },
+    "historical_private_candidate_030": {
+      "revision": "030",
+      "module_version": "0.1.29",
+      "previous_candidate": "029",
+      "availability": "private",
+      "scope": "composed_background_tooltip_group_fragments_labels_and_types",
+      "verification_status": "built_vm_verified_native_pending",
+      "coverage": {
+        "group_fragment_slots": 194,
+        "group_owners": 112,
+        "distinct_source_texts": 188,
+        "direct_slots": 151,
+        "conditional_slots": 43,
+        "modifier_labels": 33,
+        "background_types": 18,
+        "heading_components": 3,
+        "list_prefix_slots": 5,
+        "empty_list_prefix_slots": 1,
+        "full_game_denominator": null
+      },
+      "build": {
+        "module": "mod_bbru_legends_ru-19.4.23-0.1.29.zip",
+        "sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
+        "bytes": 184622,
+        "archive_members": 29,
+        "added_members": 2,
+        "changed_members": 1,
+        "unchanged_members": 26,
+        "base_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+        "deterministic_rebuild": true
+      },
+      "vm_regression": {
+        "platform": "Windows",
+        "pass": true,
+        "compiled": 3,
+        "assertions_passed": 1242,
+        "executed_at_utc": "2026-12-06T14:18:23.548474+00:00",
+        "receipt_sha256": "41e2f19d999a77e12817e6c23ce2644a45e29cb429984ec0799b07e3855a05e4"
+      },
+      "source_repository_path": "patches/legends/background-tooltips/",
+      "rollback_target": "029",
+      "install_update_rollback_accepted": false,
+      "scoped_runtime_verified": false,
+      "game_acceptance_complete": false,
+      "whole_game_accepted": false,
+      "round_complete": false,
+      "delivery": {
+        "round": 488,
+        "state": "pending",
+        "candidate": "030",
+        "installed": false,
+        "last_confirmed_installed_candidate": "029",
+        "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938"
+      }
+    },
+    "translation_sources_031": {
+      "approved_by_reference_source": {
+        "Original471_delta_on_ZoG2.94": 11,
+        "ZoG2.94": 1041
+      },
+      "editorially_changed": 388,
+      "retained_after_review": 664,
+      "held": 0,
+      "documented_source_inconsistencies": 1
+    },
+    "installed_candidate": "029",
+    "pending_candidate": "031"
   },
   "typography": {
     "candidate": "Alegreya + Alegreya SC",
@@ -1603,7 +1682,7 @@
       "catalogue_guides_are_separate_from_workshop_collections": true
     }
   },
-  "latest_change": "/changelog/488.md",
+  "latest_change": "/changelog/489.md",
   "history": {
     "description": "Preserved status315 evidence; runtime flags below belong to earlier candidates.",
     "status_315": {
@@ -1994,9 +2073,9 @@
     }
   },
   "site_update": {
-    "base_revision": 487,
-    "revision": 488,
-    "kind": "legends030_background_tooltips_vm_verified_native_pending",
+    "base_revision": 488,
+    "revision": 489,
+    "kind": "legends031_item_tooltips_vm_verified_native_pending",
     "product_catalog_url": "/product_catalog.json",
     "public_game_release_changed": false
   },

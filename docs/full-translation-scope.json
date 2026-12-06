@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "core_version": "19.4.23",
+  "core_sha256": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+  "comparison_locale_version": "0.1.29",
+  "comparison_locale_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
+  "all_archive_members_indexed": 4365,
+  "structured_source_sites": 14395,
+  "structured_status": {
+    "accepted_anchor": 1725,
+    "review_display": 8532,
+    "review_lexical": 1207,
+    "scope_overlap": 986,
+    "superseded": 3,
+    "trace_reference": 1942
+  },
+  "quoted_tokens_classified": 103104,
+  "unstructured_token_triage": {
+    "debug_diagnostic_candidate": 325,
+    "markup_selector": 2377,
+    "name_pool_candidate": 3889,
+    "no_ascii_letter": 4587,
+    "other_code_or_text": 9888,
+    "prose_candidate": 4546,
+    "resource_identifier": 39187,
+    "short_label_or_key": 6886,
+    "structured_literal_token": 15237,
+    "technical_assigned": 15501,
+    "template_candidate": 681
+  },
+  "package_counts": {
+    "01_helmets_and_layers": {
+      "members": 373,
+      "structured": 1013,
+      "free_triage": 25,
+      "trace_reference": 57,
+      "review_display": 698,
+      "review_lexical": 258
+    },
+    "02_armor_and_layers": {
+      "members": 265,
+      "structured": 729,
+      "trace_reference": 29,
+      "free_triage": 32,
+      "review_display": 504,
+      "review_lexical": 196
+    },
+    "03_remaining_items_and_recipes": {
+      "members": 691,
+      "structured": 1067,
+      "trace_reference": 221,
+      "review_display": 835,
+      "free_triage": 245,
+      "scope_overlap": 7,
+      "accepted_anchor": 4
+    },
+    "04_active_skills": {
+      "members": 365,
+      "structured": 1609,
+      "review_display": 1203,
+      "free_triage": 769,
+      "trace_reference": 399,
+      "review_lexical": 7
+    },
+    "05_effects_traits_perk_details": {
+      "members": 721,
+      "structured": 3368,
+      "review_display": 1192,
+      "free_triage": 1109,
+      "accepted_anchor": 1670,
+      "superseded": 3,
+      "trace_reference": 416,
+      "review_lexical": 69,
+      "scope_overlap": 18
+    },
+    "06_backgrounds": {
+      "members": 192,
+      "structured": 1028,
+      "review_display": 716,
+      "trace_reference": 149,
+      "free_triage": 519,
+      "review_lexical": 107,
+      "scope_overlap": 23,
+      "accepted_anchor": 33
+    },
+    "07_origins": {
+      "members": 77,
+      "structured": 472,
+      "trace_reference": 273,
+      "free_triage": 231,
+      "review_display": 199
+    },
+    "08_events_encounters": {
+      "members": 423,
+      "structured": 2180,
+      "trace_reference": 116,
+      "free_triage": 712,
+      "review_display": 1919,
+      "scope_overlap": 145
+    },
+    "09_contracts": {
+      "members": 114,
+      "structured": 1024,
+      "review_display": 965,
+      "free_triage": 1776,
+      "trace_reference": 57,
+      "review_lexical": 2
+    },
+    "10_world_and_tactical": {
+      "members": 613,
+      "structured": 488,
+      "free_triage": 983,
+      "trace_reference": 49,
+      "review_display": 270,
+      "review_lexical": 38,
+      "scope_overlap": 131
+    },
+    "11_names_and_global_strings": {
+      "members": 4,
+      "structured": 0,
+      "free_triage": 5361
+    },
+    "12_ui_and_settings": {
+      "members": 189,
+      "structured": 981,
+      "free_triage": 2052,
+      "scope_overlap": 661,
+      "review_lexical": 195,
+      "trace_reference": 110,
+      "review_display": 15
+    },
+    "13_shared_configuration_and_residual": {
+      "members": 338,
+      "structured": 436,
+      "free_triage": 2188,
+      "review_lexical": 335,
+      "accepted_anchor": 18,
+      "trace_reference": 66,
+      "scope_overlap": 1,
+      "review_display": 16
+    }
+  },
+  "registry_summary": {
+    "mod_legends/!!config/actives_defs.nut": {
+      "records": 414,
+      "unique_ID": 414,
+      "unique_Const": 414,
+      "name_types": {
+        "literal": 414
+      },
+      "duplicate_ID": {},
+      "duplicate_Const": {}
+    },
+    "mod_legends/!!config/effects_defs.nut": {
+      "records": 267,
+      "unique_ID": 265,
+      "unique_Const": 266,
+      "name_types": {
+        "literal": 264,
+        "empty": 3
+      },
+      "duplicate_ID": {
+        "effects.legend_summoned_hound_effect": 2,
+        "effects.legend_marked_target": 2
+      },
+      "duplicate_Const": {
+        "LegendSummonedHoundEffect": 2
+      }
+    },
+    "mod_legends/!!config/trait_defs.nut": {
+      "records": 157,
+      "unique_ID": 155,
+      "unique_Const": 157,
+      "name_types": {
+        "no_direct_Name": 131,
+        "literal": 22,
+        "empty": 4
+      },
+      "duplicate_ID": {
+        "trait.cultist_fanatic": 2,
+        "trait.glorious": 2
+      },
+      "duplicate_Const": {}
+    }
+  },
+  "units_are_unique_visible_game_strings": false,
+  "complete_translation_percentage": null,
+  "native_visual_coverage_inferred": false,
+  "source_pins": {
+    "REPORT.md": "4b20888f9a5e8d586e04a8f919779984f291314faa3cc63573a911a555ea6b44",
+    "scope-summary.json": "440d8ea783783aca361837a897ae58191f04c6e2a87f4e860d408cec1299b3ad",
+    "packages.json": "99be4594aa7e38ed7ba8d3343ff2b49572db41d583230eb231f2782173f619b5",
+    "member-index.json.gz": "2f866595e0dacca8c3c3d78312aaa170edf741aaed151b279f663a84b476c3db",
+    "site-status.json.gz": "bb8a7af33d6620cc6f4e4f0e5d655e7a27f96bdb5b55333302339465caa58360",
+    "owner-linkage.json.gz": "12a2db5c43bfad1e4e8fe4025e8658ebe905ee3531774bdd88433f10fbec4568",
+    "literal-triage.json.gz": "ce6d47ee96e69da3a2c3ceb64a64dec8d003025a07a694364786dd7bb8877e6e",
+    "package-files.tsv": "88f7a02f806c939258ae2d4408378a0d4cde9245d40b761a9e1f158f5e0ac866"
+  },
+  "independent_structural_cross_checks": {
+    "member_list_unique": true,
+    "all_member_hashes_match_package_rows": true,
+    "all_structural_rows_have_one_status": true,
+    "packages_partition_members_and_structural_rows": true,
+    "counts_sum_without_overlap_inside_each_index": true
+  }
+}

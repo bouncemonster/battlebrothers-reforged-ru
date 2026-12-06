@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "round": 489,
+  "candidate": "031",
+  "module_version": "0.1.30",
+  "upstream_version": "19.4.23",
+  "coverage": {
+    "item_tooltip_fields": 1052,
+    "item_classes": 584,
+    "name_fields": 584,
+    "description_fields": 468,
+    "full_game_denominator": null
+  },
+  "source_provenance": {
+    "approved_by_reference_source": {
+      "Original471_delta_on_ZoG2.94": 11,
+      "ZoG2.94": 1041
+    },
+    "editorially_changed": 388,
+    "retained_after_review": 664,
+    "held": 0,
+    "documented_source_inconsistencies": 1
+  },
+  "archive": {
+    "sha256": "527da94a6c61a52180b74dae1e2f17310236f15ca548c0ad589eebba65215819",
+    "bytes": 252530,
+    "archive_members": 31,
+    "unchanged_members": 28,
+    "base_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
+    "added_members": 2,
+    "changed_members": 1
+  },
+  "reviewed_sources": {
+    "runtime/item_tooltips.nut": "b4f2f2858e374cba09d7d202b13890ab86748a8a776fe57f77c3d1a95a878e5e",
+    "integration/preload.nut": "52c14fe72b8d7c63387d612f79e9c4c45723d45451e1601088d0c158d98966c9",
+    "build_legends031.py": "405f3ac74fb1c62a2503b51b3eb631506a39afca5fa5f7265b49a14c098e13ae",
+    "class_guards.py": "eb930dd46f2faa6034a416a855deb5e05e038aa5d4aa8393692cd8f3807a4bb7"
+  },
+  "vm": {
+    "platform": "Windows",
+    "passed": true,
+    "compiled": 5,
+    "checks": 3566,
+    "receipt_sha256": "b7b3727450fd2bcef4d264a606adcdfa992162575f6f5da1057bec7236594548",
+    "executed_at_utc": "2026-12-06T15:40:13.217364+00:00"
+  },
+  "checks": {
+    "editorial_report_sha256": "2430b867e85986133b7c9c4704d6d558547eb9866dbfb7d488c97d62d7d4bf78",
+    "runtime_review_sha256": "a3cd87e7689c35782ce946f7a9910657df02d5dc57d02b45f9f23e77966f0dd8",
+    "runtime_verification_receipt_sha256": "b30fb39717064bb112ef0177a79055c81c7638118b6d8cf038f7529d742d5b3f",
+    "runtime_review_verdict": "PASS"
+  },
+  "installation_verified": false,
+  "native_game_verified": false,
+  "visual_acceptance": false,
+  "round_complete": false,
+  "full_game_accepted": false
+}

@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "round": 487,
+  "candidate": "029",
+  "archive_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+  "module_version": "0.1.28",
+  "base_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+  "bytes": 171324,
+  "build_members": 27,
+  "coverage": {
+    "source_fields": 749,
+    "names": 371,
+    "descriptions": 378,
+    "group_names": 118,
+    "catalog_fields": 867,
+    "category_headings": 8,
+    "registrations": 375,
+    "distinct_ids": 368,
+    "registered_display_fields": 750,
+    "early_template_slots": 100,
+    "full_game_denominator": null
+  },
+  "vm": {
+    "executed_at_utc": "2026-12-06T13:49:05.413687+00:00",
+    "syntax_compiled": 7,
+    "source_fields": 749,
+    "registered_fields": 750
+  },
+  "vm_cases_passed": 16,
+  "vm_cases_total": 16,
+  "validation_receipt_sha256": "d665eda412fc7da3cc3deac3915339692f8a3984dbf72fd04bfe6035e8c9d857",
+  "code_review": {
+    "verdict": "PASS_RUNTIME_CODE",
+    "receipt_sha256": "e46ccc60443ec78d1c44047ca90b7b3df035493ecbb0016b252787ad7886c9f9"
+  },
+  "final_semantic_review": {
+    "verdict": "PASS",
+    "scope": "74 changed perk fields and four changed group names",
+    "batch2_findings_closed": 8,
+    "batch3_findings_closed": 14,
+    "captain_reviewed": true,
+    "receipt_sha256": "2f7b337e6d062a9d2512583ee8e1be94b9ef5ca41f3bcfd9df208b2f9018b64a"
+  },
+  "source_recipe": {
+    "bbru/legends/perk_groups.nut": {
+      "bytes": 13907,
+      "sha256": "f73ead1f882bb6a90d6fe48f0511aa393552ef870b39747b97077cbdcbb1d502"
+    },
+    "bbru/legends/perk_text.nut": {
+      "bytes": 9023,
+      "sha256": "90215b8b3e438e0c70e8c2893714f846c13ed9a09136fd709aff08048eb1e76d"
+    },
+    "bbru/legends/perk_text_bindings.nut": {
+      "bytes": 64923,
+      "sha256": "a478658db3e01899273c45ebabc9589fb390cb3cf0da267fbfe13e68d827c191"
+    },
+    "bbru/legends/perk_text_data.nut": {
+      "bytes": 315280,
+      "sha256": "cf7a22acd2496837eee8b4cdedeab966e635be046168309a1cf994c55ea157e6"
+    },
+    "bbru/legends/perk_tree.nut": {
+      "bytes": 5204,
+      "sha256": "c27fc86b3447e5d480158ae9bbd8835fa77bf602dad43613cac7ee5125e6e2bc"
+    },
+    "bbru/legends/perk_tree_data.nut": {
+      "bytes": 14346,
+      "sha256": "e71b1fe6668374738f2c65fc9e290245b5bc111d484977ed60c0fe9526f822da"
+    },
+    "build_legends029.py": {
+      "bytes": 3654,
+      "sha256": "492dbe2a30e085ffaa5bb168ff610d5a37a0bd68a9945f0f925b85dc74513ef3"
+    },
+    "preload.nut": {
+      "bytes": 6995,
+      "sha256": "b0f332b5fb31eaee2623439d0564f87771613623127bc47d8b43bf0a4495e21b"
+    }
+  },
+  "native_game_verified": true,
+  "install_update_rollback_accepted": true,
+  "full_game_accepted": false,
+  "native_observations": {
+    "state": "completed",
+    "scope": "module_registration_catalog_initialization_and_one_menu_callback",
+    "module_version": "0.1.28",
+    "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+    "source_fields_completed": 749,
+    "registered_fields_completed": 750,
+    "early_template_slots_completed": 100,
+    "menu_refreshes_observed": 1,
+    "unrecognized_producers": 0,
+    "unmatched_groups": 0,
+    "unknown_groups": 0,
+    "suffix_occurrences": 592,
+    "script_errors": 0,
+    "type_errors": 0,
+    "normal_exit": true,
+    "exit_code": 0,
+    "owned_game_remaining": false,
+    "runtime_clean": true,
+    "post_session_restoration": true,
+    "save_inventory_restored": true,
+    "source_save_unchanged": true,
+    "source_settings_unchanged": true,
+    "ended_at_utc": "2026-12-06T14:06:57.988827+00:00",
+    "session_result_sha256": "455e3beb07e5c0c084981f477939c2df9d9c136d6fe425f09313fcbebcaf9660",
+    "visual_verification": {
+      "status": "partial",
+      "viewport": "1920x1080",
+      "confirmed": [
+        "main_menu_029_version_0.1.28",
+        "main_menu_749_118_counter"
+      ],
+      "campaign_load_reached": false,
+      "perk_tree_observed": false,
+      "perk_tooltip_hover_observed": false,
+      "reason": "display_power_save_pause_and_input_coordinate_scaling"
+    },
+    "full_game_accepted": false,
+    "additional_post_session_launcher_check": "not_run_shared_lock_busy",
+    "delivery_launcher_profile_verification": true,
+    "game_log_sha256": "1de5c8e31f4ba9b9f0fee3a5b485751f435b2084d38b701ccda8bea03988e86f",
+    "post_session_readback": {
+      "verified_at_utc": "2026-12-06T14:12:13Z",
+      "sha256": "ec093a914b316a732112dcb289099cdcc0601dadc7c645ffb9199aa3d74a8fa6",
+      "verified_pins": 6,
+      "installed_archive_members": 27,
+      "qa_instrumentation": false,
+      "restored_config_absence": true,
+      "owned_resources_remaining": false
+    },
+    "native_full_acceptance": false,
+    "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
+  },
+  "delivery_manifest": "delivery-manifest.json",
+  "native_evidence_scope": "module_registration_catalog_initialization_and_one_menu_callback",
+  "visual_acceptance": "partial_main_menu_only",
+  "perk_visual_verified": false,
+  "native_summary": "native-verification.json",
+  "full_tooltip_layout_accepted": false
+}

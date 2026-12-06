@@ -1,0 +1,53 @@
+{
+  "state": "completed",
+  "scope": "module_registration_catalog_initialization_and_one_menu_callback",
+  "module_version": "0.1.28",
+  "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+  "source_fields_completed": 749,
+  "registered_fields_completed": 750,
+  "early_template_slots_completed": 100,
+  "menu_refreshes_observed": 1,
+  "unrecognized_producers": 0,
+  "unmatched_groups": 0,
+  "unknown_groups": 0,
+  "suffix_occurrences": 592,
+  "script_errors": 0,
+  "type_errors": 0,
+  "normal_exit": true,
+  "exit_code": 0,
+  "owned_game_remaining": false,
+  "runtime_clean": true,
+  "post_session_restoration": true,
+  "save_inventory_restored": true,
+  "source_save_unchanged": true,
+  "source_settings_unchanged": true,
+  "ended_at_utc": "2026-12-06T14:06:57.988827+00:00",
+  "session_result_sha256": "455e3beb07e5c0c084981f477939c2df9d9c136d6fe425f09313fcbebcaf9660",
+  "visual_verification": {
+    "status": "partial",
+    "viewport": "1920x1080",
+    "confirmed": [
+      "main_menu_029_version_0.1.28",
+      "main_menu_749_118_counter"
+    ],
+    "campaign_load_reached": false,
+    "perk_tree_observed": false,
+    "perk_tooltip_hover_observed": false,
+    "reason": "display_power_save_pause_and_input_coordinate_scaling"
+  },
+  "full_game_accepted": false,
+  "additional_post_session_launcher_check": "not_run_shared_lock_busy",
+  "delivery_launcher_profile_verification": true,
+  "game_log_sha256": "1de5c8e31f4ba9b9f0fee3a5b485751f435b2084d38b701ccda8bea03988e86f",
+  "post_session_readback": {
+    "verified_at_utc": "2026-12-06T14:12:13Z",
+    "sha256": "ec093a914b316a732112dcb289099cdcc0601dadc7c645ffb9199aa3d74a8fa6",
+    "verified_pins": 6,
+    "installed_archive_members": 27,
+    "qa_instrumentation": false,
+    "restored_config_absence": true,
+    "owned_resources_remaining": false
+  },
+  "native_full_acceptance": false,
+  "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
+}

@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "round": 488,
+  "candidate": "030",
+  "module_version": "0.1.29",
+  "base_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+  "archive_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
+  "bytes": 184622,
+  "archive_members": 29,
+  "added_members": 2,
+  "changed_members": 1,
+  "previous_members_byte_identical": 26,
+  "coverage": {
+    "group_fragment_slots": 194,
+    "group_owners": 112,
+    "distinct_source_texts": 188,
+    "direct_slots": 151,
+    "conditional_slots": 43,
+    "modifier_labels": 33,
+    "background_types": 18,
+    "heading_components": 3,
+    "list_prefix_slots": 5,
+    "empty_list_prefix_slots": 1,
+    "full_game_denominator": null
+  },
+  "vm": {
+    "platform": "Windows",
+    "pass": true,
+    "compiled": 3,
+    "assertions_passed": 1242,
+    "executed_at_utc": "2026-12-06T14:18:23.548474+00:00",
+    "receipt_sha256": "41e2f19d999a77e12817e6c23ce2644a45e29cb429984ec0799b07e3855a05e4"
+  },
+  "runtime_code_review": {
+    "verdict": "PASS",
+    "scope": "v2 diagnostic delta, final preload, VM evidence, two new and one changed member",
+    "review_sha256": "bbd56f2315466ea234751448c256c94e84823917c10ab3d942f613479eb054e5"
+  },
+  "source_recipe": {
+    "bbru/legends/background_group_data.nut": {
+      "bytes": 31435,
+      "sha256": "f05955eb2fffeffe7456d394bf8b6d9001b2d6006e65e623987c5f2626e11d83"
+    },
+    "bbru/legends/background_group_text.nut": {
+      "bytes": 13814,
+      "sha256": "3100088487d0e9d1c2df099619037e9a3f0630feab6e9ca1487cdd9cd8f92b2a"
+    },
+    "build_legends030.py": {
+      "bytes": 3902,
+      "sha256": "c7d440fc24a5637c7ad07236fbcd6084d90a4796cd5dfcab210664a4278ebcc8"
+    },
+    "preload.nut": {
+      "bytes": 7626,
+      "sha256": "689007e142228af10d8eaca61fa4becdf65783f0398b908d9293dda5fdd1c463"
+    }
+  },
+  "installation_verified": false,
+  "native_game_verified": false,
+  "background_tooltip_visual_verified": false,
+  "full_game_accepted": false
+}

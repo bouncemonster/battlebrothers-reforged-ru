@@ -682,11 +682,11 @@
         "upstream_distribution_approval_complete": false,
         "upstream_distribution_policy_url": "https://www.nexusmods.com/battlebrothers/mods/60",
         "source_fix": {
-          "kind": "authored_perk_catalog_and_build_recipe",
-          "candidate": "029",
-          "module_version": "0.1.28",
-          "repository_path": "patches/legends/perk-catalog/",
-          "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/perk-catalog",
+          "kind": "authored_background_tooltip_and_build_recipe",
+          "candidate": "030",
+          "module_version": "0.1.29",
+          "repository_path": "patches/legends/background-tooltips/",
+          "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/background-tooltips",
           "install_archive_published": false
         },
         "historical_source_fix_026": {
@@ -711,6 +711,14 @@
           "module_version": "0.1.27",
           "repository_path": "patches/legends/repair-description-const/",
           "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/repair-description-const",
+          "install_archive_published": false
+        },
+        "historical_source_fix_029": {
+          "kind": "authored_perk_catalog_and_build_recipe",
+          "candidate": "029",
+          "module_version": "0.1.28",
+          "repository_path": "patches/legends/perk-catalog/",
+          "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/perk-catalog",
           "install_archive_published": false
         }
       },
@@ -737,12 +745,25 @@
           "registered_display_fields": 750,
           "early_template_slots": 100,
           "full_game_denominator": null
+        },
+        "background_tooltip_030": {
+          "group_fragment_slots": 194,
+          "group_owners": 112,
+          "distinct_source_texts": 188,
+          "direct_slots": 151,
+          "conditional_slots": 43,
+          "modifier_labels": 33,
+          "background_types": 18,
+          "heading_components": 3,
+          "list_prefix_slots": 5,
+          "empty_list_prefix_slots": 1,
+          "full_game_denominator": null
         }
       },
       "runtime": {
         "game_accepted": false,
-        "install_update_rollback_accepted": true,
-        "verification_status": "installed_catalog_runtime_verified_perk_visual_pending",
+        "install_update_rollback_accepted": false,
+        "verification_status": "built_vm_verified_native_pending",
         "display_fix": {
           "scope": "commander_tent_subtitle_display_only",
           "verification_status": "native_commander_1920x1080_verified",
@@ -771,39 +792,12 @@
           "native_evidence": "native_run_482"
         },
         "delivery": {
-          "round": 487,
-          "module_version": "0.1.28",
-          "cycle": [
-            "Legends028",
-            "Legends029",
-            "Legends028",
-            "Legends029"
-          ],
-          "archive_count": 11,
-          "changed_archives": 1,
-          "unchanged_archives": 10,
-          "rollback_restored_exact_metadata": true,
-          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
-          "save_inventory_unchanged": true,
-          "desktop_shortcut_unchanged": true,
-          "old_inputs_unchanged": true,
-          "other_profiles_unchanged": true,
-          "launcher_profile_verification": true,
-          "schema": 1,
-          "platform": "SteamOS",
-          "candidate": "029",
-          "installed": true,
-          "installation_status": "installed",
-          "installed_candidate": "029",
-          "installed_module_version": "0.1.28",
-          "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "module_bytes": 171324,
-          "state": "installed_rollback_reinstall_verified",
-          "actual_delivery_verified": true,
-          "verified_at_utc": "2026-12-06T13:54:20Z",
-          "receipt_sha256": "8035df6deadfc8e34d67e6ed6c85e5ae9effd11f26ce7c617144722de7090f3e",
-          "native_game_verification_scope": "separate_session"
+          "round": 488,
+          "state": "pending",
+          "candidate": "030",
+          "installed": false,
+          "last_confirmed_installed_candidate": "029",
+          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938"
         },
         "native_run_482": {
           "candidate": "026",
@@ -847,7 +841,7 @@
           ],
           "whole_game_accepted": false
         },
-        "private_candidate_installed_in_game": true,
+        "private_candidate_installed_in_game": false,
         "native_run_484": {
           "candidate": "027",
           "module_version": "0.1.26",
@@ -1161,8 +1155,8 @@
           "whole_game_accepted": false,
           "full_translation_coverage_measured": false
         },
-        "scoped_runtime_verified": true,
-        "visual_acceptance": "partial_main_menu_only",
+        "scoped_runtime_verified": false,
+        "visual_acceptance": "pending_background_tooltip",
         "full_tooltip_layout_accepted": false,
         "open_layout_defects": [
           {
@@ -1343,52 +1337,8 @@
           },
           "native_full_acceptance": false,
           "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
-        }
-      },
-      "private_candidate": {
-        "revision": "029",
-        "module_version": "0.1.28",
-        "availability": "private",
-        "scope": "perk_text_and_group_display",
-        "previous_candidate": "028",
-        "verification_status": "installed_catalog_runtime_verified_perk_visual_pending",
-        "game_acceptance_complete": false,
-        "install_update_rollback_accepted": true,
-        "rollback_target": "028",
-        "source_repository_path": "patches/legends/perk-catalog/",
-        "build": {
-          "module": "mod_bbru_legends_ru-19.4.23-0.1.28.zip",
-          "sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "bytes": 171324,
-          "archive_members": 27,
-          "added_members": 6,
-          "changed_members": 1,
-          "unchanged_members": 20,
-          "base_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
-          "deterministic_rebuild": true
         },
-        "coverage": {
-          "source_fields": 749,
-          "names": 371,
-          "descriptions": 378,
-          "group_names": 118,
-          "catalog_fields": 867,
-          "category_headings": 8,
-          "registrations": 375,
-          "distinct_ids": 368,
-          "registered_display_fields": 750,
-          "early_template_slots": 100,
-          "full_game_denominator": null
-        },
-        "vm_regression": {
-          "platform": "Windows",
-          "engine": "Squirrel",
-          "syntax_compiled": 7,
-          "passed": 16,
-          "total": 16,
-          "native_game_verified": false
-        },
-        "delivery": {
+        "historical_delivery_487": {
           "round": 487,
           "module_version": "0.1.28",
           "cycle": [
@@ -1422,64 +1372,62 @@
           "verified_at_utc": "2026-12-06T13:54:20Z",
           "receipt_sha256": "8035df6deadfc8e34d67e6ed6c85e5ae9effd11f26ce7c617144722de7090f3e",
           "native_game_verification_scope": "separate_session"
+        }
+      },
+      "private_candidate": {
+        "revision": "030",
+        "module_version": "0.1.29",
+        "previous_candidate": "029",
+        "availability": "private",
+        "scope": "composed_background_tooltip_group_fragments_labels_and_types",
+        "verification_status": "built_vm_verified_native_pending",
+        "coverage": {
+          "group_fragment_slots": 194,
+          "group_owners": 112,
+          "distinct_source_texts": 188,
+          "direct_slots": 151,
+          "conditional_slots": 43,
+          "modifier_labels": 33,
+          "background_types": 18,
+          "heading_components": 3,
+          "list_prefix_slots": 5,
+          "empty_list_prefix_slots": 1,
+          "full_game_denominator": null
         },
-        "scoped_runtime_verified": true,
-        "full_tooltip_layout_accepted": false,
+        "build": {
+          "module": "mod_bbru_legends_ru-19.4.23-0.1.29.zip",
+          "sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
+          "bytes": 184622,
+          "archive_members": 29,
+          "added_members": 2,
+          "changed_members": 1,
+          "unchanged_members": 26,
+          "base_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "deterministic_rebuild": true
+        },
+        "vm_regression": {
+          "platform": "Windows",
+          "pass": true,
+          "compiled": 3,
+          "assertions_passed": 1242,
+          "executed_at_utc": "2026-12-06T14:18:23.548474+00:00",
+          "receipt_sha256": "41e2f19d999a77e12817e6c23ce2644a45e29cb429984ec0799b07e3855a05e4"
+        },
+        "source_repository_path": "patches/legends/background-tooltips/",
+        "rollback_target": "029",
+        "install_update_rollback_accepted": false,
+        "scoped_runtime_verified": false,
+        "game_acceptance_complete": false,
+        "whole_game_accepted": false,
         "round_complete": false,
-        "native_run_487": {
-          "state": "completed",
-          "scope": "module_registration_catalog_initialization_and_one_menu_callback",
-          "module_version": "0.1.28",
-          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "source_fields_completed": 749,
-          "registered_fields_completed": 750,
-          "early_template_slots_completed": 100,
-          "menu_refreshes_observed": 1,
-          "unrecognized_producers": 0,
-          "unmatched_groups": 0,
-          "unknown_groups": 0,
-          "suffix_occurrences": 592,
-          "script_errors": 0,
-          "type_errors": 0,
-          "normal_exit": true,
-          "exit_code": 0,
-          "owned_game_remaining": false,
-          "runtime_clean": true,
-          "post_session_restoration": true,
-          "save_inventory_restored": true,
-          "source_save_unchanged": true,
-          "source_settings_unchanged": true,
-          "ended_at_utc": "2026-12-06T14:06:57.988827+00:00",
-          "session_result_sha256": "455e3beb07e5c0c084981f477939c2df9d9c136d6fe425f09313fcbebcaf9660",
-          "visual_verification": {
-            "status": "partial",
-            "viewport": "1920x1080",
-            "confirmed": [
-              "main_menu_029_version_0.1.28",
-              "main_menu_749_118_counter"
-            ],
-            "campaign_load_reached": false,
-            "perk_tree_observed": false,
-            "perk_tooltip_hover_observed": false,
-            "reason": "display_power_save_pause_and_input_coordinate_scaling"
-          },
-          "full_game_accepted": false,
-          "additional_post_session_launcher_check": "not_run_shared_lock_busy",
-          "delivery_launcher_profile_verification": true,
-          "game_log_sha256": "1de5c8e31f4ba9b9f0fee3a5b485751f435b2084d38b701ccda8bea03988e86f",
-          "post_session_readback": {
-            "verified_at_utc": "2026-12-06T14:12:13Z",
-            "sha256": "ec093a914b316a732112dcb289099cdcc0601dadc7c645ffb9199aa3d74a8fa6",
-            "verified_pins": 6,
-            "installed_archive_members": 27,
-            "qa_instrumentation": false,
-            "restored_config_absence": true,
-            "owned_resources_remaining": false
-          },
-          "native_full_acceptance": false,
-          "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
-        },
-        "visual_acceptance": "partial_main_menu_only"
+        "delivery": {
+          "round": 488,
+          "state": "pending",
+          "candidate": "030",
+          "installed": false,
+          "last_confirmed_installed_candidate": "029",
+          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938"
+        }
       },
       "historical_private_candidate_364": {
         "revision": "004",
@@ -2380,6 +2328,142 @@
             "changed_by_486": false
           }
         ]
+      },
+      "historical_private_candidate_029": {
+        "revision": "029",
+        "module_version": "0.1.28",
+        "availability": "private",
+        "scope": "perk_text_and_group_display",
+        "previous_candidate": "028",
+        "verification_status": "installed_catalog_runtime_verified_perk_visual_pending",
+        "game_acceptance_complete": false,
+        "install_update_rollback_accepted": true,
+        "rollback_target": "028",
+        "source_repository_path": "patches/legends/perk-catalog/",
+        "build": {
+          "module": "mod_bbru_legends_ru-19.4.23-0.1.28.zip",
+          "sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "bytes": 171324,
+          "archive_members": 27,
+          "added_members": 6,
+          "changed_members": 1,
+          "unchanged_members": 20,
+          "base_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+          "deterministic_rebuild": true
+        },
+        "coverage": {
+          "source_fields": 749,
+          "names": 371,
+          "descriptions": 378,
+          "group_names": 118,
+          "catalog_fields": 867,
+          "category_headings": 8,
+          "registrations": 375,
+          "distinct_ids": 368,
+          "registered_display_fields": 750,
+          "early_template_slots": 100,
+          "full_game_denominator": null
+        },
+        "vm_regression": {
+          "platform": "Windows",
+          "engine": "Squirrel",
+          "syntax_compiled": 7,
+          "passed": 16,
+          "total": 16,
+          "native_game_verified": false
+        },
+        "delivery": {
+          "round": 487,
+          "module_version": "0.1.28",
+          "cycle": [
+            "Legends028",
+            "Legends029",
+            "Legends028",
+            "Legends029"
+          ],
+          "archive_count": 11,
+          "changed_archives": 1,
+          "unchanged_archives": 10,
+          "rollback_restored_exact_metadata": true,
+          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+          "save_inventory_unchanged": true,
+          "desktop_shortcut_unchanged": true,
+          "old_inputs_unchanged": true,
+          "other_profiles_unchanged": true,
+          "launcher_profile_verification": true,
+          "schema": 1,
+          "platform": "SteamOS",
+          "candidate": "029",
+          "installed": true,
+          "installation_status": "installed",
+          "installed_candidate": "029",
+          "installed_module_version": "0.1.28",
+          "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "module_bytes": 171324,
+          "state": "installed_rollback_reinstall_verified",
+          "actual_delivery_verified": true,
+          "verified_at_utc": "2026-12-06T13:54:20Z",
+          "receipt_sha256": "8035df6deadfc8e34d67e6ed6c85e5ae9effd11f26ce7c617144722de7090f3e",
+          "native_game_verification_scope": "separate_session"
+        },
+        "scoped_runtime_verified": true,
+        "full_tooltip_layout_accepted": false,
+        "round_complete": false,
+        "native_run_487": {
+          "state": "completed",
+          "scope": "module_registration_catalog_initialization_and_one_menu_callback",
+          "module_version": "0.1.28",
+          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "source_fields_completed": 749,
+          "registered_fields_completed": 750,
+          "early_template_slots_completed": 100,
+          "menu_refreshes_observed": 1,
+          "unrecognized_producers": 0,
+          "unmatched_groups": 0,
+          "unknown_groups": 0,
+          "suffix_occurrences": 592,
+          "script_errors": 0,
+          "type_errors": 0,
+          "normal_exit": true,
+          "exit_code": 0,
+          "owned_game_remaining": false,
+          "runtime_clean": true,
+          "post_session_restoration": true,
+          "save_inventory_restored": true,
+          "source_save_unchanged": true,
+          "source_settings_unchanged": true,
+          "ended_at_utc": "2026-12-06T14:06:57.988827+00:00",
+          "session_result_sha256": "455e3beb07e5c0c084981f477939c2df9d9c136d6fe425f09313fcbebcaf9660",
+          "visual_verification": {
+            "status": "partial",
+            "viewport": "1920x1080",
+            "confirmed": [
+              "main_menu_029_version_0.1.28",
+              "main_menu_749_118_counter"
+            ],
+            "campaign_load_reached": false,
+            "perk_tree_observed": false,
+            "perk_tooltip_hover_observed": false,
+            "reason": "display_power_save_pause_and_input_coordinate_scaling"
+          },
+          "full_game_accepted": false,
+          "additional_post_session_launcher_check": "not_run_shared_lock_busy",
+          "delivery_launcher_profile_verification": true,
+          "game_log_sha256": "1de5c8e31f4ba9b9f0fee3a5b485751f435b2084d38b701ccda8bea03988e86f",
+          "post_session_readback": {
+            "verified_at_utc": "2026-12-06T14:12:13Z",
+            "sha256": "ec093a914b316a732112dcb289099cdcc0601dadc7c645ffb9199aa3d74a8fa6",
+            "verified_pins": 6,
+            "installed_archive_members": 27,
+            "qa_instrumentation": false,
+            "restored_config_absence": true,
+            "owned_resources_remaining": false
+          },
+          "native_full_acceptance": false,
+          "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
+        },
+        "visual_acceptance": "partial_main_menu_only"
       }
     },
     "addon_fixes": {
@@ -2516,5 +2600,5 @@
       }
     }
   },
-  "site_revision": 487
+  "site_revision": 488
 }

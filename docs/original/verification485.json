@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "round": 485,
+  "scope": "documentation_only",
+  "translation_revision": 471,
+  "installer_revision": 471,
+  "content_verified": true,
+  "native_game_acceptance_added": false,
+  "readme_sha256": "79ce572d3e9e948961eff202cf24def8a45d9928d32e94a42446b49adde87505",
+  "reference_correction": {
+    "broken_links_fixed": 1,
+    "filename": "CREDITS_AND_SOURCE.md"
+  },
+  "cli": {
+    "documented_commands_before": 0,
+    "documented_commands_after": 4,
+    "commands": [
+      "check",
+      "build",
+      "install",
+      "rollback"
+    ],
+    "actual_windows_help_calls_passed": 5,
+    "actual_windows_help_calls_total": 5,
+    "game_operations": 0,
+    "installer_sha256": "cb7148cf34d1a028ace0f1c692c1e4445e7927c6c677da6e38b502f24565dae0"
+  },
+  "private_bundle": {
+    "sha256": "e71dbdefc621c91e66bda075b7408f871e31adcd19cdd2f76a093cccb3683ee7",
+    "bytes": 1193945,
+    "source_zip_sha256": "ea5a80dd958425453a28165df44a4157242f28aa3198f4ee8266623a33a8a0a1",
+    "source_preserved": true,
+    "crc_verified": true,
+    "member_names_and_order_preserved": true,
+    "changed_members": [
+      "README_RU.md",
+      "SHA256SUMS.txt"
+    ],
+    "unchanged_member_count": 5
+  },
+  "html": {
+    "render_receipt_sha256": "d1f9d0cf5ff99f809afb45d67624036dc41548abe234083132562efa02606e69",
+    "outputs": [
+      {
+        "path": "offline/index.html",
+        "sha256": "dae106fe15c662df2ba60494afa4dfd37d3fa386d4de8204ed40c36c60a1dc14",
+        "bytes": 24243
+      },
+      {
+        "path": "offline/credits.html",
+        "sha256": "6475321d24c44c878a0e077b9f391d554e6947b625aa83d363898ba2bdf6d591",
+        "bytes": 8841
+      },
+      {
+        "path": "site/guides/original/index.html",
+        "sha256": "4f6839aa5508eca62a999f00442ac8af5585b63afa74af58fb5f0079ac867e9e",
+        "bytes": 23147
+      },
+      {
+        "path": "site/guides/original/credits.html",
+        "sha256": "327d20342fe044b3d6c410c5129e28f871583831d17f6b2b5e58872225173a60",
+        "bytes": 6990
+      }
+    ]
+  },
+  "browser": {
+    "environment": "Installed Windows Chrome with Playwright",
+    "receipt_sha256": "6edfdcbbee2cddc7af6dfbcc03a8b7ef002cd67fc0ea1d0b0c8517755b6d5c86",
+    "finished_utc": "2026-12-06T11:17:04.979377+00:00",
+    "cases": 4,
+    "checks": 64,
+    "passed": 64,
+    "failed": 0,
+    "page_errors": 0,
+    "viewports": [
+      {
+        "width": 1280,
+        "height": 800
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "fenced_code_blocks_exact_per_case": 6,
+    "command_labels_single_line_in_all_cases": true,
+    "page_horizontal_overflow": 0,
+    "offline_external_asset_requests": 0,
+    "mobile_table_scroll_verified": true,
+    "owned_browser_server_temp_cleaned": true,
+    "environment_note": "Public localhost responses were observed with an antivirus-injected external script request. The checker blocked it; it was absent from the pinned HTML. Browser page errors and failed local assets were zero. Raw receipts retain the blocked request and console resource error. Offline pages made no external asset requests.",
+    "superseded_runs_note": "Earlier receipts were retained: a checker callback failure, an overbroad public network criterion, and a visual table-width defect. Final results are from the corrected HTML and the final executed checker; old failures were not rewritten."
+  },
+  "reviews": [
+    {
+      "scope": "docs485-review",
+      "sha256": "232bec5b31b29af6ee8d30926cce33903d64f03b110a62ef3d02c2078ed1c71f",
+      "result": "passed"
+    },
+    {
+      "scope": "delivery485-review",
+      "sha256": "3f18df26914b8dcd30cf1af18b323c2f50b9d45bc3f1a3f25b583436662f8799",
+      "result": "passed"
+    },
+    {
+      "scope": "public485-review",
+      "sha256": "176717710ffb0b8698e29cd5b5679a6f177b8a31725c82b4d027980a7649a4f2",
+      "result": "passed"
+    }
+  ],
+  "delivery": {
+    "delivered_at": "2026-12-06T11:18:27.258484+00:00",
+    "local_files_verified": 6,
+    "deck_files_verified": 6,
+    "files": [
+      {
+        "file": "index.html",
+        "sha256": "dae106fe15c662df2ba60494afa4dfd37d3fa386d4de8204ed40c36c60a1dc14",
+        "bytes": 24243
+      },
+      {
+        "file": "credits.html",
+        "sha256": "6475321d24c44c878a0e077b9f391d554e6947b625aa83d363898ba2bdf6d591",
+        "bytes": 8841
+      },
+      {
+        "file": "README_RU.md",
+        "sha256": "79ce572d3e9e948961eff202cf24def8a45d9928d32e94a42446b49adde87505",
+        "bytes": 16862
+      },
+      {
+        "file": "CREDITS_AND_SOURCE.md",
+        "sha256": "1a7ec78559197254e013c8f6df703739c5ce299936574678e54373a321ab1f96",
+        "bytes": 4330
+      },
+      {
+        "file": "SHA256SUMS.txt",
+        "sha256": "b882f247c022b2e219aac335b0a3cc2d756c77d10ed4514d25a40c4305e10184",
+        "bytes": 492
+      },
+      {
+        "file": "BBRU_Original_DLC_471_docs485_RU_private.zip",
+        "sha256": "e71dbdefc621c91e66bda075b7408f871e31adcd19cdd2f76a093cccb3683ee7",
+        "bytes": 1193945
+      }
+    ],
+    "offline_shortcut_type": "Link",
+    "offline_shortcut_lint_exit": 0,
+    "offline_shortcut_opened_on_deck": false,
+    "protected_file_count": 3,
+    "protected_files_unchanged_during_documentation_delivery": true,
+    "active_game_profile_changed_by_this_round": false,
+    "game_run_started_by_this_round": false
+  },
+  "publication_scope": "Authored instructions, checksum metadata and the repack recipe only; private installer ZIP and game payloads are not published."
+}

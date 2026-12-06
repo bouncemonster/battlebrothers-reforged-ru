@@ -30,6 +30,11 @@
       "path": "build_legends027.py",
       "sha256": "166df4790c4d60ad36d352c2ac5ecd5bf526a234a485c19d8a1dc787b23214b4",
       "bytes": 9292
+    },
+    {
+      "path": "ready-metadata-regression.json",
+      "sha256": "7bcb2ec0d4be97f6007fdbbe99c5dbcde6899b26cf098aa72f589b003a6f3e31",
+      "bytes": 2151
     }
   ],
   "changed_members": [
@@ -80,13 +85,29 @@
   "delivery_preparation_files": [
     {
       "path": "update_legends027.py",
-      "sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
-      "bytes": 19423
+      "sha256": "1c8c7eaf4941fdefcf928478dc9fdd5d0fa2c1cbc18847cbf44f69b0e63d4d9c",
+      "bytes": 19491
     },
     {
       "path": "delivery-inputs.json",
       "sha256": "b2cec14a41217be0280f133dc82bc9825277a69dd135875ca8ef2f0b5024be38",
       "bytes": 4762
     }
-  ]
+  ],
+  "historical_executed_delivery_updater": {
+    "sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+    "bytes": 19423,
+    "delivery_receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
+    "installed_at_utc": "2026-12-06T11:20:24Z"
+  },
+  "current_updater_source": {
+    "sha256": "1c8c7eaf4941fdefcf928478dc9fdd5d0fa2c1cbc18847cbf44f69b0e63d4d9c",
+    "bytes": 19491,
+    "scope": "ready_module_version_from_specification",
+    "executed_for_original_deck_delivery": false,
+    "regression_unique_scenarios": 1,
+    "regression_runs": 2,
+    "old_suite_tests_run": 0,
+    "verification": "ready-metadata-regression.json"
+  }
 }

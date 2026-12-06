@@ -226,7 +226,8 @@ def run_update(player, update_root, spec, api, shortcut):
                 (data / status_name).unlink()
                 status_sha = api['menu_status'](data, new_profile)
                 api['check_archives'](data, after | {status_name: status_sha})
-                ready = dict(old_ready, status_sha256=status_sha, candidate='Legends027', delivery_round=484)
+                ready = dict(old_ready, status_sha256=status_sha, candidate='Legends027', delivery_round=484,
+                             module_version=spec['module_version'])
                 api['atomic_write'](ready_path, json_bytes(ready), modes['ready.json'])
                 api['atomic_write'](config_path, new_config_bytes, modes['profiles.json'])
                 return ready

@@ -2,7 +2,7 @@
   "schema": 1,
   "round": 483,
   "candidate": "RF472",
-  "status": "awaiting_installation",
+  "status": "delivered_scoped_native_verified",
   "updater_sha256": "31bbbaaf625b18793e95b553d0c97d204c0f9d0da4f5c590d251da3dfd6e9d77",
   "native_helper_sha256": "3bb38b95c0bacf7ddc844789f1b182524c557deaec56eab0d4521e6df408daa9",
   "independent_code_review": {
@@ -37,22 +37,113 @@
     "ready_for_guarded_installation": true
   },
   "native": {
-    "status": "not_started",
-    "verified": false,
-    "contract_tooltip_acceptance": false
+    "candidate": "RF472",
+    "scope": "town_offered_contract_tooltip_1920x1080",
+    "actual_viewport": "1920x1080",
+    "contract_tooltip_acceptance": true,
+    "whole_game_accepted": false,
+    "run_started": true,
+    "verified_viewports": [
+      "1920x1080"
+    ],
+    "completed": true,
+    "verified": true,
+    "scene": {
+      "settlement": "Зандфельс",
+      "contract_title": "Сопроводить караван",
+      "surface": "town_offered_contract_tooltip",
+      "handler": "Contract.Tooltip",
+      "issuer": "Заказчик: Готтфрид Наместник",
+      "availability": "Будет доступен ещё примерно неделю",
+      "issuer_fully_visible": true,
+      "availability_fully_visible": true
+    },
+    "independent_visual_review_passed": true,
+    "visual_review_sha256": "081119397fc5c8367fe053d86d1fe8a1077f8627c68b1e6cc0958df0ebbcf523",
+    "screenshot_sha256": "b6ad91284c71258536d21023d88a4c216b1e05293d7c0745323546ba004ea137",
+    "screenshot_bytes": 3202440,
+    "frame_receipt_sha256": "442a12738ce4e375bf6d2ff34704a453a994ca04145def0ef4159db493b6da2e",
+    "session_result_sha256": "396ff8b51ac19a91ba3e1e5b0341c523e6845389c261e6a544e15324c8a23164",
+    "operational_readback_sha256": "2dc820667b959f913edbad3a1ed74f7ccd4b59b3a7fdce19f422977171a160c3",
+    "native_completed_at_utc": "2026-12-06T11:30:48.666720Z",
+    "readback_at_utc": "2026-12-06T11:31:15.353796Z",
+    "game_exit_code": 0,
+    "script_errors": 0,
+    "type_errors": 0,
+    "logged_localization_version": "0.9.3-106",
+    "logged_ru_pairs": 3867,
+    "saves_restored": true,
+    "source_save_unchanged": true,
+    "configuration_restored": true,
+    "no_owned_game_remaining": true,
+    "profiles_sha256_after_restore": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b",
+    "status": "passed"
   },
   "whole_game_acceptance": false,
-  "round_complete": false,
-  "waiting_for": "free_game_slot",
-  "waiting_observation": {
-    "observation_time_utc": "2026-12-06T09:33:31.213055Z",
-    "process_alive": true,
-    "window_present": true,
-    "shared_lock_held": true
+  "round_complete": true,
+  "pre_installation_checkpoint": {
+    "waiting_for": "free_game_slot",
+    "waiting_observation": {
+      "observation_time_utc": "2026-12-06T09:33:31.213055Z",
+      "process_alive": true,
+      "window_present": true,
+      "shared_lock_held": true
+    },
+    "automatic_resume": {
+      "enabled": true,
+      "mode": "condition_watch",
+      "cadence": "hourly"
+    }
   },
-  "automatic_resume": {
-    "enabled": true,
-    "mode": "condition_watch",
-    "cadence": "hourly"
+  "delivery": {
+    "round": 483,
+    "state": "delivered_scoped_native_verified",
+    "installation_status": "installed",
+    "platform": "SteamOS",
+    "profile_id": "rf393",
+    "previous_candidate": "RF393",
+    "candidate": "RF472",
+    "installed": true,
+    "installed_candidate": "RF472",
+    "archives_total": 24,
+    "changed_archives": 2,
+    "unchanged_archives": 22,
+    "payloads": [
+      {
+        "archive": "mod_reforged_core-0.9.3.zip",
+        "input_alias": "RF472_mod_reforged_core-0.9.3.zip",
+        "sha256": "94f7acf52f921266e7308d1016a76339613642d3f7ddb4576d705119c0b1a2ab",
+        "bytes": 1301150
+      },
+      {
+        "archive": "mod_zzz_bbru_reforged_0.9.3-51.zip",
+        "input_alias": "RF472_mod_zzz_bbru_reforged_0.9.3-51.zip",
+        "sha256": "5b80dfc944d8ee460d4fcb4f8d802540848cf9c6b39b4b34f71d15cfbd6ec072",
+        "bytes": 419325
+      }
+    ],
+    "install_update_rollback_cycle": [
+      "RF393",
+      "RF472",
+      "RF393",
+      "RF472"
+    ],
+    "rollback_restored_exact_metadata": true,
+    "launcher_profile_verification": true,
+    "save_inventory_unchanged": true,
+    "desktop_shortcut_unchanged": true,
+    "other_profiles_unchanged": true,
+    "native_run_started": true,
+    "round_complete": true,
+    "source_repository_path": "patches/reforged/player-rf472/",
+    "installed_at_utc": "2026-12-06T11:19:16Z",
+    "native_verified": true,
+    "delivery_receipt_sha256": "e2afe455068e2b298c309bc1e3afd8617d0c5c07ad24dbe98cac96acc1a05448",
+    "profile_configuration_sha256_after_install": "f2e768f2ca5f3c09eacc2c8f0cb8d4f4243653f773576701c43af77c4ee4fed7",
+    "acceptance_scope": "town_offered_contract_tooltip_1920x1080",
+    "verified_viewports": [
+      "1920x1080"
+    ],
+    "native_evidence": "native_run_483"
   }
 }

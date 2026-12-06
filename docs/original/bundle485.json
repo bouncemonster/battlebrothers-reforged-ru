@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "documentation_revision": 485,
+  "translation_revision": 471,
+  "installer_revision": 471,
+  "private_bundle": true,
+  "archive": "BBRU_Original_DLC_471_docs485_RU_private.zip",
+  "sha256": "e71dbdefc621c91e66bda075b7408f871e31adcd19cdd2f76a093cccb3683ee7",
+  "bytes": 1193945,
+  "source_zip_sha256": "ea5a80dd958425453a28165df44a4157242f28aa3198f4ee8266623a33a8a0a1",
+  "source_preserved": true,
+  "crc_verified": true,
+  "member_names_and_order_preserved": true,
+  "changed_members": [
+    "README_RU.md",
+    "SHA256SUMS.txt"
+  ],
+  "unchanged_member_count": 5,
+  "members": [
+    {
+      "path": "BBRU_Original_DLC_471/CREDITS_AND_SOURCE.md",
+      "bytes": 4330,
+      "sha256": "1a7ec78559197254e013c8f6df703739c5ce299936574678e54373a321ab1f96",
+      "changed": false
+    },
+    {
+      "path": "BBRU_Original_DLC_471/README_RU.md",
+      "bytes": 16862,
+      "sha256": "79ce572d3e9e948961eff202cf24def8a45d9928d32e94a42446b49adde87505",
+      "changed": true
+    },
+    {
+      "path": "BBRU_Original_DLC_471/SHA256SUMS.txt",
+      "bytes": 492,
+      "sha256": "b882f247c022b2e219aac335b0a3cc2d756c77d10ed4514d25a40c4305e10184",
+      "changed": true
+    },
+    {
+      "path": "BBRU_Original_DLC_471/install_original.py",
+      "bytes": 40850,
+      "sha256": "cb7148cf34d1a028ace0f1c692c1e4445e7927c6c677da6e38b502f24565dae0",
+      "changed": false
+    },
+    {
+      "path": "BBRU_Original_DLC_471/launch.cmd",
+      "bytes": 1305,
+      "sha256": "95d8fe8f77e0014eabebf745b3a9df0cb5cdd07fa356793cc368bd688168c9ae",
+      "changed": false
+    },
+    {
+      "path": "BBRU_Original_DLC_471/launch.sh",
+      "bytes": 651,
+      "sha256": "1792a0b929d8a158e715e20d641ff3440ae39c122ef61f38ab042936a31245b0",
+      "changed": false
+    },
+    {
+      "path": "BBRU_Original_DLC_471/patch_manifest.json",
+      "bytes": 1639781,
+      "sha256": "99adf32cd9b1e06decbaaccf26b92df48936f61b4862e8f7186168ba958db195",
+      "changed": false
+    }
+  ],
+  "game_run": false,
+  "game_profile_changed": false
+}

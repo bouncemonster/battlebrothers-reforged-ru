@@ -1,0 +1,33 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Original RU + DLC — авторство и исходная база</title><meta name="description" content="Инструкция 485 к частному Original 471: Windows, SteamOS, четыре команды CLI, обновление с 470 и откат к ZoG 2.94. Публичного ZIP пока нет."><link rel="stylesheet" href="/assets/site.css"><style>.docs{overflow-wrap:anywhere}.docs h3{margin-top:1.8rem}.docs pre{overflow:auto;max-width:100%;padding:1rem;background:var(--panel);border:1px solid var(--line);border-radius:.3rem}.docs pre code{padding:0;background:transparent;overflow-wrap:normal;white-space:pre}.table-wrap{overflow:auto;max-width:100%;margin:1rem 0}.table-wrap:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.docs table{width:100%;min-width:46rem;border-collapse:collapse;font-size:.92rem}.docs th,.docs td{padding:.75rem;vertical-align:top;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:normal}.docs th:first-child,.docs td:first-child{white-space:nowrap}.docs th{color:var(--muted)}.docs td code{white-space:nowrap;overflow-wrap:normal}.docs a{overflow-wrap:anywhere}@media(max-width:600px){.docs th,.docs td{padding:.5rem}.docs pre{font-size:.9rem}}</style></head><body><a class="skip" href="#main">К содержанию</a><header><a class="brand" href="/">BATTLE BROTHERS RU</a><nav aria-label="Разделы сайта"><a href="/mods/">Моды</a><a href="/collections/">Подборки</a><a href="/guides/">Руководства</a><a href="/changelog/">Изменения</a><a href="/releases/">Версии</a></nav></header><main id="main" class="docs"><h1>Авторство и точная исходная база</h1>
+<ul>
+<li><strong>Battle Brothers</strong> — Overhype Studios. Целевая версия проекта: 1.5.2.3 и контентные дополнения.</li>
+<li><strong>Исходный русский перевод</strong> — ZoG Forum Team, версия 2.94. <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=927377083">Авторское руководство</a>, <a href="https://www.zoneofgames.ru/files/5605.html">страница загрузки</a>.</li>
+<li><strong>Данная редактура и установщик</strong> — работа проекта Battle Brothers RU с использованием ChatGPT. Предметное ревью последней порции текстов и техническое ревью установщика выполнены отдельным агентом; это не заменяет проверку всей игры.</li>
+</ul>
+<h2>Проверенная база</h2>
+<p>Имена ниже относятся к исходным файлам ZoG, полученным для проекта. Сборщик принимает только эти контрольные суммы:</p>
+<div class="table-wrap" tabindex="0" aria-label="Таблица с горизонтальной прокруткой"><table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>SHA-256</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>data_014.dat</td>
+<td>fc96fb70b3f5c5458899c29e0ce06456d2fe0c7dd0186e2392fe8446c1be3aa1</td>
+</tr>
+<tr>
+<td>data_022.dat</td>
+<td>c9daa3728a9bfdc9fd9c880d273cf37896753cb15c65a03ef84c2037d2492eba</td>
+</tr>
+</tbody></table></div>
+<p>Пакет содержит изменённые текстовые слоты и собственный код применения. Полные исходные DAT-архивы, полные CNUT-модули, изображения и аудио в него не входят. Исходные файлы для сборки остаются отдельной авторской загрузкой.</p>
+<p>Наличие локального пакета не означает разрешения на его публичное распространение или на перезаливку чужих файлов. Эта сборка имеет статус <strong>PRIVATE TEST CANDIDATE</strong>. Правовые условия исходных материалов сохраняются; публичный выпуск требует отдельного закрытия этого пункта проекта.</p>
+<h2>Редактура 350</h2>
+<p>Новая порция из 22 мест исправления в 12 позициях прошла отдельное предметное ревью. Итоговая версия 350v2 сохраняет принятые прежние изменения и три дополнительно найденные правки. Ревью относится к указанной порции, а не ко всем видимым текстам игры. Изменения маркеров <code>%SPEECH_*%</code>, отложенные в ходе диагностики, в этот пакет не включены.</p>
+<p>Контрольные суммы и область проверки текущего комплекта приведены в приложенных файлах. <a href="SHA256SUMS.txt">Контрольные суммы</a> · <a href="index.html">Инструкция и проверки</a></p>
+<p>Текстовые изменения в комплекте не включают полные игровые модули.</p>
+<h2>Редактура 363</h2>
+<p>Принята полная передача Original v4 из Batch2 от 1 декабря 2026: 11 операций в восьми файлах, с согласованным Survivor overlay и сохранённой правкой Anatomist. Кумулятивный результат —284 позиции/132 члена; это учёт исправлений, а не знаменатель всего перевода. Полный вклад заменяет предыдущие версии, не накладывается на них повторно. Независимое ревью v4 закреплено SHA-256 16cd8ff8bcf8175ae1a9cf0b2a2d06e265c6c81f0e69f179caf80b8e45c30c70. Для новых фрагментов без полного английского stock payload подтверждена русская редактура существующего контекста; полная сверка оригинала остаётся отдельной задачей.</p>
+</main><footer>Независимый проект локализации. Battle Brothers — Overhype Studios. Reforged — Battle Modders. Rosetta и stdlib — Suor/hackflow. MSU — MSU Team. Перевод подготовлен с использованием ИИ. <a href="/status.json">Данные о статусе</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847139703">Steam</a>.</footer></body></html>

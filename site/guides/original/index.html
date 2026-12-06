@@ -1,1 +1,163 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Battle Brothers Original RU + DLC — руководство</title><meta name="description" content="Приватный кандидат Original 471: установка, резервные копии и откат к ZoG 2.94. Python 3.10+. Публичного файла пока нет."><link rel="stylesheet" href="/assets/site.css"></head><body><a class="skip" href="#main">К содержанию</a><header><a class="brand" href="/">BATTLE BROTHERS RU</a><nav aria-label="Разделы сайта"><a href="/mods/">Моды</a><a href="/collections/">Подборки</a><a href="/guides/">Руководства</a><a href="/changelog/">Изменения</a><a href="/releases/">Версии</a></nav></header><main id="main"><p class="eyebrow">Руководство · закрытое тестирование кандидата 471</p><h1>Battle Brothers Original RU + DLC — руководство</h1><p class="lead">Подготовлен самостоятельный установщик исправлений русской локализации ZoG 2.94 с резервными копиями и откатом. Публичной загрузки Original RU + DLC пока нет.</p><div class="panel"><p class="state pending">Только для участников закрытого тестирования</p><p>Пакет передаётся отдельно для частной проверки. Доступный на сайте ZIP Reforged 052 предназначен для другого продукта и не содержит этот установщик.</p></div><h2>Что требуется</h2><ul><li>Отдельная установка Battle Brothers 1.5.2.3 со всеми контентными DLC и точными проверенными архивами ZoG 2.94: <code>data_014.dat</code> и <code>data_022.dat</code>.</li><li>Python 3.10 или новее; установка зависимостей через pip не требуется.</li><li>Закрытая игра и свободное место для исходных копий и собранных архивов.</li><li>Папка Original без <code>mod*.zip</code>. Установка поверх Reforged или Legends не поддерживается.</li></ul><h2>Установка полученного тестового пакета</h2><ol><li>Распакуйте пакет в отдельную папку. Программа и её манифест должны находиться рядом.</li><li>Закройте игру. На Windows запустите <code>launch.cmd</code>; на Linux или Steam Deck — <code>sh launch.sh</code> в терминале.</li><li>Выберите папку игры или <code>data</code> и нажмите «Проверить». При несовпадении исходных файлов операция остановится.</li><li>Нажмите «Установить» и дождитесь результата. Исходные архивы копируются и проверяются; оба новых файла собираются до первой замены.</li></ol><p>По умолчанию резервные копии и журнал находятся в <code>.bbru-original</code> рядом с <code>data</code>. Сохраните эту папку для отката. Дополнительные параметры командной строки описаны в README полученного пакета.</p><h2>Откат и прерывание</h2><p>Закройте игру, выберите ту же папку и нажмите «Откатить». Будут восстановлены исходные архивы ZoG 2.94; сохранения и посторонние файлы не удаляются. Если используется отдельная папка состояния, для отката нужна она же.</p><p>После прерывания сначала выполните откат по сохранённому журналу. Не меняйте его контрольные суммы вручную. Неизвестный изменённый DAT-файл установщик не перезаписывает.</p><h2>Границы проверки</h2><p>В закрытом Original 471 на ZoG 2.94 проверены 58 подстановок сроков в четырёх типах контрактов и 622 вывода Squirrel. Штатный установщик прошёл 11 операций в Windows и 16 в SteamOS для 470 и 471. Оба DAT возвращались к исходным байтам ZoG, контрольный сейв совпал. В более раннем кандидате 419 проверены выбор папки и окно ошибки при отсутствии DAT.</p><h2>Руководство в Steam</h2><p><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848610342">Original + DLC — отдельная публикация Steam</a></p><h2>Связанные страницы</h2><ul><li><a href="/mods/original/">Состояние Original RU + DLC и история</a></li><li><a href="/guides/typography/">Шрифтовой профиль</a></li><li><a href="/releases/">Публично доступные версии</a></li></ul></main><footer>Независимый проект локализации. Battle Brothers — Overhype Studios. Reforged — Battle Modders. Rosetta и stdlib — Suor/hackflow. MSU — MSU Team. Перевод подготовлен с использованием ИИ. <a href="/status.json">Данные о статусе</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847139703">Steam</a>.</footer></body></html>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Original RU + DLC — установка, CLI и откат</title><meta name="description" content="Инструкция 485 к частному Original 471: Windows, SteamOS, четыре команды CLI, обновление с 470 и откат к ZoG 2.94. Публичного ZIP пока нет."><link rel="stylesheet" href="/assets/site.css"><style>.docs{overflow-wrap:anywhere}.docs h3{margin-top:1.8rem}.docs pre{overflow:auto;max-width:100%;padding:1rem;background:var(--panel);border:1px solid var(--line);border-radius:.3rem}.docs pre code{padding:0;background:transparent;overflow-wrap:normal;white-space:pre}.table-wrap{overflow:auto;max-width:100%;margin:1rem 0}.table-wrap:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.docs table{width:100%;min-width:46rem;border-collapse:collapse;font-size:.92rem}.docs th,.docs td{padding:.75rem;vertical-align:top;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:normal}.docs th:first-child,.docs td:first-child{white-space:nowrap}.docs th{color:var(--muted)}.docs td code{white-space:nowrap;overflow-wrap:normal}.docs a{overflow-wrap:anywhere}@media(max-width:600px){.docs th,.docs td{padding:.5rem}.docs pre{font-size:.9rem}}</style></head><body><a class="skip" href="#main">К содержанию</a><header><a class="brand" href="/">BATTLE BROTHERS RU</a><nav aria-label="Разделы сайта"><a href="/mods/">Моды</a><a href="/collections/">Подборки</a><a href="/guides/">Руководства</a><a href="/changelog/">Изменения</a><a href="/releases/">Версии</a></nav></header><main id="main" class="docs"><p class="eyebrow">Руководство · редакция документации 485</p><div class="panel"><p class="state pending">Только для участников закрытого тестирования</p><p>Пакет Original передаётся отдельно для частной проверки. Доступный на сайте ZIP Reforged 052 предназначен для другого продукта и не содержит этот установщик.</p></div><h1>Battle Brothers Original + DLC RU 471</h1>
+<p><strong>Частный тестовый кандидат 471. Инструкция — редакция 485 от 6 декабря 2026 года.</strong> Код установщика и игровые правки в этой редакции не изменены. Публичной загрузки Original RU + DLC пока нет.</p>
+<h2>Что входит в кандидат 471</h2>
+<p>Пакет рассчитан на Battle Brothers 1.5.2.3 со всеми контентными DLC и русским переводом ZoG 2.94. В доставке и сопровождении цель показывает оценку пути; в патруле указан оставшийся срок; в набеге уведомление сообщает об истечении отведённых пяти дней. Подставляемые числа согласуются со словом «день».</p>
+<p>Цели патруля, сохранённые в старой форме, по-прежнему получают числовую подстановку. Новая форма записывается при переходе в состояние, которое задаёт цель. Для отдельной проверки этого поведения в игре нужна копия сохранения перед появлением новой цели патруля или уведомления об истечении срока набега.</p>
+<p><a href="credits.html">Авторство, версии и исходные SHA-256</a> · <a href="SHA256SUMS.txt">Контрольные суммы файлов пакета</a>.</p>
+<h2 id="requirements">Перед установкой</h2>
+<ol>
+<li>Используйте отдельную папку <strong>Original + DLC</strong>. Для чистой установки в <code>data</code> нужны точные <code>data_014.dat</code> и <code>data_022.dat</code> из ZoG 2.94; их SHA-256 приведены в файле авторства. Для обновления уже установленного 470 следуйте пункту 5. Папки Reforged и Legends для этого установщика не подходят; при наличии <code>mod*.zip</code> в <code>data</code> операция остановится.</li>
+<li>Полностью распакуйте комплект в отдельную папку вне <code>data</code>. Сохраните рядом <code>install_original.py</code>, <code>patch_manifest.json</code>, <code>launch.cmd</code> и <code>launch.sh</code>.</li>
+<li>Нужен уже установленный <strong>Python 3.10 или новее</strong>. Зависимости из pip не требуются. Файлы запуска проверяют версию Python; самостоятельно они его не скачивают и не устанавливают.</li>
+<li>Закройте Battle Brothers. Подготовьте место для резервной копии двух исходных DAT, двух собранных DAT и временных файлов замены.</li>
+<li>При обновлении с кандидата 470 оставьте <strong>установленные DAT 470 на месте</strong> и сохраните <strong>прежнюю папку состояния с исходными резервными копиями ZoG</strong>. Для обновления используется та же операция «Установить». Вручную подменять DAT исходниками ZoG перед обновлением не нужно; новый пустой каталог состояния не заменяет прежний.</li>
+</ol>
+<h2 id="windows">Windows: обычный запуск</h2>
+<p>Откройте <code>launch.cmd</code> из распакованного комплекта. В окне установщика выберите папку Battle Brothers или её папку <code>data</code>, нажмите <strong>«Проверить»</strong>, затем <strong>«Установить»</strong> и дождитесь сообщения о результате. Если Python не найден, файл запуска сообщит об этом. При любом ненулевом результате <code>launch.cmd</code> ждёт нажатия клавиши перед закрытием, чтобы сообщение можно было прочитать.</p>
+<p>Оба результирующих DAT собираются и проверяются до первой замены. Установщик сохраняет исходные архивы и меняет только <code>data_014.dat</code> и <code>data_022.dat</code>. Сохранения игры не удаляются.</p>
+<h2 id="steamos">Linux и Steam Deck</h2>
+<p>На Steam Deck перейдите в режим рабочего стола. В распакованной папке откройте терминал и выполните:</p>
+<pre><code class="language-sh">sh launch.sh
+</code></pre>
+<p>При доступном Tk откроется то же окно с кнопками <strong>«Проверить»</strong>, <strong>«Установить»</strong>, <strong>«Откатить»</strong>. Если графический интерфейс недоступен, программа перейдёт в консольный режим:</p>
+<ol>
+<li>Укажите папку Battle Brothers или <code>data</code>.</li>
+<li>Выберите <strong>1 — Проверить</strong>, <strong>2 — Установить</strong> или <strong>3 — Откатить</strong>. Пустой ответ на выбор действия завершает программу.</li>
+<li>Для следующего действия снова запустите <code>sh launch.sh</code>.</li>
+</ol>
+<p>Консольное меню требует интерактивного терминала. При запуске без терминала используйте CLI с явными параметрами. Обычное окно и консольное меню используют стандартную папку состояния; отдельный <code>--state</code> задаётся через CLI.</p>
+<h2 id="rollback">Папка состояния и откат</h2>
+<p>По умолчанию каталог <strong><code>.bbru-original</code> находится рядом с <code>data</code></strong>, то есть внутри папки игры. В нём сохраняются <code>state.json</code>, исходные DAT в <code>backups</code> и подготовленные версии в <code>releases</code>. Сохраните этот каталог, пока нужен откат. Он привязан к конкретной папке игры.</p>
+<p>Для удаления правок закройте игру, выберите <strong>ту же папку игры</strong> и нажмите <strong>«Откатить»</strong>. Команда восстанавливает исходные DAT ZoG 2.94, а не предыдущую редакцию 470. Копии релизов и резервные копии остаются на месте. Повторный откат проверяет уже восстановленные исходники.</p>
+<p>Если при установке использовался отдельный <code>--state</code>, при проверке, обновлении и откате указывайте <strong>тот же путь</strong>. Обычное окно не предлагает выбор отдельного состояния: в этом случае выполняйте действия через CLI.</p>
+<h2 id="cli">Четыре команды CLI</h2>
+<p>Команды выполняются из распакованной папки. В Windows PowerShell используйте <code>./launch.cmd</code>, в Linux и SteamOS — <code>sh launch.sh</code>. Оба файла запуска передают параметры неизменному <code>install_original.py</code>.</p>
+<div class="table-wrap" tabindex="0" aria-label="Таблица с горизонтальной прокруткой"><table>
+<thead>
+<tr>
+<th>Команда</th>
+<th>Что делает</th>
+<th>Обязательные параметры</th>
+<th>Дополнительные параметры, влияющие на действие</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>check</code></td>
+<td>Проверяет исходники, установленную редакцию, резервные копии и незавершённое состояние. DAT не заменяет.</td>
+<td><code>--data</code></td>
+<td><code>--state</code>, <code>--manifest</code></td>
+</tr>
+<tr>
+<td><code>build</code></td>
+<td>Собирает оба DAT в новую папку. Файлы игры не заменяет. Нужны точные исходные DAT ZoG 2.94.</td>
+<td><code>--data</code>, <code>--output</code></td>
+<td><code>--manifest</code></td>
+</tr>
+<tr>
+<td><code>install</code></td>
+<td>Устанавливает кандидат с резервной копией или обновляет поддерживаемую прежнюю редакцию с тем же состоянием.</td>
+<td><code>--data</code></td>
+<td><code>--state</code>, <code>--manifest</code></td>
+</tr>
+<tr>
+<td><code>rollback</code></td>
+<td>Восстанавливает исходные DAT ZoG из сохранённых резервных копий.</td>
+<td><code>--data</code></td>
+<td><code>--state</code></td>
+</tr>
+</tbody></table></div>
+<h3>Значение параметров</h3>
+<ul>
+<li><strong><code>--data</code></strong> — папка Battle Brothers или непосредственно <code>data</code>; обязателен для каждой команды. Путь с пробелами передавайте в кавычках. Указывайте фактическую папку: символические ссылки и точки перенаправления установщик отклоняет.</li>
+<li><strong><code>--state</code></strong> — отдельная папка состояния. По умолчанию используется <code>.bbru-original</code> рядом с <code>data</code>. Папка состояния не может совпадать с <code>data</code>, находиться внутри неё или содержать её.</li>
+<li><strong><code>--manifest</code></strong> — файл манифеста. По умолчанию используется <code>patch_manifest.json</code> рядом с программой, независимо от текущей папки терминала.</li>
+<li><strong><code>--output</code></strong> — обязательный параметр только для <code>build</code>: новая, ещё не существующая папка результата вне <code>data</code>. Она не должна содержать <code>data</code> или манифест.</li>
+<li><strong><code>--help</code></strong> или <strong><code>-h</code></strong> — показать справку. Это действие не устанавливает перевод и не запускает графическое окно.</li>
+</ul>
+<p>Общий парсер показывает <code>--state</code> и <code>--manifest</code> у всех четырёх команд, но <code>build</code> не использует состояние, а <code>rollback</code> не читает манифест. Для этих действий ориентируйтесь на таблицу выше.</p>
+<h3>Примеры в Windows PowerShell</h3>
+<p>Сначала задайте реальный путь один раз. Вставьте адрес папки игры или <code>data</code> в появившийся запрос:</p>
+<pre><code class="language-powershell">$bbRuData = (Read-Host &#39;Папка Battle Brothers или data&#39;).Trim(&#39;&quot;&#39;)
+</code></pre>
+<p>Затем выберите нужное действие из таблицы. Это отдельные команды для разных задач.</p>
+<div class="table-wrap" tabindex="0" aria-label="Таблица с горизонтальной прокруткой"><table>
+<thead>
+<tr>
+<th>Действие</th>
+<th>Команда</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Проверить</td>
+<td><code>./launch.cmd check --data &quot;$bbRuData&quot;</code></td>
+</tr>
+<tr>
+<td>Собрать в новую папку <code>Original471-built</code> рядом с установщиком</td>
+<td><code>./launch.cmd build --data &quot;$bbRuData&quot; --output &quot;./Original471-built&quot;</code></td>
+</tr>
+<tr>
+<td>Установить или обновить</td>
+<td><code>./launch.cmd install --data &quot;$bbRuData&quot;</code></td>
+</tr>
+<tr>
+<td>Вернуть исходный ZoG</td>
+<td><code>./launch.cmd rollback --data &quot;$bbRuData&quot;</code></td>
+</tr>
+</tbody></table></div>
+<p>Если <code>Original471-built</code> уже существует, для следующей сборки задайте другое новое имя папки. <code>build</code> не применяет собранные файлы к игре; обычную установку выполняет <code>install</code>.</p>
+<h3>Примеры в Linux и SteamOS</h3>
+<p>В терминале распакованной папки запросите реальный путь; введите его без внешних кавычек:</p>
+<pre><code class="language-sh">printf &#39;Папка Battle Brothers или data: &#39;
+IFS= read -r bbRuData
+</code></pre>
+<div class="table-wrap" tabindex="0" aria-label="Таблица с горизонтальной прокруткой"><table>
+<thead>
+<tr>
+<th>Действие</th>
+<th>Команда</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Проверить</td>
+<td><code>sh launch.sh check --data &quot;$bbRuData&quot;</code></td>
+</tr>
+<tr>
+<td>Собрать в новую папку <code>Original471-built</code> рядом с установщиком</td>
+<td><code>sh launch.sh build --data &quot;$bbRuData&quot; --output &quot;./Original471-built&quot;</code></td>
+</tr>
+<tr>
+<td>Установить или обновить</td>
+<td><code>sh launch.sh install --data &quot;$bbRuData&quot;</code></td>
+</tr>
+<tr>
+<td>Вернуть исходный ZoG</td>
+<td><code>sh launch.sh rollback --data &quot;$bbRuData&quot;</code></td>
+</tr>
+</tbody></table></div>
+<p>Справка по всем командам доступна без выбора папки и без изменения игры:</p>
+<pre><code class="language-sh">sh launch.sh --help
+sh launch.sh check --help
+sh launch.sh build --help
+sh launch.sh install --help
+sh launch.sh rollback --help
+</code></pre>
+<p>В Windows те же запросы выполняются через <code>./launch.cmd</code> вместо <code>sh launch.sh</code>. Этот файл запуска предназначен для интерактивного использования: при ошибке он ждёт клавишу.</p>
+<p>Для неинтерактивного запуска в Windows обращайтесь к <code>install_original.py</code> напрямую через установленный Python 3.10+. Если установлен Python Launcher, справка вызывается так:</p>
+<pre><code class="language-powershell">py -3 ./install_original.py --help
+</code></pre>
+<p>Если установленный Python доступен под именем <code>python</code>, используйте:</p>
+<pre><code class="language-powershell">python ./install_original.py --help
+</code></pre>
+<p>Четыре команды и их параметры у прямого запуска те же; паузы из <code>launch.cmd</code> в нём нет.</p>
+<h2 id="recovery">Если операция прервалась</h2>
+<ol>
+<li>Закройте Battle Brothers и сохраните папку состояния. Не удаляйте <code>state.json</code> и <code>backups</code> и не редактируйте их контрольные суммы.</li>
+<li>Выполните <strong>«Проверить»</strong> или <code>check</code> с теми же <code>--data</code> и, если он задавался, <code>--state</code>.</li>
+<li>Если получено сообщение о незавершённой операции, выполните <strong>«Откатить»</strong> или <code>rollback</code> с той же папкой состояния. Только после успешного восстановления повторяйте установку.</li>
+<li>При неизвестном изменении DAT установщик остановится и сохранит этот файл. Сохраните изменённый архив отдельно и восстановите известную проверенную копию; изменением SHA в журнале такую ситуацию не исправляют.</li>
+</ol>
+<p>При ошибке во время замены или итоговой проверки DAT программа пытается автоматически вернуть исходные архивы. Ошибка на более раннем этапе подготовки или сборки оставляет текущую установку на месте: например, при обновлении это может быть ещё кандидат 470. После такой ошибки сначала выполните <code>check</code>, чтобы узнать фактическое состояние. Если начатое восстановление не завершилось, сообщение указывает сохранённую папку журнала и резервных копий; после устранения причины повторите <code>rollback</code>. Успешный код выхода CLI — <strong>0</strong>; проверенный отказ или необходимость отката — <strong>2</strong>; прерывание пользователем через Ctrl+C — <strong>130</strong>.</p>
+<h2>Что подтверждено</h2>
+<p>Для кандидата 471 ранее проверены 58 подстановок сроков в четырёх типах контрактов и 622 вывода Squirrel. Установщик прошёл 11 операций в Windows и 16 операций в общем цикле SteamOS для 470/471; откат вернул исходные DAT ZoG, контрольное сохранение совпало. Эти результаты относятся к указанным проверкам и не означают приёмку всей игры.</p>
+<p>В редакции документации 485 исправлена ссылка на авторство и добавлены инструкции для четырёх команд, параметров, консольного меню и восстановления. Игровая проверка Original 471 и решение о публичном выпуске остаются отдельными этапами.</p>
+<p>В более раннем кандидате 419 проверены выбор папки и окно ошибки при отсутствии DAT.</p><h2>Связанные страницы</h2><ul><li><a href="/mods/original/">Состояние Original RU + DLC</a></li><li><a href="/guides/typography/">Шрифтовой профиль</a></li><li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3848610342">Руководство Original в Steam</a></li><li><a href="/releases/">Публично доступные версии</a></li></ul></main><footer>Независимый проект локализации. Battle Brothers — Overhype Studios. Reforged — Battle Modders. Rosetta и stdlib — Suor/hackflow. MSU — MSU Team. Перевод подготовлен с использованием ИИ. <a href="/status.json">Данные о статусе</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847139703">Steam</a>.</footer></body></html>

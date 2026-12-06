@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "round": 484,
+  "scope": "future_updater_ready_module_version_only",
+  "historically_executed_updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+  "current_source_updater_sha256": "1c8c7eaf4941fdefcf928478dc9fdd5d0fa2c1cbc18847cbf44f69b0e63d4d9c",
+  "source_change": "copy module_version from the pinned specification into ready metadata",
+  "regression_unique_scenarios": 1,
+  "regression_runs": 2,
+  "old_suite_tests_run": 0,
+  "red": {
+    "receipt_sha256": "e0b32846a592df3e707ec21348cbc43b4ef205ceff36b48cfdefd7713e417c76",
+    "updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+    "observed_ready_module_version": "0.1.25",
+    "expected_module_version": "0.1.26",
+    "version_assertion_pass": false,
+    "checks": {
+      "ready_version_equals_spec": false,
+      "nested_delivery_version_equals_spec": false,
+      "outer_and_nested_versions_agree": false
+    },
+    "backup_preserves_exact_old_ready": true
+  },
+  "green": {
+    "receipt_sha256": "eafdf5f3b1532184c77091e33ad0feca230c3caa0724ed975d962aba67c48564",
+    "updater_sha256": "1c8c7eaf4941fdefcf928478dc9fdd5d0fa2c1cbc18847cbf44f69b0e63d4d9c",
+    "observed_ready_module_version": "0.1.26",
+    "expected_module_version": "0.1.26",
+    "version_assertion_pass": true,
+    "checks": {
+      "ready_version_equals_spec": true,
+      "nested_delivery_version_equals_spec": true,
+      "outer_and_nested_versions_agree": true
+    },
+    "backup_preserves_exact_old_ready": true
+  },
+  "independent_review": {
+    "status": "passed",
+    "scope": "one_line_future_updater_change_and_existing_targeted_red_green_scenario",
+    "review_sha256": "0d600add07b8a51d614a9ff2776bc28651bd3fc5b09d7d3364d088df0b90a2a6"
+  },
+  "regression_deck_accessed": false,
+  "regression_game_run": false,
+  "current_source_executed_for_original_deck_delivery": false,
+  "historical_delivery_receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
+  "game_module_sha256_unchanged": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+  "private_fixture_published": false
+}

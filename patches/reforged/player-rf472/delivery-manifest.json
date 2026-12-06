@@ -4,27 +4,58 @@
   "candidate": "RF472",
   "previous_candidate": "RF393",
   "stable_storage_id": "rf393",
-  "state": "prepared",
-  "deck_update_completed": false,
+  "state": "delivered_scoped_native_verified",
+  "deck_update_completed": true,
   "archive_count": 24,
   "changed_archives": 2,
   "unchanged_archives": 22,
-  "installed_candidate": "RF393",
+  "installed_candidate": "RF472",
   "qa_instrumentation_included": false,
   "updater_sha256": "31bbbaaf625b18793e95b553d0c97d204c0f9d0da4f5c590d251da3dfd6e9d77",
   "inputs_sha256": "78dfddabb181e3055a689f59fa8cf5831cf843330535fd64dd92281ee09b7624",
-  "round_complete": false,
-  "waiting_for": "free_game_slot",
-  "waiting_observation": {
-    "observation_time_utc": "2026-12-06T09:33:31.213055Z",
-    "process_alive": true,
-    "window_present": true,
-    "shared_lock_held": true
+  "round_complete": true,
+  "native_run_started": true,
+  "pre_installation_checkpoint": {
+    "waiting_for": "free_game_slot",
+    "waiting_observation": {
+      "observation_time_utc": "2026-12-06T09:33:31.213055Z",
+      "process_alive": true,
+      "window_present": true,
+      "shared_lock_held": true
+    },
+    "automatic_resume": {
+      "enabled": true,
+      "mode": "condition_watch",
+      "cadence": "hourly"
+    }
   },
-  "automatic_resume": {
-    "enabled": true,
-    "mode": "condition_watch",
-    "cadence": "hourly"
+  "installed": true,
+  "installed_at_utc": "2026-12-06T11:19:16Z",
+  "install_update_rollback_cycle": [
+    "RF393",
+    "RF472",
+    "RF393",
+    "RF472"
+  ],
+  "rollback_restored_exact_metadata": true,
+  "launcher_profile_verification": true,
+  "save_inventory_unchanged": true,
+  "desktop_shortcut_unchanged": true,
+  "other_profiles_unchanged": true,
+  "native_verified": true,
+  "delivery_receipt_sha256": "e2afe455068e2b298c309bc1e3afd8617d0c5c07ad24dbe98cac96acc1a05448",
+  "installed_sha256": {
+    "mod_reforged_core-0.9.3.zip": "94f7acf52f921266e7308d1016a76339613642d3f7ddb4576d705119c0b1a2ab",
+    "mod_zzz_bbru_reforged_0.9.3-51.zip": "5b80dfc944d8ee460d4fcb4f8d802540848cf9c6b39b4b34f71d15cfbd6ec072"
   },
-  "native_run_started": false
+  "profile_configuration_sha256_after_install": "f2e768f2ca5f3c09eacc2c8f0cb8d4f4243653f773576701c43af77c4ee4fed7",
+  "acceptance_scope": "town_offered_contract_tooltip_1920x1080",
+  "verified_viewports": [
+    "1920x1080"
+  ],
+  "native_completed_at_utc": "2026-12-06T11:30:48.666720Z",
+  "native_readback_at_utc": "2026-12-06T11:31:15.353796Z",
+  "native_session_result_sha256": "396ff8b51ac19a91ba3e1e5b0341c523e6845389c261e6a544e15324c8a23164",
+  "native_operational_readback_sha256": "2dc820667b959f913edbad3a1ed74f7ccd4b59b3a7fdce19f422977171a160c3",
+  "native_visual_review_sha256": "081119397fc5c8367fe053d86d1fe8a1077f8627c68b1e6cc0958df0ebbcf523"
 }

@@ -442,13 +442,13 @@
       },
       "runtime": {
         "game_accepted": false,
-        "install_update_rollback_accepted": false,
-        "verification_status": "pending_game_lock",
+        "install_update_rollback_accepted": true,
+        "verification_status": "native_commander_1920x1080_verified",
         "display_fix": {
           "scope": "commander_tent_subtitle_display_only",
-          "verification_status": "chromium_checked_native_pending",
-          "native_verified": false,
-          "commander_subtitle_clipped": null,
+          "verification_status": "native_commander_1920x1080_verified",
+          "native_verified": true,
+          "commander_subtitle_clipped": false,
           "browser_comparison": {
             "engine": "Chromium",
             "scope": "header_fixture_baseline_025_and_candidate_026",
@@ -462,15 +462,80 @@
             "candidate_text_width_px": 632.078125,
             "native_473_clipping_reproduced": false,
             "native_coherent_verified": false
-          }
+          },
+          "verified_viewports": [
+            "1920x1080"
+          ],
+          "not_exercised_viewports": [
+            "1280x800"
+          ],
+          "native_evidence": "native_run_482"
         },
         "delivery": {
-          "state": "pending_game_lock",
+          "state": "delivered_scoped_native_verified",
+          "platform": "SteamOS",
           "staged_on_steam_deck": true,
-          "installed": false,
-          "installed_candidate": "025",
-          "native_run_started": false,
-          "round_complete": false
+          "installed": true,
+          "installed_candidate": "026",
+          "installed_module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+          "install_update_rollback_cycle": [
+            "025",
+            "026",
+            "025",
+            "026"
+          ],
+          "rollback_restored_exact_metadata": true,
+          "launcher_profile_verification": true,
+          "save_inventory_unchanged": true,
+          "desktop_shortcut_unchanged": true,
+          "native_run_started": true,
+          "round_complete": true,
+          "acceptance_scope": "commander_tent_subtitle_1920x1080",
+          "not_exercised_viewports": [
+            "1280x800"
+          ]
+        },
+        "native_run_482": {
+          "candidate": "026",
+          "module_version": "0.1.25",
+          "module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+          "scope": "commander_tent_subtitle_1920x1080",
+          "verified_viewports": [
+            "1920x1080"
+          ],
+          "commander_subtitle_fully_visible": true,
+          "final_period_visible": true,
+          "commander_subtitle_clipped": false,
+          "independent_visual_review_passed": true,
+          "screenshot_sha256": "ba0ccb86bed1a2917a735a2ab382e6bedde15e07305766486699317b929e077d",
+          "native_game_launches": 2,
+          "primary_session": {
+            "requested_viewport": "1920x1080",
+            "actual_viewport": "1920x1080",
+            "completed": true,
+            "game_exit_code": 0,
+            "script_errors": 0,
+            "module_version_logged": true,
+            "saves_restored": true,
+            "source_save_unchanged": true,
+            "source_settings_unchanged": true
+          },
+          "additional_session": {
+            "requested_viewport": "1280x800",
+            "actual_viewport": "1920x1080",
+            "fullscreen": true,
+            "scope": "main_menu_only",
+            "requested_viewport_result": "NOT_EXERCISED",
+            "settings_changes_cancelled": true,
+            "game_exit_code": 0,
+            "script_errors": 0,
+            "source_save_unchanged": true,
+            "source_settings_unchanged": true
+          },
+          "not_exercised_viewports": [
+            "1280x800"
+          ],
+          "whole_game_accepted": false
         }
       },
       "private_candidate": {
@@ -478,15 +543,15 @@
         "module_version": "0.1.25",
         "availability": "private",
         "previous_004_accounted_source_positions": 410,
-        "verification_status": "built_delivery_pending_game_lock",
+        "verification_status": "native_commander_1920x1080_verified",
         "game_acceptance_complete": false,
-        "install_update_rollback_accepted": false,
+        "install_update_rollback_accepted": true,
         "rollback_target": "025",
         "display_fix": {
           "scope": "commander_tent_subtitle_display_only",
-          "verification_status": "chromium_checked_native_pending",
-          "native_verified": false,
-          "commander_subtitle_clipped": null,
+          "verification_status": "native_commander_1920x1080_verified",
+          "native_verified": true,
+          "commander_subtitle_clipped": false,
           "browser_comparison": {
             "engine": "Chromium",
             "scope": "header_fixture_baseline_025_and_candidate_026",
@@ -500,7 +565,14 @@
             "candidate_text_width_px": 632.078125,
             "native_473_clipping_reproduced": false,
             "native_coherent_verified": false
-          }
+          },
+          "verified_viewports": [
+            "1920x1080"
+          ],
+          "not_exercised_viewports": [
+            "1280x800"
+          ],
+          "native_evidence": "native_run_482"
         },
         "build": {
           "verified": true,
@@ -514,12 +586,70 @@
           "recipe_sha256": "d21d736615064b5301700dfca3eb1e1d596489a35aa9276e247e85d1f4fd5a77"
         },
         "delivery": {
-          "state": "pending_game_lock",
+          "state": "delivered_scoped_native_verified",
+          "platform": "SteamOS",
           "staged_on_steam_deck": true,
-          "installed": false,
-          "installed_candidate": "025",
-          "native_run_started": false,
-          "round_complete": false
+          "installed": true,
+          "installed_candidate": "026",
+          "installed_module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+          "install_update_rollback_cycle": [
+            "025",
+            "026",
+            "025",
+            "026"
+          ],
+          "rollback_restored_exact_metadata": true,
+          "launcher_profile_verification": true,
+          "save_inventory_unchanged": true,
+          "desktop_shortcut_unchanged": true,
+          "native_run_started": true,
+          "round_complete": true,
+          "acceptance_scope": "commander_tent_subtitle_1920x1080",
+          "not_exercised_viewports": [
+            "1280x800"
+          ]
+        },
+        "native_run_482": {
+          "candidate": "026",
+          "module_version": "0.1.25",
+          "module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+          "scope": "commander_tent_subtitle_1920x1080",
+          "verified_viewports": [
+            "1920x1080"
+          ],
+          "commander_subtitle_fully_visible": true,
+          "final_period_visible": true,
+          "commander_subtitle_clipped": false,
+          "independent_visual_review_passed": true,
+          "screenshot_sha256": "ba0ccb86bed1a2917a735a2ab382e6bedde15e07305766486699317b929e077d",
+          "native_game_launches": 2,
+          "primary_session": {
+            "requested_viewport": "1920x1080",
+            "actual_viewport": "1920x1080",
+            "completed": true,
+            "game_exit_code": 0,
+            "script_errors": 0,
+            "module_version_logged": true,
+            "saves_restored": true,
+            "source_save_unchanged": true,
+            "source_settings_unchanged": true
+          },
+          "additional_session": {
+            "requested_viewport": "1280x800",
+            "actual_viewport": "1920x1080",
+            "fullscreen": true,
+            "scope": "main_menu_only",
+            "requested_viewport_result": "NOT_EXERCISED",
+            "settings_changes_cancelled": true,
+            "game_exit_code": 0,
+            "script_errors": 0,
+            "source_save_unchanged": true,
+            "source_settings_unchanged": true
+          },
+          "not_exercised_viewports": [
+            "1280x800"
+          ],
+          "whole_game_accepted": false
         }
       },
       "historical_private_candidate_364": {

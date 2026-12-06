@@ -7,7 +7,7 @@
 | [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый Original 471 на ZoG 2.94. Установщик и откат проверены в Windows и SteamOS. |
 | [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Закрытый VP2 на Original 452. Установка и откат проверены в Windows и SteamOS. |
 | [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый RF472 прошёл файловый цикл в Windows и SteamOS. |
-| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Закрытый Legends 026 (модуль 0.1.25) собран и подготовлен на Steam Deck. В установленном профиле остаётся 025; установка и игровой запуск 026 ожидают освобождения устройства. |
+| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Закрытый Legends 026 (модуль 0.1.25) установлен на Steam Deck. В Coherent при 1920×1080 подзаголовок палатки командира показан полностью. Проверка 1280×800 остаётся открытой. |
 
 [Сайт проекта](https://bb-reforged-ru.pages.dev/) · [Руководства в Steam](https://bb-reforged-ru.pages.dev/guides/steam/) · [Отдельные фиксы](https://bb-reforged-ru.pages.dev/fixes/) · [Журнал проекта](https://bb-reforged-ru.pages.dev/changelog/)
 
@@ -15,7 +15,7 @@
 
 [Исходник, рецепт сборки и границы проверки](patches/legends/commander-subtitle/README.md) · [Квитанция доставки](patches/legends/commander-subtitle/delivery-manifest.json) · [Результаты проверок](patches/legends/commander-subtitle/verification.json) · [Правила доставки и завершения раундов](docs/DELIVERY_ROUNDS.md)
 
-Для подзаголовка палатки командира подготовлена более короткая русская строка. Точные байты модуля 026 воспроизведены независимой проверкой. Браузерное сравнение выполнено отдельно от игровой проверки; результат в Coherent пока не подтверждён. Раунд 482 остаётся открытым до установки и проверки этой версии в действующем профиле Steam Deck.
+Для подзаголовка палатки командира подготовлена более короткая русская строка. Точные байты модуля 026 воспроизведены независимой проверкой. На Steam Deck в Coherent при 1920×1080 виден полный подзаголовок, включая завершающую точку; это подтверждено независимым визуальным ревью. Установка, откат и повторная установка проверены. Раунд 482 доставлен с приёмкой подзаголовка при 1920×1080. Запрос 1280×800 во втором запуске не применился: игра осталась в 1920×1080, проверено только меню. Проверка экрана командира при 1280×800 остаётся отдельной задачей.
 
 ## Публичная бета Reforged 0.9.3
 

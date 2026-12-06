@@ -9,8 +9,19 @@
   "source_manifest_sha256": "eb77e8cbd33bf85014fdcb8b6bd79f2babc3abdf5de86b182bc6dd6b87c515a8",
   "local_build_verified": true,
   "deck_staged_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
-  "deck_installed_candidate": "025",
-  "deck_update_completed": false,
-  "state": "pending_game_lock",
-  "native_verified": false
+  "deck_installed_candidate": "026",
+  "deck_update_completed": true,
+  "state": "delivered",
+  "native_verified": true,
+  "native_verified_scope": "Commander subtitle at 1920x1080",
+  "install_update_rollback_cycle": [
+    "025",
+    "026",
+    "025",
+    "026"
+  ],
+  "rollback_verified": true,
+  "save_inventory_unchanged": true,
+  "desktop_shortcut_unchanged": true,
+  "launcher_profile_verification": true
 }

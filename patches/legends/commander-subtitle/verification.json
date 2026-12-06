@@ -35,9 +35,56 @@
     "scope": "Supplementary browser geometry; does not establish Coherent acceptance"
   },
   "native": {
-    "status": "pending_game_lock",
-    "verified": false,
-    "viewports": []
+    "status": "pass_1920x1080_only",
+    "verified": true,
+    "scope": "Commander subtitle display at 1920x1080",
+    "verified_viewports": [
+      "1920x1080"
+    ],
+    "screen": "Палатка командира",
+    "subtitle": "Выберите палатку и назначьте работников. Лучшие — в начале списка.",
+    "full_subtitle_visible": true,
+    "subtitle_clipped": false,
+    "independent_visual_review": "approved",
+    "frame_sha256": "ba0ccb86bed1a2917a735a2ab382e6bedde15e07305766486699317b929e077d",
+    "capture_pixels": [
+      1920,
+      1080
+    ],
+    "game_viewport_pixels": [
+      1920,
+      1080
+    ],
+    "display": {
+      "model": "ARZOPA",
+      "connector": "DP-1",
+      "physical_mode": "1920x1080@60.00",
+      "hdr": "disabled"
+    },
+    "game_launches": 2,
+    "game_exit_codes": [
+      0,
+      0
+    ],
+    "script_errors_by_run": [
+      0,
+      0
+    ],
+    "saves_restored": true,
+    "source_save_unchanged": true,
+    "source_settings_unchanged": true,
+    "module_version_logged": true,
+    "viewport_1280x800": {
+      "status": "not_exercised",
+      "requested": true,
+      "observed_game_viewport": [
+        1920,
+        1080
+      ],
+      "second_run_scope": "Main menu and video options; cancelled without applying changes",
+      "reason": "Fullscreen mode overrode the requested Wine desktop size"
+    }
   },
-  "whole_game_acceptance": false
+  "whole_game_acceptance": false,
+  "delivery_manifest_sha256": "b6482b6d2d3b7e8c162b2a78f85002694d285eb68ccc0e72601444cfd9bae886"
 }

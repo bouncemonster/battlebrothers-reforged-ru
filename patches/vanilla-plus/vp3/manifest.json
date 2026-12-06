@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "profile": "VP3",
+  "base": "Original 471 / ZoG 2.94 / Battle Brothers 1.5.2.3",
+  "purpose": "New camps, artifacts, backgrounds, events, origins and background-based starting perks",
+  "files": [
+    {
+      "file": "mod_hooks.zip",
+      "sha256": "0461ea3f457a798e6af2082ecbe6e058f5917e70f4487a1298160161b0a8d38c",
+      "role": "framework",
+      "version": "21.1",
+      "source": "https://github.com/jcsato/modding_script_hooks/releases/tag/v21.1"
+    },
+    {
+      "file": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "65a64f9b8a8a3b868a3ec6cebe8d190923fb1aa072279514c52d77aa227891c1",
+      "role": "framework",
+      "version": "0.7.0",
+      "source": "https://github.com/MSUTeam/Modern-Hooks",
+      "notes": "Pinned private RF472 archive; public release ZIP metadata may differ."
+    },
+    {
+      "file": "mod_msu-1.9.0.zip",
+      "sha256": "1ba9c3e1131c308c1eef41711a134a49ce2d7d04c55df0e32b7e05a5230fe291",
+      "role": "framework",
+      "version": "1.9.0",
+      "source": "https://github.com/MSUTeam/MSU",
+      "notes": "Pinned private RF472 archive; public release ZIP metadata may differ."
+    },
+    {
+      "file": "mod_stdlib_2.6.zip",
+      "sha256": "9063c5661f5f0b57f92283a5320288035001eb5793505c5e1e4c570018b3a437",
+      "role": "framework",
+      "version": "2.6",
+      "source": "https://github.com/Suor/battle-brothers-stdlib"
+    },
+    {
+      "file": "mod_rosetta_0.5.0.zip",
+      "sha256": "110bf86cc3a276d7ca79267273755163d6650cf11c7a7ae34dca0a7d7c3ec092",
+      "role": "framework",
+      "version": "0.5.0",
+      "source": "https://github.com/Suor/battle-brothers-rosetta"
+    },
+    {
+      "file": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "07d53de4782cd268b4439d05ad3dcca5306a4bb02e79d457c68973cbdf1e1afa",
+      "role": "gameplay",
+      "version": "3.6.1",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/ae4900d8402310fc8a512bec96ff34cefe9af400/camps_and_artifacts"
+    },
+    {
+      "file": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "36ab8d2e58e9d513d67457631b2902cf8c138f11f794e27072e3c778eb3c9229",
+      "role": "gameplay",
+      "version": "0.9",
+      "source": "https://github.com/Suor/battle-brothers-xbe/tree/6cdb2ff5cf23f02aa64e1030c62a44dc1dc3b532",
+      "notes": "Unmodified private author source build; RU incomplete, see coverage audit. No redistribution permission asserted."
+    },
+    {
+      "file": "mod_background_perks_2.6.2.zip",
+      "sha256": "a7a539b9615f45e11cb1c58ab1be1bce10901229cf199a5e1ad3a5cac2c2db9b",
+      "role": "gameplay",
+      "version": "2.6.2",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/c55672f8813543a75ecfbed1a7a37c3466c57f56/background_perks"
+    },
+    {
+      "file": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "7ede354e91313ebd1abd50fb33f72c16ffdee5bdf910edda0d02a2df4e6d9229",
+      "role": "gameplay",
+      "version": "1.6.3",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/f1362065e587ba973f0166be339c8df1413c38fe/hackflows_perks"
+    },
+    {
+      "file": "mod_bbru_camps_ice_ru_1.0.0.zip",
+      "sha256": "4967ec4994404960e250ff1dddd8460253138060956f5ae8fc8c9cc3df455ba2",
+      "role": "localization",
+      "version": "1.0.0",
+      "source": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/camps-ice-ru"
+    }
+  ],
+  "native_verified": false,
+  "installed": false,
+  "locale_complete": false
+}

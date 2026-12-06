@@ -1,0 +1,52 @@
+{
+  "format": 1,
+  "upstream": {
+    "repository": "Suor/battle-brothers-mods",
+    "tag": "camps-3.6.1",
+    "commit": "ae4900d8402310fc8a512bec96ff34cefe9af400"
+  },
+  "runs": [
+    {
+      "vm": "Squirrel 3.2",
+      "stdlib": "2.6",
+      "rosetta": "0.5.0",
+      "checks": 43,
+      "upstream_rosetta_rules": 454,
+      "stderr": "",
+      "passed": true
+    },
+    {
+      "vm": "Squirrel 3.2",
+      "stdlib": "2.6",
+      "rosetta": "0.5.1",
+      "checks": 43,
+      "upstream_rosetta_rules": 454,
+      "stderr": "",
+      "passed": true
+    }
+  ],
+  "in_game_verified": false,
+  "scripts_executed": "actual upstream item, skill, Rosetta, stdlib; engine calls and scheduling modeled by test.nut",
+  "files": {
+    "README.md": {
+      "bytes": 6267,
+      "sha256": "90f9fb02113b7383cd7809ce16bf4811f686caae2312825042deb856aa263dba"
+    },
+    "build.py": {
+      "bytes": 2973,
+      "sha256": "37d9fd3988ef9c339079717ac1bffd4276dbcc0b0e71b68f93a8a71fb601f88b"
+    },
+    "mod_bbru_camps_ice_ru_1.0.0.zip": {
+      "bytes": 1113,
+      "sha256": "4967ec4994404960e250ff1dddd8460253138060956f5ae8fc8c9cc3df455ba2"
+    },
+    "scripts/!mods_preload/mod_bbru_camps_ice_ru.nut": {
+      "bytes": 2564,
+      "sha256": "2500386c8319752153800411d3ebdbcf3fbe01f73938699be115c93a6e856aff"
+    },
+    "test.nut": {
+      "bytes": 4757,
+      "sha256": "93dd54a9a3c5068bca2ebe42c251915fde09f2e60670be10da7f1048e54f08bc"
+    }
+  }
+}

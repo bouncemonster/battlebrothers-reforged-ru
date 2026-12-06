@@ -2616,8 +2616,8 @@
       "kind": "conditional_fixes",
       "page": "/fixes/",
       "publication": {
-        "state": "no_public_release",
-        "public_release": null
+        "state": "own_camps_ice_ru_patch_available",
+        "public_release": "camps_ice_ru-1.0.0"
       },
       "items": [
         {
@@ -2705,6 +2705,29 @@
           "public_download": null,
           "purpose": "Adapts the main-menu layout for the selected ZoG base translation.",
           "native_menu_evidence": "RF385"
+        },
+        {
+          "id": "camps_ice_ru",
+          "kind": "own_localization_patch",
+          "profile": "vanilla_plus",
+          "version": "1.0.0",
+          "requires": {
+            "camps_and_artifacts": "3.6.1",
+            "rosetta_locale": "ru"
+          },
+          "changed_phrases": 3,
+          "gameplay_changed": false,
+          "save_entities_added": false,
+          "public_download": "/patches/mod_bbru_camps_ice_ru_1.0.0.zip",
+          "sha256": "4967ec4994404960e250ff1dddd8460253138060956f5ae8fc8c9cc3df455ba2",
+          "bytes": 1113,
+          "squirrel_checks_per_rosetta_version": 43,
+          "rosetta_versions_checked": [
+            "0.5.0",
+            "0.5.1"
+          ],
+          "in_game_verified": false,
+          "source_repository_path": "patches/vanilla-plus/camps-ice-ru/"
         }
       ],
       "optional_gameplay_addons_verified": [],
@@ -2731,10 +2754,82 @@
       "kind": "addon_collection",
       "page": "/collections/vanilla-plus/",
       "base_profile": "original_dlc",
-      "state": "private_test_profile",
+      "state": "private_prepared_gameplay_expansion",
       "enabled_addons": [],
       "public_release": null,
       "private_profile": {
+        "revision": "VP3",
+        "base_candidate": 471,
+        "base_translation": "ZoG2.94",
+        "state": "prepared_windows_verified_delivery_pending",
+        "installed": false,
+        "staged": false,
+        "native_verified": false,
+        "locale_complete": false,
+        "gameplay_mod_count": 4,
+        "gameplay_mods": [
+          {
+            "name": "Camps and Artifacts",
+            "version": "3.6.1"
+          },
+          {
+            "name": "More Backgrounds and Events Updated",
+            "version": "0.9"
+          },
+          {
+            "name": "Starting Perks by Background",
+            "version": "2.6.2"
+          },
+          {
+            "name": "Hackflow’s Perks",
+            "version": "1.6.3"
+          }
+        ],
+        "framework_count": 5,
+        "archive_count": 10,
+        "build": {
+          "sha256": "b70c190facfc24b9e21a4b082f9fdbcadc87bf43076d5b85d31e44bee80fa439",
+          "bytes": 4252847,
+          "deterministic_rebuild": true,
+          "platform": "Windows",
+          "unit_tests_passed": 9
+        },
+        "vm": {
+          "engine": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (32 bits)",
+          "engine_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+          "harness_sha256": "9018bc7913ed5c0d6604a0cef57828a0c81e1c70d93e7ac90f5ff049e5b49d4b",
+          "exact_archive_inputs": true,
+          "positive_assertions": 33,
+          "negative_dependency_scenarios": 3,
+          "executed_source_files": 117,
+          "receipt_sha256": "4206a7e7bf49fffe432a7942ae7829be61ef9a8660f15eb55ba437717fdf6b40",
+          "scope": "standalone Squirrel, synthetic game boundaries, partial MSU services, no UI/save/game runtime",
+          "pass": true,
+          "paired_errors": 0,
+          "xbe_empty_ru_warnings": 15,
+          "camps_diagnostic_warnings": 4
+        },
+        "delivery": {
+          "staged": false,
+          "installed": false,
+          "native_verified": false,
+          "last_confirmed_installed_profile": "VP1",
+          "last_confirmed_installed_base": "Original363",
+          "last_readback_at_utc": "2026-12-06T16:31:05.070721+00:00",
+          "games_lock": "busy",
+          "installation_lock": "free",
+          "free_bytes": 15055122432,
+          "launcher_reserve_bytes": 21474836480,
+          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+          "preflight_receipt_sha256": "1a3e819dab45f6258351e663635bc7674973d5d393719b709db3094070385ae4",
+          "reason": "Foreign game holds the shared game lock; free disk is below launcher reserve. No Deck writes performed."
+        },
+        "source_repository_path": "patches/vanilla-plus/vp3/",
+        "roadmap_repository_path": "docs/VANILLA_PLUS_GAMEPLAY_PLAN.md",
+        "game_acceptance_complete": false,
+        "round_complete": false
+      },
+      "historical_private_profile_VP2": {
         "revision": "VP2",
         "base_candidate": 452,
         "state": "private_file_cycle_verified",
@@ -2742,8 +2837,9 @@
         "settlement_situations": 43,
         "localized_hint_rows": 96,
         "native_settlement_tooltip_verified": false
-      }
+      },
+      "last_confirmed_installed_profile": "VP1"
     }
   },
-  "site_revision": 489
+  "site_revision": 490
 }

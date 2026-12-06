@@ -1,0 +1,296 @@
+{
+  "schema": 1,
+  "scope": "standalone Squirrel, synthetic game boundaries, partial MSU services, no UI/save/game runtime",
+  "sq_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+  "harness_sha256": "9018bc7913ed5c0d6604a0cef57828a0c81e1c70d93e7ac90f5ff049e5b49d4b",
+  "inputs": {
+    "modern": {
+      "name": "mod_modern_hooks-0.7.0.zip",
+      "basis": "archive",
+      "sha256": "65a64f9b8a8a3b868a3ec6cebe8d190923fb1aa072279514c52d77aa227891c1"
+    },
+    "msu": {
+      "name": "mod_msu-1.9.0.zip",
+      "basis": "archive",
+      "sha256": "1ba9c3e1131c308c1eef41711a134a49ce2d7d04c55df0e32b7e05a5230fe291"
+    },
+    "rosetta": {
+      "name": "mod_rosetta_0.5.0.zip",
+      "basis": "archive",
+      "sha256": "110bf86cc3a276d7ca79267273755163d6650cf11c7a7ae34dca0a7d7c3ec092"
+    },
+    "stdlib": {
+      "name": "mod_stdlib_2.6.zip",
+      "basis": "archive",
+      "sha256": "9063c5661f5f0b57f92283a5320288035001eb5793505c5e1e4c570018b3a437"
+    },
+    "legacy": {
+      "name": "mod_hooks.zip",
+      "basis": "archive",
+      "sha256": "0461ea3f457a798e6af2082ecbe6e058f5917e70f4487a1298160161b0a8d38c"
+    },
+    "camps": {
+      "name": "mod_camps_and_artifacts_3.6.1.zip",
+      "basis": "archive",
+      "sha256": "07d53de4782cd268b4439d05ad3dcca5306a4bb02e79d457c68973cbdf1e1afa"
+    },
+    "xbe": {
+      "name": "mod_backgrounds_and_events_0.9.zip",
+      "basis": "archive",
+      "sha256": "36ab8d2e58e9d513d67457631b2902cf8c138f11f794e27072e3c778eb3c9229"
+    },
+    "ice": {
+      "name": "mod_bbru_camps_ice_ru_1.0.0.zip",
+      "basis": "archive",
+      "sha256": "4967ec4994404960e250ff1dddd8460253138060956f5ae8fc8c9cc3df455ba2"
+    },
+    "background": {
+      "name": "mod_background_perks_2.6.2.zip",
+      "basis": "archive",
+      "sha256": "a7a539b9615f45e11cb1c58ab1be1bce10901229cf199a5e1ad3a5cac2c2db9b"
+    },
+    "hackperks": {
+      "name": "mod_hackflows_perks_1.6.3.zip",
+      "basis": "archive",
+      "sha256": "7ede354e91313ebd1abd50fb33f72c16ffdee5bdf910edda0d02a2df4e6d9229"
+    }
+  },
+  "scenarios": {
+    "no-modern": {
+      "exit": 0,
+      "pass": true,
+      "checks": [
+        "Legacy alone rejects Camps semantic version"
+      ],
+      "errors": [],
+      "warnings": []
+    },
+    "no-legacy": {
+      "exit": 0,
+      "pass": true,
+      "checks": [
+        "Modern alone fails XBE with original loader diagnostic"
+      ],
+      "errors": [
+        "Mod mod_backgrounds_and_events (More Backgrounds and Events) requires the original mod_hooks which is different from Modern Hooks."
+      ],
+      "warnings": []
+    },
+    "no-msu": {
+      "exit": 0,
+      "pass": true,
+      "checks": [
+        "real dependency graph rejects missing MSU for Rosetta and Camps"
+      ],
+      "errors": [
+        "mod_rosetta (Rosetta Translations) requires mod_msu (Modding Standards & Utilities)",
+        "mod_camps_and_artifacts (Camps and Artifacts (Reworked)) requires mod_msu (Modding Standards & Utilities)",
+        "Errors occured when validating mod compatibility, the game was therefore not loaded correctly"
+      ],
+      "warnings": []
+    },
+    "paired": {
+      "exit": 0,
+      "pass": true,
+      "checks": [
+        "real Modern dependency validation",
+        "no errors during real author queue",
+        "Camps and XBE in actual Russian Rosetta",
+        "Camps registers artifacts and MSU registry",
+        "both companion mods registered with actual Modern Hooks and MSU",
+        "XBE registered all 36 background chance tables after Starting Perks",
+        "vanilla and XBE actual chance tables include stabilized",
+        "registered perk and Rosetta Russian tooltip stabilized",
+        "vanilla and XBE actual chance tables include balance",
+        "registered perk and Rosetta Russian tooltip balance",
+        "vanilla and XBE actual chance tables include flesh_on_the_bones",
+        "registered perk and Rosetta Russian tooltip flesh_on_the_bones",
+        "vanilla and XBE actual chance tables include full_force",
+        "registered perk and Rosetta Russian tooltip full_force",
+        "vanilla and XBE actual chance tables include bloody_harvest",
+        "registered perk and Rosetta Russian tooltip bloody_harvest",
+        "vanilla and XBE actual chance tables include battle_flow",
+        "registered perk and Rosetta Russian tooltip battle_flow",
+        "Reforged-only perk omitted in Vanilla+",
+        "Starting Perks registers the final player hook via the real VeryLate bucket",
+        "real VeryLate recruit hook admits a 20 percent XBE Battle Flow roll, rejects 5 percent Full Force and preserves perk points",
+        "roll 21 misses the 20 percent XBE Battle Flow chance while guaranteed Berserk remains",
+        "no error applying actual player raw hooks",
+        "Battle Flow ignores allied kills",
+        "actual granted Battle Flow refunds one attack per turn",
+        "Battle Flow refreshes on next turn",
+        "no error running granted Battle Flow script",
+        "Camps eligible distant location awards an actual artifact script on a winning roll",
+        "Camps preserves base spawn loot at a unique location",
+        "no error applying actual Camps location hook",
+        "XBE tavern building appends Barkeep under real legacy inherit",
+        "XBE active wheat field extends recruit draft once",
+        "XBE swamp village recruits Druid and preserves base create"
+      ],
+      "errors": [],
+      "warnings": [
+        "rosetta: untranslated pair with en = Having enough of all the fighting, %name% the once-beggar retired from the %companyname%. You know the man made a pretty crown in his time with the mercenary company, yet the other day you saw him out begging again. You asked if he'd wasted all his money and he laughed. He said he'd purchased land and was doing just fine. Then he held out his little tin and asked for a crown. You gave him two., skipping",
+        "rosetta: untranslated pair with en = The fighting life is a rough one, and %name% the once-beggar saw fit to retire from it before it became a deadly one. Unfortunately, he went back to beggaring. Word has it that a nobleman cleaned a city of riff-raff and sent them marching north despite it being winter. Cold and hungry, %name% died on the side of a road, a tin cup frozen to his finger., skipping",
+        "rosetta: untranslated pair with en = Atilliators tend to have some knowledge about how to use the ranged weaponry they used to craft., skipping",
+        "rosetta: untranslated pair with en = While at a jousting tournament, a young boy was using an oddly shaped, yet perfectly crafted bow. His aiming hand was shaky, yet the arrows did not wobble upon being loosed. After he won the competition, you inquired about where the boy had gotten such an incredible bow. He stated that a bowyer by the name of %name% had crafted it. Apparently, he's known for making the finest bows in all the land!, skipping",
+        "rosetta: untranslated pair with en = After you left the %companyname%, you sent a letter inquiring about the status of %name% the bowyer. You got word that he had discovered a way to craft the finest bow possible and, instead of giving this secret to the company, he departed to start his own business. He did not get far: whatever he had learned about his trade died with him on a muddy road out {north | south | west | east} of here, his body ironically skewered with what is said to have been a dozen arrows., skipping",
+        "rosetta: untranslated pair with en = dirt, skipping",
+        "rosetta: untranslated pair with en = body, skipping",
+        "rosetta: untranslated pair with en = A man like %name% would always find a way. The hedge knight eventually, if not inevitably, left the company and set out on his own. Unlike many other brothers, he did not spend his crowns on land or ladders with which to climb the noble life. Instead, he bought himself the finest war horses and the talents of armorers. The behemoth of a man rode from one jousting tournament to the next, winning them all with ease. He's still at it to this day, and you think he won't stop until he's dead. The hedge knight simply knows no other life., skipping",
+        "rosetta: untranslated pair with en = %name% the hedge knight eventually left the company. He traveled the lands, returning to his favorite past time of jousting, which was really a cover for his real favorite past time of lancing men off horses in a shower of splinters and glory. At some point, he was ordered to 'throw' a match against a pitiful and gangly prince to earn the nobleman some prestige. Instead, the hedge knight drove his lance through the man's skull. Furious, the lord of the land ordered the hedge knight killed. They say over a hundred soldiers took to his home and only half returned alive., skipping",
+        "rosetta: untranslated pair with en = A former militiaman such as %name% eventually left the %companyname%. He traveled the lands, visiting villages and helping them establish credible militias with which to defend themselves. Finding success in an increasingly dangerous world, %name% eventually came to be a known name, called upon as a sort of 'fixer' to come and ensure these villages would remain safe. Last you heard, he's purchased a plot of land and was raising a family far from the strife of the world., skipping",
+        "rosetta: untranslated pair with en = %name% left the collapsing company and returned to his village. Back in the militia, it wasn't long until {greenskins | raiders} attacked and he was called to action. It's said that he stood tall, rallying the defense as he slew through countless enemies before succumbing to mortal wounds. When you visited the village, you found children playfighting beneath a statue made in the militiaman's image., skipping",
+        "rosetta: untranslated pair with en = Perhaps one of the sharpest men you've ever met, %name% the apprentice was the quickest learner in the %companyname%. With plenty of crowns stored, he retired from fighting to take his talents to the business world. Last you heard he was doing very well for himself across multiple trades. If you ever have a son, this is the man you'll send him to for apprenticeship., skipping",
+        "rosetta: untranslated pair with en = %name% the apprentice was, by far, the quickest learner in the %companyname%. Little surprise then that he was also one of the quickest to recognize its inevitable downfall and leave while he still could. Had he been born in a different time he would have gone on to do great things. Instead, many wars, invasions, and plagues spreading across the land ultimately ensured %name% and many other talented men went to total waste., skipping",
+        "rosetta: untranslated pair with en = A former raider, %name% fit in well with the %companyname% and proved himself an excellent fighter. Having saved a veritable mountain of crowns, he retired from the company and returned from whence he came. He was last seen sailing a riverboat toward a small village., skipping",
+        "rosetta: untranslated pair with en = As the %companyname% speedily declined, %name% the raider departed from the company and went on his own way again. He returned to raiding, taking his greedy violence along the shorelines of river villages. You're not sure if it's true, but word has it that he was impaled with a pitchfork by a stable boy. Word has it that the town hoisted his body parts along the outer walls as a warning to future would-be raiders., skipping",
+        "Spawned location resources 400",
+        "camps: artifact chance 17.405 scale 59 nearestSettlement 20 resources 400",
+        "Spawned an Artifact!",
+        "Spawned location resources 400"
+      ]
+    }
+  },
+  "sq_version": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (32 bits)",
+  "executed_members": {
+    "modern": {
+      "modern_hooks/enums.nut": "6b280c75e90114bfba7157ec5f31ef03fcdafca27435162db71ebed28367bd0d",
+      "modern_hooks/hooks/last/main_menu_module.nut": "1a337bb61590fe7d7c1baab5a1c51da8c2762215dd493e83e5260c728d5578e6",
+      "modern_hooks/hooks/last/main_menu_state.nut": "3fb19fd033fa89075616192a28d30a75325d99fd5b26ec6c2dc29c002f826bd5",
+      "modern_hooks/hooks/last/root_state.nut": "f8b037a06a545a00b88ab9a3eddde75a1c209b967f02b14f8432785e5e537727",
+      "modern_hooks/hooks/last/world_state.nut": "c3abb9482f09506e99c94b2934d7d95f833d2f05e0b843945738904bb729bfb3",
+      "modern_hooks/private_globals.nut": "be8b23c1373d48f025f0b5e4899c362238562b002f70c5f503ae9106bf69b887",
+      "modern_hooks/public_globals.nut": "8c700bfe4991712127c7c6fc1a1d6b6b28eb370dbdd9976b71ae4ff3a782e52c",
+      "modern_hooks/q_object.nut": "72dce2f161e321a7d5ae2ecc3a62321842c0d168fea73c4fe88630fcdb8adb23",
+      "modern_hooks/queue/compatibility_data.nut": "a27ba90b8f72aaabc74581430049ad5a484c8598063604489dc664560f4c4929",
+      "modern_hooks/queue/mod.nut": "6b6272ab4f9bebd08f53bb89a4163027588631452724527b05caf375a380aba7",
+      "modern_hooks/queue/mod_hooks_queue_graph.nut": "02740ecba2a33c0200ccd559a6a544961068583475b0bc70e25cbbd5ebb0e9e8",
+      "modern_hooks/queue/mod_version.nut": "938b5fba224f6e4008a6a8481f96da8f55c46240485c4334acd68ff0b92c557d",
+      "modern_hooks/queue/queued_function.nut": "a285f4c4be3745399c1dca9f6703b667c963dc09abf181e0422a7bfe2ebe2210",
+      "modern_hooks/squirrel_hooks.nut": "c6e932fce04af1a3f193ca5203d013970fa7a40f0ea2c1171e695d51ad1d9862",
+      "scripts/!mods_preload/!!zz_modern_hooks_patch_mod_hooks.nut": "666e9fac546973ee6fad78a3c6be48db24e42a26f819536216bcdaba11ce8c15",
+      "scripts/!mods_preload/mod_modern_hooks.nut": "20f0559c37eeb4a646665a988cc708df31a35c8e652204de957b84aa6d511787",
+      "scripts/!mods_preload/~~modern_hooks.nut": "75f31c06981826f4809f5b5dac2147f7ec28676b1bea5c7d3792133dfc7c2cdc",
+      "scripts/config/modern_hooks.nut": "8ed4501fe52fa62cdc522126157be782acd09320da271321bbe1660e0eea2ce1"
+    },
+    "msu": {
+      "msu/classes/enum.nut": "33bc35d1b3241e0dde0925e70d337f07950cfbdda935bbb813958e19ff538778",
+      "msu/classes/ordered_map.nut": "e77a8af36ae43b02f4586ea739fdefdd333959e5d4879aac08b5195095a06b38",
+      "msu/classes/timer.nut": "113e92b8479aa5ba70beee86b79d3d1848bac642fffb36d508982ab09d8a988f",
+      "msu/classes/weighted_container.nut": "eb1ff68aa40f05aad27f109516440fc695c25869448da9e8a18c0bda32b252ec",
+      "msu/classes/weighted_container_damage_type.nut": "9081e85d65cd5e996beefccff1e9b29f1201fb3514f37192d369352b1e8f59a1",
+      "msu/hooks/config/items.nut": "53f6f2773b9e617ad93397a9c3dc3c3233224755737145a010049d97a036147b",
+      "msu/hooks/entity/tactical/humans/standard_bearer.nut": "ee573da0513af223a5e5aee0f20428277ead26386883acc14a1ab5366177a858",
+      "msu/systems/mod.nut": "e8d8ecfc27fe6ca2f76094848374a0921842e2611a47a283b5a4e11df8ac9d6b",
+      "msu/systems/mod_settings/elements/settings_title.nut": "6bcffb36bab4466d91c5ddce634e434f7bb2c6a65945bdd4ad296f0f117a94ac",
+      "msu/systems/mod_settings/settings_element.nut": "ed20187f1bfea733228fff918aa0743e0fc90fe14eaa11b8a0290646f7f90be0",
+      "msu/systems/mod_settings/settings_page.nut": "c87f803ee65118f833a0d73cd308c7cbe3112e738f4cdbbd46321decd138097e",
+      "msu/systems/mod_settings/settings_panel.nut": "c69248df58e9c069c591d01ca46ba91cb1deea771d78cfd9a1bc69041c0329f0",
+      "msu/systems/registry/load.nut": "df9c0cd482d9adcd9eeb8fb521839db36144e8511a07cd6ce89c159d8fddace4",
+      "msu/systems/registry/mod_sources/mod_source.nut": "ef87a86c60cff1d655b175786bb7ab31e6f9e2d8e294e3c8be6d6abb9c7f8f8f",
+      "msu/systems/registry/mod_sources/mod_source_github.nut": "328273445f41b653857557e89c57bd0de6b8ed773d0de051801a4e3872a2adbf",
+      "msu/systems/registry/mod_sources/mod_source_githubtags.nut": "0588bbc6bf8f4d35374f85a34dedd24931c86a835c563ad7d3714c941272e1a7",
+      "msu/systems/registry/mod_sources/mod_source_nexusmods.nut": "3aee3ed5d8be42b1250086882e7e2d9197503f65a4e1977ed0373f8cd533172b",
+      "msu/systems/registry/registry_mod_addon.nut": "80d0ad6203c6c820395303d80ebdee4de243c143f71f8e1accb28086d9a02d79",
+      "msu/systems/registry/registry_system.nut": "1f64e9f19c83adb7562386ac279638cbef4f66a07e9b31f9818036ef4599f154",
+      "msu/systems/system.nut": "16aa8fb2f763749dff79d4ae039e34cc0a01c6c584003559914cfd68cb2c22ac",
+      "msu/systems/system_mod_addon.nut": "dbd9e1a2df744e7afd1b4359b75dd15e4becf1b6b3f83557d5e897d1741e8440",
+      "msu/utils/ai.nut": "33221e908ccf56d0cfe0f60afac785e9882cbb0915aab8f7655f883d2c546b4b",
+      "msu/utils/array.nut": "453c23c5d362011bdd63846aaf1e61a2aa0b0c82b4f27ce049c7360e596d55ad",
+      "msu/utils/exceptions.nut": "c18e7b940cc90ae2ad1c573da8ed53e46abd2e424ebff78d801ae538fa951b47",
+      "msu/utils/globals.nut": "b15f5cfe5f2420d8462a1b7aa1abd5a938ab7302892a1042f532aeca6707fbd0",
+      "msu/utils/log.nut": "b500808473b83a326ba974c519014fe53d06ef0795192a1198f6c83e9eacad1b",
+      "msu/utils/math.nut": "236f26cb83211a8280a35090f2d8c59d4b87bdfc102d0ed64af7b59635895cd8",
+      "msu/utils/semver.nut": "aa235dd99dffd405688df7859b48051863f73dbf11a037921d26573c1e6a69cb",
+      "msu/utils/serialization.nut": "291786829d5e0c70d4deba79e37106b931e8818b978860e79b451bca4b0eaf97",
+      "msu/utils/skills.nut": "00a67bb3aa4eef4fd3247e11d0bb3bf7b1e1695f1c2fe5702d4c33f35884af04",
+      "msu/utils/string.nut": "3a115b0e8190bb3d815228faf1b87200c9d9e862b97a92eea1a3b49012b55899",
+      "msu/utils/table.nut": "4141767c4cee3ead2afb4e0865dfbb0511169e36c5cfd98fc9d02cb1931782ba",
+      "msu/utils/text.nut": "38a2b8a52432ec0b3b263e49910ca7f3a4d593c0cc5070640bb7518f5c2e07ea",
+      "msu/utils/tile.nut": "9f000d855f9d51df3f5e39bb98ed50fb6d9ff4baa70a297ee8e937eae76ddf04",
+      "msu/utils/type_checkers.nut": "dbf8b276b0113da834f10fb2241937fafd09336d0ea8e0e7b56ba69954e6274c",
+      "msu/utils/utils.nut": "b90a3d671909d9dd41598848006b5e9569491e435cfafbfe76111ee64f8e1a17",
+      "scripts/!mods_preload/!!z_msu_preload.nut": "e5d44b7541e84d5d91adab65f6a3c247d6e8b82f143285aeb1e113212c86e4b6",
+      "scripts/!mods_preload/msu.nut": "df885b40f89130a60b26202b9fe6a19a1a6b1fcecdcd7f1a356d7b8d210e814e",
+      "scripts/config/!msu.nut": "313edda74796fc3d9d4854b70368d3bc5ec206b210303f031bb385607fa0050a"
+    },
+    "rosetta": {
+      "rosetta/hooks.nut": "823aaa5c0df55a513e363cbd705d5d5df58a66de27419b6c0b471cf89311abc9",
+      "rosetta/pack_ru.nut": "72ae2b8801b4d2f058de4a08fea0463c7ee6e0835e3fe44a5e9d9fe42a778bfd",
+      "scripts/!mods_preload/!rosetta.nut": "5c2a71894969c9a1e1ac23f3b1bc9aae9f9d8ef14f3a95b08c8db5ed8de87a14"
+    },
+    "stdlib": {
+      "scripts/!mods_preload/!stdlib.nut": "35e174942ad148fcdb1786174730a90c762c7e9679f073267be47ba89ac5a3e4",
+      "scripts/config/!stdlib.nut": "187a43270627cf1767b2c0510dd2d510157fa59d9ef4d36e90180b926a8d2406",
+      "stdlib/actor.nut": "fb30780fab3cbf9cae3c43188604f11df7e17293964ac058c98e3d3cc5ae8030",
+      "stdlib/array.nut": "0e32746227fbf7cb41e3fc91bb3cee8a0a6b694af9fc57e5c0e72994c6013be3",
+      "stdlib/debug.nut": "872847e7aa62d4fa5783d8944df93cc7cb83384186878068d8d9a7d163bea214",
+      "stdlib/dev.nut": "4b3dd4f94c54f83decd546136bceab68e5d6e484bdf8d279192311da5bd518eb",
+      "stdlib/flags.nut": "dae6ccf700061dd1ea9887d5f4da548670eee6533c9f783e2f0cc866d59e9d1b",
+      "stdlib/packer.nut": "6c03f01a7c755746e4104053fa2df24b1121ce095d014cf2468ebacfb45de5dc",
+      "stdlib/player.nut": "4ac26ea116dc749da01ab63f700bd5587569763196ca9c25256ff3969f241081",
+      "stdlib/rand.nut": "6b7593ad5a0f9203a8f210bf13803e43e8cdbe8ce476cdcd2e0a9e426c80085d",
+      "stdlib/re.nut": "1a6add0a8f7698e3da27c954524f061785515bc4d70eded8614f0d36a46fd6c9",
+      "stdlib/str.nut": "b7ba192cd30a393fe91fe45f1b2ad6270b980cd791f4bbd23c4c246b0e5b8b4e",
+      "stdlib/table.nut": "2736da3d5c13a837be34d893236684d1e6c813cc5f4bb092692de5fd2f95a607",
+      "stdlib/tile.nut": "6ac354a280e87cc01a32a60466a7b62a40a5a93bce1e90e15ea22529e9fffbad",
+      "stdlib/util.nut": "ed62adce85d8d91a8376171141ed720b952c5d4b6aebce3eea7416c209c76b1a"
+    },
+    "legacy": {
+      "scripts/!mods_preload/!!redirect.nut": "4879f18dc75e74ec637c67750c64a91764c7f66ed9465f45fd8e719d9dc1f2ce",
+      "scripts/!mods_preload/~~finalize.nut": "e8cb22b55c46866259f8e78f149efb91a1af0e9d41e6db201dc240c9cd44f2e4"
+    },
+    "camps": {
+      "camps_and_artifacts/config/faction_traits.nut": "38b0f94dc8c60b671db9236ccad8cc034a54d2514bbc5faceb65c27825f788e8",
+      "camps_and_artifacts/config/item_names.nut": "c7de98b1772c7aa0ffc49bab272649bea1d051a7651069fc4b0ab9a0caed71a3",
+      "camps_and_artifacts/config/items.nut": "accd36da53c63618933556147edc1e18a0d62f2f2e03a3606ee795c5532e8a46",
+      "camps_and_artifacts/config/spawnlist_bandits.nut": "52f05cbdcc8f414f58f91efdc5ed23dc574ac3957aa211b72fecf18a2b20eb04",
+      "camps_and_artifacts/config/spawnlist_barbarians.nut": "d5536cc787e1b74aab7161cddd393ff9a533b58812686ca09e5c52ac7e9fb1a4",
+      "camps_and_artifacts/config/spawnlist_goblins.nut": "59858a65f6f300ba834ee9b8d1a6def45aa13bc001696d89693c24e5feeebae6",
+      "camps_and_artifacts/config/spawnlist_nobles.nut": "e2079765a3f45616a19be3f8af61d2a77bdbb3f371bb63ecfc361349db939732",
+      "camps_and_artifacts/config/spawnlist_nomads.nut": "4a623780080c5bbd2f659a90349e890dc68624a7ce8f7f4caaf6d7f422acf890",
+      "camps_and_artifacts/config/spawnlist_orc.nut": "4c24d7e0223d092f6402739d9ef2874e15cd2ee64e054ea74a2d86c7b8cb3199",
+      "camps_and_artifacts/config/spawnlist_southern.nut": "3d4bc2e53a66bf879055794319dee0d088b6258bc102410f92fc5e11590d3895",
+      "camps_and_artifacts/config/spawnlist_undead.nut": "f111242acf36519be0ae3ff998b5fe1f0444cb9cbec7d7b0d8f0d0bf0134d54d",
+      "camps_and_artifacts/entity/world/locations/orc_fortress_location.nut": "7ab05e39d2b15c0831e2117a88da0a84b0653aa5a04023e98645839659d50537",
+      "camps_and_artifacts/factions/actions/build_bandit_camp_action.nut": "248633687e0bbd0fa3a071dcd6585bf4d3a2f527bdf6f9a6a3d7973ef783a9c3",
+      "camps_and_artifacts/factions/actions/build_barbarian_camp_action.nut": "c20943b62ae237671dd579547786ab54e5d2b9cfb1f0720905a1c0537a08255d",
+      "camps_and_artifacts/factions/actions/build_goblin_camp_action.nut": "10f0741d346bf39c7129304694bebc1cc1970d794c7fdca01fe58e36d05a9961",
+      "camps_and_artifacts/factions/actions/build_nomad_camp_action.nut": "656888ffefcd49d524c98093917bc60434fc325724afcf28693acd97b7925cda",
+      "camps_and_artifacts/factions/actions/build_orc_camp_action.nut": "f96de64d6a0f57013c2811498c0a8e03cc89cc5d2e6711ab4860022304885141",
+      "camps_and_artifacts/factions/actions/build_undead_camp_action.nut": "b7edbfbc806da6b71f26a1d0a92a28785712f575d06ff51772b5746898a1ea63",
+      "camps_and_artifacts/factions/faction.nut": "92b7801cab2662778a430fb974ec50a47cef1dc9e2f32b7e48741002a6130b31",
+      "camps_and_artifacts/rosetta_ru.nut": "8d26d25c5f809499a86cdfcaed09bc3d7961fa21bd4fc9dcb1fafefd1b19c0aa",
+      "scripts/!mods_preload/mod_camps_and_artifacts.nut": "ee5071200a3b91f088433df54d3fdf95c0fe70744d6611f9769895ada924084c"
+    },
+    "xbe": {
+      "hackflows/background_perks.nut": "de8faa841c116bf8bb2b79df5f9751c76c49c25ddbfa7d1e2710571e848ffbd9",
+      "hackflows/const/character_backgrounds.nut": "e6ab80309f429e403c67b15540a3940a5775a6d0129cadd73744a519195ca76b",
+      "hackflows/hack_msu.nut": "c9f9a62a280fde86846634ac2d451df780709057c9647ba2b99af5c2497034c9",
+      "hackflows/hooks/archery_contest_situation.nut": "d3d3dc83a1d0eb1f7000f3fa5d5e2f1de968fb5e6fc1e574e2586c334bb93862",
+      "hackflows/hooks/release_falcon_skill.nut": "c5b3c63ba9e1284baaecc9527ff0f1df9031bebcf18dd74006ac731902d49b4e",
+      "hackflows/rosetta_ru.nut": "d5a65503a1dbea043b973cece4e3d81e08552f69606b1886daab0e3ffea49899",
+      "hackflows/world/attached_locations.nut": "385d950ad655670bd7b09e2c058c18a9640f812f0b5bf7b0e2382bc9364b69c0",
+      "hackflows/world/buildings.nut": "0cc6bcd1056489ee415b1893e8800dfef2560b91862835c87d260825306405cc",
+      "hackflows/world/settlements.nut": "f8876e1e45325597a12df2b05e7d221425f2b116b966e680914d0a779d27134e",
+      "scripts/!mods_preload/mod_backgrounds_and_events.nut": "0847eb18c1e6cce15447016a9f847713c235bbee6f48d2100c3bf8c4c63d742b"
+    },
+    "ice": {
+      "scripts/!mods_preload/mod_bbru_camps_ice_ru.nut": "2500386c8319752153800411d3ebdbcf3fbe01f73938699be115c93a6e856aff"
+    },
+    "background": {
+      "background_perks/chances.nut": "363a4600a6e8b2ced9881b42bb90e69265d9ea4da3465ef6ce63c350ed7a752e",
+      "background_perks/fallbacks.nut": "d1616e5d1185cb4a950d60b01bc269e41df60df72ad8767f745ce095ad0f4af0",
+      "scripts/!mods_preload/mod_background_perks.nut": "a36ce1b52da88f41594eafc01221cf2dd251f546815e22d6cef835efc5ee6421"
+    },
+    "hackperks": {
+      "hackflows_perks/rosetta_ru.nut": "cf86e79579ee7dc46cb5cb7a38eb8626c4247296e1a22e3f30510cb61821cc77",
+      "scripts/!mods_preload/mod_hackflows_perks.nut": "382dcb16186a9e32410be5525901b1363a76f3786ab093264667df258783e8a0",
+      "scripts/config/z_hackflows_perks.nut": "971355d6b60292ad8bff0debfb0d625a2ee2c8095ae8df5074040092e2b9321b",
+      "scripts/i_hackflows_perks_levelup_changes.nut": "631bb697fd40379883933cb5ffe9c966ed0a2715ac31560f5c49ab16b6442500",
+      "scripts/skills/perks/perk_hackflows_battle_flow.nut": "275e3936d7f57e096c9753062ccfd61e3f43be6ea715aecf1d9fec281fe9cb77"
+    }
+  },
+  "executed_member_count": 117,
+  "pass": true
+}

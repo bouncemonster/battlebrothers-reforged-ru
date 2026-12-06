@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "round": 490,
+  "profile": "VP3",
+  "at_utc": "2026-12-06T16:31:05.070721+00:00",
+  "state": "prepared_windows_verified_delivery_pending",
+  "gameplay_mods": 4,
+  "frameworks": 5,
+  "own_localization_modules": 1,
+  "archive_count": 10,
+  "build": {
+    "sha256": "b70c190facfc24b9e21a4b082f9fdbcadc87bf43076d5b85d31e44bee80fa439",
+    "bytes": 4252847,
+    "deterministic_rebuild": true,
+    "platform": "Windows",
+    "unit_tests_passed": 9
+  },
+  "vm": {
+    "engine": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (32 bits)",
+    "engine_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+    "harness_sha256": "9018bc7913ed5c0d6604a0cef57828a0c81e1c70d93e7ac90f5ff049e5b49d4b",
+    "exact_archive_inputs": true,
+    "positive_assertions": 33,
+    "negative_dependency_scenarios": 3,
+    "executed_source_files": 117,
+    "receipt_sha256": "4206a7e7bf49fffe432a7942ae7829be61ef9a8660f15eb55ba437717fdf6b40",
+    "scope": "standalone Squirrel, synthetic game boundaries, partial MSU services, no UI/save/game runtime",
+    "pass": true,
+    "paired_errors": 0,
+    "xbe_empty_ru_warnings": 15,
+    "camps_diagnostic_warnings": 4
+  },
+  "review": {
+    "independent_code_review_passed": true,
+    "initial_review_sha256": "3ff5d18eb51469750e8716123df6250bd016c4b17b4060720832f97f27f9be68",
+    "final_review_sha256": "cb8ca0581a082926e8b5c96e35e17dfe679f234ef0f3d6c5f2f966d448443bd1",
+    "fixed_finding": "ZIP aliases must be rejected before the output is created",
+    "severity_findings_remaining": {
+      "severe": 0,
+      "high": 0,
+      "medium": 0
+    }
+  },
+  "previous_attempts": {
+    "windows_vm1": {
+      "accepted": false,
+      "executed_source_files": 0,
+      "sha256": "e139065fe1fb6cb465a3d74e5fd8583b0c0b18ac348e494ce441ba8d71a342b1"
+    },
+    "windows_vm2": {
+      "accepted": false,
+      "positive_checks_passed": 33,
+      "negative_checks_passed": 2,
+      "reason": "Synthetic diagnostic popup lacked the third optional localized-text argument used by the exact installed Modern Hooks",
+      "sha256": "af5ab2c6970df805b22a3f4673cc97d075f26295eacb784e71b1a63b1d5b7adf"
+    }
+  },
+  "deck": {
+    "staged": false,
+    "installed": false,
+    "native_verified": false,
+    "last_confirmed_installed_profile": "VP1",
+    "last_confirmed_installed_base": "Original363",
+    "last_readback_at_utc": "2026-12-06T16:31:05.070721+00:00",
+    "games_lock": "busy",
+    "installation_lock": "free",
+    "free_bytes": 15055122432,
+    "launcher_reserve_bytes": 21474836480,
+    "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+    "preflight_receipt_sha256": "1a3e819dab45f6258351e663635bc7674973d5d393719b709db3094070385ae4",
+    "reason": "Foreign game holds the shared game lock; free disk is below launcher reserve. No Deck writes performed."
+  },
+  "locale_complete": false,
+  "game_acceptance_complete": false,
+  "round_complete": false,
+  "source_files": {
+    "build.py": {
+      "sha256": "c1a11db7138258a935220754a4456fc0a5d4ea5f4988fd8654e1a48d7900e8d0",
+      "bytes": 7319
+    },
+    "test_build.py": {
+      "sha256": "e673db7392ec34ddabf55a4104c8055169e24d4ad38d10baeecfeb3dbe4c5188",
+      "bytes": 5507
+    },
+    "manifest.json": {
+      "sha256": "0a43a9f2d94c21199facd79c681e0cf38c8df2e3470af1c4926ec81956673a5e",
+      "bytes": 3465
+    },
+    "vm/run_compat.py": {
+      "sha256": "ba4bc5cf5d33eabdaa5b931d8b2dca2ff2232bc6b3d5e59bc2205c4b502074e2",
+      "bytes": 5514
+    },
+    "vm/harness.nut": {
+      "sha256": "9018bc7913ed5c0d6604a0cef57828a0c81e1c70d93e7ac90f5ff049e5b49d4b",
+      "bytes": 16189
+    }
+  }
+}

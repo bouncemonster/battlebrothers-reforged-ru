@@ -5,11 +5,17 @@
 | Профиль | Текущий статус |
 | --- | --- |
 | [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый Original 471 на ZoG 2.94. Установщик и откат проверены ранее в Windows и SteamOS. В документации 485 исправлена ссылка на авторство и описаны четыре CLI-команды; обновлённая инструкция и офлайн-руководство доставлены на Deck. |
-| [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Закрытый VP2 на Original 452. Установка и откат проверены в Windows и SteamOS. |
+| [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Подготовлен VP3 на Original 471: четыре игровых дополнения, пять библиотек и наша русская поправка. Две Windows-сборки совпали; 9 тестов сборщика и 36 проверок Squirrel пройдены. На Deck остаётся VP1; VP3 ожидает установки и игровой приёмки. |
 | [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый RF472 прошёл файловый цикл в Windows и SteamOS. RF472 установлен в действующий профиль; цикл установки и точного отката завершён. Городская подсказка контракта при 1920×1080 подтверждена в игре и независимым визуальным ревью. |
 | [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Подготовлен закрытый кандидат 031 с переводом названий и описаний в подсказках предметов. На Steam Deck установлен 029. Версия 031 ожидает установки. |
 
 [Сайт проекта](https://bb-reforged-ru.pages.dev/) · [Руководства в Steam](https://bb-reforged-ru.pages.dev/guides/steam/) · [Отдельные фиксы](https://bb-reforged-ru.pages.dev/fixes/) · [Журнал проекта](https://bb-reforged-ru.pages.dev/changelog/)
+
+## Vanilla+ VP3 · новые кампании
+
+Camps and Artifacts 3.6.1 добавляет лагеря и артефакты; More Backgrounds and Events 0.9 — 36 предысторий, события и четыре происхождения. Starting Perks by Background 2.6.2 и Hackflow’s Perks 1.6.3 связывают выбор бойца с новыми стартовыми умениями. В счёт четырёх игровых модов не входят библиотеки.
+
+[Состав, русский текст и следующий набор](docs/VANILLA_PLUS_GAMEPLAY_PLAN.md) · [Манифест и сборка](patches/vanilla-plus/vp3/README.md) · [Русская поправка Camps](patches/vanilla-plus/camps-ice-ru/README.md) · [Восстановленная история после разрыва чата](docs/RECOVERY_2026-12-06.md)
 
 ## Инструкция Original 471 · документация 485
 

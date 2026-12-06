@@ -1,10 +1,26 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vanilla+ для Battle Brothers — Battle Brothers RU</title><meta name="description" content="Подборка аддонов, русификаций и фиксов для оригинальной Battle Brothers и всех DLC."><link rel="stylesheet" href="/assets/site.css"></head><body><a class="skip" href="#main">К содержанию</a><header><a class="brand" href="/">BATTLE BROTHERS RU</a><nav aria-label="Разделы сайта"><a href="/mods/">Моды</a><a href="/collections/">Подборки</a><a href="/guides/">Руководства</a><a href="/changelog/">Изменения</a><a href="/releases/">Версии</a></nav></header><main id="main">
 <h1>Vanilla+</h1>
-<p class="lead">Vanilla+ — отдельный профиль для Original + DLC. VP1 проверялся в игре на Original 363. Закрытый VP2 на Original 452 прошёл файловые проверки. Публичного архива пока нет.</p>
-<h2>База профиля</h2>
-<p>Battle Brothers 1.5.2.3 со всеми контентными DLC и русская локализация на базе ZoG 2.94. Профиль устанавливается в отдельную копию игры.</p>
-<p>В VP2 локализованы 96 строк подсказок Sato Settlement Tooltips 1.0 для 43 ситуаций. Windows и SteamOS подтвердили 11 файловых состояний, откат к ZoG 2.94 и сохранность контрольного сейва. Показ подсказки в игре и условия публичного выпуска ещё проверяются.</p>
-<h2>Условия добавления аддона</h2>
-<ol><li>Проверяем точную версию, зависимости и порядок загрузки по исходной странице автора.</li><li>Сопоставляем изменяемые файлы, русский текст и совместимость с игрой, DLC и другими аддонами.</li><li>Проверяем отдельную кампанию, сохранение, загрузку и откат. Для воспроизводимого дефекта готовим отдельный фикс.</li></ol>
-<p><a href="/mods/original/">Состояние Original + DLC</a> · <a href="/fixes/">Фиксы аддонов</a> · <a href="/changelog/474.md">Последнее обновление</a></p>
+<p class="lead">Четыре игровых дополнения для новых кампаний: необычные наёмники и их истории, стартовые навыки, сильные лагеря и артефакты. Подготовлен VP3 на русской базе Original 471.</p>
+<p class="state pending">Подготовлен и проверен на ПК · установка и игровая приёмка ожидаются</p>
+<h2>Состав VP3</h2>
+<div class="grid">
+<article class="panel"><h3>Camps and Artifacts 3.6.1</h3><p>Новые сильные лагеря, артефактное снаряжение и особые боеприпасы дают опытному отряду новые цели.</p><a href="https://github.com/Suor/battle-brothers-mods/tree/ae4900d8402310fc8a512bec96ff34cefe9af400/camps_and_artifacts">Исходники автора</a></article>
+<article class="panel"><h3>More Backgrounds and Events 0.9</h3><p>36 предысторий, новые личные события и четыре происхождения компании. Состав отряда влияет на то, какие истории встретятся в кампании.</p><a href="https://github.com/Suor/battle-brothers-xbe/tree/6cdb2ff5cf23f02aa64e1030c62a44dc1dc3b532">Исходники автора</a></article>
+<article class="panel"><h3>Starting Perks by Background 2.6.2</h3><p>Наёмники получают шанс начать со специальным умением. Вероятности зависят от предыстории; XBE добавляет 36 таблиц шансов.</p><a href="https://github.com/Suor/battle-brothers-mods/tree/c55672f8813543a75ecfbed1a7a37c3466c57f56/background_perks">Исходники автора</a></article>
+<article class="panel"><h3>Hackflow’s Perks 1.6.3</h3><p>Шесть новых умений расширяют развитие бойцов. Все шесть имеют русские названия и описания и участвуют в стартовых таблицах.</p><a href="https://github.com/Suor/battle-brothers-mods/tree/f1362065e587ba973f0166be339c8df1413c38fe/hackflows_perks">Исходники автора</a></article>
+</div>
+<h2>Русификация</h2>
+<p>Camps и Hackflow’s Perks содержат русские словари. Наша поправка 1.0.0 уточняет три реплики ледяных боеприпасов: «При попадании охлаждает цель». Код применяет охлаждение, поэтому прежнее обещание заморозки было неточным.</p>
+<p><a href="/patches/mod_bbru_camps_ice_ru_1.0.0.zip">Скачать русскую правку Camps 3.6.1 · 1,1 КБ</a> · <a href="https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/camps-ice-ru">Условия применения и исходники</a></p>
+<p>Правка рассчитана на отдельно установленный Camps 3.6.1 с русским языком Rosetta. Она прошла проверки Squirrel; показ в игре ещё предстоит. Полный пакет дополнений публично не распространяется.</p>
+<p>В XBE переведены названия всех 36 предысторий. Найдены 15 пустых русских записей и отдельные поля происхождений, вещей и умений без точной пары в словаре. Они включены в очередь перевода. Полная русификация VP3 пока не подтверждена.</p>
+<h2>Что проверено</h2>
+<p>Две финальные Windows-сборки совпали побайтно. Пройдены 9 тестов сборщика, 33 положительные и три отрицательные проверки Squirrel на точных десяти архивах; исполнено 117 исходных файлов. Границы движка в стенде смоделированы. Создание кампании, бой, читаемость текста и сохранение/загрузка в игре ещё ожидаются.</p>
+<p>На проверке 6 декабря в 19:31 МСК Steam Deck занят другой игрой; свободное место ниже резерва launcher. VP3 сохранён на ПК, на Deck не размещён и не установлен. Последний подтверждённый игровой профиль Vanilla+ — VP1. VP2 ранее прошёл файловые проверки отдельно.</p>
+<h2>Следующее расширение</h2>
+<p>В очереди — собственная крепость Stronghold, новые правила кампаний Of Flesh and Faith+, фракция Davkul Rising и расширенная арена Blazing Deserts+. Для каждого дополнения определены сценарий проверки, условия сохранений и работа над русским текстом.</p>
+<p><a href="https://github.com/bouncemonster/battlebrothers-reforged-ru/blob/main/docs/VANILLA_PLUS_GAMEPLAY_PLAN.md">План расширения и источники обзоров</a> · <a href="https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/vp3">Манифест, сборщик и результаты</a></p>
+<h2>База и сохранения</h2>
+<p>Battle Brothers 1.5.2.3 со всеми контентными DLC, Original 471 и ZoG 2.94. Пять библиотек обслуживают четыре игровых дополнения. У Reforged и Legends самостоятельные профили. Новую связку проверяем в отдельной кампании; сохранению с объектами Camps и XBE нужен соответствующий состав модов.</p>
+<p><a href="/mods/original/">Original + DLC</a> · <a href="/changelog/490.md">Изменения 490</a> · <a href="/fixes/">Фиксы аддонов</a></p>
 </main><footer>Независимый проект локализации. Battle Brothers — Overhype Studios. Reforged — Battle Modders. Rosetta и stdlib — Suor/hackflow. MSU — MSU Team. Перевод подготовлен с использованием ИИ. <a href="/status.json">Данные о статусе</a> · <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3847139703">Steam</a>.</footer></body></html>

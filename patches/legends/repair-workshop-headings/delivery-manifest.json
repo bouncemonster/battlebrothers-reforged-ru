@@ -121,5 +121,31 @@
     "regression_receipt_path": "patches/legends/repair-workshop-headings/ready-metadata-regression.json",
     "regression_receipt_sha256": "7bcb2ec0d4be97f6007fdbbe99c5dbcde6899b26cf098aa72f589b003a6f3e31",
     "executed_for_original_deck_delivery": false
+  },
+  "followup_remediation": {
+    "source_round": 484,
+    "source_candidate": "027",
+    "source_native_script_errors": 2,
+    "historical_native_verified": false,
+    "historical_native_result_rewritten": false,
+    "remediation_round": 486,
+    "remediation_candidate": "028",
+    "module_version": "0.1.27",
+    "module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "scoped_const_remediation_verified": true,
+    "four_headers_verified_in_round486": true,
+    "header_occurrences_verified": 4,
+    "header_occurrences_total": 4,
+    "header_scope_completed_via_round486": true,
+    "script_errors_in_round486": 0,
+    "type_errors_in_round486": 0,
+    "evidence_repository_path": "patches/legends/repair-description-const/verification.json",
+    "game_log_sha256": "1fbc45b889042ac26250f20f8dbe770aa3ac28cae92f80b1204b387085a774f6",
+    "session_result_sha256": "7faa15e09b7f877f0e3d4f9530d21ae5c37f2a62ff5614e7a0ae6fcc49918f74",
+    "visual_review_sha256": "7cfb249969da69c26e87f971c63b23754219abbba060f6537bca84b64329f33e",
+    "visual_acceptance": "partial",
+    "full_tooltip_layout_accepted": false,
+    "layout_backlog_open": true,
+    "whole_game_accepted": false
   }
 }

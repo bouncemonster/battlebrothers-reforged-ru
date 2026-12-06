@@ -1,0 +1,448 @@
+{
+  "schema": 1,
+  "round": 486,
+  "candidate": "028",
+  "module_version": "0.1.27",
+  "status": "functional_const_fix_verified_visual_acceptance_partial",
+  "build": {
+    "module": "mod_bbru_legends_ru-19.4.23-0.1.27.zip",
+    "sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "bytes": 244938,
+    "archive_members": 21,
+    "changed_members": 2,
+    "unchanged_members": 19,
+    "verified": true,
+    "recipe_sha256": "19e5af5e08692e7447b9fc786638b0c0a5ddc330ef6139760a67eab884fd3af8",
+    "windows_local_outputs_identical": true,
+    "windows_local_manifests_identical": true,
+    "crc_verified": true,
+    "inventory_order_preserved": true,
+    "v2_dom_guard_preserved": true,
+    "build_receipt_sha256": "184e45ef62ce75db798145c97767904e768e1cc9c76daaafe61b9058935e455f",
+    "reproducibility_receipt_sha256": "5617224e0b70d339be98ecd7fd2d19d8b65bfedec45061a2536520a709b78b05"
+  },
+  "vm_regression": {
+    "platform": "Windows",
+    "engine": "Squirrel",
+    "version": "3.2 stable 64-bit",
+    "vm_sha256": "d43ce95c07218e54bb2dc01ba682f4ff6bcd9320e220a0036573399537fba09b",
+    "scope": "complete_authored_adapter_with_minimal_hook_registration_model",
+    "full_modern_hooks_runtime": false,
+    "native_game_verified": false,
+    "checker_sha256": "20e71dbbd27c0e003c08afb480fc264abcf73cf54ba5d49c16d7b014716f2c64",
+    "harness_sha256": "6dfaf040cbd8b0122ca20f5173d51fdcab42411e5eba6d0e808111bd7feb76fa",
+    "core_description_from_exact_function": true,
+    "core_function_sha256": "d157924cdbb0e7f03a1622a66c9a1c3c012d9c66431e87d02b6ee80ab7ae0862",
+    "cases": [
+      {
+        "name": "enabled_stock_root_const",
+        "before": "FAIL",
+        "after": "PASS"
+      },
+      {
+        "name": "enabled_unknown_string",
+        "before": "FAIL",
+        "after": "PASS"
+      },
+      {
+        "name": "enabled_unknown_object",
+        "before": "FAIL",
+        "after": "PASS"
+      },
+      {
+        "name": "disabled_stock_no_root_const",
+        "before": "PASS",
+        "after": "PASS"
+      }
+    ],
+    "red": {
+      "passed": 1,
+      "expected_failures": 3,
+      "expected_error": "the index 'Const' does not exist",
+      "expected_error_function": "repairDescription:11",
+      "expected_red_observed": true,
+      "receipt_sha256": "88eac6e6975eee62f7e6cbfab4628048621d37c88838f497ffa866e291658eb4",
+      "stdout_sha256": "f4d8b407ae3a8ab9a34f88bbca016e7eb3f7a182f117688004b2f64716a5e45a",
+      "stderr_sha256": "8e77ed4bdf79ab361625aec8cf506e871d9d56b6ca3e3786b437345a78c23552"
+    },
+    "green": {
+      "passed": 4,
+      "failed": 0,
+      "stderr_bytes": 0,
+      "receipt_sha256": "78476a9f943727447ed022a17159056a1e7f244cfeb7c84e391c7e0df912a7b2",
+      "stdout_sha256": "4f7550eaaf39716006ceadb53a7a81fee1d5175e943582c3307c7a5920b690e0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "original_called_once_per_case": true,
+    "building_Const_not_added": true,
+    "earlier_checker_and_red_receipt_preserved": true,
+    "earlier_checker_correction": "Expected caught RED exceptions produce stderr; final checker classifies the exact three Const exceptions and requires empty GREEN stderr."
+  },
+  "independent_review": {
+    "status": "passed",
+    "scope": "authored_source_exact_patch_reproducible_build_and_existing_VM_receipts",
+    "review_sha256": "181ce97d7b198de28f2dea2f82328ab13d1b5ecae09bcff01f54c148a0e8c532",
+    "review_json_sha256": "fd94a2a60323d8f1bbf338293a4bd9c50c8048730b433d66dd551ac8d45dde7e",
+    "integrity_checks_passed": 32,
+    "integrity_checks_total": 32,
+    "additional_vm_runs_by_reviewer": 0,
+    "native_game_verified": false
+  },
+  "delivery": {
+    "round": 486,
+    "state": "installed_scoped_const_fix_verified_layout_backlog_open",
+    "installation_status": "installed",
+    "platform": "SteamOS",
+    "staged": true,
+    "installed": true,
+    "candidate": "028",
+    "module_version": "0.1.27",
+    "module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "module_bytes": 244938,
+    "installed_candidate": "028",
+    "installed_module_version": "0.1.27",
+    "installed_module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "stable_storage_id": "legends025",
+    "predecessor_metadata_repair_required": true,
+    "predecessor_metadata_repair_verified": true,
+    "predecessor_metadata_repair_receipt_sha256": "f0a5091edb10f759cf0fb6e047be645c3bf32c2ad69fb5f7722bd07e1a10cf53",
+    "required_ready_module_version": "0.1.26",
+    "required_ready_sha256": "0377d64d18803cf962ec1a7be2b73e8c243139e4360ce6e7e387df8555849c47",
+    "native_run_started": true,
+    "native_verified": true,
+    "round_complete": true,
+    "staged_at_utc": "2026-12-06T12:11:49.404879Z",
+    "staged_module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "staged_module_bytes": 244938,
+    "stage_readback_sha256_matches": true,
+    "stage_receipt_sha256": "6f456ac2f3cfa9b60cbff53837e19e7d769fced7418dc5db7db3c9d107a8ef70",
+    "stage_readback_pins_verified": 7,
+    "stage_readback_pins_total": 7,
+    "previous_installed_candidate": "027",
+    "installed_at_utc": "2026-12-06T12:12:25.861580Z",
+    "readback_at_utc": "2026-12-06T12:13:15.172330Z",
+    "install_exit_code": 0,
+    "install_update_rollback_cycle": [
+      "Legends027",
+      "Legends028",
+      "Legends027",
+      "Legends028"
+    ],
+    "rollback_restored_exact_metadata": true,
+    "archive_count": 11,
+    "changed_archives": 1,
+    "unchanged_archives": 10,
+    "renamed_archive": {
+      "before": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+      "after": "mod_bbru_legends_ru-19.4.23-0.1.27.zip"
+    },
+    "launcher_profile_verification": true,
+    "save_inventory_unchanged": true,
+    "desktop_shortcut_unchanged": true,
+    "old_inputs_unchanged": true,
+    "other_profiles_unchanged": true,
+    "delivery_receipt_sha256": "7e336e72c905eb9b5f91d207bdc872bee37a23ea9f0fea78429fc51df76f8e6f",
+    "delivery_receipt_bytes": 1676,
+    "execution_receipt_sha256": "f6e279fe2f8c5afc0951c5b86f911a802202ba5cc8729f4ed49a380820e1d8f3",
+    "readback_receipt_sha256": "f23acde9db2e03ad3c66f68990bcc863ad091fca4b315acce9279a5f84799b4f",
+    "profile_configuration_sha256_after_install": "9ee54ef99781cdfc0781e85305fc0f1202057b2d4b7b4235b06044b6e10a262b",
+    "predecessor_configuration_sha256": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b",
+    "predecessor_receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
+    "ready_metadata": {
+      "observed_module_version": "0.1.27",
+      "payload_module_version": "0.1.27",
+      "matches_payload": true,
+      "ready_sha256": "6e4afaafa257cd013dadccd20d4cec12fac1db19edca83ea8f7ac690b69a0c67",
+      "ready_bytes": 211,
+      "set_by_current_updater": true
+    },
+    "executed_updater_sha256": "c659f513681967511a1f0308f4bc580f4c796e658c5097d6af796b0fa2012a6e",
+    "delivery_inputs_sha256": "873307616148d28112de3c0d1acf24c8bdb9f42515026a662db69f0999bac590",
+    "delivery_manifest_path": "patches/legends/repair-description-const/delivery-manifest.json",
+    "native_receipt_pending": false,
+    "native_verification_scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
+    "scoped_runtime_verified": true,
+    "native_session_completed": true,
+    "cold_load_verified": true,
+    "runtime_clean": true,
+    "script_errors": 0,
+    "type_errors": 0,
+    "visual_acceptance": "partial",
+    "full_tooltip_layout_accepted": false,
+    "native_completed_at_utc": "2026-12-06T12:19:51.338482Z",
+    "native_readback_at_utc": "2026-12-06T12:20:52.821508Z",
+    "native_session_result_sha256": "7faa15e09b7f877f0e3d4f9530d21ae5c37f2a62ff5614e7a0ae6fcc49918f74",
+    "native_readback_sha256": "12e385a509fde5d90925d26536d5a167c3b1d8a989d19140f1815bebb4962b4d",
+    "native_observations_sha256": "b1ab46e09a453efa7f55590ce4ecac13669ce246c7834a16f259b110479c5683",
+    "native_game_log_sha256": "1fbc45b889042ac26250f20f8dbe770aa3ac28cae92f80b1204b387085a774f6",
+    "round_completion_scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
+    "whole_game_accepted": false
+  },
+  "native": {
+    "candidate": "028",
+    "module_version": "0.1.27",
+    "module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "status": "functional_const_fix_verified_visual_acceptance_partial",
+    "scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
+    "verified": true,
+    "scoped_runtime_verified": true,
+    "functional_const_remediation_verified": true,
+    "run_started": true,
+    "completed": true,
+    "session_count": 1,
+    "session_duration_seconds": 364.08,
+    "native_started_at_utc": "2026-12-06T12:13:47.856291Z",
+    "native_completed_at_utc": "2026-12-06T12:19:51.338482Z",
+    "readback_at_utc": "2026-12-06T12:20:52.821508Z",
+    "cold_load_verified": true,
+    "actual_viewport": "1920x1080",
+    "verified_viewports": [
+      "1920x1080"
+    ],
+    "not_exercised_viewports": [
+      "1280x800"
+    ],
+    "scenario": "cold_load_existing_campaign_Repair_hover_Repair_and_Workshop_columns_normal_exit",
+    "translated_repair_description_rendered": true,
+    "repair_tooltip_title": "Ремонтная палатка *Базовая*",
+    "repair_tooltip_title_fully_visible": true,
+    "expected_full_prefix": "Палатка чинит снаряжение в запасе и на бойцах.",
+    "expected_full_prefix_fully_visible": false,
+    "header_occurrences_verified": 4,
+    "header_occurrences_total": 4,
+    "four_equipment_headers_preserved": true,
+    "visual_acceptance": "partial",
+    "full_tooltip_layout_accepted": false,
+    "independent_visual_review_completed": true,
+    "independent_visual_review_verdict": "PARTIAL_VISUAL_ACCEPTANCE",
+    "visual_review_sha256": "7cfb249969da69c26e87f971c63b23754219abbba060f6537bca84b64329f33e",
+    "visual_review_json_sha256": "b85deaf2f48ed71732fc213c1f511a601c62a46e5687ba1a8237cef82c314bf5",
+    "frames": [
+      {
+        "frame": "repair-headers.png",
+        "sha256": "6e25391458522d0118c11e33e8b2f9a66db47b1e5593c73441089e0b1f086488",
+        "bytes": 2647055,
+        "companion_json_sha256": "1b10cb6dc0351890bf0501402efb26e4ca8ebb1a811c10e0b1c126afe1395885",
+        "actual_viewport": "1920x1080",
+        "headers": [
+          "Запас",
+          "Ремонт"
+        ],
+        "all_target_headers_fully_visible": true
+      },
+      {
+        "frame": "repair-tooltip.png",
+        "sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe",
+        "bytes": 3114759,
+        "companion_json_sha256": "dfab21f3aa323c72a74dd041aa6f140699cb8211ebc96334edcdef203694a039",
+        "actual_viewport": "1920x1080",
+        "title_fully_visible": true,
+        "translated_description_rendered": true,
+        "full_sentence_fully_visible": false,
+        "full_tooltip_layout_accepted": false
+      },
+      {
+        "frame": "workshop-headers.png",
+        "sha256": "661392099de0c3e27420756395509a11eacc8632c1a40e8e8461f09f1a069fba",
+        "bytes": 2649804,
+        "companion_json_sha256": "44923e65016d9f0fb0fc6f769ea41861ef40282b8b04cff55f37e6ad02a57bae",
+        "actual_viewport": "1920x1080",
+        "headers": [
+          "Запас",
+          "Разбор"
+        ],
+        "all_target_headers_fully_visible": true
+      }
+    ],
+    "open_layout_defects": [
+      {
+        "id": "repair_tooltip_description_right_clipping",
+        "status": "open",
+        "scope": "Repair_tooltip_description",
+        "first_observed_round": 486,
+        "right_edge_clipping": true,
+        "full_first_sentence_visible": false,
+        "frame_sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe"
+      },
+      {
+        "id": "repair_tooltip_bottom_metrics_overlap",
+        "status": "open",
+        "scope": "Repair_tooltip_bottom_metric_rows",
+        "first_observed_round": 486,
+        "affected_rows": 3,
+        "labels_overlap_values": true,
+        "labels": [
+          "В очереди ремонта",
+          "До конца ремонта",
+          "Общий темп ремонта"
+        ]
+      },
+      {
+        "id": "existing_repair_workshop_long_subtitles",
+        "status": "open",
+        "scope": "existing_long_dialog_subtitles",
+        "first_observed_round": 484,
+        "dialogs": [
+          "Repair",
+          "Workshop"
+        ],
+        "count": 2,
+        "right_edge_clipping": true,
+        "changed_by_486": false
+      }
+    ],
+    "runtime_clean": true,
+    "script_errors": 0,
+    "type_errors": 0,
+    "game_exit_code": 0,
+    "module_version_logged": true,
+    "logged_module_version": "0.1.27",
+    "module_registration": "Modern Hooks registered Legends — русский перевод (mod_bbru_legends_ru) version 0.1.27",
+    "game_log_sha256": "1fbc45b889042ac26250f20f8dbe770aa3ac28cae92f80b1204b387085a774f6",
+    "game_log_bytes": 85177,
+    "session_result_sha256": "7faa15e09b7f877f0e3d4f9530d21ae5c37f2a62ff5614e7a0ae6fcc49918f74",
+    "operational_readback_sha256": "12e385a509fde5d90925d26536d5a167c3b1d8a989d19140f1815bebb4962b4d",
+    "observations_sha256": "b1ab46e09a453efa7f55590ce4ecac13669ce246c7834a16f259b110479c5683",
+    "executed_native_helper_sha256": "4e80ce472cc13fb3f064da41f5cf8caa175a753ba7bf72e40aaba95c84b26fdc",
+    "saves_restored": true,
+    "saves_restored_by_hash": true,
+    "source_save_unchanged": true,
+    "source_settings_unchanged": true,
+    "configuration_restored": true,
+    "configuration_existed_before": false,
+    "configuration_exists_after": false,
+    "no_owned_game_remaining": true,
+    "current_games_empty_at_readback": true,
+    "shared_and_installation_locks_free_at_readback": true,
+    "profiles_sha256_after_restore": "9ee54ef99781cdfc0781e85305fc0f1202057b2d4b7b4235b06044b6e10a262b",
+    "ready_sha256_after_restore": "6e4afaafa257cd013dadccd20d4cec12fac1db19edca83ea8f7ac690b69a0c67",
+    "installation_receipt_unchanged": true,
+    "whole_game_accepted": false,
+    "full_translation_coverage_measured": false
+  },
+  "whole_game_accepted": false,
+  "round_complete": true,
+  "historical_027_native_script_errors": 2,
+  "historical_027_evidence": "../repair-workshop-headings/verification.json",
+  "existing_clipped_subtitles_changed": false,
+  "delivery_preparation": {
+    "status": "reviewed_and_executed_updater",
+    "updater_sha256": "c659f513681967511a1f0308f4bc580f4c796e658c5097d6af796b0fa2012a6e",
+    "delivery_inputs_sha256": "873307616148d28112de3c0d1acf24c8bdb9f42515026a662db69f0999bac590",
+    "accepted_native_helper_sha256": "4e80ce472cc13fb3f064da41f5cf8caa175a753ba7bf72e40aaba95c84b26fdc",
+    "native_helper_published": false,
+    "superseded_native_helper_executed": false,
+    "modeled_receipt_sha256": "7f635a9251577689d768f1f87670c96cb14588850e13df0d743ebaedda41b2f7",
+    "scope": "temporary_real_files_with_FUSE_process_launcher_boundaries_modeled",
+    "cycle_passed": true,
+    "predecessor_guard_cases": [
+      {
+        "case": "stale_027_ready_version",
+        "passed": true,
+        "runtime_files_unchanged": true
+      },
+      {
+        "case": "historical_delivery_changed",
+        "passed": true,
+        "runtime_files_unchanged": true
+      },
+      {
+        "case": "ready_repair_receipt_changed",
+        "passed": true,
+        "runtime_files_unchanged": true
+      },
+      {
+        "case": "repaired_receipt_must_bind_historical_delivery",
+        "passed": true,
+        "runtime_files_unchanged": true
+      }
+    ],
+    "native_log_cases": [
+      {
+        "case": "clean",
+        "passed": true,
+        "runtime_clean": true,
+        "restoration_completed_before_log_verdict": true
+      },
+      {
+        "case": "known_const_error",
+        "passed": true,
+        "runtime_clean": false,
+        "restoration_completed_before_log_verdict": true
+      },
+      {
+        "case": "wrong_module_version",
+        "passed": true,
+        "runtime_clean": false,
+        "restoration_completed_before_log_verdict": true
+      }
+    ],
+    "unchanged_legacy_tests_executed": 0,
+    "actual_game_evidence": false,
+    "native_registration_parser_v2": {
+      "passed": true,
+      "scope": "exact_parser_expressions_with_real_HTML_format_and_one_modeled_version_substitution",
+      "regression_receipt_sha256": "ffc9bb72b78b7cc21ccc6cebf49191c97e5cb25ed1c9b0f00eef33e0b8c82186",
+      "review_sha256": "a19a124e422d1abdb82c65f94454eff63a337b74dacb6442e8dc4ff3b588d231",
+      "review_json_sha256": "f33bafb69ded5577cb679fe3bc2b3147367e4cbafb084e0f4fe1f7015cd6d090",
+      "integrity_checks_passed": 19,
+      "integrity_checks_total": 19,
+      "old_parser_reproduced_false": true,
+      "new_parser_detected_expected_version": true,
+      "old_version_rejected": true,
+      "error_tokens_retained": true,
+      "native_game_verified": false
+    },
+    "initial_preparation_review": {
+      "passed": true,
+      "scope": "original_preparation_bundle_including_native_v1; updater_and_spec_unchanged_in_v2",
+      "review_sha256": "17a64fc667e236892e294daddded3f15852465e641cc37b5df76cc0210785790",
+      "review_json_sha256": "7835ff2fca43ce4bd732fdec744e757180de51c15b9cd9deb99718c41cd2c11f",
+      "integrity_checks_passed": 25,
+      "integrity_checks_total": 25,
+      "native_game_verified": false,
+      "native_helper_in_review": "superseded_v1"
+    }
+  },
+  "scoped_runtime_verified": true,
+  "visual_acceptance": "partial",
+  "full_tooltip_layout_accepted": false,
+  "open_layout_defects": [
+    {
+      "id": "repair_tooltip_description_right_clipping",
+      "status": "open",
+      "scope": "Repair_tooltip_description",
+      "first_observed_round": 486,
+      "right_edge_clipping": true,
+      "full_first_sentence_visible": false,
+      "frame_sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe"
+    },
+    {
+      "id": "repair_tooltip_bottom_metrics_overlap",
+      "status": "open",
+      "scope": "Repair_tooltip_bottom_metric_rows",
+      "first_observed_round": 486,
+      "affected_rows": 3,
+      "labels_overlap_values": true,
+      "labels": [
+        "В очереди ремонта",
+        "До конца ремонта",
+        "Общий темп ремонта"
+      ]
+    },
+    {
+      "id": "existing_repair_workshop_long_subtitles",
+      "status": "open",
+      "scope": "existing_long_dialog_subtitles",
+      "first_observed_round": 484,
+      "dialogs": [
+        "Repair",
+        "Workshop"
+      ],
+      "count": 2,
+      "right_edge_clipping": true,
+      "changed_by_486": false
+    }
+  ],
+  "round_completion_scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080"
+}

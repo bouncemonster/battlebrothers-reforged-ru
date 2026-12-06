@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "round": 486,
+  "owner": "bbru-legends028-repair-const-20261206",
+  "profile_id": "legends025",
+  "candidate": "Legends028",
+  "old_candidate": "Legends027",
+  "module_version": "0.1.27",
+  "launcher_sha256": "402743ba1588d7c507f30f45eecb9b4e6a788832d055506448f8a56718e6e916",
+  "expected_config_sha256": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b",
+  "predecessor": {
+    "receipt": "updates/484-legends027/delivery.json",
+    "round": 484,
+    "candidate": "Legends027",
+    "profile_id": "legends025",
+    "receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
+    "installed_sha256": {
+      "mod_bbru_legends_ru-19.4.23-0.1.26.zip": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967"
+    },
+    "ready_repair_receipt": "updates/484-legends027/metadata-fix/applied/receipt.json",
+    "ready_repair_receipt_sha256": "f0a5091edb10f759cf0fb6e047be645c3bf32c2ad69fb5f7722bd07e1a10cf53"
+  },
+  "expected_before": {
+    "data_003.dat": "17f10219d26f616351c268a2ae9a43df5f506e690bd96a63fa72308af2b6f6d6",
+    "data_010.dat": "b2934459ace570d91850fe21b903455287824a1e28087d95c22fcd3d2ebd026e",
+    "mod_legends-19.4.23.zip": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+    "mod_legends-assets-19.4.23.zip": "fc5546becd1b7cc909a06e9b7db5b7262dc31ba5c70a7701dddf163e08da1473",
+    "mod_msu-1.9.0.zip": "617af64bd4b354408b91f8b8618f94f664491edcd2cf4649b8ad52673c81b37b",
+    "data_004.dat": "c65490cfd816e9b1a57ea1da1df750c850fd4ba7e8d2d4633f75bdfa1beacf0f",
+    "data_006.dat": "9c41633d2ab36b14d8e6b07689ae1d5d1a2300ea37d40b2bcaea17e001aa2506",
+    "mod_modern_hooks-0.7.0.zip": "921634e1c13a893c527bcf2f1d92e30c87922fc6eb277a8ce31650ecc0883b52",
+    "data_001.dat": "3621875b5d76d0dcad7838aa2a72406cb65fcc5f9134f8d7ab6a21ed64fddbfd",
+    "data_008.dat": "1be9278fedb1b2f05a4c4357636972d989ef747b263e29a3c47caa27a29c0d4e",
+    "mod_bbru_legends_ru-19.4.23-0.1.26.zip": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967"
+  },
+  "expected_after": {
+    "data_003.dat": "17f10219d26f616351c268a2ae9a43df5f506e690bd96a63fa72308af2b6f6d6",
+    "data_010.dat": "b2934459ace570d91850fe21b903455287824a1e28087d95c22fcd3d2ebd026e",
+    "mod_legends-19.4.23.zip": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+    "mod_legends-assets-19.4.23.zip": "fc5546becd1b7cc909a06e9b7db5b7262dc31ba5c70a7701dddf163e08da1473",
+    "mod_msu-1.9.0.zip": "617af64bd4b354408b91f8b8618f94f664491edcd2cf4649b8ad52673c81b37b",
+    "data_004.dat": "c65490cfd816e9b1a57ea1da1df750c850fd4ba7e8d2d4633f75bdfa1beacf0f",
+    "data_006.dat": "9c41633d2ab36b14d8e6b07689ae1d5d1a2300ea37d40b2bcaea17e001aa2506",
+    "mod_modern_hooks-0.7.0.zip": "921634e1c13a893c527bcf2f1d92e30c87922fc6eb277a8ce31650ecc0883b52",
+    "data_001.dat": "3621875b5d76d0dcad7838aa2a72406cb65fcc5f9134f8d7ab6a21ed64fddbfd",
+    "data_008.dat": "1be9278fedb1b2f05a4c4357636972d989ef747b263e29a3c47caa27a29c0d4e",
+    "mod_bbru_legends_ru-19.4.23-0.1.27.zip": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf"
+  },
+  "payload": {
+    "old_target": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+    "target": "mod_bbru_legends_ru-19.4.23-0.1.27.zip",
+    "file": "Legends028_mod_bbru_legends_ru-19.4.23-0.1.27.zip",
+    "before_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+    "sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "bytes": 244938
+  },
+  "profile_metadata": {
+    "label": "Legends 028 · 19.4.23 · тестовая",
+    "details": [
+      "Legends 19.4.23 и частный перевод 028 (модуль 0.1.27).",
+      "В версии 028 исправлено обращение к цвету в описании ремонтной палатки. Четыре заголовка ремонта и мастерской сохранены.",
+      "Лагерь и легендарные места: 51 из 51 полей учтённой группы переведено (100%). Общий процент перевода не измерен. Прежняя отдельная папка сохранений сохранена."
+    ],
+    "menu_lines": [
+      "Legends 028 · RU 0.1.27",
+      "Исправлено описание ремонта",
+      "Лагерь и места: 51/51 (100%)",
+      "Общий процент перевода не измерен"
+    ],
+    "window_title": "BBRU-Legends028"
+  },
+  "build_evidence": {
+    "receipt_sha256": "184e45ef62ce75db798145c97767904e768e1cc9c76daaafe61b9058935e455f",
+    "member_count": 21,
+    "changed_members": 2,
+    "unchanged_members": 19,
+    "unchanged_header_script_sha256": "c2e80c2fa62f39a2db1d34975ee729732d3928caddebcb3cd19f1012025dfb54"
+  },
+  "acceptance": {
+    "fixed_defect": "repairDescription reads root Const instead of building.Const",
+    "preserved_headers": 4,
+    "previous_group_coverage": "51/51 unchanged",
+    "whole_translation_coverage": "not measured",
+    "native_verified": false,
+    "native_required": [
+      "translated Repair hover description",
+      "Repair: Запас / Ремонт",
+      "Workshop: Запас / Разбор",
+      "Script Error 0",
+      "TypeError 0",
+      "normal exit and restoration"
+    ]
+  },
+  "expected_ready_sha256": "0377d64d18803cf962ec1a7be2b73e8c243139e4360ce6e7e387df8555849c47"
+}

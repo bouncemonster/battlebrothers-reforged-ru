@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "round": 486,
+  "candidate": "028",
+  "module_version": "0.1.27",
+  "upstream_version": "19.4.23",
+  "scope": "repairDescription_root_Const_lookup_and_preload_version_only",
+  "baseline": {
+    "candidate": "027",
+    "module": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+    "sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+    "bytes": 244945
+  },
+  "output": {
+    "module": "mod_bbru_legends_ru-19.4.23-0.1.27.zip",
+    "sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+    "bytes": 244938,
+    "archive_members": 21,
+    "changed_members": 2,
+    "unchanged_members": 19
+  },
+  "authored_files": [
+    {
+      "path": "fix.patch",
+      "sha256": "34d600b1d31f8bdcbe650021d1318caac634c2f384ed013487c2cfe6caa3d9ba",
+      "bytes": 922
+    },
+    {
+      "path": "build_legends028.py",
+      "sha256": "19e5af5e08692e7447b9fc786638b0c0a5ddc330ef6139760a67eab884fd3af8",
+      "bytes": 7682
+    },
+    {
+      "path": "verify_repair_const.py",
+      "sha256": "20e71dbbd27c0e003c08afb480fc264abcf73cf54ba5d49c16d7b014716f2c64",
+      "bytes": 8044
+    },
+    {
+      "path": "tests/repair_const.nut",
+      "sha256": "6dfaf040cbd8b0122ca20f5173d51fdcab42411e5eba6d0e808111bd7feb76fa",
+      "bytes": 3116
+    }
+  ],
+  "changed_members": [
+    {
+      "path": "bbru/legends/equipment_work.nut",
+      "before_bytes": 9043,
+      "before_sha256": "e0e23d72a70998a39b4c3596b72cd6d8e6894ef011c08d2f2e25de86398350dd",
+      "after_bytes": 9036,
+      "after_sha256": "84991aa4d77b290b0d691880ed6447d1e87e3d4df4c6857b0325d7ddb8b88a86"
+    },
+    {
+      "path": "scripts/!mods_preload/zzz_bbru_legends_ru.nut",
+      "before_bytes": 5972,
+      "before_sha256": "8a017d79bd97e07e820179dce86cb027bd889ff27b88855feac3caa34f827a09",
+      "after_bytes": 5972,
+      "after_sha256": "415f7aa18ac06fc8634ec0caf0f503a06c1ec36da2e5fc06cb9e6a1bf73c595b"
+    }
+  ],
+  "preserved_dom_guard": {
+    "path": "ui/mods/bbru/legends_ru_camp_labels.js",
+    "sha256": "c2e80c2fa62f39a2db1d34975ee729732d3928caddebcb3cd19f1012025dfb54",
+    "bytes": 11817
+  },
+  "upstream_core_archive_sha256": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+  "core_repair_member_sha256": "0140a5a2fbe18e4c7dab0df1a0a021523a037a276c69858505e662688d405c39",
+  "functional_replacements": 1,
+  "excluded_changes": [
+    "CSS",
+    "clipped_existing_subtitles",
+    "upstream_core"
+  ],
+  "install_archive_published": false,
+  "vm_or_dll_published": false,
+  "private_fixture_published": false,
+  "delivery_authored_files": [
+    {
+      "path": "update_legends028.py",
+      "sha256": "c659f513681967511a1f0308f4bc580f4c796e658c5097d6af796b0fa2012a6e",
+      "bytes": 21793
+    },
+    {
+      "path": "delivery-inputs.json",
+      "sha256": "873307616148d28112de3c0d1acf24c8bdb9f42515026a662db69f0999bac590",
+      "bytes": 5414
+    }
+  ],
+  "delivery_source_scope": "exact_reviewed_and_executed_updater_and_pinned_spec_only"
+}

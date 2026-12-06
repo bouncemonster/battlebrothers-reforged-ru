@@ -1,0 +1,22 @@
+--- a/bbru/legends/equipment_work.nut
++++ b/bbru/legends/equipment_work.nut
+@@ -8,7 +8,7 @@
+ 
+     local function repairDescription(text, building)
+     {
+-        local color = building.Const.UI.Color.PositiveEventValue;
++        local color = ::Const.UI.Color.PositiveEventValue;
+         // The stock description contains two instances of the color token.
+         if (typeof text != "string" || text.len() != 725 + 2 * color.len() ||
+             text.find("This tent repairs damaged items in your stash") != 0 ||
+--- a/scripts/!mods_preload/zzz_bbru_legends_ru.nut
++++ b/scripts/!mods_preload/zzz_bbru_legends_ru.nut
+@@ -11,7 +11,7 @@
+ if ("BBRULegends" in root || ::Hooks.hasMod("mod_bbru_legends_ru")) return;
+ ::BBRULegends <- {
+     ID = "mod_bbru_legends_ru",
+-    Version = "0.1.26",
++    Version = "0.1.27",
+     Name = "Legends — русский перевод",
+     Enabled = true,
+     Installed = false,

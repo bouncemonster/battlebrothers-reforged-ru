@@ -1,0 +1,549 @@
+{
+  "schema": 1,
+  "profile": "VP4-private-candidates",
+  "date_utc": "2026-12-06",
+  "status": "three_author_archives_built_twice_and_independently_reviewed; bounded_service_integration_accepted",
+  "installed": false,
+  "published": false,
+  "native_verified": false,
+  "locale_complete": false,
+  "files": [
+    {
+      "key": "standout_enemies",
+      "name": "Standout Enemies",
+      "version": "1.4.1",
+      "file": "dist/mod_standout_enemies_1.4.1.zip",
+      "sha256": "092794a61bffb02d76b09af665bcd324663d6d138553edbe5cf41e707ce66121",
+      "bytes": 18266,
+      "uncompressed_bytes": 65621,
+      "file_count": 5,
+      "repository": "https://github.com/Suor/battle-brothers-mods.git",
+      "tag": "standout-enemies-1.4.1",
+      "commit": "586a455ae52df5ca7c450dee0fa791afe3e64dd5",
+      "source_url": "https://github.com/Suor/battle-brothers-mods/tree/586a455ae52df5ca7c450dee0fa791afe3e64dd5/standout_enemies",
+      "roots": [
+        "scripts"
+      ],
+      "includes": [],
+      "mod_id": "mod_standout_enemies",
+      "preload": "scripts/!mods_preload/mod_standout_enemies.nut",
+      "preload_version_expression": "\"Hooks\" in getroottable() ? \"1.4.1\" : 1.41",
+      "mandatory_dependencies": [
+        {
+          "id": "stdlib",
+          "minimum": null
+        },
+        {
+          "id": "mod_hooks",
+          "minimum": "20"
+        }
+      ],
+      "dependency_declaration": "stdlib, mod_hooks(>=20), >mod_msu, >black_pyramid_beasts",
+      "optional_after": [
+        "mod_msu",
+        "black_pyramid_beasts"
+      ],
+      "ru_dependencies": [
+        "Rosetta >= 0.3.0",
+        "Modern Hooks version class via Rosetta",
+        "Russian base-game translation and fonts"
+      ],
+      "author_gates": [
+        "Squirrel compile",
+        "standalone test.nut",
+        "inherited check-gfx (no gfx root in this mod)"
+      ],
+      "author_rosetta_gate": false,
+      "gameplay_delta": "Random enemy quirks and stronger variants; scaling by day and difficulty with moderately higher XP.",
+      "known_source_risks": [
+        "Unbound actor reference in successful curse resistance branch reproduced in the unmodified author source; addressed by the separate version-guarded additive fixes module in its bounded service tests.",
+        "Single-stack Cursed title lacks exact RU in the author archive and is supplied conditionally by the separate fixes module; three author curse-duration plural forms still contain a spelling error."
+      ],
+      "language_checker": {
+        "reference_entries": 16,
+        "new_count": 52,
+        "unmatched_count": 12,
+        "partial_count": 0,
+        "cli_exit_code": 1,
+        "cli_log": "logs/standout_enemies-rosetta-shipping-audit.log"
+      },
+      "license": {
+        "git_license": "BSD-2-Clause",
+        "notice": "notices/Suor-BSD-2-Clause.txt",
+        "public_redistribution_cleared": false,
+        "review": "SOURCE_NOTICES.md"
+      }
+    },
+    {
+      "key": "retinue_ups",
+      "name": "Retinue Promotions",
+      "version": "1.3.0",
+      "file": "dist/mod_retinue_ups_1.3.0.zip",
+      "sha256": "6d1eb332a532d5d76b4858a3db709a45e94ba68d25dbf2824c32f58cfa994737",
+      "bytes": 342942,
+      "uncompressed_bytes": 363806,
+      "file_count": 7,
+      "repository": "https://github.com/Suor/battle-brothers-mods.git",
+      "tag": "retinue-ups-1.3.0",
+      "commit": "44c341f2ad7d9c72a16bf8eed68cbc34a3ca1b5c",
+      "source_url": "https://github.com/Suor/battle-brothers-mods/tree/44c341f2ad7d9c72a16bf8eed68cbc34a3ca1b5c/retinue_ups",
+      "roots": [
+        "gfx",
+        "retinue_ups",
+        "scripts",
+        "ui"
+      ],
+      "includes": [
+        "levelup_changes"
+      ],
+      "mod_id": "mod_retinue_ups",
+      "preload": "scripts/!mods_preload/mod_retinue_ups.nut",
+      "preload_version_expression": "\"1.3.0\"",
+      "mandatory_dependencies": [
+        {
+          "id": "mod_modern_hooks",
+          "minimum": null
+        },
+        {
+          "id": "stdlib",
+          "minimum": "2.5"
+        }
+      ],
+      "dependency_declaration": "Hooks.register; mod.require(\"stdlib >= 2.5\"); mod.queue(\">mod_msu\", \">sato_balance_mod\", \">tnf_expandedRetinue\", \">mod_more_followers\", callback)",
+      "optional_after": [
+        "mod_msu",
+        "sato_balance_mod",
+        "tnf_expandedRetinue",
+        "mod_more_followers"
+      ],
+      "ru_dependencies": [
+        "Rosetta present (tested checker version 0.5.0)",
+        "Russian base-game translation and fonts"
+      ],
+      "author_gates": [
+        "Squirrel compile",
+        "Rosetta CLI checker"
+      ],
+      "author_rosetta_gate": true,
+      "gameplay_delta": "One-time paid promotions for eight baseline followers without consuming another retinue slot; optional Guide promotion only with Sato Balance.",
+      "known_source_risks": [
+        "Hooks retinue promotion, follower effects, UI and serialization; unchanged file paths do not prove compatibility.",
+        "Ctrl-click promotion UX requires separate native PC/Deck validation."
+      ],
+      "language_checker": {
+        "reference_entries": 24,
+        "new_count": 0,
+        "unmatched_count": 0,
+        "partial_count": 0,
+        "cli_exit_code": 0,
+        "cli_log": "logs/retinue_ups-rosetta-shipping-audit.log"
+      },
+      "license": {
+        "git_license": "BSD-2-Clause",
+        "notice": "notices/Suor-BSD-2-Clause.txt",
+        "public_redistribution_cleared": false,
+        "review": "SOURCE_NOTICES.md"
+      }
+    },
+    {
+      "key": "AC",
+      "name": "Accessory Companions (fixed by hackflow)",
+      "version": "2.1",
+      "file": "dist/mod_AC_2.1.zip",
+      "sha256": "9dca6f3b185c7995cbe0ec80d280233d697c4a787b06beee41fcbc0b3fc97360",
+      "bytes": 1591732,
+      "uncompressed_bytes": 1946245,
+      "file_count": 203,
+      "repository": "https://github.com/Suor/battle-brothers-mods.git",
+      "tag": "ac-2.1",
+      "commit": "46d214cf3f375df56d791fa7cbb45a0dadbd4912",
+      "source_url": "https://github.com/Suor/battle-brothers-mods/tree/46d214cf3f375df56d791fa7cbb45a0dadbd4912/AC",
+      "roots": [
+        "gfx",
+        "scripts",
+        "ui"
+      ],
+      "includes": [],
+      "mod_id": "mod_AC",
+      "preload": "scripts/!mods_preload/mod_AC.nut",
+      "preload_version_expression": "2.1",
+      "mandatory_dependencies": [
+        {
+          "id": "mod_hooks",
+          "minimum": "20",
+          "source": "README install requirement; preload uses legacy API with null queue dependencies"
+        }
+      ],
+      "dependency_declaration": "mods_registerMod(\"mod_AC\", 2.1, ...); mods_queue(\"mod_AC\", null, callback)",
+      "optional_after": [],
+      "optional_integrations": [
+        "Autopilot",
+        "Proper Druid",
+        "XBE druid",
+        "North Expansion",
+        "More Love For Dogs",
+        "Nested Tooltips"
+      ],
+      "ru_dependencies": [
+        "Rosetta present",
+        "Russian base-game translation and fonts"
+      ],
+      "author_gates": [
+        "Squirrel compile",
+        "Rosetta CLI checker",
+        "PNG bit-depth check"
+      ],
+      "author_rosetta_gate": true,
+      "gameplay_delta": "Taming, beast progression and quirks, beast wounds/healing, Beastmaster recruits and Tome of Reanimation; XBE druid adapter.",
+      "known_source_risks": [
+        "Author says safe to add midgame but not remove after use; must validate save/reload on a copied campaign before deployment.",
+        "Standalone Legends port is a different product and is not included.",
+        "Version 2.1 intentionally removes an accidental stdlib dependency; no extra stdlib requirement is inferred."
+      ],
+      "language_checker": {
+        "reference_entries": 696,
+        "new_count": 0,
+        "unmatched_count": 0,
+        "partial_count": 0,
+        "cli_exit_code": 0,
+        "cli_log": "logs/AC-rosetta-shipping-audit.log"
+      },
+      "license": {
+        "git_license": "BSD-2-Clause",
+        "notice": "notices/Suor-BSD-2-Clause.txt",
+        "public_redistribution_cleared": false,
+        "review": "SOURCE_NOTICES.md"
+      }
+    }
+  ],
+  "total_zip_bytes": 1952940,
+  "total_payload_bytes": 2375672,
+  "total_files": 215,
+  "extra_dependency_archives_needed_for_declared_requirements_over_VP3": 0,
+  "baseline": {
+    "manifest": "../../vp3/manifest.json",
+    "manifest_sha256": "0a43a9f2d94c21199facd79c681e0cf38c8df2e3470af1c4926ec81956673a5e",
+    "verified_exact_archive_count": 10,
+    "files": [
+      {
+        "file": "mod_hooks.zip",
+        "version": "21.1",
+        "sha256": "0461ea3f457a798e6af2082ecbe6e058f5917e70f4487a1298160161b0a8d38c"
+      },
+      {
+        "file": "mod_modern_hooks-0.7.0.zip",
+        "version": "0.7.0",
+        "sha256": "65a64f9b8a8a3b868a3ec6cebe8d190923fb1aa072279514c52d77aa227891c1"
+      },
+      {
+        "file": "mod_msu-1.9.0.zip",
+        "version": "1.9.0",
+        "sha256": "1ba9c3e1131c308c1eef41711a134a49ce2d7d04c55df0e32b7e05a5230fe291"
+      },
+      {
+        "file": "mod_stdlib_2.6.zip",
+        "version": "2.6",
+        "sha256": "9063c5661f5f0b57f92283a5320288035001eb5793505c5e1e4c570018b3a437"
+      },
+      {
+        "file": "mod_rosetta_0.5.0.zip",
+        "version": "0.5.0",
+        "sha256": "110bf86cc3a276d7ca79267273755163d6650cf11c7a7ae34dca0a7d7c3ec092"
+      },
+      {
+        "file": "mod_camps_and_artifacts_3.6.1.zip",
+        "version": "3.6.1",
+        "sha256": "07d53de4782cd268b4439d05ad3dcca5306a4bb02e79d457c68973cbdf1e1afa"
+      },
+      {
+        "file": "mod_backgrounds_and_events_0.9.zip",
+        "version": "0.9",
+        "sha256": "36ab8d2e58e9d513d67457631b2902cf8c138f11f794e27072e3c778eb3c9229"
+      },
+      {
+        "file": "mod_background_perks_2.6.2.zip",
+        "version": "2.6.2",
+        "sha256": "a7a539b9615f45e11cb1c58ab1be1bce10901229cf199a5e1ad3a5cac2c2db9b"
+      },
+      {
+        "file": "mod_hackflows_perks_1.6.3.zip",
+        "version": "1.6.3",
+        "sha256": "7ede354e91313ebd1abd50fb33f72c16ffdee5bdf910edda0d02a2df4e6d9229"
+      },
+      {
+        "file": "mod_bbru_camps_ice_ru_1.0.0.zip",
+        "version": "1.0.0",
+        "sha256": "4967ec4994404960e250ff1dddd8460253138060956f5ae8fc8c9cc3df455ba2"
+      }
+    ]
+  },
+  "ordering": {
+    "mechanism": "Preserve author filenames; dependency queues govern callback order. No new direct ordering constraint exists between these three candidates.",
+    "baseline_frameworks": [
+      "legacy hooks 21.1",
+      "Modern Hooks 0.7.0",
+      "MSU 1.9.0",
+      "stdlib 2.6",
+      "Rosetta 0.5.0"
+    ],
+    "warning": "Declared numeric constraints are satisfied; this does not assert native API or gameplay compatibility."
+  },
+  "reproducibility": [
+    {
+      "key": "standout_enemies",
+      "two_clean_author_builds_passed": true,
+      "normalized_archive_sha256_equal": true
+    },
+    {
+      "key": "retinue_ups",
+      "two_clean_author_builds_passed": true,
+      "normalized_archive_sha256_equal": true
+    },
+    {
+      "key": "AC",
+      "two_clean_author_builds_passed": true,
+      "normalized_archive_sha256_equal": true
+    }
+  ],
+  "normalization": "Sorted member names; pinned commit UTC timestamp rounded down to ZIP two-second resolution; Unix regular files 0644/directories 0755; no extra/comment fields; Python deflate level 9; payload bytes unchanged",
+  "build_evidence": {
+    "report": "build-results.json",
+    "sha256": "08fc910c098d8c7748d6e5a36820736c7a8387976a311cf243cdb860c8340176",
+    "six_author_make_exit_codes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "new_run_prefix_orchestration_tested": "static review plus --help; original six builds used equivalent build and normalization routines"
+  },
+  "toolchain": [
+    {
+      "key": "rosetta",
+      "repository": "https://github.com/Suor/battle-brothers-rosetta.git",
+      "tag": "0.5.0",
+      "commit": "dde98e99fd95ed0e7474a4328555144b4e913678"
+    },
+    {
+      "key": "stdlib",
+      "repository": "https://github.com/Suor/battle-brothers-stdlib.git",
+      "tag": "2.6",
+      "commit": "3dfaa3ae85462aeb0f5892d3475102ce5a1bd50e"
+    },
+    {
+      "version": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (64 bits)",
+      "source_url": "https://downloads.sourceforge.net/project/squirrel/squirrel3/squirrel%203.0.7%20stable/squirrel_3_0_7_stable.tar.gz",
+      "source_sha256": "c7c2548e2d2d74116303445118e197f585a3a5e6bde06fdfe668c05b1cb43fa2",
+      "build_command": [
+        "make",
+        "sq64"
+      ],
+      "binary": "toolchain/squirrel-3.0.7/SQUIRREL3/bin/sq",
+      "binary_sha256": "a0380c59b28159b42b469cf9eeb8b1499c4e802e804395dcf666a9ccb20bb99a",
+      "provenance_note": "The official GitHub history has no 3.0.7 tag; the official SourceForge 3.0.7 stable source distribution is pinned instead."
+    }
+  ],
+  "environment": {
+    "python_runtime": "3.12.16",
+    "python_implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "zlib_runtime": "1.3.2",
+    "zlib_build": "1.3.2",
+    "python": {
+      "exit_code": 0,
+      "version_lines": [
+        "Python 3.12.16"
+      ]
+    },
+    "git": {
+      "exit_code": 0,
+      "version_lines": [
+        "git version 2.56.1"
+      ]
+    },
+    "g++": {
+      "exit_code": 0,
+      "version_lines": [
+        "g++ (Debian 14.2.0-19) 14.2.0",
+        "Copyright (C) 2024 Free Software Foundation, Inc.",
+        "This is free software; see the source for copying conditions.  There is NO"
+      ]
+    },
+    "make": {
+      "exit_code": 0,
+      "version_lines": [
+        "GNU Make 4.4.1",
+        "Built for x86_64-pc-linux-gnu",
+        "Copyright (C) 1988-2023 Free Software Foundation, Inc."
+      ]
+    },
+    "zip": {
+      "exit_code": 0,
+      "version_lines": [
+        "Copyright (c) 1990-2008 Info-ZIP - Type 'zip \"-L\"' for software license.",
+        "This is Zip 3.0 (July 5th 2008), by Info-ZIP.",
+        "Currently maintained by E. Gordon.  Please send bug reports to"
+      ]
+    },
+    "identify": {
+      "exit_code": 0,
+      "version_lines": [
+        "Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org",
+        "Copyright: (C) 1999 ImageMagick Studio LLC",
+        "License: https://imagemagick.org/script/license.php"
+      ]
+    },
+    "perl": {
+      "exit_code": 0,
+      "version_lines": [
+        "",
+        "This is perl 5, version 40, subversion 1 (v5.40.1) built for x86_64-linux-gnu-thread-multi",
+        "(with 70 registered patches, see perl -V for more detail)"
+      ]
+    }
+  },
+  "path_audit": {
+    "report": "path-audit.json",
+    "sha256": "0d4a478844dca0c4165c83e8eb62e8e23274092383c02af959e489bd8f059523",
+    "candidate_pairs": 3,
+    "candidate_overlaps": 0,
+    "exact_VP3_pairs": 30,
+    "exact_VP3_overlaps": 0,
+    "base_game_and_later_overlays_compared": false
+  },
+  "language_audit": {
+    "report": "language-audit.json",
+    "sha256": "3017ad8a05078277085654d69b2aee48ad0acd0c12e57f02464eece1ce1da338",
+    "confirmed_visible_Standout_gaps": 1,
+    "Standout_editorial_plural_fixes": 3,
+    "runtime_ui_test": "not_run"
+  },
+  "independent_review": {
+    "report": "REVIEW.md",
+    "files_checked_against_exact_git_blobs": 215,
+    "missing": 0,
+    "extra": 0,
+    "payload_mismatches": 0
+  },
+  "notices": "SOURCE_NOTICES.md",
+  "reproduction_instructions": "BUILDING.md",
+  "service_integration": {
+    "status": "accepted_scope_qualified_with_independent_repeat",
+    "native": false,
+    "receipt": "integration/runs/parent-final-portable/results.json",
+    "receipt_sha256": "8d21afb17b37945200d991b198924cc6c905234ea67b5d4d85dec8717df07230",
+    "independent_agent_receipt": "integration/runs/accepted-final-portable/results.json",
+    "receipt_bytes_repeated_identically": true,
+    "paired_assertions": 135,
+    "negative_dependency_scenarios": 4,
+    "executed_source_members": 132,
+    "input_archives": 15,
+    "translation_corpus_cases": 65,
+    "new_XBE_keys": 57,
+    "baseline_preservation_cases": 8,
+    "paired_loader_errors": 0,
+    "paired_warning_count": 19,
+    "scope": "standalone Squirrel, synthetic game boundaries, bounded real MSU service slice",
+    "synthetic_boundaries": [
+      "GameInfo, Time, Math random draws and game Const enum/fixture data",
+      "IO script discovery/include and registered synthetic BB class prototypes",
+      "World/Tactical actor, roster, flags, money, party and location fixture services",
+      "UI popup, JS/CSS registration endpoints and log sinks",
+      "MSU unrelated add-ons exposed only as registerMod sinks; full msu/load not executed"
+    ],
+    "global_translation_limit": "Rosetta is global and compositional. Exact XBE keys can enable existing AC recursive templates; Standout str captures do not recursively translate their suffix. No universal exact-only display promise.",
+    "review": "INTEGRATION_REVIEW.md"
+  },
+  "known_limits": [
+    "No native game, Windows or Steam Deck launch.",
+    "No installation, external publication or remote-machine write.",
+    "Source Makefiles and vendor ZIP payloads are unchanged.",
+    "ZIP reproducibility is proven in the recorded local Python/zlib environment, not every possible compressor implementation.",
+    "Nexus/Git notices differ; public vendor redistribution is not cleared.",
+    "Separate root XBE RU overlay and any additive fixes are not part of these three author ZIPs."
+  ],
+  "additive_fixes": {
+    "mod_id": "mod_bbru_vp4_fixes",
+    "version": "1.0.0",
+    "private": true,
+    "native": false,
+    "target": {
+      "mod": "Standout Enemies",
+      "version": "1.4.1",
+      "commit": "586a455ae52df5ca7c450dee0fa791afe3e64dd5"
+    },
+    "archive": {
+      "path": "dist/mod_bbru_vp4_fixes_1.0.0.zip",
+      "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+      "bytes": 2571
+    },
+    "two_packaging_runs": [
+      {
+        "path": "dist/a-mod_bbru_vp4_fixes_1.0.0.zip",
+        "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+        "bytes": 2571
+      },
+      {
+        "path": "dist/b-mod_bbru_vp4_fixes_1.0.0.zip",
+        "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+        "bytes": 2571
+      }
+    ],
+    "syntax_exit_code": 0,
+    "files": [
+      {
+        "path": "NOTICE.txt",
+        "sha256": "c99bb1dde9271cd6a735c160164399d1349c0bb0c0dec3a7d28d7ef192ff5ec0",
+        "bytes": 2340
+      },
+      {
+        "path": "scripts/!mods_preload/mod_bbru_vp4_fixes.nut",
+        "sha256": "162e7523bf10dc83cbbacd82087888cb4fb9f8dac521485ce5500871049bc73f",
+        "bytes": 2077
+      }
+    ],
+    "author_payload_modified": false,
+    "service_tests": {
+      "status": "passed_scope_qualified",
+      "receipt": "../integration/runs/fixes-real-hook-phase/results.json",
+      "receipt_sha256": "18335aa2c303da3a04e7096a8e089fcd39bfb262ef227585acd92f452f473b09",
+      "scenarios": 5,
+      "assertion_count": 62,
+      "all_exit_codes_zero": true,
+      "all_stderr_empty": true,
+      "native": false,
+      "scope": "Real Modern Hooks/legacy raw-hook phase/stdlib/Rosetta where present; synthetic actor/container/property/log/RNG boundary. Version1.4.2 is a registry fixture, not an actual future release."
+    },
+    "installed": false,
+    "published": false,
+    "source_review": {
+      "status": "accepted_with_scope_limits",
+      "independent_reviewer": "candidate_review",
+      "parent_preparer_readback": "source, checks_curse.nut, fixture boundaries, receipt and archive hash reviewed; root final patch review remains separate"
+    }
+  },
+  "recorded_disk_budget": {
+    "scope": "candidate source/toolchain/two author builds/dist/logs/additive fixes; ongoing integration cache excluded",
+    "bytes_by_area": {
+      "source": 17205271,
+      "toolchain": 4215250,
+      "work": 12666686,
+      "dist": 5858820,
+      "logs": 69805,
+      "fixes": 17224
+    },
+    "total_bytes": 40033056,
+    "deployment_author_zip_bytes": 1952940,
+    "deployment_author_payload_bytes": 2375672,
+    "additional_fix_zip_bytes": 2571,
+    "runtime_memory_or_performance_budget": "not_measured; no native game run"
+  },
+  "publication_scope": {
+    "kind": "summary of private author-build audit",
+    "raw_reports": "Paths to logs, work, source caches and integration receipts describe retained private evidence, not downloadable repository files.",
+    "public_verification": "../verification.json",
+    "author_archives_in_repository": false
+  }
+}

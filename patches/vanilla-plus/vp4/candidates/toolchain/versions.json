@@ -1,0 +1,59 @@
+{
+  "python_runtime": "3.12.16",
+  "python_implementation": "CPython",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "zlib_runtime": "1.3.2",
+  "zlib_build": "1.3.2",
+  "python": {
+    "exit_code": 0,
+    "version_lines": [
+      "Python 3.12.16"
+    ]
+  },
+  "git": {
+    "exit_code": 0,
+    "version_lines": [
+      "git version 2.56.1"
+    ]
+  },
+  "g++": {
+    "exit_code": 0,
+    "version_lines": [
+      "g++ (Debian 14.2.0-19) 14.2.0",
+      "Copyright (C) 2024 Free Software Foundation, Inc.",
+      "This is free software; see the source for copying conditions.  There is NO"
+    ]
+  },
+  "make": {
+    "exit_code": 0,
+    "version_lines": [
+      "GNU Make 4.4.1",
+      "Built for x86_64-pc-linux-gnu",
+      "Copyright (C) 1988-2023 Free Software Foundation, Inc."
+    ]
+  },
+  "zip": {
+    "exit_code": 0,
+    "version_lines": [
+      "Copyright (c) 1990-2008 Info-ZIP - Type 'zip \"-L\"' for software license.",
+      "This is Zip 3.0 (July 5th 2008), by Info-ZIP.",
+      "Currently maintained by E. Gordon.  Please send bug reports to"
+    ]
+  },
+  "identify": {
+    "exit_code": 0,
+    "version_lines": [
+      "Version: ImageMagick 7.1.1-43 Q16 x86_64 22550 https://imagemagick.org",
+      "Copyright: (C) 1999 ImageMagick Studio LLC",
+      "License: https://imagemagick.org/script/license.php"
+    ]
+  },
+  "perl": {
+    "exit_code": 0,
+    "version_lines": [
+      "",
+      "This is perl 5, version 40, subversion 1 (v5.40.1) built for x86_64-linux-gnu-thread-multi",
+      "(with 70 registered patches, see perl -V for more detail)"
+    ]
+  }
+}

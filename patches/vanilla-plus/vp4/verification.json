@@ -1,0 +1,247 @@
+{
+  "revision": 491,
+  "profile": "VP4",
+  "date": "2026-12-06",
+  "state": "prepared_windows_linux_verified_delivery_pending",
+  "installed": false,
+  "staged": false,
+  "native_verified": false,
+  "full_campaign_verified": false,
+  "save_compatibility_verified": false,
+  "locale_complete": false,
+  "round_complete": false,
+  "package": {
+    "sha256": "e9c503a1edc8133d7bec83dc0f53f392b1ce96700f78e6ffd7f1d8077dc29cb6",
+    "bytes": 6127713,
+    "archive_count": 15,
+    "gameplay_mod_count": 7,
+    "framework_count": 5,
+    "own_additions": 3,
+    "original_vp3_inputs_unchanged": 10,
+    "inner_files": 814,
+    "path_collisions": 0,
+    "case_aliases": 0,
+    "identical_builds_linux": 2,
+    "identical_builds_windows": 2,
+    "independent_rebuild_matches": true,
+    "builder_tests_passed": 9
+  },
+  "integration": {
+    "scope": "standalone Squirrel, synthetic game boundaries, bounded real MSU service slice",
+    "synthetic_boundaries": [
+      "GameInfo, Time, Math random draws and game Const enum/fixture data",
+      "IO script discovery/include and registered synthetic BB class prototypes",
+      "World/Tactical actor, roster, flags, money, party and location fixture services",
+      "UI popup, JS/CSS registration endpoints and log sinks",
+      "MSU unrelated add-ons exposed only as registerMod sinks; full msu/load not executed"
+    ],
+    "paired_assertions": 135,
+    "negative_dependency_scenarios": 4,
+    "executed_source_files": 132,
+    "exact_archive_inputs": 15,
+    "paired_loader_errors": 0,
+    "paired_stderr_empty": true,
+    "paired_warning_records": 19,
+    "warning_scope": "Original empty Rosetta entries are logged before the overlay; Camps fixture diagnostics are retained. The 65 final translations are checked after the overlay.",
+    "linux": {
+      "pass": true,
+      "engine": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (64 bits)",
+      "engine_sha256": "a0380c59b28159b42b469cf9eeb8b1499c4e802e804395dcf666a9ccb20bb99a",
+      "receipt_sha256": "8d21afb17b37945200d991b198924cc6c905234ea67b5d4d85dec8717df07230"
+    },
+    "windows": {
+      "pass": true,
+      "checked_at_utc": "2026-12-06T17:24:12.382433+00:00",
+      "engine": "Squirrel 3.0.7 stable (32 bits)",
+      "engine_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+      "receipt_sha256": "af81c9c2352f1473c8b1e86c7f19a6852d6b59cf83f0174a6dbce73e252ac244"
+    },
+    "runner_sha256": "d6631520a33a54a43dc2bd4c39e60c37dbd8d36110592057d36e246ca0b52266",
+    "source_sha256": {
+      "harness.nut": "0ab57c5895b4b067be87732952974a7888c20aa8e99ef84dbb6937bcf28cf57c",
+      "checks_vp4.nut": "43ece2c83fdc9ffb76294d816ff13417a51ab8528b226be04eec588ea39020c0",
+      "checks_curse.nut": "a6eb476f5b9837f29d6de59b540aff985685ec7759c66293b36a6922bb76743c",
+      "checks_xbe.nut": "8433eb92ede36a4577df22331de0e1c76cd68103c9de1bdc3634c4c9c0771f77"
+    },
+    "compatibility_certified": false,
+    "rosetta_composition": "The existing Accessory Companions A <name:str> -> <name:t> rule intentionally uses the newly known Divine Split translation. Cursed Thrust (modified) already changes in the seven-mod baseline. Arbitrary external patterns are not certified."
+  },
+  "xbe_ru": {
+    "version": "1.0.0",
+    "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
+    "bytes": 12202,
+    "new_unique_pairs": 57,
+    "source_records": 60,
+    "literal_pairs": 51,
+    "pattern_pairs": 6,
+    "baseline_pairs_preserved": 8,
+    "regression_cases": 65,
+    "locale_off_cases": 65,
+    "isolated_paired_assertions": 106,
+    "dependency_guard_scenarios": 6,
+    "builder_tests": 7,
+    "isolated_platforms": [
+      "Linux",
+      "Windows"
+    ],
+    "private_corpus_sha256": "ff01800ded67d1089e249ba65416b6dc574e7ccedd0730a8294416fa61ac4a49",
+    "regression_corpus_sha256": "37e8212e2e24d12279a239201d5cc2addcabd8fb997734c7577883a7ef62dd08"
+  },
+  "standout_fix": {
+    "version": "1.0.0",
+    "target_version": "1.4.1",
+    "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+    "upstream_failure_reproduced": true,
+    "focused_scenarios": 5,
+    "focused_assertions": 62,
+    "focused_platform": "Linux",
+    "vendor_archive_modified": false,
+    "checks": [
+      "visible and hidden resisting actor",
+      "failed roll and non-resistant actor",
+      "RNG call count",
+      "existing Russian translation",
+      "other locale",
+      "Rosetta absent",
+      "wrong Standout version"
+    ]
+  },
+  "delivery": {
+    "last_confirmed_installed_profile": "VP1",
+    "last_confirmed_installed_base": "Original363",
+    "last_readback_at_utc": "2026-12-06T17:10:47.961296+00:00",
+    "games_lock": "busy",
+    "installation_lock": "free",
+    "free_bytes": 14943555584,
+    "launcher_reserve_bytes": 21474836480,
+    "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+    "deck_writes": 0,
+    "profile_installer_accepted": false,
+    "pending_order": [
+      "Legends 029 -> 031 with its accepted installer",
+      "Separate VP4 profile installer and rollback",
+      "New-campaign native acceptance"
+    ]
+  },
+  "independent_review": {
+    "packaging": "accepted bounded scope",
+    "xbe_runtime": "accepted bounded scope",
+    "service_integration": "accepted bounded scope"
+  },
+  "inputs": [
+    {
+      "file": "mod_hooks.zip",
+      "sha256": "0461ea3f457a798e6af2082ecbe6e058f5917e70f4487a1298160161b0a8d38c",
+      "role": "framework",
+      "version": "21.1",
+      "source": "https://github.com/jcsato/modding_script_hooks/releases/tag/v21.1"
+    },
+    {
+      "file": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "65a64f9b8a8a3b868a3ec6cebe8d190923fb1aa072279514c52d77aa227891c1",
+      "role": "framework",
+      "version": "0.7.0",
+      "source": "https://github.com/MSUTeam/Modern-Hooks",
+      "notes": "Pinned private RF472 archive; public release ZIP metadata may differ."
+    },
+    {
+      "file": "mod_msu-1.9.0.zip",
+      "sha256": "1ba9c3e1131c308c1eef41711a134a49ce2d7d04c55df0e32b7e05a5230fe291",
+      "role": "framework",
+      "version": "1.9.0",
+      "source": "https://github.com/MSUTeam/MSU",
+      "notes": "Pinned private RF472 archive; public release ZIP metadata may differ."
+    },
+    {
+      "file": "mod_stdlib_2.6.zip",
+      "sha256": "9063c5661f5f0b57f92283a5320288035001eb5793505c5e1e4c570018b3a437",
+      "role": "framework",
+      "version": "2.6",
+      "source": "https://github.com/Suor/battle-brothers-stdlib"
+    },
+    {
+      "file": "mod_rosetta_0.5.0.zip",
+      "sha256": "110bf86cc3a276d7ca79267273755163d6650cf11c7a7ae34dca0a7d7c3ec092",
+      "role": "framework",
+      "version": "0.5.0",
+      "source": "https://github.com/Suor/battle-brothers-rosetta"
+    },
+    {
+      "file": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "07d53de4782cd268b4439d05ad3dcca5306a4bb02e79d457c68973cbdf1e1afa",
+      "role": "gameplay",
+      "version": "3.6.1",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/ae4900d8402310fc8a512bec96ff34cefe9af400/camps_and_artifacts"
+    },
+    {
+      "file": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "36ab8d2e58e9d513d67457631b2902cf8c138f11f794e27072e3c778eb3c9229",
+      "role": "gameplay",
+      "version": "0.9",
+      "source": "https://github.com/Suor/battle-brothers-xbe/tree/6cdb2ff5cf23f02aa64e1030c62a44dc1dc3b532",
+      "notes": "Unmodified private author source build; RU incomplete, see coverage audit. No redistribution permission asserted."
+    },
+    {
+      "file": "mod_background_perks_2.6.2.zip",
+      "sha256": "a7a539b9615f45e11cb1c58ab1be1bce10901229cf199a5e1ad3a5cac2c2db9b",
+      "role": "gameplay",
+      "version": "2.6.2",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/c55672f8813543a75ecfbed1a7a37c3466c57f56/background_perks"
+    },
+    {
+      "file": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "7ede354e91313ebd1abd50fb33f72c16ffdee5bdf910edda0d02a2df4e6d9229",
+      "role": "gameplay",
+      "version": "1.6.3",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/f1362065e587ba973f0166be339c8df1413c38fe/hackflows_perks"
+    },
+    {
+      "file": "mod_bbru_camps_ice_ru_1.0.0.zip",
+      "sha256": "4967ec4994404960e250ff1dddd8460253138060956f5ae8fc8c9cc3df455ba2",
+      "role": "localization",
+      "version": "1.0.0",
+      "source": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/camps-ice-ru"
+    },
+    {
+      "file": "mod_standout_enemies_1.4.1.zip",
+      "version": "1.4.1",
+      "role": "gameplay",
+      "sha256": "092794a61bffb02d76b09af665bcd324663d6d138553edbe5cf41e707ce66121",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/586a455ae52df5ca7c450dee0fa791afe3e64dd5/standout_enemies",
+      "upstream_commit": "586a455ae52df5ca7c450dee0fa791afe3e64dd5",
+      "notes": "Random enemy quirks and stronger variants; scaling by day and difficulty with moderately higher XP."
+    },
+    {
+      "file": "mod_retinue_ups_1.3.0.zip",
+      "version": "1.3.0",
+      "role": "gameplay",
+      "sha256": "6d1eb332a532d5d76b4858a3db709a45e94ba68d25dbf2824c32f58cfa994737",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/44c341f2ad7d9c72a16bf8eed68cbc34a3ca1b5c/retinue_ups",
+      "upstream_commit": "44c341f2ad7d9c72a16bf8eed68cbc34a3ca1b5c",
+      "notes": "One-time paid promotions for eight baseline followers without consuming another retinue slot; optional Guide promotion only with Sato Balance."
+    },
+    {
+      "file": "mod_AC_2.1.zip",
+      "version": "2.1",
+      "role": "gameplay",
+      "sha256": "9dca6f3b185c7995cbe0ec80d280233d697c4a787b06beee41fcbc0b3fc97360",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/46d214cf3f375df56d791fa7cbb45a0dadbd4912/AC",
+      "upstream_commit": "46d214cf3f375df56d791fa7cbb45a0dadbd4912",
+      "notes": "Taming, beast progression and quirks, beast wounds/healing, Beastmaster recruits and Tome of Reanimation; XBE druid adapter."
+    },
+    {
+      "file": "mod_bbru_xbe_ru_1.0.0.zip",
+      "version": "1.0.0",
+      "role": "localization",
+      "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
+      "source": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/vp4/xbe-ru"
+    },
+    {
+      "file": "mod_bbru_vp4_fixes_1.0.0.zip",
+      "version": "1.0.0",
+      "role": "fix",
+      "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+      "source": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/vp4/standout-fixes"
+    }
+  ]
+}

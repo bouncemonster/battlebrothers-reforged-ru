@@ -2758,6 +2758,177 @@
       "enabled_addons": [],
       "public_release": null,
       "private_profile": {
+        "revision": "VP4",
+        "base_candidate": 471,
+        "base_translation": "ZoG2.94",
+        "state": "prepared_windows_linux_verified_delivery_pending",
+        "installed": false,
+        "staged": false,
+        "native_verified": false,
+        "locale_complete": false,
+        "gameplay_mod_count": 7,
+        "gameplay_mods": [
+          {
+            "name": "Camps and Artifacts",
+            "version": "3.6.1"
+          },
+          {
+            "name": "More Backgrounds and Events Updated",
+            "version": "0.9"
+          },
+          {
+            "name": "Starting Perks by Background",
+            "version": "2.6.2"
+          },
+          {
+            "name": "Hackflow’s Perks",
+            "version": "1.6.3"
+          },
+          {
+            "name": "Standout Enemies",
+            "version": "1.4.1"
+          },
+          {
+            "name": "Retinue Promotions",
+            "version": "1.3.0"
+          },
+          {
+            "name": "Accessory Companions fixed",
+            "version": "2.1"
+          }
+        ],
+        "framework_count": 5,
+        "archive_count": 15,
+        "own_additions": 3,
+        "build": {
+          "sha256": "e9c503a1edc8133d7bec83dc0f53f392b1ce96700f78e6ffd7f1d8077dc29cb6",
+          "bytes": 6127713,
+          "archive_count": 15,
+          "gameplay_mod_count": 7,
+          "framework_count": 5,
+          "own_additions": 3,
+          "original_vp3_inputs_unchanged": 10,
+          "inner_files": 814,
+          "path_collisions": 0,
+          "case_aliases": 0,
+          "identical_builds_linux": 2,
+          "identical_builds_windows": 2,
+          "independent_rebuild_matches": true,
+          "builder_tests_passed": 9
+        },
+        "vm": {
+          "scope": "standalone Squirrel, synthetic game boundaries, bounded real MSU service slice",
+          "synthetic_boundaries": [
+            "GameInfo, Time, Math random draws and game Const enum/fixture data",
+            "IO script discovery/include and registered synthetic BB class prototypes",
+            "World/Tactical actor, roster, flags, money, party and location fixture services",
+            "UI popup, JS/CSS registration endpoints and log sinks",
+            "MSU unrelated add-ons exposed only as registerMod sinks; full msu/load not executed"
+          ],
+          "paired_assertions": 135,
+          "negative_dependency_scenarios": 4,
+          "executed_source_files": 132,
+          "exact_archive_inputs": 15,
+          "paired_loader_errors": 0,
+          "paired_stderr_empty": true,
+          "paired_warning_records": 19,
+          "warning_scope": "Original empty Rosetta entries are logged before the overlay; Camps fixture diagnostics are retained. The 65 final translations are checked after the overlay.",
+          "linux": {
+            "pass": true,
+            "engine": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (64 bits)",
+            "engine_sha256": "a0380c59b28159b42b469cf9eeb8b1499c4e802e804395dcf666a9ccb20bb99a",
+            "receipt_sha256": "8d21afb17b37945200d991b198924cc6c905234ea67b5d4d85dec8717df07230"
+          },
+          "windows": {
+            "pass": true,
+            "checked_at_utc": "2026-12-06T17:24:12.382433+00:00",
+            "engine": "Squirrel 3.0.7 stable (32 bits)",
+            "engine_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+            "receipt_sha256": "af81c9c2352f1473c8b1e86c7f19a6852d6b59cf83f0174a6dbce73e252ac244"
+          },
+          "runner_sha256": "d6631520a33a54a43dc2bd4c39e60c37dbd8d36110592057d36e246ca0b52266",
+          "source_sha256": {
+            "harness.nut": "0ab57c5895b4b067be87732952974a7888c20aa8e99ef84dbb6937bcf28cf57c",
+            "checks_vp4.nut": "43ece2c83fdc9ffb76294d816ff13417a51ab8528b226be04eec588ea39020c0",
+            "checks_curse.nut": "a6eb476f5b9837f29d6de59b540aff985685ec7759c66293b36a6922bb76743c",
+            "checks_xbe.nut": "8433eb92ede36a4577df22331de0e1c76cd68103c9de1bdc3634c4c9c0771f77"
+          },
+          "compatibility_certified": false,
+          "rosetta_composition": "The existing Accessory Companions A <name:str> -> <name:t> rule intentionally uses the newly known Divine Split translation. Cursed Thrust (modified) already changes in the seven-mod baseline. Arbitrary external patterns are not certified."
+        },
+        "xbe_ru": {
+          "version": "1.0.0",
+          "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
+          "bytes": 12202,
+          "new_unique_pairs": 57,
+          "source_records": 60,
+          "literal_pairs": 51,
+          "pattern_pairs": 6,
+          "baseline_pairs_preserved": 8,
+          "regression_cases": 65,
+          "locale_off_cases": 65,
+          "isolated_paired_assertions": 106,
+          "dependency_guard_scenarios": 6,
+          "builder_tests": 7,
+          "isolated_platforms": [
+            "Linux",
+            "Windows"
+          ],
+          "private_corpus_sha256": "ff01800ded67d1089e249ba65416b6dc574e7ccedd0730a8294416fa61ac4a49",
+          "regression_corpus_sha256": "37e8212e2e24d12279a239201d5cc2addcabd8fb997734c7577883a7ef62dd08"
+        },
+        "standout_fix": {
+          "version": "1.0.0",
+          "target_version": "1.4.1",
+          "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+          "upstream_failure_reproduced": true,
+          "focused_scenarios": 5,
+          "focused_assertions": 62,
+          "focused_platform": "Linux",
+          "vendor_archive_modified": false,
+          "checks": [
+            "visible and hidden resisting actor",
+            "failed roll and non-resistant actor",
+            "RNG call count",
+            "existing Russian translation",
+            "other locale",
+            "Rosetta absent",
+            "wrong Standout version"
+          ]
+        },
+        "delivery": {
+          "last_confirmed_installed_profile": "VP1",
+          "last_confirmed_installed_base": "Original363",
+          "last_readback_at_utc": "2026-12-06T17:10:47.961296+00:00",
+          "games_lock": "busy",
+          "installation_lock": "free",
+          "free_bytes": 14943555584,
+          "launcher_reserve_bytes": 21474836480,
+          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+          "deck_writes": 0,
+          "profile_installer_accepted": false,
+          "pending_order": [
+            "Legends 029 -> 031 with its accepted installer",
+            "Separate VP4 profile installer and rollback",
+            "New-campaign native acceptance"
+          ]
+        },
+        "source_repository_path": "patches/vanilla-plus/vp4/",
+        "roadmap_repository_path": "docs/VANILLA_PLUS_NEXT_GAMEPLAY.md",
+        "game_acceptance_complete": false,
+        "round_complete": false
+      },
+      "historical_private_profile_VP2": {
+        "revision": "VP2",
+        "base_candidate": 452,
+        "state": "private_file_cycle_verified",
+        "windows_steamos_profile_states_checked": 11,
+        "settlement_situations": 43,
+        "localized_hint_rows": 96,
+        "native_settlement_tooltip_verified": false
+      },
+      "last_confirmed_installed_profile": "VP1",
+      "historical_private_profile_VP3": {
         "revision": "VP3",
         "base_candidate": 471,
         "base_translation": "ZoG2.94",
@@ -2828,18 +2999,8 @@
         "roadmap_repository_path": "docs/VANILLA_PLUS_GAMEPLAY_PLAN.md",
         "game_acceptance_complete": false,
         "round_complete": false
-      },
-      "historical_private_profile_VP2": {
-        "revision": "VP2",
-        "base_candidate": 452,
-        "state": "private_file_cycle_verified",
-        "windows_steamos_profile_states_checked": 11,
-        "settlement_situations": 43,
-        "localized_hint_rows": 96,
-        "native_settlement_tooltip_verified": false
-      },
-      "last_confirmed_installed_profile": "VP1"
+      }
     }
   },
-  "site_revision": 490
+  "site_revision": 491
 }

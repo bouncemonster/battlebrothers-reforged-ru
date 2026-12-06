@@ -1,0 +1,40 @@
+Battle Brothers Vanilla+ RU private add-on, version 1.0.0.
+
+This add-on targets Standout Enemies 1.4.1, author source commit
+586a455ae52df5ca7c450dee0fa791afe3e64dd5:
+https://github.com/Suor/battle-brothers-mods/blob/586a455ae52df5ca7c450dee0fa791afe3e64dd5/standout_enemies/scripts/skills/cursed_effect.nut
+
+The checkResist method is derived from the author's source. The modification
+introduces a local actor binding and reuses it for the original properties
+lookup and visible resistance log. RNG, short-circuiting, return value and
+message contents are preserved. The author's original archive is untouched.
+The add-on also supplies the missing exact Russian translation Cursed ->
+Проклят when Russian Rosetta is active and no completed translation exists.
+Both changes are version-guarded to Standout Enemies 1.4.1.
+
+Source license notice follows in full. Public release has not been approved;
+see the accompanying SOURCE_NOTICES.md for differing Nexus notices.
+
+Copyright (c) 2020-2025, Alexander Schepanovski, a.k.a. hackflow, a.k.a. Suor.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+    1. Redistributions of source code must retain the above copyright notice,
+       this list of conditions and the following disclaimer.
+
+    2. Redistributions in binary form must reproduce the above copyright
+       notice, this list of conditions and the following disclaimer in the
+       documentation and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.

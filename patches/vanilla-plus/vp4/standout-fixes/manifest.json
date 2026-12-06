@@ -1,0 +1,60 @@
+{
+  "mod_id": "mod_bbru_vp4_fixes",
+  "version": "1.0.0",
+  "private": true,
+  "native": false,
+  "target": {
+    "mod": "Standout Enemies",
+    "version": "1.4.1",
+    "commit": "586a455ae52df5ca7c450dee0fa791afe3e64dd5"
+  },
+  "archive": {
+    "path": "dist/mod_bbru_vp4_fixes_1.0.0.zip",
+    "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+    "bytes": 2571
+  },
+  "two_packaging_runs": [
+    {
+      "path": "dist/a-mod_bbru_vp4_fixes_1.0.0.zip",
+      "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+      "bytes": 2571
+    },
+    {
+      "path": "dist/b-mod_bbru_vp4_fixes_1.0.0.zip",
+      "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+      "bytes": 2571
+    }
+  ],
+  "syntax_exit_code": 0,
+  "files": [
+    {
+      "path": "NOTICE.txt",
+      "sha256": "c99bb1dde9271cd6a735c160164399d1349c0bb0c0dec3a7d28d7ef192ff5ec0",
+      "bytes": 2340
+    },
+    {
+      "path": "scripts/!mods_preload/mod_bbru_vp4_fixes.nut",
+      "sha256": "162e7523bf10dc83cbbacd82087888cb4fb9f8dac521485ce5500871049bc73f",
+      "bytes": 2077
+    }
+  ],
+  "author_payload_modified": false,
+  "service_tests": {
+    "status": "passed_scope_qualified",
+    "receipt": "../integration/runs/fixes-real-hook-phase/results.json",
+    "receipt_sha256": "18335aa2c303da3a04e7096a8e089fcd39bfb262ef227585acd92f452f473b09",
+    "scenarios": 5,
+    "assertion_count": 62,
+    "all_exit_codes_zero": true,
+    "all_stderr_empty": true,
+    "native": false,
+    "scope": "Real Modern Hooks/legacy raw-hook phase/stdlib/Rosetta where present; synthetic actor/container/property/log/RNG boundary. Version1.4.2 is a registry fixture, not an actual future release."
+  },
+  "installed": false,
+  "published": false,
+  "source_review": {
+    "status": "accepted_with_scope_limits",
+    "independent_reviewer": "candidate_review",
+    "parent_preparer_readback": "source, checks_curse.nut, fixture boundaries, receipt and archive hash reviewed; root final patch review remains separate"
+  }
+}

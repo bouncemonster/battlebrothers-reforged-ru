@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "target_version": "1.4.1",
+  "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+  "upstream_failure_reproduced": true,
+  "focused_scenarios": 5,
+  "focused_assertions": 62,
+  "focused_platform": "Linux",
+  "vendor_archive_modified": false,
+  "checks": [
+    "visible and hidden resisting actor",
+    "failed roll and non-resistant actor",
+    "RNG call count",
+    "existing Russian translation",
+    "other locale",
+    "Rosetta absent",
+    "wrong Standout version"
+  ]
+}

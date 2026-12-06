@@ -1,0 +1,37 @@
+{
+  "repository": "https://github.com/Suor/battle-brothers-mods.git",
+  "refs": {
+    "standout-enemies-1.4.1": "586a455ae52df5ca7c450dee0fa791afe3e64dd5",
+    "retinue-ups-1.3.0": "44c341f2ad7d9c72a16bf8eed68cbc34a3ca1b5c",
+    "ac-2.1": "46d214cf3f375df56d791fa7cbb45a0dadbd4912",
+    "camps-3.6.1": "ae4900d8402310fc8a512bec96ff34cefe9af400",
+    "background-perks-2.6.2": "c55672f8813543a75ecfbed1a7a37c3466c57f56",
+    "hackflows-perks-1.6.3": "f1362065e587ba973f0166be339c8df1413c38fe"
+  },
+  "tool_repositories": [
+    {
+      "key": "rosetta",
+      "repository": "https://github.com/Suor/battle-brothers-rosetta.git",
+      "tag": "0.5.0",
+      "commit": "dde98e99fd95ed0e7474a4328555144b4e913678"
+    },
+    {
+      "key": "stdlib",
+      "repository": "https://github.com/Suor/battle-brothers-stdlib.git",
+      "tag": "2.6",
+      "commit": "3dfaa3ae85462aeb0f5892d3475102ce5a1bd50e"
+    }
+  ],
+  "squirrel": {
+    "version": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (64 bits)",
+    "source_url": "https://downloads.sourceforge.net/project/squirrel/squirrel3/squirrel%203.0.7%20stable/squirrel_3_0_7_stable.tar.gz",
+    "source_sha256": "c7c2548e2d2d74116303445118e197f585a3a5e6bde06fdfe668c05b1cb43fa2",
+    "build_command": [
+      "make",
+      "sq64"
+    ],
+    "binary": "toolchain/squirrel-3.0.7/SQUIRREL3/bin/sq",
+    "binary_sha256": "a0380c59b28159b42b469cf9eeb8b1499c4e802e804395dcf666a9ccb20bb99a",
+    "provenance_note": "The official GitHub history has no 3.0.7 tag; the official SourceForge 3.0.7 stable source distribution is pinned instead."
+  }
+}

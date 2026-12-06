@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
+  "bytes": 12202,
+  "new_unique_pairs": 57,
+  "source_records": 60,
+  "literal_pairs": 51,
+  "pattern_pairs": 6,
+  "baseline_pairs_preserved": 8,
+  "regression_cases": 65,
+  "locale_off_cases": 65,
+  "isolated_paired_assertions": 106,
+  "dependency_guard_scenarios": 6,
+  "builder_tests": 7,
+  "isolated_platforms": [
+    "Linux",
+    "Windows"
+  ],
+  "private_corpus_sha256": "ff01800ded67d1089e249ba65416b6dc574e7ccedd0730a8294416fa61ac4a49",
+  "regression_corpus_sha256": "37e8212e2e24d12279a239201d5cc2addcabd8fb997734c7577883a7ef62dd08"
+}

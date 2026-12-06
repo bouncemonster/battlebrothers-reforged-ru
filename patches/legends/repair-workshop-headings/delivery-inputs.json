@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "round": 484,
+  "owner": "bbru-legends027-headers-20261206",
+  "profile_id": "legends025",
+  "candidate": "Legends027",
+  "old_candidate": "Legends026",
+  "module_version": "0.1.26",
+  "launcher_sha256": "402743ba1588d7c507f30f45eecb9b4e6a788832d055506448f8a56718e6e916",
+  "expected_config_sha256": "f2e768f2ca5f3c09eacc2c8f0cb8d4f4243653f773576701c43af77c4ee4fed7",
+  "predecessor": {
+    "receipt": "updates/483-rf472/delivery.json",
+    "round": 483,
+    "candidate": "RF472",
+    "profile_id": "rf393",
+    "installed_sha256": {
+      "mod_reforged_core-0.9.3.zip": "94f7acf52f921266e7308d1016a76339613642d3f7ddb4576d705119c0b1a2ab",
+      "mod_zzz_bbru_reforged_0.9.3-51.zip": "5b80dfc944d8ee460d4fcb4f8d802540848cf9c6b39b4b34f71d15cfbd6ec072"
+    }
+  },
+  "expected_before": {
+    "data_003.dat": "17f10219d26f616351c268a2ae9a43df5f506e690bd96a63fa72308af2b6f6d6",
+    "data_010.dat": "b2934459ace570d91850fe21b903455287824a1e28087d95c22fcd3d2ebd026e",
+    "mod_legends-19.4.23.zip": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+    "mod_legends-assets-19.4.23.zip": "fc5546becd1b7cc909a06e9b7db5b7262dc31ba5c70a7701dddf163e08da1473",
+    "mod_msu-1.9.0.zip": "617af64bd4b354408b91f8b8618f94f664491edcd2cf4649b8ad52673c81b37b",
+    "data_004.dat": "c65490cfd816e9b1a57ea1da1df750c850fd4ba7e8d2d4633f75bdfa1beacf0f",
+    "data_006.dat": "9c41633d2ab36b14d8e6b07689ae1d5d1a2300ea37d40b2bcaea17e001aa2506",
+    "mod_modern_hooks-0.7.0.zip": "921634e1c13a893c527bcf2f1d92e30c87922fc6eb277a8ce31650ecc0883b52",
+    "data_001.dat": "3621875b5d76d0dcad7838aa2a72406cb65fcc5f9134f8d7ab6a21ed64fddbfd",
+    "data_008.dat": "1be9278fedb1b2f05a4c4357636972d989ef747b263e29a3c47caa27a29c0d4e",
+    "mod_bbru_legends_ru-19.4.23-0.1.25.zip": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188"
+  },
+  "expected_after": {
+    "data_003.dat": "17f10219d26f616351c268a2ae9a43df5f506e690bd96a63fa72308af2b6f6d6",
+    "data_010.dat": "b2934459ace570d91850fe21b903455287824a1e28087d95c22fcd3d2ebd026e",
+    "mod_legends-19.4.23.zip": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+    "mod_legends-assets-19.4.23.zip": "fc5546becd1b7cc909a06e9b7db5b7262dc31ba5c70a7701dddf163e08da1473",
+    "mod_msu-1.9.0.zip": "617af64bd4b354408b91f8b8618f94f664491edcd2cf4649b8ad52673c81b37b",
+    "data_004.dat": "c65490cfd816e9b1a57ea1da1df750c850fd4ba7e8d2d4633f75bdfa1beacf0f",
+    "data_006.dat": "9c41633d2ab36b14d8e6b07689ae1d5d1a2300ea37d40b2bcaea17e001aa2506",
+    "mod_modern_hooks-0.7.0.zip": "921634e1c13a893c527bcf2f1d92e30c87922fc6eb277a8ce31650ecc0883b52",
+    "data_001.dat": "3621875b5d76d0dcad7838aa2a72406cb65fcc5f9134f8d7ab6a21ed64fddbfd",
+    "data_008.dat": "1be9278fedb1b2f05a4c4357636972d989ef747b263e29a3c47caa27a29c0d4e",
+    "mod_bbru_legends_ru-19.4.23-0.1.26.zip": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967"
+  },
+  "payload": {
+    "old_target": "mod_bbru_legends_ru-19.4.23-0.1.25.zip",
+    "target": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+    "file": "Legends027_mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+    "before_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+    "sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+    "bytes": 244945
+  },
+  "profile_metadata": {
+    "label": "Legends 027 · 19.4.23 · тестовая",
+    "details": [
+      "Legends 19.4.23 и частный перевод 027 (модуль 0.1.26).",
+      "В версии 027 переведены 4 заголовка разделов ремонта и мастерской: «Запас», «Ремонт», «Разбор».",
+      "Лагерь и легендарные места: 51 из 51 полей учтённой группы переведено (100%). Общий процент перевода не измерен. Прежняя отдельная папка сохранений сохранена."
+    ],
+    "menu_lines": [
+      "Legends 027 · RU 0.1.26",
+      "Ремонт и мастерская: 4 заголовка",
+      "Лагерь и места: 51/51 (100%)",
+      "Общий процент перевода не измерен"
+    ],
+    "window_title": "BBRU-Legends027"
+  },
+  "build_evidence": {
+    "receipt_sha256": "85f7bfb064d7e7eb2bc888d1bbf73f7216e74c922eddd34a0e83698ca3bb8741",
+    "recipe_sha256": "166df4790c4d60ad36d352c2ac5ecd5bf526a234a485c19d8a1dc787b23214b4",
+    "member_count": 21,
+    "changed_members": 2,
+    "unchanged_members": 19
+  },
+  "acceptance": {
+    "translated_headers": 4,
+    "unique_source_strings": 3,
+    "previous_group_coverage": "51/51 unchanged",
+    "whole_translation_coverage": "not measured",
+    "native_verified": false
+  }
+}

@@ -7,7 +7,7 @@
 | [Original + DLC](https://bb-reforged-ru.pages.dev/mods/original/) | Закрытый Original 471 на ZoG 2.94. Установщик и откат проверены в Windows и SteamOS. |
 | [Vanilla+](https://bb-reforged-ru.pages.dev/collections/vanilla-plus/) | Закрытый VP2 на Original 452. Установка и откат проверены в Windows и SteamOS. |
 | [Reforged](https://bb-reforged-ru.pages.dev/mods/reforged/) | Публичная бета `0.9.3-52`. Закрытый RF472 прошёл файловый цикл в Windows и SteamOS. Подготовлено обновление действующего профиля RF393; установка RF472 ожидается. |
-| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Закрытый Legends 026 (модуль 0.1.25) установлен на Steam Deck. В Coherent при 1920×1080 подзаголовок палатки командира показан полностью. Проверка 1280×800 остаётся открытой. |
+| [Legends](https://bb-reforged-ru.pages.dev/mods/legends/) | Подготовлен Legends 027 (0.1.26): четыре заголовка ремонта и мастерской; сборки Windows/Linux совпали, браузерная проверка и независимое ревью пройдены. Точный модуль размещён для будущей установки на Steam Deck; установленным остаётся 026 (0.1.25). Игровая проверка 027 ожидается. |
 
 [Сайт проекта](https://bb-reforged-ru.pages.dev/) · [Руководства в Steam](https://bb-reforged-ru.pages.dev/guides/steam/) · [Отдельные фиксы](https://bb-reforged-ru.pages.dev/fixes/) · [Журнал проекта](https://bb-reforged-ru.pages.dev/changelog/)
 
@@ -18,6 +18,16 @@
 Состояние раунда 483 — подготовлено, установка ожидается. Прежняя загрузка RF472 в проходе 479 подтверждает запуск, но не подсказку предлагаемого городского контракта: тогда курсор был наведён на другой элемент мира. Эта проверка ещё предстоит. Общий процент перевода не измерен.
 
 [Авторский код доставки и точные входы](patches/reforged/player-rf472/) · [Обновление 483](site/changelog/483.md) · [Правила доставки раундов](docs/DELIVERY_ROUNDS.md)
+
+## Авторская правка Legends 027
+
+В двух панелях переведены четыре заголовка: Repair — «Запас» и «Ремонт», Workshop — «Запас» и «Разбор». Модуль 0.1.26 собран в Windows и Linux с одинаковыми байтами: 244 945 байт, 21 файл, 2 изменены и 19 побайтно прежние.
+
+В Windows Chrome при 1280×800 и 1920×1080 переведены и полностью видны все четыре заголовка. В восьми случаях прежнего и нового вариантов прошли 112 проверок поведения; ошибок JavaScript нет. Независимое ревью итоговой правки пройдено. Это браузерный стенд; игровой сценарий Coherent ещё не проверен.
+
+Точный модуль 027 размещён на Steam Deck для будущей установки, его SHA-256 прочитан обратно и совпал. Установленным остаётся Legends 026 / 0.1.25. Раунд 484 ожидает установки и игрового сценария; открытый раунд Reforged 483 сохранён.
+
+[Исходник и рецепт](patches/legends/repair-workshop-headings/README.md) · [Манифест](patches/legends/repair-workshop-headings/source-manifest.json) · [Проверки и границы результата](patches/legends/repair-workshop-headings/verification.json) · [Журнал 484](site/changelog/484.md)
 
 ## Авторская правка Legends 026
 

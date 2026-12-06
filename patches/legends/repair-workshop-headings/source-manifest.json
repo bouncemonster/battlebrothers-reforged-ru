@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "round": 484,
+  "candidate": "027",
+  "variant": "V2",
+  "module_version": "0.1.26",
+  "upstream_version": "19.4.23",
+  "scope": "four_repair_workshop_column_headers_and_module_version",
+  "baseline": {
+    "candidate": "026",
+    "module": "mod_bbru_legends_ru-19.4.23-0.1.25.zip",
+    "sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+    "bytes": 244112
+  },
+  "output": {
+    "module": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+    "sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+    "bytes": 244945,
+    "archive_members": 21,
+    "changed_members": 2,
+    "unchanged_members": 19
+  },
+  "authored_files": [
+    {
+      "path": "fix.patch",
+      "sha256": "5acf465aedc15605c9ba832df487fd6084c815d2cc9ad4d9f7e96f3fbc606412",
+      "bytes": 2083
+    },
+    {
+      "path": "build_legends027.py",
+      "sha256": "166df4790c4d60ad36d352c2ac5ecd5bf526a234a485c19d8a1dc787b23214b4",
+      "bytes": 9292
+    }
+  ],
+  "changed_members": [
+    {
+      "path": "scripts/!mods_preload/zzz_bbru_legends_ru.nut",
+      "before_sha256": "81a44a6d716e213d0ce633dba570ecacba5ddac68f27c22c6946e77c6518812d",
+      "after_sha256": "8a017d79bd97e07e820179dce86cb027bd889ff27b88855feac3caa34f827a09",
+      "changed": true,
+      "before_bytes": 5972,
+      "bytes": 5972
+    },
+    {
+      "path": "ui/mods/bbru/legends_ru_camp_labels.js",
+      "before_sha256": "4488c29bdb222ea8cffc7d7d21233ae5ec615886a755e30fe9d5e2ea3d431a5c",
+      "after_sha256": "c2e80c2fa62f39a2db1d34975ee729732d3928caddebcb3cd19f1012025dfb54",
+      "changed": true,
+      "before_bytes": 10984,
+      "bytes": 11817
+    }
+  ],
+  "header_translations": [
+    {
+      "dialog": "Repair",
+      "before": [
+        "Stash",
+        "Repairs"
+      ],
+      "after": [
+        "Запас",
+        "Ремонт"
+      ]
+    },
+    {
+      "dialog": "Workshop",
+      "before": [
+        "Stash",
+        "Salvage"
+      ],
+      "after": [
+        "Запас",
+        "Разбор"
+      ]
+    }
+  ],
+  "upstream_core_archive_sha256": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+  "build_receipt_sha256": "85f7bfb064d7e7eb2bc888d1bbf73f7216e74c922eddd34a0e83698ca3bb8741",
+  "install_archive_published": false,
+  "delivery_preparation_files": [
+    {
+      "path": "update_legends027.py",
+      "sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+      "bytes": 19423
+    },
+    {
+      "path": "delivery-inputs.json",
+      "sha256": "b2cec14a41217be0280f133dc82bc9825277a69dd135875ca8ef2f0b5024be38",
+      "bytes": 4762
+    }
+  ]
+}

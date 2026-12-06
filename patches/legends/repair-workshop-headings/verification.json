@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "round": 484,
+  "candidate": "027",
+  "variant": "V2",
+  "module_version": "0.1.26",
+  "module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+  "build": {
+    "platforms": [
+      "Windows",
+      "Linux"
+    ],
+    "outputs_identical": true,
+    "module_bytes": 244945,
+    "archive_members": 21,
+    "changed_members": 2,
+    "unchanged_members": 19,
+    "input_crc_verified": true,
+    "output_crc_verified": true,
+    "inventory_preserved": true,
+    "inventory_order_preserved": true,
+    "recipe_sha256": "166df4790c4d60ad36d352c2ac5ecd5bf526a234a485c19d8a1dc787b23214b4"
+  },
+  "browser": {
+    "platform": "Windows",
+    "engine": "Google Chrome",
+    "version": "158.0.8127.108",
+    "scope": "exact_target_headers_and_effective_styles_fonts",
+    "viewports": [
+      "1280x800",
+      "1920x1080"
+    ],
+    "header_occurrences": 4,
+    "counts_by_viewport": {
+      "1280x800": {
+        "026": 0,
+        "027": 4
+      },
+      "1920x1080": {
+        "026": 0,
+        "027": 4
+      }
+    },
+    "candidate_headers_fully_visible": true,
+    "guard_checks_passed": 112,
+    "guard_checks_total": 112,
+    "page_errors": 0,
+    "css_geometry_overrides": [],
+    "non_header_widgets_backend_bridge_and_animation_timing_substituted": true,
+    "native_coherent_verified": false,
+    "scope_limit": "Exact target headers and their effective styles/fonts; non-header widgets, backend bridge, and animation timing substituted. This is not native Coherent acceptance."
+  },
+  "browser_cases": [
+    {
+      "variant": "026",
+      "screen": "Repair",
+      "viewport": "1280x800",
+      "header_texts": [
+        "Stash",
+        "Repairs"
+      ],
+      "localized_count": 0,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "733becbbe567872c8c7e64c14e62e1e85377bf6339f101a4ae6557ae96cf9b7c",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    },
+    {
+      "variant": "027",
+      "screen": "Repair",
+      "viewport": "1280x800",
+      "header_texts": [
+        "Запас",
+        "Ремонт"
+      ],
+      "localized_count": 2,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "4fdfee8fd0e69b7ba161f39837cc768b52378afa4da41d201216196e2c85bf1c",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    },
+    {
+      "variant": "026",
+      "screen": "Workshop",
+      "viewport": "1280x800",
+      "header_texts": [
+        "Stash",
+        "Salvage"
+      ],
+      "localized_count": 0,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "ffcfa722eb841293bb01b319f2d1b3c10595e8f9373d3798c11d9e743178268c",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    },
+    {
+      "variant": "027",
+      "screen": "Workshop",
+      "viewport": "1280x800",
+      "header_texts": [
+        "Запас",
+        "Разбор"
+      ],
+      "localized_count": 2,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "e87b16f03b84b4dafcceed93acbcac0c564039f0a4714d2655720d8d1177b0e5",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    },
+    {
+      "variant": "026",
+      "screen": "Repair",
+      "viewport": "1920x1080",
+      "header_texts": [
+        "Stash",
+        "Repairs"
+      ],
+      "localized_count": 0,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "c673b01c6061746314d44fe45da97c35949026e4cb05626c0ec8a12381eb6a6b",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    },
+    {
+      "variant": "027",
+      "screen": "Repair",
+      "viewport": "1920x1080",
+      "header_texts": [
+        "Запас",
+        "Ремонт"
+      ],
+      "localized_count": 2,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "881f1420eab3d9be49e52ea5533a9a49dbb63fa4ea083aec583fe76991c9e161",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    },
+    {
+      "variant": "026",
+      "screen": "Workshop",
+      "viewport": "1920x1080",
+      "header_texts": [
+        "Stash",
+        "Salvage"
+      ],
+      "localized_count": 0,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "b2028f9a91135e71861760c542e973c72452fa2b1669a84772e86dcffc18b0a8",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    },
+    {
+      "variant": "027",
+      "screen": "Workshop",
+      "viewport": "1920x1080",
+      "header_texts": [
+        "Запас",
+        "Разбор"
+      ],
+      "localized_count": 2,
+      "fully_visible": true,
+      "page_errors": 0,
+      "screenshot_sha256": "a2dee0a86f9c44cc6fca817ab1c16ca93b74298b22e582dce7b49c92316f4f9e",
+      "guard_checks_passed": 14,
+      "guard_checks_total": 14
+    }
+  ],
+  "review_regression": {
+    "issue": "stock descendant lookup could select nested peer content before the direct dialog content",
+    "red_reproduced": true,
+    "v2_uses_direct_dialog_content": true,
+    "nested_peer_text_preserved": true,
+    "guard_names": [
+      "ru-disabled-at-create-preserves-en",
+      "repeated-show-load-keeps-labels-and-node-identity",
+      "ru-to-en-restores-owned-text",
+      "en-to-ru-reapplies",
+      "unknown-text-unchanged",
+      "nested-markup-unchanged",
+      "detached-header-unchanged-and-missing-column-safe",
+      "multiple-matching-headers-unchanged",
+      "overridden-finder-ignored-own-headers-translated",
+      "nested-peer-header-content-untouched",
+      "nested-peer-tab-container-content-untouched",
+      "multiple-direct-content-containers-untouched",
+      "missing-direct-content-preserves-nested-peer",
+      "disable-preserves-peer-edit"
+    ]
+  },
+  "independent_code_review": {
+    "status": "passed",
+    "variant": "V2",
+    "scope": "authored_overlay_patch_recipe_exact_rebuild_and_browser_regression",
+    "reviewed_module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+    "reviewed_recipe_sha256": "166df4790c4d60ad36d352c2ac5ecd5bf526a234a485c19d8a1dc787b23214b4",
+    "reviewed_patch_sha256": "5acf465aedc15605c9ba832df487fd6084c815d2cc9ad4d9f7e96f3fbc606412",
+    "exact_zip_reproduced": true,
+    "patch_applied_without_fuzz": true,
+    "nested_peer_counterexample_closed": true,
+    "native_game_exercised": false
+  },
+  "native": {
+    "status": "not_started",
+    "game_run": false,
+    "coherent_verified": false,
+    "repair_workshop_headers_accepted": false
+  },
+  "source_receipt_sha256": {
+    "build": "85f7bfb064d7e7eb2bc888d1bbf73f7216e74c922eddd34a0e83698ca3bb8741",
+    "browser_green": "99c62de96e4b6846feb19d01052256344318406f0c3cd31314c4fbe379ebe744",
+    "review_red": "59a534b522272f9a11a6456c05108d9e6d523ce47c62bb9dbe3a81edb0fbb7b0"
+  },
+  "whole_game_accepted": false,
+  "round_complete": false,
+  "delivery_stage": {
+    "state": "staged_waiting_game_slot_and_predecessor",
+    "installation_status": "awaiting_installation",
+    "platform": "SteamOS",
+    "staged": true,
+    "staged_at_utc": "2026-12-06T10:10:48.066525Z",
+    "staged_module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+    "staged_module_bytes": 244945,
+    "stage_readback_sha256_matches": true,
+    "installed": false,
+    "installed_candidate": "026",
+    "installed_module_version": "0.1.25",
+    "installed_module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+    "native_run_started": false,
+    "round_complete": false,
+    "dependency_round": 483,
+    "stage_readback_pins_verified": 4,
+    "stage_readback_pins_total": 4,
+    "delivery_manifest_path": "patches/legends/repair-workshop-headings/delivery-manifest.json"
+  },
+  "delivery_preparation": {
+    "status": "staged_waiting_game_slot_and_predecessor",
+    "updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+    "inputs_sha256": "b2cec14a41217be0280f133dc82bc9825277a69dd135875ca8ef2f0b5024be38",
+    "stage_at_utc": "2026-12-06T10:10:48.066525Z",
+    "stage_readback": {
+      "pins_verified": 4,
+      "pins_total": 4,
+      "scope": "updater_specification_module_and_private_native_helper",
+      "configuration_unchanged": true,
+      "observed_configuration_sha256": "c7ba8893ad65f3caf91094ec32b01505a66801b647fb224f63d1ed4465574eab"
+    },
+    "dependency_round": 483,
+    "transaction_checks": {
+      "passed": 17,
+      "total": 17,
+      "scope": "temporary_real_files_with_simulated_FUSE_launcher_and_savepath_boundaries",
+      "FUSE_boundary_simulated": true,
+      "launcher_boundary_simulated": true,
+      "savepath_boundary_simulated": true,
+      "real_device_installation_exercised": false,
+      "native_game_exercised": false
+    },
+    "independent_code_review": {
+      "status": "passed",
+      "scope": "exact_updater_and_specification_transaction_checks",
+      "reviewed_updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+      "reviewed_inputs_sha256": "b2cec14a41217be0280f133dc82bc9825277a69dd135875ca8ef2f0b5024be38",
+      "native_game_exercised": false
+    },
+    "installed": false,
+    "native_run_started": false,
+    "native_verified": false,
+    "round_complete": false,
+    "evidence_file": "delivery-manifest.json"
+  }
+}

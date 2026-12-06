@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "round": 484,
+  "candidate": "027",
+  "module_version": "0.1.26",
+  "stable_storage_id": "legends025",
+  "module": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+  "module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+  "module_bytes": 244945,
+  "state": "staged_waiting_game_slot_and_predecessor",
+  "staged": true,
+  "staged_at_utc": "2026-12-06T10:10:48.066525Z",
+  "stage_readback": {
+    "pins_verified": 4,
+    "pins_total": 4,
+    "scope": "updater_specification_module_and_private_native_helper",
+    "configuration_unchanged": true,
+    "observed_configuration_sha256": "c7ba8893ad65f3caf91094ec32b01505a66801b647fb224f63d1ed4465574eab"
+  },
+  "installed": false,
+  "installed_candidate": "026",
+  "installed_module_version": "0.1.25",
+  "installed_module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+  "native_run_started": false,
+  "native_verified": false,
+  "round_complete": false,
+  "dependency_round": 483,
+  "required_configuration_sha256_after_predecessor": "f2e768f2ca5f3c09eacc2c8f0cb8d4f4243653f773576701c43af77c4ee4fed7",
+  "updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+  "inputs_sha256": "b2cec14a41217be0280f133dc82bc9825277a69dd135875ca8ef2f0b5024be38",
+  "transaction_checks": {
+    "passed": 17,
+    "total": 17,
+    "scope": "temporary_real_files_with_simulated_FUSE_launcher_and_savepath_boundaries",
+    "FUSE_boundary_simulated": true,
+    "launcher_boundary_simulated": true,
+    "savepath_boundary_simulated": true,
+    "real_device_installation_exercised": false,
+    "native_game_exercised": false
+  },
+  "independent_code_review": {
+    "status": "passed",
+    "scope": "exact_updater_and_specification_transaction_checks",
+    "reviewed_updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715",
+    "reviewed_inputs_sha256": "b2cec14a41217be0280f133dc82bc9825277a69dd135875ca8ef2f0b5024be38",
+    "native_game_exercised": false
+  },
+  "native_helper_published": false,
+  "install_archive_published": false
+}

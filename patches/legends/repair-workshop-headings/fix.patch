@@ -1,0 +1,39 @@
+--- a/ui/mods/bbru/legends_ru_camp_labels.js
++++ b/ui/mods/bbru/legends_ru_camp_labels.js
+@@ -93,6 +93,17 @@
+         }
+     }
+ 
++    function translateEquipmentHeaders(dialog, kind, enabled) {
++        if (typeof dialog.children !== 'function') return;
++        var contents = dialog.children('.content');
++        if (!contents || contents.length !== 1 || typeof contents.children !== 'function') return;
++        var stash = contents.children('.column.is-left').children('.row.is-header');
++        var queue = contents.children('.column.is-right').children('.row.is-header');
++        translateWorkLabel(dialog, stash, 'Stash', 'Запас', enabled);
++        if (kind === 'Repair') translateWorkLabel(dialog, queue, 'Repairs', 'Ремонт', enabled);
++        else translateWorkLabel(dialog, queue, 'Salvage', 'Разбор', enabled);
++    }
++
+     function translateCampHeader(dialog, data) {
+         if (typeof data.Background !== 'string' || !Array.isArray(data.Slots)) return;
+         var title = data.Title;
+@@ -134,6 +145,7 @@
+             var dialog = screen.mDialogContainer;
+             if (!dialog || dialog.length !== 1 || !dialog[0] || typeof dialog[0].contains !== 'function') return;
+             if (entry[0] === 'Crafting' || entry[0] === 'Healer') translateWorkLabels(dialog, screen, entry[0], enabled);
++            if (entry[0] === 'Repair' || entry[0] === 'Workshop') translateEquipmentHeaders(dialog, entry[0], enabled);
+             if (!enabled) return;
+             translateButton(dialog, screen.mLeaveButton, 'Leave', 'Выйти');
+             if (entry.length === 3) translate(dialogLabel(dialog, 'findDialogTitle'), entry[1], entry[2]);
+--- a/scripts/!mods_preload/zzz_bbru_legends_ru.nut
++++ b/scripts/!mods_preload/zzz_bbru_legends_ru.nut
+@@ -11,7 +11,7 @@
+ if ("BBRULegends" in root || ::Hooks.hasMod("mod_bbru_legends_ru")) return;
+ ::BBRULegends <- {
+     ID = "mod_bbru_legends_ru",
+-    Version = "0.1.25",
++    Version = "0.1.26",
+     Name = "Legends — русский перевод",
+     Enabled = true,
+     Installed = false,

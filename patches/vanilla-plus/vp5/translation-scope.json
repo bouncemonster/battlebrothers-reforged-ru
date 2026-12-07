@@ -1,0 +1,59 @@
+{
+  "accepted_delta_sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0",
+  "additional_sidebar_fields": 8,
+  "author_version": "2.18.1",
+  "count_unit": "Selected displayed fields; not total mod strings or a translation-completeness percentage.",
+  "installed": false,
+  "locale_complete": false,
+  "mechanical_fixes_not_counted_as_translations": [
+    "Faction-action restore matches the accepted review-fixed candidate.",
+    "UI and backend guards prevent transferring IsPlayerCharacter from the player roster into the garrison."
+  ],
+  "mod": "Stronghold",
+  "native_verified": false,
+  "previous_scoped_ru_fields": 217,
+  "profile": "VP5",
+  "public_vendor_payloads": false,
+  "schema": 1,
+  "scope": [
+    "Selected static Stronghold.Text fields, direct UI labels, sidebar/tooltips and structure display text from the accepted 217-field candidate.",
+    "Eight additional guarded sidebar ButtonName fields."
+  ],
+  "scoped_ru_fields": 225,
+  "sidebar_labels": [
+    {
+      "english": "Main",
+      "russian": "Обзор"
+    },
+    {
+      "english": "Visuals",
+      "russian": "Облик"
+    },
+    {
+      "english": "Warehouse",
+      "russian": "Склад"
+    },
+    {
+      "english": "Roster",
+      "russian": "Гарнизон"
+    },
+    {
+      "english": "Buildings",
+      "russian": "Здания"
+    },
+    {
+      "english": "Locations",
+      "russian": "Объекты"
+    },
+    {
+      "english": "Upgrade",
+      "russian": "Улучшение"
+    },
+    {
+      "english": "Misc",
+      "russian": "Разное"
+    }
+  ],
+  "source_sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358",
+  "verification_boundary": "The builder proves byte identity, input pins and safe package composition. Language consumers, native UI, game saves and gameplay require their own recorded checks."
+}

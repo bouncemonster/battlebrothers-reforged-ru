@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "round": 492,
+  "profile": "VP5",
+  "state": "prepared_delivery_pending",
+  "build": {
+    "sha256": "9c67ffa6afaeec8a5f46c007df4c647356aac0a86069e9d7f3d48b58bbfb8bca",
+    "bytes": 16289468,
+    "archive_count": 16,
+    "gameplay_mod_count": 8,
+    "framework_count": 5,
+    "preserved_own_modules": 3,
+    "vp4_archives_byte_unchanged": 15,
+    "identical_exact_windows_builds": 2,
+    "receipt_sha256": "b4770c9585d6848b533356b0f5e196d106afd0134c401ca393810dc43321385a",
+    "source_builder_sha256": "3a3c31d340988eebf14ae29b3256383dd72bf8b1d7adb78bd6a38ec91518d84d"
+  },
+  "stronghold": {
+    "added_members": 1,
+    "changed_members": 20,
+    "effective_members": 187,
+    "replaced_members": 19,
+    "source_members": 186,
+    "unchanged_members": 167,
+    "source_sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358",
+    "delta_sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0",
+    "delta_bytes": 65077,
+    "archive_sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e",
+    "archive_bytes": 10134359,
+    "staged": false,
+    "installed": false,
+    "native_verified": false,
+    "round_complete": false,
+    "locale_complete": false
+  },
+  "translation_inventory": {
+    "total": 225,
+    "breakdown": {
+      "static_js_dictionary_leaves": 132,
+      "sidebar_tooltips_and_titles": 23,
+      "structure_display_fields": 49,
+      "dynamic_slot_value": 1,
+      "direct_ui_new_values": 12,
+      "sidebar_button_names": 8
+    },
+    "count_policy": "Selected translation entries/fields in the audited inventory; reused table values and repeated direct Level expression are not new direct translations. This is not a unique-phrase total or full-mod coverage percentage.",
+    "direct_ui_sites_before_sidebar": 17,
+    "direct_ui_reused_table_values": 4,
+    "direct_ui_repeated_value": 1,
+    "locale": "Russian at startup; restart required for a locale change",
+    "complete": false,
+    "inventory_path": "translation-inventory.json",
+    "inventory_sha256": "4232840a675d089cff18e4763209457e9d6be8490359628fbd259327632adc8b"
+  },
+  "windows_vm": {
+    "receipt_sha256": "e77df3e1fbd68a5211d0484cd11064ff876bf192ce8f2ca7595bdec947c3a725",
+    "runner_sha256": "f4205e9ee206d03ed7e3a3e2be0dc130b730d3d67d012105a79f8b5bac9292d6",
+    "sq_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+    "harness_sha256": {
+      "harness.nut": "590883948334d52b190a5699b10db24c25c23e54c585498c8a1b5dfacf973f19",
+      "checks_xbe.nut": "c9f13ef4c4ac5f1940d641a7b603b15385461a06c66d3e66cc03dae76b963317",
+      "checks_vp4.nut": "43ece2c83fdc9ffb76294d816ff13417a51ab8528b226be04eec588ea39020c0",
+      "checks_curse.nut": "a6eb476f5b9837f29d6de59b540aff985685ec7759c66293b36a6922bb76743c"
+    },
+    "checks_pass": true,
+    "baseline_archive_count": 15,
+    "candidate_archive_count": 16,
+    "baseline_checks": 67,
+    "candidate_checks": 142,
+    "baseline_executed_sources": 190,
+    "candidate_executed_sources": 192,
+    "baseline_excludes_only": "mod_bbru_xbe_ru_1.0.0.zip",
+    "stderr_bytes": 0,
+    "loader_errors": 0,
+    "consumers": {
+      "hero_ui": {
+        "pass": true,
+        "stdout_sha256": "134b28a9de2a0974dcb27d46c36bc281690f9c914084d32ef6f9ed9aac4a2f56",
+        "stderr_bytes": 0
+      },
+      "sidebar": {
+        "pass": true,
+        "stdout_sha256": "95dff0fa1c0da2827f9d9fec8df0fdebbcb4b0d903d662389bf904cbe4b45934",
+        "stderr_bytes": 0
+      },
+      "hero_backend": {
+        "pass": true,
+        "stdout_sha256": "8633d57b2b1a2b8a94fd95f994f16e14d3521703cc82958617f6bc410558df20",
+        "stderr_bytes": 0
+      },
+      "faction_restore": {
+        "pass": true,
+        "stdout_sha256": "87a4d98d5b6f56be690c39e1d20f0687c227dd1ac78424986b95b334dcad3e6e",
+        "stderr_bytes": 0
+      }
+    },
+    "consumer_assertions": {
+      "faction_restore_candidate": 124,
+      "hero_backend_with_two_xbe_origins": 18,
+      "sidebar": 15
+    },
+    "synthetic_boundaries": [
+      "GameInfo, Time, Const enum/data and RNG",
+      "IO discovery/include and engine new/inherit",
+      "registered class prototypes, World/Tactical and DOM/SQ transports",
+      "MSU bootstrap narrowed to real registry/mod/settings/tooltips/keybinds; unrelated add-ons register sinks",
+      "Stronghold screen prototype loaded without native create/Coherent connection; JS registration is not browser execution order"
+    ]
+  },
+  "regressions": {
+    "reverse_hero_swap_reproduced": true,
+    "ui_and_backend_guard_accepted": true,
+    "faction_exception_failure_reproduced": true,
+    "restored_wrappers_total": 3,
+    "sidebar_missing_ru_buttons_fixed": 8,
+    "camps_player_base_does_not_create_spurious_artifact": true,
+    "stronghold_before_camps_queue": true,
+    "baseline_and_candidate_faction_checks": 248
+  },
+  "delivery": {
+    "staged": false,
+    "installed": false,
+    "native_game_verified": false,
+    "save_load_verified": false,
+    "round_complete": false,
+    "deck_writes": 0,
+    "last_confirmed_installed_profile": "VP1",
+    "last_confirmed_installed_base": "Original363",
+    "last_confirmed_legends": "029",
+    "legends031_delivery_first": true,
+    "resource_readback_at_utc": "2026-12-07T07:35:19Z",
+    "free_bytes": 13523349504,
+    "battle_brothers_installer_reserve_bytes": 21474836480,
+    "shortfall_before_payload_bytes": 7951486976,
+    "ssh_available_at_readback": true,
+    "current_game_lock_state": "not_rechecked_for_publication; acquire existing ownership and both locks before game work",
+    "mac_fresh_primary_connection_receipt": null,
+    "reason": "Battle Brothers installer reserve not met; existing profiles and QA donors preserved"
+  },
+  "public_vendor_payloads": false,
+  "locale_complete": false,
+  "compatibility_certified": false,
+  "independent_review": {
+    "verdict": "SCOPED_FIXES_AND_PACKAGE_REVIEW_PASS",
+    "receipt_sha256": "5c552f4972486caa2cece835734cf6ba4dfb139114c6f0e31d09831dbbd3db11",
+    "scope": [
+      "exact delta reconstruction and byte pins",
+      "safe complete package builder",
+      "actual loaders and consumers in bounded standalone fixtures",
+      "provided native Windows receipts and raw logs",
+      "225 logical selected fields"
+    ],
+    "evidence_hashes_verified": 17,
+    "independent_native_game_run": false,
+    "native_game_verified": false
+  }
+}

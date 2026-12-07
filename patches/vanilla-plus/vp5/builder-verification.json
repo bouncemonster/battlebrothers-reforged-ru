@@ -1,0 +1,210 @@
+{
+  "delivery": {
+    "installed": false,
+    "locale_complete": false,
+    "native_verified": false,
+    "round_complete": false,
+    "staged": false
+  },
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "zlib_build": "1.3.2",
+    "zlib_runtime": "1.3.2"
+  },
+  "exact_stronghold_reconstruction": {
+    "accepted_delta_full_bytes_match": true,
+    "all_source_and_output_member_pins": "recipe.json source_members and output_members, bound by public_files.recipe.json.sha256",
+    "byte_edits": 48,
+    "byte_identical": true,
+    "delta": {
+      "bytes": 65077,
+      "file": "Stronghold2181-review-fixed.private.zip",
+      "sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0"
+    },
+    "in_memory_builds": 2,
+    "member_counts": {
+      "added_members": 1,
+      "changed_members": 20,
+      "effective_members": 187,
+      "replaced_members": 19,
+      "source_members": 186,
+      "unchanged_members": 167
+    },
+    "output": {
+      "bytes": 10134359,
+      "file": "mod_stronghold_2.18.1_bbru_vp5.zip",
+      "sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e"
+    },
+    "status": "passed"
+  },
+  "full_pack_fixture": {
+    "all_fifteen_fixture_inputs_preserved_byte_for_byte": true,
+    "builds": 2,
+    "byte_identical": true,
+    "framework_count": 5,
+    "gameplay_mod_count": 8,
+    "preserved_own_modules": 3,
+    "proves_gameplay_compatibility": false,
+    "proves_real_vp4_inputs": false,
+    "real_stronghold_archive": true,
+    "resulting_archives": 16,
+    "status": "passed",
+    "synthetic_vp4_archives": 15
+  },
+  "full_private_vp5_package": {
+    "archive_bytes": null,
+    "archive_sha256": null,
+    "real_vp4_input_archives_available_in_this_run": false,
+    "status": "pending_exact_windows_build",
+    "verification_receipt": null
+  },
+  "known_limits": [
+    "The nine VP5 tests and nine unchanged VP4 tests are separate suites, not a native gameplay assertion count.",
+    "The full-package repeatability test uses fifteen synthetic VP4 archives and the real pinned Stronghold archive.",
+    "Real sixteen-archive construction, complete Hooks integration, localization consumers, game UI and save/load acceptance have separate receipts.",
+    "225 selected RU fields are a pinned scope count, not proof of complete translation."
+  ],
+  "profile": "VP5",
+  "public_files": {
+    "README.md": {
+      "bytes": 6573,
+      "sha256": "3438a22ae34ea5ac991853f8f2e9e59524c7c9131ca01011df40b02ef396dbdf"
+    },
+    "build.py": {
+      "bytes": 15039,
+      "sha256": "3a3c31d340988eebf14ae29b3256383dd72bf8b1d7adb78bd6a38ec91518d84d"
+    },
+    "recipe.json": {
+      "bytes": 177319,
+      "sha256": "ce79d2068cf453d0b8bef875f67c29755b105db3f5a8a2fc29b4c5ef34eda63c"
+    },
+    "test_build.py": {
+      "bytes": 9569,
+      "sha256": "e4522924119ee31f83e8cf778371766744b74c6c41a27e4aaafc7f2986e7331a"
+    },
+    "translation-scope.json": {
+      "bytes": 1868,
+      "sha256": "066287f6375c86114e2121b88b448fb9b6886311cd5cc85994de5d0da645e832"
+    }
+  },
+  "schema": 1,
+  "scope": "Public recipe and private Stronghold byte/package reconstruction; no installation or native game run.",
+  "source_pins": {
+    "accepted_private_delta": {
+      "bytes": 65077,
+      "sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0"
+    },
+    "stronghold_author_archive": {
+      "bytes": 10110064,
+      "sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358"
+    },
+    "unchanged_vp4_builder": {
+      "bytes": 7801,
+      "sha256": "25589c9230da153957230355962143769073c7582b1ecccd0a6e2e40d59632fa"
+    },
+    "vp4_manifest": {
+      "bytes": 5852,
+      "sha256": "23fbf7ee6c63896d74aa72229788fdde09764a4e7fc50b259014749935a4991e"
+    }
+  },
+  "stronghold_only_cli": {
+    "exit_code": 0,
+    "output_bytes": 10134359,
+    "output_sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e",
+    "stderr_empty": true
+  },
+  "unchanged_vp4_tests": {
+    "exit_code": 0,
+    "failed": 0,
+    "passed": 9,
+    "skipped": 0,
+    "test_count": 9,
+    "tests": [
+      {
+        "name": "test_case_alias_between_archives_is_rejected",
+        "status": "ok"
+      },
+      {
+        "name": "test_case_alias_inside_archive_is_rejected",
+        "status": "ok"
+      },
+      {
+        "name": "test_changed_input_is_rejected_before_output",
+        "status": "ok"
+      },
+      {
+        "name": "test_different_members_at_same_game_path_are_rejected",
+        "status": "ok"
+      },
+      {
+        "name": "test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation",
+        "status": "ok"
+      },
+      {
+        "name": "test_existing_deliverable_is_preserved",
+        "status": "ok"
+      },
+      {
+        "name": "test_input_name_cannot_escape_inputs_directory",
+        "status": "ok"
+      },
+      {
+        "name": "test_noncanonical_members_are_rejected_before_output",
+        "status": "ok"
+      },
+      {
+        "name": "test_validly_hashed_zip_with_traversal_is_rejected",
+        "status": "ok"
+      }
+    ],
+    "unittest_output": "test_case_alias_between_archives_is_rejected (test_build.PackTests.test_case_alias_between_archives_is_rejected) ... ok\ntest_case_alias_inside_archive_is_rejected (test_build.PackTests.test_case_alias_inside_archive_is_rejected) ... ok\ntest_changed_input_is_rejected_before_output (test_build.PackTests.test_changed_input_is_rejected_before_output) ... ok\ntest_different_members_at_same_game_path_are_rejected (test_build.PackTests.test_different_members_at_same_game_path_are_rejected) ... ok\ntest_exact_inputs_make_repeatable_pack_and_do_not_claim_installation (test_build.PackTests.test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation) ... ok\ntest_existing_deliverable_is_preserved (test_build.PackTests.test_existing_deliverable_is_preserved) ... ok\ntest_input_name_cannot_escape_inputs_directory (test_build.PackTests.test_input_name_cannot_escape_inputs_directory) ... ok\ntest_noncanonical_members_are_rejected_before_output (test_build.PackTests.test_noncanonical_members_are_rejected_before_output) ... ok\ntest_validly_hashed_zip_with_traversal_is_rejected (test_build.PackTests.test_validly_hashed_zip_with_traversal_is_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.007s\n\nOK\n"
+  },
+  "verified_at_utc": "2026-12-07T08:00:52.767754+00:00",
+  "vp5_tests": {
+    "exit_code": 0,
+    "failed": 0,
+    "passed": 9,
+    "skipped": 0,
+    "test_count": 9,
+    "tests": [
+      {
+        "name": "test_changed_author_archive_fails_before_output",
+        "status": "ok"
+      },
+      {
+        "name": "test_full_pack_fixture_keeps_fifteen_archives_and_false_delivery_flags",
+        "status": "ok"
+      },
+      {
+        "name": "test_recipe_reproduces_accepted_delta_twice_and_all_effective_bytes",
+        "status": "ok"
+      },
+      {
+        "name": "test_wrong_vp4_hash_fails_without_final_output",
+        "status": "ok"
+      },
+      {
+        "name": "test_exact_byte_edits_and_copy_source_preserve_originals",
+        "status": "ok"
+      },
+      {
+        "name": "test_existing_output_is_preserved_before_reading_inputs",
+        "status": "ok"
+      },
+      {
+        "name": "test_overlapping_out_of_bounds_and_wrong_removed_bytes_fail",
+        "status": "ok"
+      },
+      {
+        "name": "test_unsafe_or_case_alias_paths_fail",
+        "status": "ok"
+      },
+      {
+        "name": "test_wrong_source_and_wrong_target_pins_fail",
+        "status": "ok"
+      }
+    ],
+    "unittest_output": "test_changed_author_archive_fails_before_output (test_build.ExactReleaseTests.test_changed_author_archive_fails_before_output) ... ok\ntest_full_pack_fixture_keeps_fifteen_archives_and_false_delivery_flags (test_build.ExactReleaseTests.test_full_pack_fixture_keeps_fifteen_archives_and_false_delivery_flags) ... ok\ntest_recipe_reproduces_accepted_delta_twice_and_all_effective_bytes (test_build.ExactReleaseTests.test_recipe_reproduces_accepted_delta_twice_and_all_effective_bytes) ... ok\ntest_wrong_vp4_hash_fails_without_final_output (test_build.ExactReleaseTests.test_wrong_vp4_hash_fails_without_final_output) ... ok\ntest_exact_byte_edits_and_copy_source_preserve_originals (test_build.RecipeTests.test_exact_byte_edits_and_copy_source_preserve_originals) ... ok\ntest_existing_output_is_preserved_before_reading_inputs (test_build.RecipeTests.test_existing_output_is_preserved_before_reading_inputs) ... ok\ntest_overlapping_out_of_bounds_and_wrong_removed_bytes_fail (test_build.RecipeTests.test_overlapping_out_of_bounds_and_wrong_removed_bytes_fail) ... ok\ntest_unsafe_or_case_alias_paths_fail (test_build.RecipeTests.test_unsafe_or_case_alias_paths_fail) ... ok\ntest_wrong_source_and_wrong_target_pins_fail (test_build.RecipeTests.test_wrong_source_and_wrong_target_pins_fail) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 3.635s\n\nOK\n"
+  }
+}

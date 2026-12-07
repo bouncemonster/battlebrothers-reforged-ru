@@ -1,0 +1,2025 @@
+{
+  "base": "Original 471 / ZoG 2.94 / Battle Brothers 1.5.2.3",
+  "counts": {
+    "added_members": 1,
+    "changed_members": 20,
+    "effective_members": 187,
+    "replaced_members": 19,
+    "source_members": 186,
+    "unchanged_members": 167
+  },
+  "delta": {
+    "bytes": 65077,
+    "file": "Stronghold2181-review-fixed.private.zip",
+    "sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0"
+  },
+  "installed": false,
+  "locale_complete": false,
+  "native_verified": false,
+  "output": {
+    "bytes": 10134359,
+    "file": "mod_stronghold_2.18.1_bbru_vp5.zip",
+    "sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e"
+  },
+  "output_members": {
+    "brushes/stronghold_tactical.brush": {
+      "bytes": 212,
+      "sha256": "24e216604d44e31286fffc25412826918c74ffd0eff1467ae74d8396a2d47550"
+    },
+    "brushes/stronghold_worldmap.brush": {
+      "bytes": 15633,
+      "sha256": "0b5b047e2c98612ab64c2bb06a0fb615c23503377298db6d2cedbd5f434a82e5"
+    },
+    "gfx/skills/stronghold_well_fed.png": {
+      "bytes": 6031,
+      "sha256": "a830e0911097179b9dde305c9f6cc807de4f0257f411ec15bdc146981dcb1b6d"
+    },
+    "gfx/stronghold_tactical.png": {
+      "bytes": 6731,
+      "sha256": "66ea2783a3592a8288a3fe61d086ef6b057c587a8703a679b98b4cc70f0432d7"
+    },
+    "gfx/stronghold_worldmap.png": {
+      "bytes": 3844605,
+      "sha256": "a4096282a13634d042c626da2edd3d25d95d568756f5f3a44c232cc9507ae9e6"
+    },
+    "gfx/ui/locations/blast_furnace_location.png": {
+      "bytes": 46447,
+      "sha256": "5f333152a4dfa7560d3b178a1e38a24909a524021af19c051c771a0f49d85647"
+    },
+    "gfx/ui/locations/collector_location.png": {
+      "bytes": 59925,
+      "sha256": "998274ca24500f7311b6baf9187d4b325cca7e299f2cbce402c0df11e5fdc11d"
+    },
+    "gfx/ui/locations/fortified_outpost_location.png": {
+      "bytes": 86731,
+      "sha256": "1eb7cd38f5c9fdb5d9fbe04c373afccf1fc377218b03a81f0a629248bf5e1c9c"
+    },
+    "gfx/ui/locations/gold_mine_location.png": {
+      "bytes": 59804,
+      "sha256": "5d0707486187cad337d6db36f48bbbf5632bd15eedd6f4dca0a0762160884810"
+    },
+    "gfx/ui/locations/militia_trainingcamp_location.png": {
+      "bytes": 68506,
+      "sha256": "6b7a55fd70ec4e582a7a54c31bcf61e3d18148d791e5c9a71daa0ebb0cca77b3"
+    },
+    "gfx/ui/locations/ore_smelters_location.png": {
+      "bytes": 63011,
+      "sha256": "08a65355c02aca97d31c7910b60d6ab60856433b5764500a066a5d1a434d3f8b"
+    },
+    "gfx/ui/locations/stone_watchtower_location.png": {
+      "bytes": 60206,
+      "sha256": "d16f654a07a0a48605414ed689455f0722e27722ce2a01c89c7b44a5d12a5373"
+    },
+    "gfx/ui/locations/troop_quarters_location.png": {
+      "bytes": 86731,
+      "sha256": "1eb7cd38f5c9fdb5d9fbe04c373afccf1fc377218b03a81f0a629248bf5e1c9c"
+    },
+    "gfx/ui/locations/warehouse_location.png": {
+      "bytes": 78673,
+      "sha256": "0f5af249cac169b13bf726e2fc01ac001c47136b6e1f9d8d53c1769a705ff917"
+    },
+    "gfx/ui/locations/wheat_fields_location.png": {
+      "bytes": 63476,
+      "sha256": "4f40a8ebc4a46a0f66ec44147ba729cc8c04a548b27eef3f21aa6fd433d35c6b"
+    },
+    "gfx/ui/locations/workshop_location.png": {
+      "bytes": 56794,
+      "sha256": "f0edd674dab7fa1bd5e88f32212cdf6195521db33b7b8193167a3bf9c09281ae"
+    },
+    "gfx/ui/selection-gold.png": {
+      "bytes": 8618,
+      "sha256": "7ac63771c21ac871296aa92c04e4b08d80d570fe156a567eb6bf4ae1960b8407"
+    },
+    "gfx/ui/selection.png": {
+      "bytes": 8700,
+      "sha256": "48c6a2fd5bfd10911bf50c9ad6a8b30e0c496bbbfd111312409166b5b1e2bc8c"
+    },
+    "gfx/ui/settlement_sprites/figure_mercenary_01.png": {
+      "bytes": 13142,
+      "sha256": "e0832eb1d0daf175fd3da601d6195d0759076ef7de3ecedfa40e5128ff864853"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_01.png": {
+      "bytes": 71576,
+      "sha256": "5c6a94c19cc1cc177d5e2316ac64f644601f63470b5182e87cd41c13ba891b9f"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_02.png": {
+      "bytes": 75846,
+      "sha256": "044e831519cac5a2a92e30fbd6c2d68fbbec38c836a34f55b39fdb597835ad2e"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_03.png": {
+      "bytes": 99633,
+      "sha256": "c86b7dbf1d89d00c985348bb97d1b6be5a2f97d1efd565add68c5c3622974908"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_04.png": {
+      "bytes": 105811,
+      "sha256": "92aa4ec5c835a05b6c978850e490fbad1c1334def8d85d9fe92b8ffe784eafd5"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_01.png": {
+      "bytes": 55864,
+      "sha256": "145e727db64f1112ddd45f6136d865ab5b77f2c40fea6319a44d5db96db6c4bf"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_02.png": {
+      "bytes": 59597,
+      "sha256": "5447a36c5a0f793b2c92695562eec25b55832991f73c0d4a98a5200580b8e6fc"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_03.png": {
+      "bytes": 43881,
+      "sha256": "65bae1f6ac972597b52d07370f04787459ff1d1b17dbde4ad9d3be4ae9a4d801"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_04.png": {
+      "bytes": 36223,
+      "sha256": "d421c3a603327ba22707b0ede30dc1804e18c247d3dfe2c2ed09f541b82b5495"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_patrol.png": {
+      "bytes": 24161,
+      "sha256": "84b3c2c95447bc81cf81bd41770f692e71e7ebf366d755b2be15edebb4c33879"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_01.png": {
+      "bytes": 99009,
+      "sha256": "0441dece9395d815946942f01150bb9c839229b2b87906de339f84a6045cc33f"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_02.png": {
+      "bytes": 85369,
+      "sha256": "23e4bd50fa947c5d926d02c4ea9d90b0f9ca10d867eeeef08634bcbee2e9fe96"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_03.png": {
+      "bytes": 89516,
+      "sha256": "645c2f42bc23397e28e9a46b4bce50a585dfc6f332a8a373b33ffec14048de46"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_04.png": {
+      "bytes": 97931,
+      "sha256": "cd99170e37d528836e1550cd3cf2811cde1cc26a8332a204b4844577c7d8250a"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_houses_01.png": {
+      "bytes": 42181,
+      "sha256": "1febd1b3b69f6f6ae1c7308f1f67706d09d747526d4506cb23a734f01e8adb42"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_patrol.png": {
+      "bytes": 25036,
+      "sha256": "ca05ed5103ca7bcfaed0c778438423606d4005d953a034bddd12e7738d8d00d7"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_01.png": {
+      "bytes": 80682,
+      "sha256": "5f720a9a303a3df56093f1625e0201aa5a3f76a0ae923b128a34de8a45017542"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_02.png": {
+      "bytes": 78094,
+      "sha256": "96c12869889295aece1f75bb91ebf5b893d427c5d17df13317d905ff01f4cdf3"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_03.png": {
+      "bytes": 79102,
+      "sha256": "6684f423fa8b36092657492a913c994a1d4ae8151ba1fb9260f857f8064d2a64"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_04.png": {
+      "bytes": 75039,
+      "sha256": "b82f40bac03177cc338d41b9a7f2ff9afcd21eb4885c95ed12390913817161be"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_houses_01.png": {
+      "bytes": 53098,
+      "sha256": "57c2ce332ebf1b4155947a0dd4ae7d6da8d7a76133f931c929cc1f3f111fd2f3"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_patrol.png": {
+      "bytes": 24038,
+      "sha256": "2a6a3725e9127ae0257ad01caf454e928126e2e2f0a703df669787acc81b14ea"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_01.png": {
+      "bytes": 52644,
+      "sha256": "12ad3eeac50cfe8c88768a9c1cd052870cf48340aa06ff1fedc3ce6a68d3ccf5"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_02.png": {
+      "bytes": 52644,
+      "sha256": "12ad3eeac50cfe8c88768a9c1cd052870cf48340aa06ff1fedc3ce6a68d3ccf5"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_03.png": {
+      "bytes": 59238,
+      "sha256": "96073b3c77dfe0439fe98392ccbc373702c0c65647af5e5c3153199329ee45d3"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_04.png": {
+      "bytes": 49602,
+      "sha256": "1f28990750171aff105cbaca476cb121cd379ab7bdd3c6e3f43f7853c712cdc6"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_houses_01.png": {
+      "bytes": 81307,
+      "sha256": "c57ebd1f591564ba0a3e597ea77a146fe2e059fa70a15bb623d13d7e229677c1"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_patrol.png": {
+      "bytes": 24086,
+      "sha256": "b2e0a1af9d3d33ac556947c8ed443a6cc9e031c480bf82c840b323cedd068338"
+    },
+    "gfx/ui/settlement_sprites/stronghold_00.png": {
+      "bytes": 40015,
+      "sha256": "b927483a6452cefbee4705fb44b98052b291999b781d522e500d0fd5215577a3"
+    },
+    "gfx/ui/settlement_sprites/world_houses_03_01.png": {
+      "bytes": 86618,
+      "sha256": "1207f6cd83166abea29996bc6727560e40be40a4e8b863bf9a1c50002929ef32"
+    },
+    "gfx/ui/settlement_status/stronghold_overflow.png": {
+      "bytes": 5161,
+      "sha256": "f56f3a363ae0701c41a2ff8b14cd76d23bcfad7f60bc95cf22583e049929e80c"
+    },
+    "gfx/ui/settlements/stronghold_00.png": {
+      "bytes": 206225,
+      "sha256": "41243b1ab3de955cac022abe63a4cba3d310c76726b876f419ed450bd3bb0b0b"
+    },
+    "gfx/ui/settlements/stronghold_00_management.png": {
+      "bytes": 52057,
+      "sha256": "ded3f84ee8360bdf856f965b4243b8dceccaac9e59093df4c2927abde3524fd7"
+    },
+    "gfx/ui/settlements/stronghold_00_management_b.png": {
+      "bytes": 52016,
+      "sha256": "16d0b9f4fd651715605e3ce2f1c5365059398cbccb7eb669acef83ed353d483d"
+    },
+    "gfx/ui/settlements/stronghold_01_management.png": {
+      "bytes": 74533,
+      "sha256": "8bc9dbe93a9edd4f54703ed854919a6a164e48020bd41a1d61ea69fda332e14c"
+    },
+    "gfx/ui/settlements/stronghold_01_management_b.png": {
+      "bytes": 76197,
+      "sha256": "1872a58141dc62c7984468e21b46a17791fcc8b0604fe46c29e109edec2a1830"
+    },
+    "gfx/ui/settlements/stronghold_01_night_management.png": {
+      "bytes": 54500,
+      "sha256": "dc5fc69c9a3c7fc9df2fc967c4946da6b511c7bcf57edd6074ed160b82014f8d"
+    },
+    "gfx/ui/settlements/stronghold_01_night_management_b.png": {
+      "bytes": 55106,
+      "sha256": "cb5c78b924a93ab87d05a0b552884a4bdadaef2da10fe203da6d9d625c8f0d59"
+    },
+    "gfx/ui/settlements/stronghold_01_retinue.png": {
+      "bytes": 232620,
+      "sha256": "5ed01b096c63daf83f42fceaaacb1593e71601a9b1cdb15a229f41460165ddd4"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_management.png": {
+      "bytes": 83838,
+      "sha256": "3052d6c6e5d55d226506017a496c1c6b142c0bd2ad257edb2376976b151c907c"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_management_b.png": {
+      "bytes": 83718,
+      "sha256": "50e82cd83fdfd0dac43454a55388cb76cffab3e35da66ef601e74f945430fe3c"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_night_management.png": {
+      "bytes": 57576,
+      "sha256": "6ec9ee77298137c36c17106c627fba05a19904694198bfa33c54b6cf1bb16674"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_night_management_b.png": {
+      "bytes": 40128,
+      "sha256": "247ef004cf9f4705dedd89682654b33131f0611ebb759c15a0354337e749a7e7"
+    },
+    "gfx/ui/settlements/stronghold_02_management.png": {
+      "bytes": 77171,
+      "sha256": "2a10124978382cc046d7252e74e532e95058484de06ba462935fb592e921f3dc"
+    },
+    "gfx/ui/settlements/stronghold_02_management_b.png": {
+      "bytes": 78348,
+      "sha256": "db1f99b47a800a8162f4df7e49eeeed02c09c7b29d80fff014c59d4e5c497ca0"
+    },
+    "gfx/ui/settlements/stronghold_02_night_management.png": {
+      "bytes": 73471,
+      "sha256": "90b70b650bc46052ea45cde2178294ab7aa5799d9e244fb3acedb548f7ce5375"
+    },
+    "gfx/ui/settlements/stronghold_02_night_management_b.png": {
+      "bytes": 74145,
+      "sha256": "d6f2770b2187a0949568dccd6631323c59ff3535bb1171de28f466b679edc9e3"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_management.png": {
+      "bytes": 89938,
+      "sha256": "cfca27f03e25f011c4bb5d437ee5e5022070786b1c0f257da940b05dfc0be8f2"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_management_b.png": {
+      "bytes": 88392,
+      "sha256": "0490dff2e169e820c2341ab166f7503db8b7f3b38b5eba0ee97128b34bf5c91a"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_night_management.png": {
+      "bytes": 92047,
+      "sha256": "bb69488c392bc5fe44af04e283a8f42f2ecc71c1323a91e4134675d09887a452"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_night_management_b.png": {
+      "bytes": 92627,
+      "sha256": "be71beb17db60605a3a7f14f5469b859b58b37083d60080ea1f2797ad66912e7"
+    },
+    "gfx/ui/settlements/stronghold_03_management.png": {
+      "bytes": 82270,
+      "sha256": "c8c26e5f9e86178d97fe34a972a91699ebaefd250c588e7dc0bc582b8b5e82e3"
+    },
+    "gfx/ui/settlements/stronghold_03_management_b.png": {
+      "bytes": 83313,
+      "sha256": "c093820e6dfab00f196b96ab6d0eb906393353afadae89f878df8dbdc28676ea"
+    },
+    "gfx/ui/settlements/stronghold_03_night_management.png": {
+      "bytes": 75488,
+      "sha256": "fda048b0a0cbefaecafe7d72b03a7a0790ced8f57c7d1429ddad8d49cffc826b"
+    },
+    "gfx/ui/settlements/stronghold_03_night_management_b.png": {
+      "bytes": 76250,
+      "sha256": "4c5808193778d8ef770aeefb444518ee6667f62e70036d93f3ef97a6153b6e13"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_management.png": {
+      "bytes": 102222,
+      "sha256": "cf4c5ca9a1f78614e975ecf21b8fe7996213a84be562f980c63630b17470a3b7"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_management_b.png": {
+      "bytes": 102767,
+      "sha256": "ba4bebe27fb81a4fef1e1200039bd63950e90fedc6c7be953ff45cac476097b3"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_night_management.png": {
+      "bytes": 79926,
+      "sha256": "4afe9066c5ea046cace671c22e8126a29cd48eb48947570a79e499cb95049bc5"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_night_management_b.png": {
+      "bytes": 80731,
+      "sha256": "edd79906ceed550132e54133f1022496ea5fbd1dcf61248d3ea0eb37f198ca79"
+    },
+    "gfx/ui/settlements/townhall_01_management.png": {
+      "bytes": 1729,
+      "sha256": "a54a7a7022861600dd4ab1a4d0a512ad0b42644950c96d7624c4a257555c8044"
+    },
+    "gfx/ui/settlements/townhall_01_management_b.png": {
+      "bytes": 1723,
+      "sha256": "90e3cce6aa6b7144f70cfe6fb1e54aa90782261e982af6fc5257035b4129ab74"
+    },
+    "gfx/ui/settlements/townhall_01_night_management.png": {
+      "bytes": 1732,
+      "sha256": "8129a6849b4666cdb858d4231a4d3917b7def0a8b1c478addd323ac01b91829b"
+    },
+    "gfx/ui/settlements/townhall_01_night_management_b.png": {
+      "bytes": 1721,
+      "sha256": "93335d2a9731f1863c38e6ec918bb4d72afb15d605f3da1069333a933409f711"
+    },
+    "gfx/ui/settlements/townhall_01_snow_management.png": {
+      "bytes": 1729,
+      "sha256": "b9943ca64cfcc25475539e9cb57a0d654b611492e9f2de5e31397feebcb9ebea"
+    },
+    "gfx/ui/settlements/townhall_01_snow_management_b.png": {
+      "bytes": 1734,
+      "sha256": "6b683f30d1b8980c237fbc34de8d6173ba0596fbf9fb4ed0335670cf613a8fce"
+    },
+    "gfx/ui/settlements/townhall_01_snow_night_management.png": {
+      "bytes": 1726,
+      "sha256": "99a4b2bde0924f5231820efb5786e6fb2203d4a50668d38006b0e6a64c0cf4d6"
+    },
+    "gfx/ui/settlements/townhall_01_snow_night_management_b.png": {
+      "bytes": 1726,
+      "sha256": "32d988797c9ed1b7b396a49aa92ccc906440372717146151ee5cd12df61ceeae"
+    },
+    "gfx/ui/skin/button_02_inactive.png": {
+      "bytes": 2255,
+      "sha256": "c892ed0f73aa375f40adcc881baed27ba9388761b6976c624f0b8b43c4c663a3"
+    },
+    "gfx/ui/skin/custom_background_698_40.png": {
+      "bytes": 25463,
+      "sha256": "3fbfeffbab43242b7efb12dabad313b92b5cf1e0c206ec231b74a6c38aa5d26f"
+    },
+    "gfx/ui/skin/custom_background_698_40_disabled.png": {
+      "bytes": 10889,
+      "sha256": "2e2e83c6fa53f50b6642fe33d4e1f162f7c0fd3202157c1a54156de7f2921648"
+    },
+    "gfx/ui/skin/custom_background_698_40_selected.png": {
+      "bytes": 33374,
+      "sha256": "f19b0af5d0dae3a815386a982eb30133f4137a0acc5c0d25ab37f53e8e5df104"
+    },
+    "gfx/ui/skin/dialog_background_stronghold.png": {
+      "bytes": 1035886,
+      "sha256": "5c85dced9b4007249be08012b8602e798879eac1d8e3855ebdf6bbad1dfd8e62"
+    },
+    "gfx/ui/skin/line_gold_vertical.png": {
+      "bytes": 3864,
+      "sha256": "d0e183acb75f58a114c3ece4fac61bc3a8165b4500bbaa59760744c10daa7c89"
+    },
+    "gfx/ui/skin/small_icons.png": {
+      "bytes": 3088,
+      "sha256": "a3a8fa543e52f1c9cc3a39caf188d06944cc5af6992a8bc711c8a92e77979f50"
+    },
+    "gfx/ui/skin/switch_next.png": {
+      "bytes": 1872,
+      "sha256": "57ad45771906bafd54abe61b3f2b808ed68b9e3d6112ec940906f0bf35a87ec6"
+    },
+    "gfx/ui/skin/switch_previous.png": {
+      "bytes": 1802,
+      "sha256": "d69d354769b4e369de2fe9574e53ecafaa5fb4eb0a465562caa9a2112bb4e647"
+    },
+    "mod_stronghold/const/stronghold_base_visuals.nut": {
+      "bytes": 5006,
+      "sha256": "4632dbae90e21f2107b8d9a683bf9cba244dc6c2fbc39b8cd1816fd16a5729be"
+    },
+    "mod_stronghold/const/stronghold_building_defs.nut": {
+      "bytes": 4925,
+      "sha256": "07c095f9ef34ef22d2106c7928d79562b3bf290c13314ed8ab4efdc4c16e992c"
+    },
+    "mod_stronghold/const/stronghold_collector_items.nut": {
+      "bytes": 3343,
+      "sha256": "b99298252b0d0814ea3cade7666f6b82c48fc6921da6f2c13aaf753676562947"
+    },
+    "mod_stronghold/const/stronghold_faction_defs.nut": {
+      "bytes": 1784,
+      "sha256": "2de7d95f04059d1ddc8def033fb44d73921e29992db34272e82482d7c264e3fa"
+    },
+    "mod_stronghold/const/stronghold_flags.nut": {
+      "bytes": 609,
+      "sha256": "5aae7b88e9abd240e69e2b9b1e780cb868b39f065b67237d78fa4d2f1cbdff55"
+    },
+    "mod_stronghold/const/stronghold_location_defs.nut": {
+      "bytes": 2720,
+      "sha256": "ad6db0dd310b5434e1656316af49a10e7c2804e707c47972849385559ee4ab04"
+    },
+    "mod_stronghold/const/stronghold_settings_defs.nut": {
+      "bytes": 24016,
+      "sha256": "7d152bb9b8e0dc97f5c89ab65e09633fc9bbccd3d21da46f45bc65656989a960"
+    },
+    "mod_stronghold/const/stronghold_various.nut": {
+      "bytes": 7888,
+      "sha256": "dc661658d4f16818654cda5cda661345633732e548f4aa2e7d02e0ac080c607f"
+    },
+    "mod_stronghold/hooks/ai_world_attack.nut": {
+      "bytes": 654,
+      "sha256": "d2feb175401fc5ab2bea951c6535a06878848efe7bb6fb76f890e007a5451a29"
+    },
+    "mod_stronghold/hooks/asset_manager.nut": {
+      "bytes": 1292,
+      "sha256": "623c6a87a3fc7ec7bb9778bf7d59ff2b4025719f4cbf7af820ff8c543b45ff32"
+    },
+    "mod_stronghold/hooks/attached_location.nut": {
+      "bytes": 6162,
+      "sha256": "755edd3b62c9c3718eca94c23ba1c6723e51914b7aa04e09e816a641556d3503"
+    },
+    "mod_stronghold/hooks/blueprint.nut": {
+      "bytes": 3965,
+      "sha256": "6937264b2a1e8f3c6ba33f36244e17c915af1c1713bd4bd93077f3f65be17c1c"
+    },
+    "mod_stronghold/hooks/campfire_main_dialog_module.nut": {
+      "bytes": 319,
+      "sha256": "7ff6b04fb69ec4620b425db1e51b78cb39fa6f1ddffb5c6e51873105065fab2d"
+    },
+    "mod_stronghold/hooks/event_manager.nut": {
+      "bytes": 114,
+      "sha256": "2a9d6fc3444c9b141431ce64763abdb04c1cdb2d08d5c2040d62f1a0307adcbb"
+    },
+    "mod_stronghold/hooks/faction_action.nut": {
+      "bytes": 1744,
+      "sha256": "96692a403b227f35dfa4b12f3ebf591c0677e2b4d2a93175ed9e172d64e277a8"
+    },
+    "mod_stronghold/hooks/location.nut": {
+      "bytes": 590,
+      "sha256": "05fe6d86fc368aa55ee9acf3b7726b5dd37f8cb2bd707e7fa5c703937b0735d9"
+    },
+    "mod_stronghold/hooks/patrol_roads_action.nut": {
+      "bytes": 3298,
+      "sha256": "2cc71582673a0b25add2ec067cac279f855b8184a74a5e9c4cab8547a931338d"
+    },
+    "mod_stronghold/hooks/send_caravan_action.nut": {
+      "bytes": 1124,
+      "sha256": "11ffba4d5518c9a7ce5915c5dbd83156e0aee60eb61269e7ceea5d97d3de3364"
+    },
+    "mod_stronghold/hooks/tooltip_events.nut": {
+      "bytes": 5774,
+      "sha256": "31b7c7b227093c9717cc0d62da62807ab3003a4ce5b002f5e0a38f1744881367"
+    },
+    "mod_stronghold/hooks/unload_order.nut": {
+      "bytes": 751,
+      "sha256": "6ca6e57cbbc3d42eec8743958a54adffb31ca6030bee15fb51993e50f909e50c"
+    },
+    "mod_stronghold/hooks/world_campfire_screen.nut": {
+      "bytes": 344,
+      "sha256": "75c9dacb3b26e9e932a311554e84592414b9ba86960fe40e5651a9eca84da0c4"
+    },
+    "mod_stronghold/hooks/world_town_screen.nut": {
+      "bytes": 362,
+      "sha256": "06a14c6f498a4d6a0af61dbfd086875ec1f9980edc31478e2bd0095b0d103d42"
+    },
+    "mod_stronghold/keybinds.nut": {
+      "bytes": 387,
+      "sha256": "6e0b772310514ea5ab869356c169d83000023938f1685cb4fe3a6ec15c439b64"
+    },
+    "mod_stronghold/load.nut": {
+      "bytes": 327,
+      "sha256": "2f8ca1760875a8e94442f83a7e60552838cf5189fd3be0012872cbd689239bdd"
+    },
+    "mod_stronghold/stronghold_settings.nut": {
+      "bytes": 9108,
+      "sha256": "d8d3c739ed26015efe211edd32d81ba6af6c15a22a62acec97d7d49563b2bd7f"
+    },
+    "mod_stronghold/tooltips.nut": {
+      "bytes": 5933,
+      "sha256": "b9ba482a9ff4326811345b853082cd6ccc82093ba14ab5bbf3d159c0760d2006"
+    },
+    "mod_stronghold/vanilla_additions.nut": {
+      "bytes": 284,
+      "sha256": "dd55cb3290490f03fa2edc8231c406eb6b247dcad46e0ca74a3188cd6c95308a"
+    },
+    "scripts/!mods_preload/mod_stronghold.nut": {
+      "bytes": 1924,
+      "sha256": "c689ea2283bae02fe9fa01d7e1e2b21da14d01f749c90053465575dd0b765458"
+    },
+    "scripts/ai/world/orders/stronghold_destroy_order.nut": {
+      "bytes": 4085,
+      "sha256": "b9b6e36c6467e5af6680027d0702b5544d39b6784d35f3a386de8eedb4b3db25"
+    },
+    "scripts/ai/world/orders/stronghold_follow_order.nut": {
+      "bytes": 1647,
+      "sha256": "0b67ca06bd9acac381c6c680771f835700995d5aa768860b2aab4249aa00f209"
+    },
+    "scripts/ai/world/orders/stronghold_unload_gifts_order.nut": {
+      "bytes": 1898,
+      "sha256": "e8ededb357f004b1164dce60818f742e7653af2897e766ea8cd133f41420ffaa"
+    },
+    "scripts/ai/world/orders/stronghold_unload_order.nut": {
+      "bytes": 825,
+      "sha256": "e35f8ad48b8bcf2662c29bc9b41ec6de721ad518c23b05ec3ae71a8b5a5ce395"
+    },
+    "scripts/contracts/contracts/stronghold_defeat_assailant_contract.nut": {
+      "bytes": 15656,
+      "sha256": "1d3cf9b1c89a215f202b595d936a8dab191a0d05680f0f39aac59308b78caba0"
+    },
+    "scripts/contracts/contracts/stronghold_find_waterskin_recipe_contract.nut": {
+      "bytes": 9418,
+      "sha256": "9ba788e75e2d3acbd325e431d8acf421b72dffb78300a29aedf2bf2063f518ba"
+    },
+    "scripts/contracts/contracts/stronghold_free_mercenaries_contract.nut": {
+      "bytes": 18377,
+      "sha256": "dbf112b4e0a9018d7dc5e0138bdf30705adcb759472c76e8a1858e7169017b86"
+    },
+    "scripts/contracts/contracts/stronghold_free_trainer_contract.nut": {
+      "bytes": 15600,
+      "sha256": "e2cc3b2a2e9c694ebddfc188600155322275a9998952f7bb0cf934e0e27a689e"
+    },
+    "scripts/entity/world/attached_location/collector_location.nut": {
+      "bytes": 1232,
+      "sha256": "7fbd746c85580191fd51e9ec4dfde13e040ca7ee2aede11f5ba369971647cf86"
+    },
+    "scripts/entity/world/attached_location/troop_quarters_location.nut": {
+      "bytes": 2351,
+      "sha256": "458abcb2bb29b29a64322a5cc1a49e584a7c02b47fb7d7f6fb86c5c50cc4f03c"
+    },
+    "scripts/entity/world/attached_location/warehouse_location.nut": {
+      "bytes": 2940,
+      "sha256": "2ee4333f320d015d4c05afc2d5432c3b70afc428a838435d7e0a1f092828090c"
+    },
+    "scripts/entity/world/locations/legendary/stronghold_trainer_location.nut": {
+      "bytes": 809,
+      "sha256": "780920ec6dac82086c482b07a56af75f5c42a375dd741512b3a61d3bb7cb77cb"
+    },
+    "scripts/entity/world/locations/legendary/stronghold_waterskin_location.nut": {
+      "bytes": 2424,
+      "sha256": "c1457723db0c2d3c9dbce7d20a9270a25798cb6184bbef474147bdfbef3cb0ff"
+    },
+    "scripts/entity/world/settlements/buildings/stronghold_management_building.nut": {
+      "bytes": 992,
+      "sha256": "f7b9ab527abab840b68d84488c337ce101f90fdaf6b903ecf3cd295f20b46ebb"
+    },
+    "scripts/entity/world/settlements/situations/stronghold_overflow_situation.nut": {
+      "bytes": 553,
+      "sha256": "188ead1eb5b124af4dfdb5f663515e6bbd65376ca9b95ed7c563b7f80f4261d5"
+    },
+    "scripts/entity/world/settlements/situations/stronghold_well_supplied_ai_situation.nut": {
+      "bytes": 1181,
+      "sha256": "61563c8f129d0f77ca25f459e7735955d386f0bcd0f9e9760e31298c7bdd7320"
+    },
+    "scripts/entity/world/settlements/situations/stronghold_well_supplied_situation.nut": {
+      "bytes": 2321,
+      "sha256": "817ef02dde222869df5c924f0a07cb27abc9406f620fc7c051ef3415dd83a83e"
+    },
+    "scripts/entity/world/settlements/stronghold_hamlet.nut": {
+      "bytes": 5979,
+      "sha256": "aca33862b46a5fd5b54d234e2eab77d6113b5fa04ba781090a6eca38530ca822"
+    },
+    "scripts/entity/world/settlements/stronghold_player_base.nut": {
+      "bytes": 35816,
+      "sha256": "0c6e07d9ffea4e59ee0eff0d6a7d8834d8ec18d2cba00dd45e02771cafe37dcf"
+    },
+    "scripts/events/events/stronghold_attackers_event.nut": {
+      "bytes": 1541,
+      "sha256": "2ced78bccff76012f1ffc4e15066041501fea7e705a2e99eb3028e77eb56bb46"
+    },
+    "scripts/events/mod_stronghold/stronghold_caravan_gifts_event.nut": {
+      "bytes": 1454,
+      "sha256": "ebc3bfd5704948af279f3cf784351f2471e5aef62bb65c915a5433c503e31fea"
+    },
+    "scripts/events/mod_stronghold/stronghold_intro_event.nut": {
+      "bytes": 6859,
+      "sha256": "139a6d578cf302e8ade407d99f6a4d0c8e7aaf8c80c4c833749aa29c9c5dd9f2"
+    },
+    "scripts/factions/actions/stronghold_guard_base_action.nut": {
+      "bytes": 3717,
+      "sha256": "a8177e5df3bcf636de716ae86ba587729cbcc9ab54976eaa0bb77ba23e230d61"
+    },
+    "scripts/factions/actions/stronghold_patrol_roads_action.nut": {
+      "bytes": 3978,
+      "sha256": "534f94dbf9a3c732ee59208d25669c12447e80ac5f76a88c00b2f78282e58991"
+    },
+    "scripts/factions/actions/stronghold_send_attacker_action.nut": {
+      "bytes": 6160,
+      "sha256": "b2043f1558acda6d54174c4a6da3e89da82c00b80bcdf88e2647d9f3d0b37f19"
+    },
+    "scripts/factions/actions/stronghold_send_caravan_action.nut": {
+      "bytes": 4968,
+      "sha256": "dc7ef33391c85a7f1559d855256330843b5eef6e5dd9dacfb15a071e65079911"
+    },
+    "scripts/factions/stronghold_enemy_faction.nut": {
+      "bytes": 3382,
+      "sha256": "e0e3a1c4b6d86e7d7ed6e19dcd9b02175d7448f5c0e772c03109741854d67828"
+    },
+    "scripts/factions/stronghold_player_faction.nut": {
+      "bytes": 7743,
+      "sha256": "623235968a05f6ce63f0f47b9712bae6e0b4e8cef6e101e41f52e34583daa373"
+    },
+    "scripts/mapgen/templates/tactical/locations/stronghold_fortress_defense.nut": {
+      "bytes": 3142,
+      "sha256": "d7eaf261a17e3595a0c6f9f825e3cf842a9dc74916a5248b9c1d02b9ddf23519"
+    },
+    "scripts/skills/effects_world/stronghold_well_fed_effect.nut": {
+      "bytes": 2481,
+      "sha256": "f68aab491b27ff260fab31bcf61e0596a22c54d8ce10fd9a3cc5b913eb1fcb98"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_buildings_module.nut": {
+      "bytes": 12182,
+      "sha256": "afaad4a41730fb8e23747c1112b4f354a941fe1decdacbafd0f407453eceae5d"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_locations_module.nut": {
+      "bytes": 9756,
+      "sha256": "05830683a8c833ac0ec85c352992e61fd9e3d468c8cc59398c4c5b72b252d849"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_main_module.nut": {
+      "bytes": 1431,
+      "sha256": "33001eb8d0f17213419ae85c736d7633ac514fc7eb947b7f65e580b9cfb5d8cb"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_misc_module.nut": {
+      "bytes": 15614,
+      "sha256": "ba05df187d295fd8e267aed2473a364cecd16241390e2d3e7a526dcbcb13e973"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_module.nut": {
+      "bytes": 398,
+      "sha256": "bf51786c6c9725e4203edd5cba0e3991c5952cb8c79e78190fdabff165f4e4be"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_roster_module.nut": {
+      "bytes": 5713,
+      "sha256": "6b91bf50f36ca5213077a77c1eaf373c5213bfa90ace82c5fedebfc6f73ce428"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_stash_module.nut": {
+      "bytes": 7507,
+      "sha256": "0791217fbec2758b4ec3931d67123f15a89aa362f8a0b8848c107ebc4035af25"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_upgrade_module.nut": {
+      "bytes": 1848,
+      "sha256": "f018e322d49a0e61e170409a74feb447f0c3b4ca4f20dc534bc806622e3e60cf"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_visuals_module.nut": {
+      "bytes": 294,
+      "sha256": "c4a327515ac6e9abc85ec886b90eb02b696f1ee0e4491baf0d77862b3316a35d"
+    },
+    "scripts/ui/screens/stronghold/stronghold_screen.nut": {
+      "bytes": 13039,
+      "sha256": "fd8c7f2b0a3cd30a4f9adca70e7e9f354c69920328b76ba5ada3ea3b8e419be3"
+    },
+    "ui/mods/const/bbru_stronghold_text_ru.js": {
+      "bytes": 61257,
+      "sha256": "016ba6dab9a313ea27dbfc3621370bc7fffa1c52f7d394ca881043d71d967694"
+    },
+    "ui/mods/const/stronghold_text.js": {
+      "bytes": 13862,
+      "sha256": "73a85ea5acfcbe596c20b0b0916113c4a400190084a7942a57a0eae26f022fd0"
+    },
+    "ui/mods/dropdown.css": {
+      "bytes": 1265,
+      "sha256": "090f9ae72b09575f9eb6021c2702925001189e99808427c59b33192e4416d4f8"
+    },
+    "ui/mods/dropdown.js": {
+      "bytes": 3905,
+      "sha256": "1e2e3a512de59fd00aa3e9cbe07af5bdd05ce48b2ab045f0a5246fe60b1f72e3"
+    },
+    "ui/mods/mod_stronghold.css": {
+      "bytes": 3961,
+      "sha256": "e9dccf7b1b86a05fef5da40ba74ab88742a31e3d9b0cf8afda3a8c41b642579d"
+    },
+    "ui/mods/mod_stronghold.js": {
+      "bytes": 8372,
+      "sha256": "518064498af0b4c82238a4aa2e4d4727801d8cefa50e14c377bd4eacf6a48ea6"
+    },
+    "ui/mods/stronghold_screen.css": {
+      "bytes": 4495,
+      "sha256": "19fbb8e5606ab35fb4f2b531fd17c5c51f92635e13d79de0d29c9b9a68986abf"
+    },
+    "ui/mods/stronghold_screen.js": {
+      "bytes": 11910,
+      "sha256": "6b921f29d04c9559b77bf0d48da4ea1f68dc4a550055fa9f6c21274edbd3f7e7"
+    },
+    "ui/mods/stronghold_screen_module_template.js": {
+      "bytes": 5395,
+      "sha256": "a19f0d741e769664c8f23cb02fb411c66ea3eff4167a90e8f0a745eb248d95cc"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_main_dialog_module.css": {
+      "bytes": 1067,
+      "sha256": "cadf29c7185e99f66ca093b8f1b310f0ac475d3ffac7f96eef134b5e04b43ad3"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_main_dialog_module.js": {
+      "bytes": 10096,
+      "sha256": "cc43181e8aab3a1c74989e95a4586ca31665125311ee5b3cc9425b8063ee90dd"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_misc_dialog_module.css": {
+      "bytes": 2011,
+      "sha256": "e8ed8b73e1f460825399431eee95eeedc4bac2fed3edbeda590ea21c36d188c4"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_misc_dialog_module.js": {
+      "bytes": 23248,
+      "sha256": "e6f43895eea67b3308981d915e708fba6537c7360bf6c4f6afa9a05cb0ba17c7"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_roster_dialog_module.css": {
+      "bytes": 16544,
+      "sha256": "754bcefdf7486a5b418c18a49c2dc07832b296f64f2c420fc7f66c4872953238"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_roster_dialog_module.js": {
+      "bytes": 63971,
+      "sha256": "75746b839b2f1a450d0fa69f67797f0ff65b4874947bdb0cf10f81724020f27b"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_stash_dialog_module.css": {
+      "bytes": 4281,
+      "sha256": "a8d78eb809eb6db551a423a951428d281962e7aaa755135d0ea8d1eaf5489a50"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_stash_dialog_module.js": {
+      "bytes": 25745,
+      "sha256": "b299f32e15ea25f864515aa4ff1ad3bfc3595b8e9d0d8d31130c056167d77423"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_structure_dialog_module.css": {
+      "bytes": 1425,
+      "sha256": "613ba15c536100597200bece4aac6d53898d360ceff004beb1cb8bed4398cf53"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_structure_dialog_module.js": {
+      "bytes": 5554,
+      "sha256": "bb11a653654b5dbe4f6b68596cbd661ab8cd22e21130b6967685bcac778f2b51"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_upgrade_dialog_module.css": {
+      "bytes": 685,
+      "sha256": "3450741295fe126d7c794ee2922d7a1b86b237a71d53043478293fa9149a568d"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_upgrade_dialog_module.js": {
+      "bytes": 4535,
+      "sha256": "bbb83098bddd2d132e7b643491cf10c8d13ee7aac5cb3b0d7d8a9f845497895f"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_visuals_dialog_module.css": {
+      "bytes": 1221,
+      "sha256": "360c93b55055f84885d285fba844ceadbe25db859083d8e84db383dfa7b8d6d5"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_visuals_dialog_module.js": {
+      "bytes": 4718,
+      "sha256": "3edbd7958e4663d6e22e62977a7f0dd7a3989393cb2c52aa0182c14755524b56"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_zbuildings_dialog_module.js": {
+      "bytes": 2332,
+      "sha256": "6100c304af6710973f33d6d10dd428bdeffb80d48e1b933ddc360ed65c6e9853"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_zlocations_dialog_module.js": {
+      "bytes": 5585,
+      "sha256": "50bacda6ad059e832cb3977a7490e2529dfc29b99461b853a443cfc54ca1f15f"
+    }
+  },
+  "patches": [
+    {
+      "bytes": 1744,
+      "edits": [
+        {
+          "delete_bytes": 198,
+          "insert_utf8": "; try { ret = getTileToSpawnLocation(_maxTries, _notOnTerrain, _minDistToSettlements, _maxDistToSettlements, _maxDistanceToAllies, _minDistToEnemyLocations, _minDistToAlliedLocations, _nearTile, _minY, _maxY); } catch (e) { entityManager.getSettlements = getSettlements; throw e; }",
+          "offset": 757,
+          "removed_sha256": "3bd159e00db4881f43e18335dde698c5a0c59e795004adf4c484f5cb5cb5d87c"
+        },
+        {
+          "delete_bytes": 35,
+          "insert_utf8": "; try { ret = getDistanceToSettlements(_from); } catch (e) { entityManager.getSettlements = getSettlements; throw e; }",
+          "offset": 1467,
+          "removed_sha256": "6926b1ed3b9eea09c37b86e85eea4873871856dab8830dbad00a4ea6cb1d149b"
+        }
+      ],
+      "path": "mod_stronghold/hooks/faction_action.nut",
+      "sha256": "96692a403b227f35dfa4b12f3ebf591c0677e2b4d2a93175ed9e172d64e277a8",
+      "source_path": "mod_stronghold/hooks/faction_action.nut",
+      "source_sha256": "73bb495638250d29cc0e4c8430203b1f78fe66f16153820d8c010e472cf20e9b"
+    },
+    {
+      "bytes": 590,
+      "edits": [
+        {
+          "delete_bytes": 15,
+          "insert_utf8": ";\r\n\t\ttry { ret = onSpawned(); } catch (e) { entityManager.getSettlements = getSettlements; throw e; }",
+          "offset": 414,
+          "removed_sha256": "9fed84882ecf75e6e2aa39f414a0020cd3ebc0c5a6cbb448c4b21e86caf4bc86"
+        }
+      ],
+      "path": "mod_stronghold/hooks/location.nut",
+      "sha256": "05fe6d86fc368aa55ee9acf3b7726b5dd37f8cb2bd707e7fa5c703937b0735d9",
+      "source_path": "mod_stronghold/hooks/location.nut",
+      "source_sha256": "cf9e365b225be048afac752b505c431eefb9ba7e203da3f7b102f171e87974b1"
+    },
+    {
+      "bytes": 5774,
+      "edits": [
+        {
+          "delete_bytes": 75,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? (\"Ремонт за [img]gfx/ui/tooltips/money.png[/img]\" + price) : (\"Pay [img]gfx/ui/tooltips/money.png[/img]\" + price + \" to have it repaired\"))",
+          "offset": 1678,
+          "removed_sha256": "dbed24a44f868a5b545679acfd0d16c157ba5a4c99c7a29485ab50449df7a6f5"
+        },
+        {
+          "delete_bytes": 39,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Недостаточно крон для оплаты ремонта!\" : \"Not enough crowns to pay for repairs!\")",
+          "offset": 1891,
+          "removed_sha256": "cf524044ea8d416c37b44c5f285be86aa01920ab50d4e1c5c94763c8ea863f39"
+        },
+        {
+          "delete_bytes": 62,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Нажмите Shift + ПКМ, чтобы перековать этот именной предмет. \" : \"Press SHIFT + Right Mouse Button to reforge this named item \")",
+          "offset": 2186,
+          "removed_sha256": "1f2a184b0c6112d03f5b173411af85ec1335cd9ea92c0e8a0913ff70fefe9d9d"
+        },
+        {
+          "delete_bytes": 10,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Цитадель\" : \"The Keep\")",
+          "offset": 3542,
+          "removed_sha256": "8204d0508e7ec29bfe92da0cbc0d0b70518ead139e10d18ded585c7217ecc19a"
+        },
+        {
+          "delete_bytes": 24,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Управление поселением\" : \"Manage your settlement\")",
+          "offset": 3628,
+          "removed_sha256": "3549dfc2b5f5cee58e37abd213b6ccc10bb9aec2c0774a96851b7aa908236bde"
+        },
+        {
+          "delete_bytes": 12,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Крепость\" : \"Stronghold\")",
+          "offset": 3788,
+          "removed_sha256": "433bdbfce116689542f23deadee45a0b8892d93f03ed5f9d76da7c07ea6ed178"
+        },
+        {
+          "delete_bytes": 44,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Нажмите, чтобы узнать больше о крепости.\" : \"Click here to learn more about Stronghold.\")",
+          "offset": 3876,
+          "removed_sha256": "0ec47be9a9064bd9a798424a79bd6e0ad76254944aee444da77bce7abf7f705b"
+        }
+      ],
+      "path": "mod_stronghold/hooks/tooltip_events.nut",
+      "sha256": "31b7c7b227093c9717cc0d62da62807ab3003a4ce5b002f5e0a38f1744881367",
+      "source_path": "mod_stronghold/hooks/tooltip_events.nut",
+      "source_sha256": "9c8e00f07519ca36c4a736c2510c862f692204d4562d4d44e1b4308c62d91929"
+    },
+    {
+      "bytes": 5933,
+      "edits": [
+        {
+          "delete_bytes": 289,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Область влияния\" : \"Effect Radius\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Область влияния базы определяет, на каком расстоянии действуют эффекты её объектов. Любые лагеря в этой области также будут периодически нападать на базу.\" : \"The effect radius of your base determines the range at which location effects apply. Any camps within this radius will also periodically attack your base.\")),\r\n\t\t\t\tShowBanner = ::MSU.Class.BasicTooltip(((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Показать знамя\" : \"Show banner\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Показать или скрыть знамя над базой на карте мира.\" : \"Show/hide the banner above your base on the worldmap.\")",
+          "offset": 130,
+          "removed_sha256": "7c7e641b91dec8d0eb832443e66c2efe6f8191678c2db3c19c3beef63460f875"
+        },
+        {
+          "delete_bytes": 358,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Показать объект\" : \"Show location\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"[img]gfx/ui/icons/mouse_left_button.png[/img]ЛКМ — переместить камеру к объекту.\\n [img]gfx/ui/icons/mouse_right_button.png[/img]ПКМ — вернуться к базе.\" : \"[img]gfx/ui/icons/mouse_left_button.png[/img]Left click to move camera to location.\\n [img]gfx/ui/icons/mouse_right_button.png[/img]Right click to return to your base.\")),\r\n\t\t\t\tTrainBrotherChooseAttribute = ::MSU.Class.BasicTooltip(((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Выбрать талант\" : \"Choose Talent\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Выберите талант для развития. Можно выбрать только характеристику с числом звёзд таланта меньше трёх.\" : \"Choose the talent that you want to increase. Only talents below three stars may be chosen.\")",
+          "offset": 483,
+          "removed_sha256": "29cc627f7373d60aa332dfa2d99546f576a55644f6b61f40c365e0f16f3041b7"
+        },
+        {
+          "delete_bytes": 352,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Жалованье отряда\" : \"Player Party Wages\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Жалованье всех бойцов вашего отряда.\" : \"The wages of all the brothers in your party.\")),\r\n\t\t\t\tStrongholdWages = ::MSU.Class.BasicTooltip(((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Жалованье на базе\" : \"Base Wages\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Жалованье всех бойцов на этой базе с учётом скидки от казарм.\" : \"The wages of all the brothers in this base, reduced by the effect of the Troop Quarters location.\")),\r\n\t\t\t\tStripAll = ::MSU.Class.BasicTooltip(((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Снять снаряжение\" : \"Strip Gear\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Снять всё снаряжение бойца и переместить его в инвентарь.\" : \"Strip all items from this brother and add them to the stash.\")",
+          "offset": 911,
+          "removed_sha256": "1e3a1ce1ab831e44b0faedb5358da512e80ecfa0522a56c9312132e4d6e4d0a4"
+        },
+        {
+          "delete_bytes": 64,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Размер значков\" : \"Toggle small icons\"), ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Переключить между мелкими и обычными значками.\" : \"Toggle between smaller and normal icons.\")",
+          "offset": 1330,
+          "removed_sha256": "5a284da80d7279e07ebff7e7842bf94d3e9c9dce062814e89dcc365c367807a2"
+        }
+      ],
+      "path": "mod_stronghold/tooltips.nut",
+      "sha256": "b9ba482a9ff4326811345b853082cd6ccc82093ba14ab5bbf3d159c0760d2006",
+      "source_path": "mod_stronghold/tooltips.nut",
+      "source_sha256": "dec73d90f508fc9e272ef8ae7fe7cd961863e7c05941219cb0eee235ab3e3283"
+    },
+    {
+      "bytes": 1924,
+      "edits": [
+        {
+          "delete_bytes": 0,
+          "insert_utf8": ", <mod_camps_and_artifacts",
+          "offset": 209,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "delete_bytes": 0,
+          "insert_utf8": "(\"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"const/bbru_stronghold_text_ru.js\" : ",
+          "offset": 944,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "scripts/!mods_preload/mod_stronghold.nut",
+      "sha256": "c689ea2283bae02fe9fa01d7e1e2b21da14d01f749c90053465575dd0b765458",
+      "source_path": "scripts/!mods_preload/mod_stronghold.nut",
+      "source_sha256": "8d364669bb890c6accb18233e3ab15d30bfc7e5fad9b59217830b7c39405160f"
+    },
+    {
+      "bytes": 12182,
+      "edits": [
+        {
+          "delete_bytes": 51,
+          "insert_utf8": "((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") ? \"Максимум зданий для этого уровня базы: \" : \"Maximum amount of buildings for this base level: \")",
+          "offset": 421,
+          "removed_sha256": "ae3b75dd1d3895730ad96f9f76ce381289e6bf8a81fd62aed031781e685f71c5"
+        },
+        {
+          "delete_bytes": 0,
+          "insert_utf8": "\t\t\t// BBRU: exact Stronghold 2.18.1 presentation-only localization.\r\n\t\t\tif ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") && \"ID\" in _ret[buildingID])\r\n\t\t\t{\r\n\t\t\t\tlocal bbruView = _ret[buildingID];\r\n\t\t\t\tswitch (buildingID)\r\n\t\t\t\t{\r\n\t\t\t\t\tcase \"Alchemist\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.alchemist\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Alchemist\") bbruView.Name = \"Алхимик\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"An alchemist offering exotic and quite dangerous contraptions for a tidy sum.\") bbruView.Description = \"Алхимик предлагает экзотические и весьма опасные приспособления за кругленькую сумму.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Arena\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.arena\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Arena\") bbruView.Name = \"Арена\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The arena offers an opportunity to earn gold and fame in fights that are to the death, and in front of crowds that cheer for the most gruesome manner in which lives are dispatched.\") bbruView.Description = \"На арене можно заработать золото и славу в боях насмерть перед толпой, которая ликует при виде самых жестоких расправ.\";\r\n\t\t\t\t\t\t\tif (\"Requirements\" in bbruView && typeof bbruView.Requirements == \"array\" && bbruView.Requirements.len() > 1 && typeof bbruView.Requirements[1] == \"table\" && \"Text\" in bbruView.Requirements[1] && bbruView.Requirements[1].Text == \"Required base size: Stronghold (4/4).\")\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\tlocal bbruReqs = clone bbruView.Requirements;\r\n\t\t\t\t\t\t\t\tlocal bbruReq = clone bbruReqs[1];\r\n\t\t\t\t\t\t\t\tbbruReq.Text = \"Требуемый размер базы: крепость (4/4).\";\r\n\t\t\t\t\t\t\t\tbbruReqs[1] = bbruReq;\r\n\t\t\t\t\t\t\t\tbbruView.Requirements = bbruReqs;\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Armorsmith\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.armorsmith\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Armorsmith\") bbruView.Name = \"Бронник\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"This armorer's workshop is the right place to look for well-made and durable protection. Damaged equipment can also be repaired here for a price.\") bbruView.Description = \"В мастерской бронника можно найти добротную и прочную защиту. Здесь также за плату ремонтируют повреждённое снаряжение.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Tavern\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.tavern\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Tavern\") bbruView.Name = \"Таверна\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A large tavern filled with patrons from all over the lands, offering beverages, food and a lively atmosphere in which to share news and rumors.\") bbruView.Description = \"Большая таверна, полная гостей со всех краёв. Здесь можно выпить, поесть и в оживлённой обстановке обменяться новостями и слухами.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Kennel\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.kennel\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Kennel\") bbruView.Name = \"Псарня\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A kennel where strong and fast dogs are bred for war.\") bbruView.Description = \"Здесь разводят сильных и быстрых боевых собак.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Taxidermist\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.taxidermist\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Taxidermist\") bbruView.Name = \"Таксидермист\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"For the right price, a taxidermist can create useful items from all kinds of trophies you bring him.\") bbruView.Description = \"За соответствующую плату таксидермист изготовит полезные предметы из самых разных принесённых вами трофеев.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Temple\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.temple\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Temple\") bbruView.Name = \"Храм\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A refuge from the harsh world outside. You can seek healing here for your wounded and pray for salvation of your eternal soul.\") bbruView.Description = \"Убежище от сурового мира. Здесь можно исцелить раненых и помолиться о спасении своей бессмертной души.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Training_Hall\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.training_hall\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Training Hall\") bbruView.Name = \"Тренировочный зал\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A meeting point for those of the fighting profession. Have your men train with and learn from experienced fighters here, so you can mold them faster into hardened mercenaries.\") bbruView.Description = \"Место встречи людей военного ремесла. Здесь ваши бойцы могут учиться у опытных воинов и быстрее стать закалёнными наёмниками.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Weaponsmith\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.weaponsmith\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Weaponsmith\") bbruView.Name = \"Оружейник\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A weapon smith's workshop displaying all kinds of well crafted weapons. Damaged equipment can also be repaired here for a price.\") bbruView.Description = \"В мастерской оружейника выставлено разнообразное оружие искусной работы. Здесь также за плату ремонтируют повреждённое снаряжение.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Fletcher\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.fletcher\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Fletcher\") bbruView.Name = \"Мастер луков\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A fletcher offering all kinds of expertly crafted ranged weaponry.\") bbruView.Description = \"Мастер предлагает разнообразное искусно изготовленное оружие дальнего боя.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Port\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.port\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Port\") bbruView.Name = \"Порт\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A harbor that serves both foreign trading ships and local fishermen. You'll likely be able to book passage by sea to other parts of the continent here.\") bbruView.Description = \"Гавань для заморских торговых судов и местных рыбаков. Здесь, вероятно, можно договориться о морском переходе в другие части континента.\";\r\n\t\t\t\t\t\t\tif (\"Requirements\" in bbruView && typeof bbruView.Requirements == \"array\" && bbruView.Requirements.len() > 1 && typeof bbruView.Requirements[1] == \"table\" && \"Text\" in bbruView.Requirements[1] && bbruView.Requirements[1].Text == \"Live next to the sea.\")\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\tlocal bbruReqs = clone bbruView.Requirements;\r\n\t\t\t\t\t\t\t\tlocal bbruReq = clone bbruReqs[1];\r\n\t\t\t\t\t\t\t\tbbruReq.Text = \"База должна находиться у моря.\";\r\n\t\t\t\t\t\t\t\tbbruReqs[1] = bbruReq;\r\n\t\t\t\t\t\t\t\tbbruView.Requirements = bbruReqs;\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Barber\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.barber\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Barber\") bbruView.Name = \"Цирюльник\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"Customize the appearance of your men at the barber. Have their hair cut and their beards trimmed or buy dubious potions to lose weight.\") bbruView.Description = \"Измените внешность бойцов у цирюльника: подстригите волосы и бороды или купите сомнительные снадобья для похудения.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Crowd\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"building.crowd\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Recruits\") bbruView.Name = \"Новобранцы\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"Hire more or less promising recruits.\") bbruView.Description = \"Наймите более или менее многообещающих новобранцев.\";\r\n\t\t\t\t\t\t\tif (\"Requirements\" in bbruView && typeof bbruView.Requirements == \"array\" && bbruView.Requirements.len() > 1 && typeof bbruView.Requirements[1] == \"table\" && \"Text\" in bbruView.Requirements[1] && bbruView.Requirements[1].Text == \"Be connected to other settlements via road.\")\r\n\t\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\t\tlocal bbruReqs = clone bbruView.Requirements;\r\n\t\t\t\t\t\t\t\tlocal bbruReq = clone bbruReqs[1];\r\n\t\t\t\t\t\t\t\tbbruReq.Text = \"База должна быть соединена дорогой с другими поселениями.\";\r\n\t\t\t\t\t\t\t\tbbruReqs[1] = bbruReq;\r\n\t\t\t\t\t\t\t\tbbruView.Requirements = bbruReqs;\r\n\t\t\t\t\t\t\t}\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t}\r\n\t\t\t}\r\n",
+          "offset": 1153,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "scripts/ui/screens/stronghold/modules/stronghold_screen_buildings_module.nut",
+      "sha256": "afaad4a41730fb8e23747c1112b4f354a941fe1decdacbafd0f407453eceae5d",
+      "source_path": "scripts/ui/screens/stronghold/modules/stronghold_screen_buildings_module.nut",
+      "source_sha256": "bae2dd9123b1b007b9242df36baa3c279896bc4e2d63428b424820991570a56a"
+    },
+    {
+      "bytes": 9756,
+      "edits": [
+        {
+          "delete_bytes": 0,
+          "insert_utf8": "\t\t\t// BBRU: exact Stronghold 2.18.1 presentation-only localization.\r\n\t\t\tif ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") && \"ID\" in _ret[locationID])\r\n\t\t\t{\r\n\t\t\t\tlocal bbruView = _ret[locationID];\r\n\t\t\t\tswitch (locationID)\r\n\t\t\t\t{\r\n\t\t\t\t\tcase \"Blast_Furnace\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.blast_furnace\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Blast Furnace\") bbruView.Name = \"Доменная печь\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The blast furnace produces the blazing temperatures needed to make the most durable of metal alloys. Handy armorsmiths will use these alloys to create sturdy armor in the nearest settlement.\") bbruView.Description = \"В доменной печи достигаются высокие температуры, необходимые для получения самых прочных металлических сплавов. Умелые бронники используют их для изготовления крепких доспехов в ближайшем поселении.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Collector\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.collector\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Collector\") bbruView.Name = \"Сборщик\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The collector gathers common and rare substances from plants and creatures for use in crafting.\") bbruView.Description = \"Сборщик добывает обычные и редкие вещества из растений и животных для изготовления предметов.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Gold_Mine\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.gold_mine\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Gold Mine\") bbruView.Name = \"Золотая шахта\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A deep mine build atop a gold ore vein. This rare metal has a tendency to bring out the worst in people.\") bbruView.Description = \"Глубокая шахта, устроенная над жилой золотой руды. Этот редкий металл нередко пробуждает в людях худшие качества.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Ore_Smelter\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.ore_smelters\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Ore Smelter\") bbruView.Name = \"Рудоплавильня\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The burning hot ore smelters produce high quality metal ingots used by able weapon smiths to create the most sophisticated of arms.\") bbruView.Description = \"Раскалённые плавильни производят высококачественные слитки металла, из которых умелые оружейники создают самое совершенное оружие.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Stone_Watchtower\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.stone_watchtower\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Stone Watchtower\") bbruView.Name = \"Каменная сторожевая башня\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A stone watchtower occupied by well trained soldiers on guard duty.\") bbruView.Description = \"Каменная сторожевая башня, в которой несут службу хорошо обученные солдаты.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Militia_Trainingcamp\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.militia_trainingcamp\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Militia Trainingcamp\") bbruView.Name = \"Учебный лагерь ополчения\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A large compound of militia barracks. This camp will turn ordinary peasants into somewhat able soldiers that can defend their home and their loved ones.\") bbruView.Description = \"Большой комплекс казарм ополчения. Здесь простых крестьян обучают основам военного дела, чтобы они могли защитить свой дом и близких.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Troop_Quarters\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.troop_quarters\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Troop Quarters\") bbruView.Name = \"Казармы\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A collection of housing units, with space for unwashed mercenaries and their partners for the night.\") bbruView.Description = \"Комплекс жилых построек, где найдётся место для немытых наёмников и их спутниц на ночь.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Warehouse\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.warehouse\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Warehouse\") bbruView.Name = \"Склад\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A big warehouse, used to store various items and construction materials.\") bbruView.Description = \"Большой склад для хранения различных предметов и строительных материалов.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Wheat_Fields\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.wheat_fields\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Wheat Fields\") bbruView.Name = \"Пшеничные поля\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"Golden wheat can be seen glistening in the sun from afar. Many people from the nearby settlement work here, farmhands and daytalers mostly.\") bbruView.Description = \"Издалека видно, как золотистая пшеница блестит на солнце. Здесь трудятся многие жители ближайшего поселения, преимущественно батраки и подёнщики.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Workshop\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.workshop\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Workshop\") bbruView.Name = \"Мастерская\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The workshop is proficient in making all kinds of tools and other supplies needed to keep carts and machines working.\") bbruView.Description = \"В мастерской изготавливают разнообразные инструменты и припасы, необходимые для исправной работы повозок и механизмов.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t}\r\n\t\t\t}\r\n",
+          "offset": 927,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "scripts/ui/screens/stronghold/modules/stronghold_screen_locations_module.nut",
+      "sha256": "05830683a8c833ac0ec85c352992e61fd9e3d468c8cc59398c4c5b72b252d849",
+      "source_path": "scripts/ui/screens/stronghold/modules/stronghold_screen_locations_module.nut",
+      "source_sha256": "3472850a4b14a9849a9229393db15f8506724f5b9a521878d90d8b730d1dfc36"
+    },
+    {
+      "bytes": 5713,
+      "edits": [
+        {
+          "delete_bytes": 0,
+          "insert_utf8": "\t\tif (bro != null && _data.OriginTag == \"roster.player\" && _data.DestinationTag != \"roster.player\" && bro.getFlags().get(\"IsPlayerCharacter\") == true) return;\r\n",
+          "offset": 4886,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "scripts/ui/screens/stronghold/modules/stronghold_screen_roster_module.nut",
+      "sha256": "6b91bf50f36ca5213077a77c1eaf373c5213bfa90ace82c5fedebfc6f73ce428",
+      "source_path": "scripts/ui/screens/stronghold/modules/stronghold_screen_roster_module.nut",
+      "source_sha256": "5e7912e8bbfd97d7d49573242968f9a331b10e11f896c10df0adb9d039880079"
+    },
+    {
+      "bytes": 13039,
+      "edits": [
+        {
+          "delete_bytes": 0,
+          "insert_utf8": "\t\t\t// BBRU: exact Stronghold 2.18.1 presentation-only localization.\r\n\t\t\tif ((\"Stronghold\" in getroottable() && \"Version\" in ::Stronghold && ::Stronghold.Version == \"2.18.1\" && \"Rosetta\" in getroottable() && \"active\" in ::Rosetta && ::Rosetta.active == \"ru\") && \"ID\" in _ret.Locations[locationID])\r\n\t\t\t{\r\n\t\t\t\tlocal bbruView = _ret.Locations[locationID];\r\n\t\t\t\tswitch (locationID)\r\n\t\t\t\t{\r\n\t\t\t\t\tcase \"Blast_Furnace\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.blast_furnace\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Blast Furnace\") bbruView.Name = \"Доменная печь\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The blast furnace produces the blazing temperatures needed to make the most durable of metal alloys. Handy armorsmiths will use these alloys to create sturdy armor in the nearest settlement.\") bbruView.Description = \"В доменной печи достигаются высокие температуры, необходимые для получения самых прочных металлических сплавов. Умелые бронники используют их для изготовления крепких доспехов в ближайшем поселении.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Collector\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.collector\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Collector\") bbruView.Name = \"Сборщик\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The collector gathers common and rare substances from plants and creatures for use in crafting.\") bbruView.Description = \"Сборщик добывает обычные и редкие вещества из растений и животных для изготовления предметов.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Gold_Mine\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.gold_mine\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Gold Mine\") bbruView.Name = \"Золотая шахта\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A deep mine build atop a gold ore vein. This rare metal has a tendency to bring out the worst in people.\") bbruView.Description = \"Глубокая шахта, устроенная над жилой золотой руды. Этот редкий металл нередко пробуждает в людях худшие качества.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Ore_Smelter\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.ore_smelters\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Ore Smelter\") bbruView.Name = \"Рудоплавильня\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The burning hot ore smelters produce high quality metal ingots used by able weapon smiths to create the most sophisticated of arms.\") bbruView.Description = \"Раскалённые плавильни производят высококачественные слитки металла, из которых умелые оружейники создают самое совершенное оружие.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Stone_Watchtower\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.stone_watchtower\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Stone Watchtower\") bbruView.Name = \"Каменная сторожевая башня\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A stone watchtower occupied by well trained soldiers on guard duty.\") bbruView.Description = \"Каменная сторожевая башня, в которой несут службу хорошо обученные солдаты.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Militia_Trainingcamp\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.militia_trainingcamp\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Militia Trainingcamp\") bbruView.Name = \"Учебный лагерь ополчения\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A large compound of militia barracks. This camp will turn ordinary peasants into somewhat able soldiers that can defend their home and their loved ones.\") bbruView.Description = \"Большой комплекс казарм ополчения. Здесь простых крестьян обучают основам военного дела, чтобы они могли защитить свой дом и близких.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Troop_Quarters\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.troop_quarters\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Troop Quarters\") bbruView.Name = \"Казармы\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A collection of housing units, with space for unwashed mercenaries and their partners for the night.\") bbruView.Description = \"Комплекс жилых построек, где найдётся место для немытых наёмников и их спутниц на ночь.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Warehouse\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.warehouse\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Warehouse\") bbruView.Name = \"Склад\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"A big warehouse, used to store various items and construction materials.\") bbruView.Description = \"Большой склад для хранения различных предметов и строительных материалов.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Wheat_Fields\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.wheat_fields\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Wheat Fields\") bbruView.Name = \"Пшеничные поля\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"Golden wheat can be seen glistening in the sun from afar. Many people from the nearby settlement work here, farmhands and daytalers mostly.\") bbruView.Description = \"Издалека видно, как золотистая пшеница блестит на солнце. Здесь трудятся многие жители ближайшего поселения, преимущественно батраки и подёнщики.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t\tcase \"Workshop\":\r\n\t\t\t\t\t\tif (bbruView.ID == \"attached_location.workshop\")\r\n\t\t\t\t\t\t{\r\n\t\t\t\t\t\t\tif (\"Name\" in bbruView && bbruView.Name == \"Workshop\") bbruView.Name = \"Мастерская\";\r\n\t\t\t\t\t\t\tif (\"Description\" in bbruView && bbruView.Description == \"The workshop is proficient in making all kinds of tools and other supplies needed to keep carts and machines working.\") bbruView.Description = \"В мастерской изготавливают разнообразные инструменты и припасы, необходимые для исправной работы повозок и механизмов.\";\r\n\t\t\t\t\t\t}\r\n\t\t\t\t\t\tbreak;\r\n\t\t\t\t}\r\n\t\t\t}\r\n",
+          "offset": 4881,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "scripts/ui/screens/stronghold/stronghold_screen.nut",
+      "sha256": "fd8c7f2b0a3cd30a4f9adca70e7e9f354c69920328b76ba5ada3ea3b8e419be3",
+      "source_path": "scripts/ui/screens/stronghold/stronghold_screen.nut",
+      "source_sha256": "eb4e1cc535966aa3619c273805dd33dd0b52d62a91f683495f20da5fa611f5f2"
+    },
+    {
+      "bytes": 61257,
+      "edits": [
+        {
+          "delete_bytes": 0,
+          "insert_utf8": "\n;(function(){\n\"use strict\";\nfunction applyStrongholdText(table, pairs, locale, sourceSha) {\n  var pin = \"73a85ea5acfcbe596c20b0b0916113c4a400190084a7942a57a0eae26f022fd0\";\n  var report = {changed:0, already:0, skipped:0};\n  var has = Object.prototype.hasOwnProperty;\n  function ownData(o,k) {\n    if (!o || typeof o !== \"object\") return null;\n    var d = Object.getOwnPropertyDescriptor(o,k);\n    return d && has.call(d,\"value\") ? d : null;\n  }\n  if (locale !== \"ru\" || sourceSha !== pin || !table || typeof table !== \"object\") return report;\n  pairs.forEach(function(pair) {\n    var path = pair[0].split(\".\");\n    var obj = table;\n    for (var i = 0; i < path.length - 1; i++) {\n      var parent = ownData(obj,path[i]);\n      if (!parent) { report.skipped++; return; }\n      obj = parent.value;\n    }\n    var key = path[path.length-1], d = ownData(obj,key);\n    if (!d || !d.writable) { report.skipped++; return; }\n    if (d.value === pair[2]) { report.already++; return; }\n    if (d.value !== pair[1]) { report.skipped++; return; }\n    obj[key] = pair[2]; report.changed++;\n  });\n  return report;\n}\n\napplyStrongholdText(Stronghold.Text,[[\"Error\",\"There was an error.\",\"\\u041f\\u0440\\u043e\\u0438\\u0437\\u043e\\u0448\\u043b\\u0430 \\u043e\\u0448\\u0438\\u0431\\u043a\\u0430.\"],[\"Requirements\",\"Requirements\",\"\\u0422\\u0440\\u0435\\u0431\\u043e\\u0432\\u0430\\u043d\\u0438\\u044f\"],[\"Advantages\",\"Advantages\",\"\\u041f\\u0440\\u0435\\u0438\\u043c\\u0443\\u0449\\u0435\\u0441\\u0442\\u0432\\u0430\"],[\"General.Tier1\",\"Outpost\",\"\\u0424\\u043e\\u0440\\u043f\\u043e\\u0441\\u0442\"],[\"General.Tier2\",\"Fort\",\"\\u0424\\u043e\\u0440\\u0442\"],[\"General.Tier3\",\"Castle\",\"\\u0417\\u0430\\u043c\\u043e\\u043a\"],[\"General.Tier4\",\"Stronghold\",\"\\u041a\\u0440\\u0435\\u043f\\u043e\\u0441\\u0442\\u044c\"],[\"General.Hamlet\",\"Hamlet\",\"\\u041f\\u043e\\u0441\\u0451\\u043b\\u043e\\u043a\"],[\"General.Houses\",\"Houses\",\"\\u0414\\u043e\\u043c\\u0430\"],[\"General.Mercenaries\",\"Mercenaries\",\"\\u041d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u0438\"],[\"General.Price\",\"Price: {0} crowns.\",\"\\u0426\\u0435\\u043d\\u0430 \\u0432 \\u043a\\u0440\\u043e\\u043d\\u0430\\u0445: {0}.\"],[\"MainModule.Title\",\"Overview\",\"\\u041e\\u0431\\u0437\\u043e\\u0440\"],[\"MainModule.LastEnterLog.Days\",\"Days since last visit: {0}\",\"\\u0414\\u043d\\u0435\\u0439 \\u0441 \\u043f\\u043e\\u0441\\u043b\\u0435\\u0434\\u043d\\u0435\\u0433\\u043e \\u0432\\u0438\\u0437\\u0438\\u0442\\u0430: {0}\"],[\"MainModule.LastEnterLog.Gold\",\"Accumulated gold: {0}\",\"\\u041d\\u0430\\u043a\\u043e\\u043f\\u043b\\u0435\\u043d\\u043e \\u0437\\u043e\\u043b\\u043e\\u0442\\u0430: {0}\"],[\"MainModule.LastEnterLog.Tools\",\"Accumulated tools: {0}\",\"\\u041d\\u0430\\u043a\\u043e\\u043f\\u043b\\u0435\\u043d\\u043e \\u0438\\u043d\\u0441\\u0442\\u0440\\u0443\\u043c\\u0435\\u043d\\u0442\\u043e\\u0432: {0}\"],[\"MainModule.LastEnterLog.Items\",\"Other accumulated items: {0}\",\"\\u041d\\u0430\\u043a\\u043e\\u043f\\u043b\\u0435\\u043d\\u043e \\u043f\\u0440\\u043e\\u0447\\u0438\\u0445 \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u043e\\u0432: {0}\"],[\"MainModule.LastEnterLog.Experience\",\"Experience gained: {0}\",\"\\u041f\\u043e\\u043b\\u0443\\u0447\\u0435\\u043d\\u043e \\u043e\\u043f\\u044b\\u0442\\u0430: {0}\"],[\"MainModule.BaseSettings.ShowEffectRadius\",\"Show the effect radius of your base on the worldmap.\",\"\\u041f\\u043e\\u043a\\u0430\\u0437\\u044b\\u0432\\u0430\\u0442\\u044c \\u043e\\u0431\\u043b\\u0430\\u0441\\u0442\\u044c \\u0432\\u043b\\u0438\\u044f\\u043d\\u0438\\u044f \\u0431\\u0430\\u0437\\u044b \\u043d\\u0430 \\u043a\\u0430\\u0440\\u0442\\u0435 \\u043c\\u0438\\u0440\\u0430.\"],[\"MainModule.BaseSettings.ShowBanner\",\"Show the banner of your base on the worldmap.\",\"\\u041f\\u043e\\u043a\\u0430\\u0437\\u044b\\u0432\\u0430\\u0442\\u044c \\u0437\\u043d\\u0430\\u043c\\u044f \\u0431\\u0430\\u0437\\u044b \\u043d\\u0430 \\u043a\\u0430\\u0440\\u0442\\u0435 \\u043c\\u0438\\u0440\\u0430.\"],[\"MainModule.RaidedTitle\",\"Raided\",\"\\u0420\\u0430\\u0437\\u043e\\u0440\\u0435\\u043d\\u0430\"],[\"MainModule.RaidedText\",\"Your base has recently been raided. It will take {0} days to clear out the rubble and make the base fully accessible. You can also pay {1} crowns to speed up the cleanup.\",\"\\u0412\\u0430\\u0448\\u0430 \\u0431\\u0430\\u0437\\u0430 \\u043d\\u0435\\u0434\\u0430\\u0432\\u043d\\u043e \\u043f\\u043e\\u0434\\u0432\\u0435\\u0440\\u0433\\u043b\\u0430\\u0441\\u044c \\u043d\\u0430\\u0431\\u0435\\u0433\\u0443. \\u041d\\u0430 \\u0440\\u0430\\u0437\\u0431\\u043e\\u0440 \\u0437\\u0430\\u0432\\u0430\\u043b\\u043e\\u0432 \\u0438 \\u0432\\u043e\\u0441\\u0441\\u0442\\u0430\\u043d\\u043e\\u0432\\u043b\\u0435\\u043d\\u0438\\u0435 \\u0434\\u043e\\u0441\\u0442\\u0443\\u043f\\u0430 \\u043f\\u043e\\u0442\\u0440\\u0435\\u0431\\u0443\\u0435\\u0442\\u0441\\u044f \\u0434\\u043d\\u0435\\u0439: {0}. \\u0427\\u0442\\u043e\\u0431\\u044b \\u0443\\u0441\\u043a\\u043e\\u0440\\u0438\\u0442\\u044c \\u0440\\u0430\\u0441\\u0447\\u0438\\u0441\\u0442\\u043a\\u0443, \\u043c\\u043e\\u0436\\u043d\\u043e \\u0437\\u0430\\u043f\\u043b\\u0430\\u0442\\u0438\\u0442\\u044c \\u043a\\u0440\\u043e\\u043d\\u044b: {1}.\"],[\"MainModule.RaidedButton\",\"Pay {0} crowns\",\"\\u0417\\u0430\\u043f\\u043b\\u0430\\u0442\\u0438\\u0442\\u044c (\\u043a\\u0440\\u043e\\u043d: {0})\"],[\"MainModule.OverflowTitle\",\"Item overflow\",\"\\u041f\\u0435\\u0440\\u0435\\u043f\\u043e\\u043b\\u043d\\u0435\\u043d\\u0438\\u0435 \\u0441\\u043a\\u043b\\u0430\\u0434\\u0430\"],[\"MainModule.OverflowText\",\"{0} items are overflowing your warehouse. Press this button to add them to your warehouse. <b>Beware!</b> You will need to make space for them, or they will be lost after you leave the base.\",\"\\u041d\\u0430 \\u0441\\u043a\\u043b\\u0430\\u0434\\u0435 \\u043d\\u0435 \\u0445\\u0432\\u0430\\u0442\\u0430\\u0435\\u0442 \\u043c\\u0435\\u0441\\u0442\\u0430 \\u0434\\u043b\\u044f {0} \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u043e\\u0432. \\u041d\\u0430\\u0436\\u043c\\u0438\\u0442\\u0435 \\u044d\\u0442\\u0443 \\u043a\\u043d\\u043e\\u043f\\u043a\\u0443, \\u0447\\u0442\\u043e\\u0431\\u044b \\u043f\\u043e\\u043c\\u0435\\u0441\\u0442\\u0438\\u0442\\u044c \\u0438\\u0445 \\u043d\\u0430 \\u0441\\u043a\\u043b\\u0430\\u0434. <b>\\u0412\\u043d\\u0438\\u043c\\u0430\\u043d\\u0438\\u0435!</b> \\u041e\\u0441\\u0432\\u043e\\u0431\\u043e\\u0434\\u0438\\u0442\\u0435 \\u043c\\u0435\\u0441\\u0442\\u043e, \\u0438\\u043d\\u0430\\u0447\\u0435 \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b \\u043f\\u0440\\u043e\\u043f\\u0430\\u0434\\u0443\\u0442 \\u043f\\u043e\\u0441\\u043b\\u0435 \\u0443\\u0445\\u043e\\u0434\\u0430 \\u0441 \\u0431\\u0430\\u0437\\u044b.\"],[\"MainModule.PopupButton\",\"Show items\",\"\\u041f\\u043e\\u043a\\u0430\\u0437\\u0430\\u0442\\u044c \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b\"],[\"MainModule.OverflowButton\",\"Take items\",\"\\u0417\\u0430\\u0431\\u0440\\u0430\\u0442\\u044c \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b\"],[\"MainModule.UpgradingTitle\",\"Upgrading your base\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0435\\u043d\\u0438\\u0435 \\u0431\\u0430\\u0437\\u044b\"],[\"MainModule.UpgradingText\",\"While upgrading the base to the next level, many base features are unavailable. You can expect an attack every 12 to 24 hours, with each wave being stronger than the last.\",\"\\u0412\\u043e \\u0432\\u0440\\u0435\\u043c\\u044f \\u0443\\u043b\\u0443\\u0447\\u0448\\u0435\\u043d\\u0438\\u044f \\u0431\\u0430\\u0437\\u044b \\u0434\\u043e \\u0441\\u043b\\u0435\\u0434\\u0443\\u044e\\u0449\\u0435\\u0433\\u043e \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f \\u043c\\u043d\\u043e\\u0433\\u0438\\u0435 \\u0435\\u0451 \\u0432\\u043e\\u0437\\u043c\\u043e\\u0436\\u043d\\u043e\\u0441\\u0442\\u0438 \\u043d\\u0435\\u0434\\u043e\\u0441\\u0442\\u0443\\u043f\\u043d\\u044b. \\u041a\\u0430\\u0436\\u0434\\u044b\\u0435 12\\u201324 \\u0447\\u0430\\u0441\\u0430 \\u043e\\u0436\\u0438\\u0434\\u0430\\u0435\\u0442\\u0441\\u044f \\u043d\\u0430\\u043f\\u0430\\u0434\\u0435\\u043d\\u0438\\u0435, \\u043f\\u0440\\u0438\\u0447\\u0451\\u043c \\u043a\\u0430\\u0436\\u0434\\u0430\\u044f \\u043d\\u043e\\u0432\\u0430\\u044f \\u0432\\u043e\\u043b\\u043d\\u0430 \\u0431\\u0443\\u0434\\u0435\\u0442 \\u0441\\u0438\\u043b\\u044c\\u043d\\u0435\\u0435 \\u043f\\u0440\\u0435\\u0434\\u044b\\u0434\\u0443\\u0449\\u0435\\u0439.\"],[\"RosterModule.Attributes\",\"Attributes\",\"\\u0425\\u0430\\u0440\\u0430\\u043a\\u0442\\u0435\\u0440\\u0438\\u0441\\u0442\\u0438\\u043a\\u0438\"],[\"RosterModule.Skills\",\"Skills\",\"\\u041d\\u0430\\u0432\\u044b\\u043a\\u0438\"],[\"RosterModule.Portrait\",\"Portrait\",\"\\u041f\\u043e\\u0440\\u0442\\u0440\\u0435\\u0442\"],[\"StructureModule.Build\",\"Build\",\"\\u041f\\u043e\\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c\"],[\"StructureModule.Remove\",\"Remove\",\"\\u0421\\u043d\\u0435\\u0441\\u0442\\u0438\"],[\"StructureModule.Upgrade\",\"Upgrade\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u044c\"],[\"BuildingsModule.Build\",\"Build\",\"\\u041f\\u043e\\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c\"],[\"BuildingsModule.Remove\",\"Remove\",\"\\u0421\\u043d\\u0435\\u0441\\u0442\\u0438\"],[\"BuildingsModule.Upgrade\",\"Upgrade\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u044c\"],[\"LocationsModule.Build\",\"Build\",\"\\u041f\\u043e\\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c\"],[\"LocationsModule.Upgrade\",\"Upgrade\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u044c\"],[\"LocationsModule.Remove\",\"Remove\",\"\\u0421\\u043d\\u0435\\u0441\\u0442\\u0438\"],[\"LocationsModule.Level\",\" (Level: {0}/{1})\",\" (\\u0423\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c: {0}/{1})\"],[\"LocationsModule.MaxForBaseLevel\",\"Your base tier ({0}) needs to be higher than the location level ({1})\",\"\\u0423\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c \\u0431\\u0430\\u0437\\u044b ({0}) \\u0434\\u043e\\u043b\\u0436\\u0435\\u043d \\u0431\\u044b\\u0442\\u044c \\u0432\\u044b\\u0448\\u0435 \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f \\u043e\\u0431\\u044a\\u0435\\u043a\\u0442\\u0430 ({1})\"],[\"LocationsModule.MaxTotal\",\"Your base tier ({0}) can support up to {1} different locations. (Currently: {2})\",\"\\u0411\\u0430\\u0437\\u0430 \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f {0} \\u043f\\u043e\\u0434\\u0434\\u0435\\u0440\\u0436\\u0438\\u0432\\u0430\\u0435\\u0442 \\u0434\\u043e {1} \\u0440\\u0430\\u0437\\u043b\\u0438\\u0447\\u043d\\u044b\\u0445 \\u043e\\u0431\\u044a\\u0435\\u043a\\u0442\\u043e\\u0432. (\\u0421\\u0435\\u0439\\u0447\\u0430\\u0441: {2})\"],[\"LocationsModule.MaxLevel\",\"You have reached the highest possible level for this location.\",\"\\u0414\\u043e\\u0441\\u0442\\u0438\\u0433\\u043d\\u0443\\u0442 \\u043c\\u0430\\u043a\\u0441\\u0438\\u043c\\u0430\\u043b\\u044c\\u043d\\u044b\\u0439 \\u0443\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c \\u044d\\u0442\\u043e\\u0433\\u043e \\u043e\\u0431\\u044a\\u0435\\u043a\\u0442\\u0430.\"],[\"LocationsModule.CurrentDetails\",\"Current level:<br>\",\"\\u0422\\u0435\\u043a\\u0443\\u0449\\u0438\\u0439 \\u0443\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c:<br>\"],[\"LocationsModule.NextDetails\",\"Next level:<br>\",\"\\u0421\\u043b\\u0435\\u0434\\u0443\\u044e\\u0449\\u0438\\u0439 \\u0443\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c:<br>\"],[\"VisualsModule.Title\",\"Change Visuals\",\"\\u0418\\u0437\\u043c\\u0435\\u043d\\u0438\\u0442\\u044c \\u0432\\u043d\\u0435\\u0448\\u043d\\u0438\\u0439 \\u0432\\u0438\\u0434\"],[\"VisualsModule.Spriteset\",\"{0} by {1}{2}\",\"{0} \\u2014 \\u0430\\u0432\\u0442\\u043e\\u0440: {1}{2}\"],[\"VisualsModule.Current\",\" (current visuals)\",\" (\\u0442\\u0435\\u043a\\u0443\\u0449\\u0438\\u0439 \\u043e\\u0431\\u043b\\u0438\\u043a)\"],[\"VisualsModule.Button\",\"Apply Sprites\",\"\\u041f\\u0440\\u0438\\u043c\\u0435\\u043d\\u0438\\u0442\\u044c \\u043e\\u0431\\u043b\\u0438\\u043a\"],[\"UpgradeModule.Title\",\"Upgrade your base\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u044c \\u0431\\u0430\\u0437\\u0443\"],[\"UpgradeModule.Name\",\"Upgrade\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0435\\u043d\\u0438\\u0435\"],[\"UpgradeModule.Description\",\"Upgrade your base to unlock additional features. A base can have a total of four levels.\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0430\\u0439\\u0442\\u0435 \\u0431\\u0430\\u0437\\u0443, \\u0447\\u0442\\u043e\\u0431\\u044b \\u043e\\u0442\\u043a\\u0440\\u044b\\u0432\\u0430\\u0442\\u044c \\u043d\\u043e\\u0432\\u044b\\u0435 \\u0432\\u043e\\u0437\\u043c\\u043e\\u0436\\u043d\\u043e\\u0441\\u0442\\u0438. \\u0412\\u0441\\u0435\\u0433\\u043e \\u0443 \\u0431\\u0430\\u0437\\u044b \\u0447\\u0435\\u0442\\u044b\\u0440\\u0435 \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f.\"],[\"UpgradeModule.Requirements.MaxSize\",\"Your base is fully upgraded!\",\"\\u0411\\u0430\\u0437\\u0430 \\u0443\\u043b\\u0443\\u0447\\u0448\\u0435\\u043d\\u0430 \\u0434\\u043e \\u043f\\u0440\\u0435\\u0434\\u0435\\u043b\\u0430!\"],[\"UpgradeModule.Requirements.Warehouse\",\"Your warehouse needs to be upgraded to the same level of the base.\",\"\\u0423\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c \\u0441\\u043a\\u043b\\u0430\\u0434\\u0430 \\u0434\\u043e\\u043b\\u0436\\u0435\\u043d \\u0441\\u043e\\u043e\\u0442\\u0432\\u0435\\u0442\\u0441\\u0442\\u0432\\u043e\\u0432\\u0430\\u0442\\u044c \\u0443\\u0440\\u043e\\u0432\\u043d\\u044e \\u0431\\u0430\\u0437\\u044b.\"],[\"UpgradeModule.Requirements.Price\",\"Have sufficient money ({0})\",\"\\u0418\\u043c\\u0435\\u0442\\u044c \\u0434\\u043e\\u0441\\u0442\\u0430\\u0442\\u043e\\u0447\\u043d\\u043e \\u0434\\u0435\\u043d\\u0435\\u0433 ({0})\"],[\"UpgradeModule.Requirements.NoContract\",\"You can't have an active contract.\",\"\\u041d\\u0435 \\u0434\\u043e\\u043b\\u0436\\u043d\\u043e \\u0431\\u044b\\u0442\\u044c \\u0430\\u043a\\u0442\\u0438\\u0432\\u043d\\u043e\\u0433\\u043e \\u043a\\u043e\\u043d\\u0442\\u0440\\u0430\\u043a\\u0442\\u0430.\"],[\"UpgradeModule.Requirements.Renown\",\"Have at least {0} renown (currently : {1})\",\"\\u0418\\u043c\\u0435\\u0442\\u044c \\u043d\\u0435 \\u043c\\u0435\\u043d\\u0435\\u0435 {0} \\u0438\\u0437\\u0432\\u0435\\u0441\\u0442\\u043d\\u043e\\u0441\\u0442\\u0438 (\\u0441\\u0435\\u0439\\u0447\\u0430\\u0441: {1})\"],[\"UpgradeModule.UpgradeDescription\",\"Upgrade your {0} to a {1} to unlock the following features:\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u0435 \\u0431\\u0430\\u0437\\u0443 \\u00ab{0}\\u00bb \\u0434\\u043e \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f \\u00ab{1}\\u00bb, \\u0447\\u0442\\u043e\\u0431\\u044b \\u043e\\u0442\\u043a\\u0440\\u044b\\u0442\\u044c \\u0441\\u043b\\u0435\\u0434\\u0443\\u044e\\u0449\\u0438\\u0435 \\u0432\\u043e\\u0437\\u043c\\u043e\\u0436\\u043d\\u043e\\u0441\\u0442\\u0438:\"],[\"UpgradeModule.GeneralUnlockDescription\",\"<li>You can construct an additional building and two additional locations.</li><li>Locations can be upgraded a further level.</li><li>Buy and sell prices improve by 5%, and merchant stock increases in rarity and quantity.</li><li>The effect radius of your base increases.</li>\",\"<li>\\u041c\\u043e\\u0436\\u043d\\u043e \\u043f\\u043e\\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c \\u0435\\u0449\\u0451 \\u043e\\u0434\\u043d\\u043e \\u0437\\u0434\\u0430\\u043d\\u0438\\u0435 \\u0438 \\u0434\\u0432\\u0430 \\u0434\\u043e\\u043f\\u043e\\u043b\\u043d\\u0438\\u0442\\u0435\\u043b\\u044c\\u043d\\u044b\\u0445 \\u043e\\u0431\\u044a\\u0435\\u043a\\u0442\\u0430.</li><li>\\u041e\\u0431\\u044a\\u0435\\u043a\\u0442\\u044b \\u043c\\u043e\\u0436\\u043d\\u043e \\u0443\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u044c \\u0435\\u0449\\u0451 \\u043d\\u0430 \\u043e\\u0434\\u0438\\u043d \\u0443\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c.</li><li>\\u0426\\u0435\\u043d\\u044b \\u043f\\u043e\\u043a\\u0443\\u043f\\u043a\\u0438 \\u0438 \\u043f\\u0440\\u043e\\u0434\\u0430\\u0436\\u0438 \\u0441\\u0442\\u0430\\u043d\\u043e\\u0432\\u044f\\u0442\\u0441\\u044f \\u0432\\u044b\\u0433\\u043e\\u0434\\u043d\\u0435\\u0435 \\u043d\\u0430 5%, \\u0430 \\u0430\\u0441\\u0441\\u043e\\u0440\\u0442\\u0438\\u043c\\u0435\\u043d\\u0442 \\u0442\\u043e\\u0440\\u0433\\u043e\\u0432\\u0446\\u0435\\u0432 \\u0440\\u0430\\u0441\\u0448\\u0438\\u0440\\u044f\\u0435\\u0442\\u0441\\u044f, \\u0432\\u043a\\u043b\\u044e\\u0447\\u0430\\u044f \\u0431\\u043e\\u043b\\u0435\\u0435 \\u0440\\u0435\\u0434\\u043a\\u0438\\u0435 \\u0442\\u043e\\u0432\\u0430\\u0440\\u044b.</li><li>\\u041e\\u0431\\u043b\\u0430\\u0441\\u0442\\u044c \\u0432\\u043b\\u0438\\u044f\\u043d\\u0438\\u044f \\u0431\\u0430\\u0437\\u044b \\u0443\\u0432\\u0435\\u043b\\u0438\\u0447\\u0438\\u0432\\u0430\\u0435\\u0442\\u0441\\u044f.</li>\"],[\"UpgradeModule.UnlockDescriptions.2\",\"<li>You can construct roads to other settlements, connecting your base to the world.</li>\",\"<li>\\u041c\\u043e\\u0436\\u043d\\u043e \\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c \\u0434\\u043e\\u0440\\u043e\\u0433\\u0438 \\u043a \\u0434\\u0440\\u0443\\u0433\\u0438\\u043c \\u043f\\u043e\\u0441\\u0435\\u043b\\u0435\\u043d\\u0438\\u044f\\u043c, \\u0441\\u0432\\u044f\\u0437\\u044b\\u0432\\u0430\\u044f \\u0431\\u0430\\u0437\\u0443 \\u0441 \\u043c\\u0438\\u0440\\u043e\\u043c.</li>\"],[\"UpgradeModule.UnlockDescriptions.3\",\"<li>A number of unique contracts will be made available.</li>\",\"<li>\\u041e\\u0442\\u043a\\u0440\\u043e\\u0435\\u0442\\u0441\\u044f \\u043d\\u0435\\u0441\\u043a\\u043e\\u043b\\u044c\\u043a\\u043e \\u0443\\u043d\\u0438\\u043a\\u0430\\u043b\\u044c\\u043d\\u044b\\u0445 \\u043a\\u043e\\u043d\\u0442\\u0440\\u0430\\u043a\\u0442\\u043e\\u0432.</li>\"],[\"UpgradeModule.UnlockDescriptions.4\",\"<li>A Hamlet will be built and connected to your base.</li>\",\"<li>\\u0411\\u0443\\u0434\\u0435\\u0442 \\u043f\\u043e\\u0441\\u0442\\u0440\\u043e\\u0435\\u043d \\u043f\\u043e\\u0441\\u0451\\u043b\\u043e\\u043a, \\u0441\\u0432\\u044f\\u0437\\u0430\\u043d\\u043d\\u044b\\u0439 \\u0441 \\u0432\\u0430\\u0448\\u0435\\u0439 \\u0431\\u0430\\u0437\\u043e\\u0439.</li>\"],[\"Locations.Warehouse.UpgradeDescription.MaxItemSlots\",\"<li>Store up to {0} items in your base.</li>\",\"<li>\\u0425\\u0440\\u0430\\u043d\\u0435\\u043d\\u0438\\u0435 \\u043d\\u0430 \\u0431\\u0430\\u0437\\u0435 \\u0434\\u043e {0} \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u043e\\u0432.</li>\"],[\"Locations.Warehouse.UpgradeDescription.UpgradeBase\",\"<li>Allows you to upgrade your base to level {0}.</li>\",\"<li>\\u041f\\u043e\\u0437\\u0432\\u043e\\u043b\\u044f\\u0435\\u0442 \\u0443\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u044c \\u0431\\u0430\\u0437\\u0443 \\u0434\\u043e \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f {0}.</li>\"],[\"MiscModule.BuildRoad.Title\",\"Build a road\",\"\\u041f\\u043e\\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c \\u0434\\u043e\\u0440\\u043e\\u0433\\u0443\"],[\"MiscModule.BuildRoad.Description\",\"Building a road to the road network allows your caravans to travel and your patrols to roam. You will also be able to send gifts to connected factions.\",\"\\u0414\\u043e\\u0440\\u043e\\u0433\\u0430 \\u043a \\u043e\\u0431\\u0449\\u0435\\u0439 \\u0434\\u043e\\u0440\\u043e\\u0436\\u043d\\u043e\\u0439 \\u0441\\u0435\\u0442\\u0438 \\u043f\\u043e\\u0437\\u0432\\u043e\\u043b\\u0438\\u0442 \\u0432\\u0430\\u0448\\u0438\\u043c \\u043a\\u0430\\u0440\\u0430\\u0432\\u0430\\u043d\\u0430\\u043c \\u043f\\u0443\\u0442\\u0435\\u0448\\u0435\\u0441\\u0442\\u0432\\u043e\\u0432\\u0430\\u0442\\u044c, \\u0430 \\u043f\\u0430\\u0442\\u0440\\u0443\\u043b\\u044f\\u043c \\u2014 \\u043e\\u0431\\u0445\\u043e\\u0434\\u0438\\u0442\\u044c \\u043e\\u043a\\u0440\\u0435\\u0441\\u0442\\u043d\\u043e\\u0441\\u0442\\u0438. \\u0412\\u044b \\u0442\\u0430\\u043a\\u0436\\u0435 \\u0441\\u043c\\u043e\\u0436\\u0435\\u0442\\u0435 \\u043e\\u0442\\u043f\\u0440\\u0430\\u0432\\u043b\\u044f\\u0442\\u044c \\u0434\\u0430\\u0440\\u044b \\u0441\\u0432\\u044f\\u0437\\u0430\\u043d\\u043d\\u044b\\u043c \\u0441 \\u0432\\u0430\\u043c\\u0438 \\u0444\\u0440\\u0430\\u043a\\u0446\\u0438\\u044f\\u043c.\"],[\"MiscModule.BuildRoad.BuildTo\",\"Build Road to: \",\"\\u041f\\u043e\\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c \\u0434\\u043e\\u0440\\u043e\\u0433\\u0443 \\u043a: \"],[\"MiscModule.BuildRoad.Faction\",\"Faction: {0}\",\"\\u0424\\u0440\\u0430\\u043a\\u0446\\u0438\\u044f: {0}\"],[\"MiscModule.BuildRoad.Distance\",\"Distance (by air): {0}\",\"\\u0420\\u0430\\u0441\\u0441\\u0442\\u043e\\u044f\\u043d\\u0438\\u0435 \\u043f\\u043e \\u043f\\u0440\\u044f\\u043c\\u043e\\u0439: {0}\"],[\"MiscModule.BuildRoad.Segments\",\"Road Segments: {0}\",\"\\u0423\\u0447\\u0430\\u0441\\u0442\\u043a\\u043e\\u0432 \\u0434\\u043e\\u0440\\u043e\\u0433\\u0438: {0}\"],[\"MiscModule.BuildRoad.Requirements.BaseTier\",\"Upgrade your base to a {0} to be able to build roads to other settlements.\",\"\\u0423\\u043b\\u0443\\u0447\\u0448\\u0438\\u0442\\u0435 \\u0431\\u0430\\u0437\\u0443 \\u0434\\u043e \\u0441\\u0442\\u0443\\u043f\\u0435\\u043d\\u0438 \\u00ab{0}\\u00bb, \\u0447\\u0442\\u043e\\u0431\\u044b \\u0441\\u0442\\u0440\\u043e\\u0438\\u0442\\u044c \\u0434\\u043e\\u0440\\u043e\\u0433\\u0438 \\u043a \\u0434\\u0440\\u0443\\u0433\\u0438\\u043c \\u043f\\u043e\\u0441\\u0435\\u043b\\u0435\\u043d\\u0438\\u044f\\u043c.\"],[\"MiscModule.SendGifts.Title\",\"Send Gifts\",\"\\u041e\\u0442\\u043f\\u0440\\u0430\\u0432\\u0438\\u0442\\u044c \\u0434\\u0430\\u0440\\u044b\"],[\"MiscModule.SendGifts.TargetTitle\",\"Target Faction\",\"\\u0412\\u044b\\u0431\\u043e\\u0440 \\u0444\\u0440\\u0430\\u043a\\u0446\\u0438\\u0438\"],[\"MiscModule.SendGifts.Description\",\"You can choose to send a delegation carrying gifts to a faction. This will consume the treasures you have in your warehouse, and will increase relations with that faction depending on the value of the gifts. The caravan will demand {0} crowns to transport the goods.<br>The caravan will be traveling on roads towards the target town, and while it will be protected by a number of mercenaries, you might want to accompany it.\",\"\\u041c\\u043e\\u0436\\u043d\\u043e \\u043e\\u0442\\u043f\\u0440\\u0430\\u0432\\u0438\\u0442\\u044c \\u0434\\u0435\\u043b\\u0435\\u0433\\u0430\\u0446\\u0438\\u044e \\u0441 \\u0434\\u0430\\u0440\\u0430\\u043c\\u0438 \\u0432\\u044b\\u0431\\u0440\\u0430\\u043d\\u043d\\u043e\\u0439 \\u0444\\u0440\\u0430\\u043a\\u0446\\u0438\\u0438. \\u041f\\u0440\\u0438 \\u044d\\u0442\\u043e\\u043c \\u0431\\u0443\\u0434\\u0443\\u0442 \\u0438\\u0437\\u0440\\u0430\\u0441\\u0445\\u043e\\u0434\\u043e\\u0432\\u0430\\u043d\\u044b \\u0446\\u0435\\u043d\\u043d\\u043e\\u0441\\u0442\\u0438 \\u0441\\u043e \\u0441\\u043a\\u043b\\u0430\\u0434\\u0430, \\u0430 \\u043e\\u0442\\u043d\\u043e\\u0448\\u0435\\u043d\\u0438\\u044f \\u0441 \\u0444\\u0440\\u0430\\u043a\\u0446\\u0438\\u0435\\u0439 \\u0443\\u043b\\u0443\\u0447\\u0448\\u0430\\u0442\\u0441\\u044f \\u0432 \\u0437\\u0430\\u0432\\u0438\\u0441\\u0438\\u043c\\u043e\\u0441\\u0442\\u0438 \\u043e\\u0442 \\u0441\\u0442\\u043e\\u0438\\u043c\\u043e\\u0441\\u0442\\u0438 \\u0434\\u0430\\u0440\\u043e\\u0432. \\u041a\\u0430\\u0440\\u0430\\u0432\\u0430\\u043d \\u043f\\u043e\\u0442\\u0440\\u0435\\u0431\\u0443\\u0435\\u0442 \\u0437\\u0430 \\u043f\\u0435\\u0440\\u0435\\u0432\\u043e\\u0437\\u043a\\u0443 {0} \\u043a\\u0440\\u043e\\u043d.<br>\\u041a\\u0430\\u0440\\u0430\\u0432\\u0430\\u043d \\u043e\\u0442\\u043f\\u0440\\u0430\\u0432\\u0438\\u0442\\u0441\\u044f \\u043f\\u043e \\u0434\\u043e\\u0440\\u043e\\u0433\\u0430\\u043c \\u0432 \\u0432\\u044b\\u0431\\u0440\\u0430\\u043d\\u043d\\u044b\\u0439 \\u0433\\u043e\\u0440\\u043e\\u0434. \\u0415\\u0433\\u043e \\u0431\\u0443\\u0434\\u0443\\u0442 \\u043e\\u0445\\u0440\\u0430\\u043d\\u044f\\u0442\\u044c \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u0438, \\u043d\\u043e \\u0432\\u044b \\u043c\\u043e\\u0436\\u0435\\u0442\\u0435 \\u0441\\u043e\\u043f\\u0440\\u043e\\u0432\\u043e\\u0434\\u0438\\u0442\\u044c \\u0435\\u0433\\u043e \\u043b\\u0438\\u0447\\u043d\\u043e.\"],[\"MiscModule.SendGifts.SendTo\",\"Send Gifts to: \",\"\\u041e\\u0442\\u043f\\u0440\\u0430\\u0432\\u0438\\u0442\\u044c \\u0434\\u0430\\u0440\\u044b: \"],[\"MiscModule.SendGifts.Requirements.Faction\",\"At least one faction is connected to you by roads and not already allied\",\"\\u0425\\u043e\\u0442\\u044f \\u0431\\u044b \\u043e\\u0434\\u043d\\u0430 \\u0444\\u0440\\u0430\\u043a\\u0446\\u0438\\u044f \\u0441\\u0432\\u044f\\u0437\\u0430\\u043d\\u0430 \\u0441 \\u0432\\u0430\\u043c\\u0438 \\u0434\\u043e\\u0440\\u043e\\u0433\\u0430\\u043c\\u0438 \\u0438 \\u0435\\u0449\\u0451 \\u043d\\u0435 \\u044f\\u0432\\u043b\\u044f\\u0435\\u0442\\u0441\\u044f \\u0432\\u0430\\u0448\\u0438\\u043c \\u0441\\u043e\\u044e\\u0437\\u043d\\u0438\\u043a\\u043e\\u043c\"],[\"MiscModule.SendGifts.Requirements.Price\",\"Price: {price} (for transportation of the gifts)\",\"\\u0426\\u0435\\u043d\\u0430: {price} (\\u043f\\u0435\\u0440\\u0435\\u0432\\u043e\\u0437\\u043a\\u0430 \\u0434\\u0430\\u0440\\u043e\\u0432)\"],[\"MiscModule.SendGifts.Requirements.HaveGifts\",\"Have gifts (treasure items) in your warehouse.\",\"\\u041d\\u0430 \\u0441\\u043a\\u043b\\u0430\\u0434\\u0435 \\u0435\\u0441\\u0442\\u044c \\u0434\\u0430\\u0440\\u044b (\\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b \\u043a\\u0430\\u0442\\u0435\\u0433\\u043e\\u0440\\u0438\\u0438 \\u0446\\u0435\\u043d\\u043d\\u043e\\u0441\\u0442\\u0435\\u0439).\"],[\"MiscModule.SendGifts.CurrentRelation\",\"Current relation: {num} ({numText})\",\"\\u0422\\u0435\\u043a\\u0443\\u0449\\u0438\\u0435 \\u043e\\u0442\\u043d\\u043e\\u0448\\u0435\\u043d\\u0438\\u044f: {num} ({numText})\"],[\"MiscModule.SendGifts.TargetTown\",\"Target town: {town}\",\"\\u0413\\u043e\\u0440\\u043e\\u0434 \\u043d\\u0430\\u0437\\u043d\\u0430\\u0447\\u0435\\u043d\\u0438\\u044f: {town}\"],[\"MiscModule.SendGifts.ReputationGain\",\"Reputation gained from the gifts: {reputation}\",\"\\u041f\\u0440\\u0438\\u0440\\u043e\\u0441\\u0442 \\u0440\\u0435\\u043f\\u0443\\u0442\\u0430\\u0446\\u0438\\u0438 \\u0437\\u0430 \\u0434\\u0430\\u0440\\u044b: {reputation}\"],[\"MiscModule.SendGifts.OnSend\",\"The caravan is traveling to {town}\",\"\\u041a\\u0430\\u0440\\u0430\\u0432\\u0430\\u043d \\u043d\\u0430\\u043f\\u0440\\u0430\\u0432\\u043b\\u044f\\u0435\\u0442\\u0441\\u044f \\u0432 \\u043f\\u043e\\u0441\\u0435\\u043b\\u0435\\u043d\\u0438\\u0435 \\u00ab{town}\\u00bb\"],[\"MiscModule.TrainBrother.Title\",\"Train a brother\",\"\\u041e\\u0431\\u0443\\u0447\\u0438\\u0442\\u044c \\u0431\\u043e\\u0439\\u0446\\u0430\"],[\"MiscModule.TrainBrother.Description\",\"Hire the trainer to train one of your brothers. The training must be gruesome, as no brother is willing to undergo it more than once.<br>The brother will gain one talent star in the selected attribute. Only attributes that have fewer than three talent stars can be selected.<br> Values are applied retroactively (a brother above level 1 will get the attributes he would have had if he trained at level 1 and leveled up afterwards).<br>Furthermore, the brother will get a special trained effect, increasing his experience gain by {0}x for the next {1} battles.\",\"\\u041d\\u0430\\u0439\\u043c\\u0438\\u0442\\u0435 \\u043d\\u0430\\u0441\\u0442\\u0430\\u0432\\u043d\\u0438\\u043a\\u0430 \\u0434\\u043b\\u044f \\u043e\\u0431\\u0443\\u0447\\u0435\\u043d\\u0438\\u044f \\u043e\\u0434\\u043d\\u043e\\u0433\\u043e \\u0438\\u0437 \\u0431\\u043e\\u0439\\u0446\\u043e\\u0432. \\u0422\\u0440\\u0435\\u043d\\u0438\\u0440\\u043e\\u0432\\u043a\\u0430 \\u043d\\u0430\\u0441\\u0442\\u043e\\u043b\\u044c\\u043a\\u043e \\u0438\\u0437\\u043d\\u0443\\u0440\\u0438\\u0442\\u0435\\u043b\\u044c\\u043d\\u0430, \\u0447\\u0442\\u043e \\u043d\\u0438\\u043a\\u0442\\u043e \\u043d\\u0435 \\u0441\\u043e\\u0433\\u043b\\u0430\\u0441\\u0438\\u0442\\u0441\\u044f \\u043f\\u0440\\u043e\\u0439\\u0442\\u0438 \\u0435\\u0451 \\u0434\\u0432\\u0430\\u0436\\u0434\\u044b.<br>\\u0411\\u043e\\u0435\\u0446 \\u043f\\u043e\\u043b\\u0443\\u0447\\u0438\\u0442 \\u043e\\u0434\\u043d\\u0443 \\u0437\\u0432\\u0435\\u0437\\u0434\\u0443 \\u0442\\u0430\\u043b\\u0430\\u043d\\u0442\\u0430 \\u0432 \\u0432\\u044b\\u0431\\u0440\\u0430\\u043d\\u043d\\u043e\\u0439 \\u0445\\u0430\\u0440\\u0430\\u043a\\u0442\\u0435\\u0440\\u0438\\u0441\\u0442\\u0438\\u043a\\u0435. \\u0412\\u044b\\u0431\\u0440\\u0430\\u0442\\u044c \\u043c\\u043e\\u0436\\u043d\\u043e \\u0442\\u043e\\u043b\\u044c\\u043a\\u043e \\u0445\\u0430\\u0440\\u0430\\u043a\\u0442\\u0435\\u0440\\u0438\\u0441\\u0442\\u0438\\u043a\\u0443 \\u0441 \\u043c\\u0435\\u043d\\u0435\\u0435 \\u0447\\u0435\\u043c \\u0442\\u0440\\u0435\\u043c\\u044f \\u0437\\u0432\\u0451\\u0437\\u0434\\u0430\\u043c\\u0438 \\u0442\\u0430\\u043b\\u0430\\u043d\\u0442\\u0430.<br>\\u0425\\u0430\\u0440\\u0430\\u043a\\u0442\\u0435\\u0440\\u0438\\u0441\\u0442\\u0438\\u043a\\u0430 \\u043f\\u0435\\u0440\\u0435\\u0441\\u0447\\u0438\\u0442\\u044b\\u0432\\u0430\\u0435\\u0442\\u0441\\u044f \\u0437\\u0430\\u0434\\u043d\\u0438\\u043c \\u0447\\u0438\\u0441\\u043b\\u043e\\u043c (\\u0431\\u043e\\u0435\\u0446 \\u0432\\u044b\\u0448\\u0435 1-\\u0433\\u043e \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f \\u043f\\u043e\\u043b\\u0443\\u0447\\u0438\\u0442 \\u0437\\u043d\\u0430\\u0447\\u0435\\u043d\\u0438\\u044f, \\u043a\\u0430\\u043a \\u0435\\u0441\\u043b\\u0438 \\u0431\\u044b \\u043e\\u043d \\u043f\\u0440\\u043e\\u0448\\u0451\\u043b \\u043e\\u0431\\u0443\\u0447\\u0435\\u043d\\u0438\\u0435 \\u043d\\u0430 1-\\u043c \\u0443\\u0440\\u043e\\u0432\\u043d\\u0435 \\u0438 \\u0437\\u0430\\u0442\\u0435\\u043c \\u043f\\u043e\\u0432\\u044b\\u0448\\u0430\\u043b \\u0443\\u0440\\u043e\\u0432\\u043d\\u0438).<br>\\u041a\\u0440\\u043e\\u043c\\u0435 \\u0442\\u043e\\u0433\\u043e, \\u0431\\u043e\\u0435\\u0446 \\u043f\\u043e\\u043b\\u0443\\u0447\\u0438\\u0442 \\u043e\\u0441\\u043e\\u0431\\u044b\\u0439 \\u044d\\u0444\\u0444\\u0435\\u043a\\u0442 \\u043e\\u0431\\u0443\\u0447\\u0435\\u043d\\u0438\\u044f: \\u0432 \\u0441\\u043b\\u0435\\u0434\\u0443\\u044e\\u0449\\u0438\\u0445 {1} \\u0431\\u043e\\u044f\\u0445 \\u043e\\u043d \\u0431\\u0443\\u0434\\u0435\\u0442 \\u043f\\u043e\\u043b\\u0443\\u0447\\u0430\\u0442\\u044c \\u043e\\u043f\\u044b\\u0442 \\u0441 \\u043c\\u043d\\u043e\\u0436\\u0438\\u0442\\u0435\\u043b\\u0435\\u043c {0}.\"],[\"MiscModule.TrainBrother.Invalid\",\"Nobody here can provide the training you're looking for.\",\"\\u0417\\u0434\\u0435\\u0441\\u044c \\u043d\\u0435\\u043a\\u043e\\u043c\\u0443 \\u043f\\u0440\\u043e\\u0432\\u0435\\u0441\\u0442\\u0438 \\u043d\\u0443\\u0436\\u043d\\u043e\\u0435 \\u0432\\u0430\\u043c \\u043e\\u0431\\u0443\\u0447\\u0435\\u043d\\u0438\\u0435.\"],[\"MiscModule.TrainBrother.Requirements.FoundTrainer\",\"Find someone that can provide the training you're looking for. [Quest reward]\",\"\\u041d\\u0430\\u0439\\u0442\\u0438 \\u043d\\u0430\\u0441\\u0442\\u0430\\u0432\\u043d\\u0438\\u043a\\u0430, \\u0441\\u043f\\u043e\\u0441\\u043e\\u0431\\u043d\\u043e\\u0433\\u043e \\u043f\\u0440\\u043e\\u0432\\u0435\\u0441\\u0442\\u0438 \\u043d\\u0443\\u0436\\u043d\\u043e\\u0435 \\u0432\\u0430\\u043c \\u043e\\u0431\\u0443\\u0447\\u0435\\u043d\\u0438\\u0435. [\\u041d\\u0430\\u0433\\u0440\\u0430\\u0434\\u0430 \\u0437\\u0430 \\u0437\\u0430\\u0434\\u0430\\u043d\\u0438\\u0435]\"],[\"MiscModule.TrainBrother.ConfirmButton\",\"Train this brother\",\"\\u041e\\u0431\\u0443\\u0447\\u0438\\u0442\\u044c \\u044d\\u0442\\u043e\\u0433\\u043e \\u0431\\u043e\\u0439\\u0446\\u0430\"],[\"MiscModule.TrainBrother.ChooseButton\",\"Choose brother\",\"\\u0412\\u044b\\u0431\\u0440\\u0430\\u0442\\u044c \\u0431\\u043e\\u0439\\u0446\\u0430\"],[\"MiscModule.TrainBrother.AttributeNames.0\",\"Hitpoints\",\"\\u0417\\u0434\\u043e\\u0440\\u043e\\u0432\\u044c\\u0435\"],[\"MiscModule.TrainBrother.AttributeNames.1\",\"Resolve\",\"\\u0420\\u0435\\u0448\\u0438\\u043c\\u043e\\u0441\\u0442\\u044c\"],[\"MiscModule.TrainBrother.AttributeNames.2\",\"Fatigue\",\"\\u0412\\u044b\\u043d\\u043e\\u0441\\u043b\\u0438\\u0432\\u043e\\u0441\\u0442\\u044c\"],[\"MiscModule.TrainBrother.AttributeNames.3\",\"Initiative\",\"\\u0418\\u043d\\u0438\\u0446\\u0438\\u0430\\u0442\\u0438\\u0432\\u0430\"],[\"MiscModule.TrainBrother.AttributeNames.4\",\"Melee Skill\",\"\\u0411\\u043b\\u0438\\u0436\\u043d\\u0438\\u0439 \\u0431\\u043e\\u0439\"],[\"MiscModule.TrainBrother.AttributeNames.5\",\"Ranged Skill\",\"\\u0414\\u0430\\u043b\\u044c\\u043d\\u0438\\u0439 \\u0431\\u043e\\u0439\"],[\"MiscModule.TrainBrother.AttributeNames.6\",\"Melee Defense\",\"\\u0417\\u0430\\u0449\\u0438\\u0442\\u0430 \\u0432 \\u0431\\u043b\\u0438\\u0436\\u043d\\u0435\\u043c \\u0431\\u043e\\u044e\"],[\"MiscModule.TrainBrother.AttributeNames.7\",\"Ranged Defense\",\"\\u0417\\u0430\\u0449\\u0438\\u0442\\u0430 \\u0432 \\u0434\\u0430\\u043b\\u044c\\u043d\\u0435\\u043c \\u0431\\u043e\\u044e\"],[\"MiscModule.TrainBrother.SuccessTalent\",\"Your brother successfully underwent the training. His talent in {0} increased to {1}.<br>\",\"\\u0411\\u043e\\u0435\\u0446 \\u0443\\u0441\\u043f\\u0435\\u0448\\u043d\\u043e \\u043f\\u0440\\u043e\\u0448\\u0451\\u043b \\u043e\\u0431\\u0443\\u0447\\u0435\\u043d\\u0438\\u0435. \\u0427\\u0438\\u0441\\u043b\\u043e \\u0437\\u0432\\u0451\\u0437\\u0434 \\u0442\\u0430\\u043b\\u0430\\u043d\\u0442\\u0430 (\\u00ab{0}\\u00bb) \\u0432\\u044b\\u0440\\u043e\\u0441\\u043b\\u043e \\u0434\\u043e {1}.<br>\"],[\"MiscModule.TrainBrother.SuccessAttribute\",\"His current {0} increased by {1}.\",\"\\u0417\\u043d\\u0430\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0445\\u0430\\u0440\\u0430\\u043a\\u0442\\u0435\\u0440\\u0438\\u0441\\u0442\\u0438\\u043a\\u0438 \\u00ab{0}\\u00bb \\u0432\\u044b\\u0440\\u043e\\u0441\\u043b\\u043e \\u043d\\u0430 {1}.\"],[\"MiscModule.TrainBrother.NoChangeAttribute\",\"His current {0} stayed the same.\",\"\\u0417\\u043d\\u0430\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0445\\u0430\\u0440\\u0430\\u043a\\u0442\\u0435\\u0440\\u0438\\u0441\\u0442\\u0438\\u043a\\u0438 \\u00ab{0}\\u00bb \\u043d\\u0435 \\u0438\\u0437\\u043c\\u0435\\u043d\\u0438\\u043b\\u043e\\u0441\\u044c.\"],[\"MiscModule.BuyWater.Title\",\"Buy a Water Skin\",\"\\u041a\\u0443\\u043f\\u0438\\u0442\\u044c \\u0431\\u0443\\u0440\\u0434\\u044e\\u043a\"],[\"MiscModule.BuyWater.Description\",\"Buy a Water Skin with mythical properties.\",\"\\u041a\\u0443\\u043f\\u0438\\u0442\\u044c \\u0431\\u0443\\u0440\\u0434\\u044e\\u043a \\u0441 \\u043c\\u0438\\u0444\\u0438\\u0447\\u0435\\u0441\\u043a\\u0438\\u043c\\u0438 \\u0441\\u0432\\u043e\\u0439\\u0441\\u0442\\u0432\\u0430\\u043c\\u0438.\"],[\"MiscModule.BuyWater.Requirements.Unlocked\",\"Recovered the recipe to create a mythical Water of Life. [Quest reward]\",\"\\u0412\\u043e\\u0441\\u0441\\u0442\\u0430\\u043d\\u043e\\u0432\\u0438\\u0442\\u044c \\u0440\\u0435\\u0446\\u0435\\u043f\\u0442 \\u043f\\u0440\\u0438\\u0433\\u043e\\u0442\\u043e\\u0432\\u043b\\u0435\\u043d\\u0438\\u044f \\u043c\\u0438\\u0444\\u0438\\u0447\\u0435\\u0441\\u043a\\u043e\\u0439 \\u0436\\u0438\\u0432\\u043e\\u0439 \\u0432\\u043e\\u0434\\u044b. [\\u041d\\u0430\\u0433\\u0440\\u0430\\u0434\\u0430 \\u0437\\u0430 \\u0437\\u0430\\u0434\\u0430\\u043d\\u0438\\u0435]\"],[\"MiscModule.BuyWater.Requirements.EmptySlot\",\"Have an empty slot in your player inventory.\",\"\\u0412 \\u0438\\u043d\\u0432\\u0435\\u043d\\u0442\\u0430\\u0440\\u0435 \\u043e\\u0442\\u0440\\u044f\\u0434\\u0430 \\u0435\\u0441\\u0442\\u044c \\u0441\\u0432\\u043e\\u0431\\u043e\\u0434\\u043d\\u0430\\u044f \\u044f\\u0447\\u0435\\u0439\\u043a\\u0430.\"],[\"MiscModule.BuyWater.ConfirmButton\",\"Buy the Water Skin\",\"\\u041a\\u0443\\u043f\\u0438\\u0442\\u044c \\u0431\\u0443\\u0440\\u0434\\u044e\\u043a\"],[\"MiscModule.HireMercenaries.Title\",\"Hire Mercenaries\",\"\\u041d\\u0430\\u043d\\u044f\\u0442\\u044c \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u043e\\u0432\"],[\"MiscModule.HireMercenaries.Description\",\"Hire a group of mercenaries to follow you in your travels. They will follow your party and join in any fights for a duration of {0} days.}.\",\"\\u041d\\u0430\\u0439\\u043c\\u0438\\u0442\\u0435 \\u043e\\u0442\\u0440\\u044f\\u0434 \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u043e\\u0432 \\u0434\\u043b\\u044f \\u0441\\u043e\\u043f\\u0440\\u043e\\u0432\\u043e\\u0436\\u0434\\u0435\\u043d\\u0438\\u044f \\u0432 \\u043f\\u0443\\u0442\\u0435\\u0448\\u0435\\u0441\\u0442\\u0432\\u0438\\u044f\\u0445. \\u041e\\u043d\\u0438 \\u0431\\u0443\\u0434\\u0443\\u0442 \\u0441\\u043b\\u0435\\u0434\\u043e\\u0432\\u0430\\u0442\\u044c \\u0437\\u0430 \\u0432\\u0430\\u0448\\u0435\\u0439 \\u043a\\u043e\\u043c\\u043f\\u0430\\u043d\\u0438\\u0435\\u0439 \\u0438 \\u0443\\u0447\\u0430\\u0441\\u0442\\u0432\\u043e\\u0432\\u0430\\u0442\\u044c \\u0432 \\u0431\\u043e\\u044f\\u0445 \\u0432 \\u0442\\u0435\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0443\\u043a\\u0430\\u0437\\u0430\\u043d\\u043d\\u043e\\u0433\\u043e \\u0447\\u0438\\u0441\\u043b\\u0430 \\u0434\\u043d\\u0435\\u0439: {0}.\"],[\"MiscModule.HireMercenaries.Requirements.Unlocked\",\"You have attracted mercenary companies to hire. [Quest reward]\",\"\\u041f\\u0440\\u0438\\u0432\\u043b\\u0435\\u0447\\u044c \\u043a\\u043e\\u043c\\u043f\\u0430\\u043d\\u0438\\u0438 \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u043e\\u0432, \\u0433\\u043e\\u0442\\u043e\\u0432\\u044b\\u0435 \\u043a \\u043d\\u0430\\u0439\\u043c\\u0443. [\\u041d\\u0430\\u0433\\u0440\\u0430\\u0434\\u0430 \\u0437\\u0430 \\u0437\\u0430\\u0434\\u0430\\u043d\\u0438\\u0435]\"],[\"MiscModule.HireMercenaries.Requirements.NoMercenaries\",\"Currently have no mercenaries following you.\",\"\\u0421\\u0435\\u0439\\u0447\\u0430\\u0441 \\u0432\\u0430\\u0441 \\u043d\\u0435 \\u0441\\u043e\\u043f\\u0440\\u043e\\u0432\\u043e\\u0436\\u0434\\u0430\\u044e\\u0442 \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u0438.\"],[\"MiscModule.HireMercenaries.ConfirmButton\",\"Hire the mercenaries\",\"\\u041d\\u0430\\u043d\\u044f\\u0442\\u044c \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u043e\\u0432\"],[\"MiscModule.RemoveBase.Title\",\"Remove your base\",\"\\u0421\\u043d\\u0435\\u0441\\u0442\\u0438 \\u0431\\u0430\\u0437\\u0443\"],[\"MiscModule.RemoveBase.Description\",\"Remove this base and the connected Hamlet, if it exists. This action cannot be undone.\",\"\\u0421\\u043d\\u0435\\u0441\\u0442\\u0438 \\u044d\\u0442\\u0443 \\u0431\\u0430\\u0437\\u0443 \\u0438 \\u0441\\u0432\\u044f\\u0437\\u0430\\u043d\\u043d\\u044b\\u0439 \\u0441 \\u043d\\u0435\\u0439 \\u043f\\u043e\\u0441\\u0451\\u043b\\u043e\\u043a, \\u0435\\u0441\\u043b\\u0438 \\u043e\\u043d \\u0441\\u0443\\u0449\\u0435\\u0441\\u0442\\u0432\\u0443\\u0435\\u0442. \\u042d\\u0442\\u043e \\u0434\\u0435\\u0439\\u0441\\u0442\\u0432\\u0438\\u0435 \\u043d\\u0435\\u043e\\u0431\\u0440\\u0430\\u0442\\u0438\\u043c\\u043e.\"],[\"MiscModule.RemoveBase.Requirements.NoContract\",\"You can't have an active contract.\",\"\\u041d\\u0435 \\u0434\\u043e\\u043b\\u0436\\u043d\\u043e \\u0431\\u044b\\u0442\\u044c \\u0430\\u043a\\u0442\\u0438\\u0432\\u043d\\u043e\\u0433\\u043e \\u043a\\u043e\\u043d\\u0442\\u0440\\u0430\\u043a\\u0442\\u0430.\"],[\"MiscModule.RemoveBase.Warning\",\"LAST WARNING! Are you sure you want to remove your base?\",\"\\u041f\\u041e\\u0421\\u041b\\u0415\\u0414\\u041d\\u0415\\u0415 \\u041f\\u0420\\u0415\\u0414\\u0423\\u041f\\u0420\\u0415\\u0416\\u0414\\u0415\\u041d\\u0418\\u0415! \\u0412\\u044b \\u0443\\u0432\\u0435\\u0440\\u0435\\u043d\\u044b, \\u0447\\u0442\\u043e \\u0445\\u043e\\u0442\\u0438\\u0442\\u0435 \\u0441\\u043d\\u0435\\u0441\\u0442\\u0438 \\u0441\\u0432\\u043e\\u044e \\u0431\\u0430\\u0437\\u0443?\"],[\"Locations.Collector.UpgradeDescription.Description\",\"<li>Each day, the collector has a {0}% chance to find items and add them to your warehouse.</li>\",\"<li>\\u041a\\u0430\\u0436\\u0434\\u044b\\u0439 \\u0434\\u0435\\u043d\\u044c \\u0441\\u043e\\u0431\\u0438\\u0440\\u0430\\u0442\\u0435\\u043b\\u044c \\u0441 \\u0432\\u0435\\u0440\\u043e\\u044f\\u0442\\u043d\\u043e\\u0441\\u0442\\u044c\\u044e {0}% \\u043d\\u0430\\u0445\\u043e\\u0434\\u0438\\u0442 \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b \\u0438 \\u043f\\u043e\\u043c\\u0435\\u0449\\u0430\\u0435\\u0442 \\u0438\\u0445 \\u043d\\u0430 \\u0441\\u043a\\u043b\\u0430\\u0434.</li>\"],[\"Locations.Collector.UpgradeDescription.Rarity\",\"<li>Upgrading the collector adds rarer items to the lootpool</li>\",\"<li>\\u0423\\u043b\\u0443\\u0447\\u0448\\u0435\\u043d\\u0438\\u0435 \\u0441\\u043e\\u0431\\u0438\\u0440\\u0430\\u0442\\u0435\\u043b\\u044f \\u0434\\u043e\\u0431\\u0430\\u0432\\u043b\\u044f\\u0435\\u0442 \\u0431\\u043e\\u043b\\u0435\\u0435 \\u0440\\u0435\\u0434\\u043a\\u0438\\u0435 \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b \\u0432 \\u0441\\u043f\\u0438\\u0441\\u043e\\u043a \\u0432\\u043e\\u0437\\u043c\\u043e\\u0436\\u043d\\u044b\\u0445 \\u043d\\u0430\\u0445\\u043e\\u0434\\u043e\\u043a</li>\"],[\"Locations.Workshop.UpgradeDescription.Amounts\",\"<li>The warehouse will produce {0} tools every day, and your warehouse will be able to store a total of {1}.</li>\",\"<li>\\u041a\\u0430\\u0436\\u0434\\u044b\\u0439 \\u0434\\u0435\\u043d\\u044c \\u043f\\u0440\\u043e\\u0438\\u0437\\u0432\\u043e\\u0434\\u0438\\u0442\\u0441\\u044f \\u0438\\u043d\\u0441\\u0442\\u0440\\u0443\\u043c\\u0435\\u043d\\u0442\\u043e\\u0432: {0}. \\u0412\\u0441\\u0435\\u0433\\u043e \\u043d\\u0430 \\u0441\\u043a\\u043b\\u0430\\u0434\\u0435 \\u043c\\u043e\\u0436\\u043d\\u043e \\u0445\\u0440\\u0430\\u043d\\u0438\\u0442\\u044c {1}.</li>\"],[\"Locations.Ore_Smelter.UpgradeDescription.Weaponsmith\",\"<li>The Ore Smelter increases the stock of items at a local weaponsmith.</li>\",\"<li>\\u0420\\u0443\\u0434\\u043e\\u043f\\u043b\\u0430\\u0432\\u0438\\u043b\\u044c\\u043d\\u044f \\u0440\\u0430\\u0441\\u0448\\u0438\\u0440\\u044f\\u0435\\u0442 \\u0430\\u0441\\u0441\\u043e\\u0440\\u0442\\u0438\\u043c\\u0435\\u043d\\u0442 \\u043c\\u0435\\u0441\\u0442\\u043d\\u043e\\u0433\\u043e \\u043e\\u0440\\u0443\\u0436\\u0435\\u0439\\u043d\\u0438\\u043a\\u0430.</li>\"],[\"Locations.Ore_Smelter.UpgradeDescription.Reforge\",\"<li>You will be able to reforge named items, with a cost of {0}% of its base value. To reforge a named item, put it in the warehouse and shift-rightclick on it. [MSU keybind, can be changed in the setting menu.]</li>\",\"<li>\\u041c\\u043e\\u0436\\u043d\\u043e \\u043f\\u0435\\u0440\\u0435\\u043a\\u043e\\u0432\\u044b\\u0432\\u0430\\u0442\\u044c \\u0438\\u043c\\u0435\\u043d\\u043d\\u044b\\u0435 \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b \\u0437\\u0430 {0}% \\u0438\\u0445 \\u0431\\u0430\\u0437\\u043e\\u0432\\u043e\\u0439 \\u0441\\u0442\\u043e\\u0438\\u043c\\u043e\\u0441\\u0442\\u0438. \\u041f\\u043e\\u043c\\u0435\\u0441\\u0442\\u0438\\u0442\\u0435 \\u0438\\u043c\\u0435\\u043d\\u043d\\u043e\\u0439 \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442 \\u043d\\u0430 \\u0441\\u043a\\u043b\\u0430\\u0434 \\u0438 \\u0449\\u0451\\u043b\\u043a\\u043d\\u0438\\u0442\\u0435 \\u043f\\u043e \\u043d\\u0435\\u043c\\u0443 \\u043f\\u0440\\u0430\\u0432\\u043e\\u0439 \\u043a\\u043d\\u043e\\u043f\\u043a\\u043e\\u0439 \\u043c\\u044b\\u0448\\u0438, \\u0443\\u0434\\u0435\\u0440\\u0436\\u0438\\u0432\\u0430\\u044f Shift. [\\u041a\\u043e\\u043c\\u0431\\u0438\\u043d\\u0430\\u0446\\u0438\\u044f \\u043a\\u043b\\u0430\\u0432\\u0438\\u0448 MSU, \\u0435\\u0451 \\u043c\\u043e\\u0436\\u043d\\u043e \\u0438\\u0437\\u043c\\u0435\\u043d\\u0438\\u0442\\u044c \\u0432 \\u043d\\u0430\\u0441\\u0442\\u0440\\u043e\\u0439\\u043a\\u0430\\u0445.]</li>\"],[\"Locations.Blast_Furnace.UpgradeDescription.Armorsmith\",\"<li>The Blast Furnace increases the stock of items at a local armorsmith.</li>\",\"<li>\\u0414\\u043e\\u043c\\u0435\\u043d\\u043d\\u0430\\u044f \\u043f\\u0435\\u0447\\u044c \\u0440\\u0430\\u0441\\u0448\\u0438\\u0440\\u044f\\u0435\\u0442 \\u0430\\u0441\\u0441\\u043e\\u0440\\u0442\\u0438\\u043c\\u0435\\u043d\\u0442 \\u043c\\u0435\\u0441\\u0442\\u043d\\u043e\\u0433\\u043e \\u0431\\u0440\\u043e\\u043d\\u043d\\u0438\\u043a\\u0430.</li>\"],[\"Locations.Blast_Furnace.UpgradeDescription.RepairMultiplier\",\"<li>You will be able to repair items from your stash and warehouse while in base, with {0}% lower costs than from an armorsmith or weaponsmith.</li>\",\"<li>\\u041d\\u0430 \\u0431\\u0430\\u0437\\u0435 \\u043c\\u043e\\u0436\\u043d\\u043e \\u0440\\u0435\\u043c\\u043e\\u043d\\u0442\\u0438\\u0440\\u043e\\u0432\\u0430\\u0442\\u044c \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442\\u044b \\u0438\\u0437 \\u0438\\u043d\\u0432\\u0435\\u043d\\u0442\\u0430\\u0440\\u044f \\u043e\\u0442\\u0440\\u044f\\u0434\\u0430 \\u0438 \\u0441\\u043e \\u0441\\u043a\\u043b\\u0430\\u0434\\u0430 \\u043d\\u0430 {0}% \\u0434\\u0435\\u0448\\u0435\\u0432\\u043b\\u0435, \\u0447\\u0435\\u043c \\u0443 \\u0431\\u0440\\u043e\\u043d\\u043d\\u0438\\u043a\\u0430 \\u0438\\u043b\\u0438 \\u043e\\u0440\\u0443\\u0436\\u0435\\u0439\\u043d\\u0438\\u043a\\u0430.</li>\"],[\"Locations.Stone_Watchtower.UpgradeDescription.FOV\",\"<li>Reveals enemies in fog of war around the base, and warns you of incoming attacks when the enemy base is within the effect radius of your base.</li>\",\"<li>\\u041e\\u0431\\u043d\\u0430\\u0440\\u0443\\u0436\\u0438\\u0432\\u0430\\u0435\\u0442 \\u0432\\u0440\\u0430\\u0433\\u043e\\u0432 \\u0432 \\u0442\\u0443\\u043c\\u0430\\u043d\\u0435 \\u0432\\u043e\\u0439\\u043d\\u044b \\u0432\\u043e\\u043a\\u0440\\u0443\\u0433 \\u0431\\u0430\\u0437\\u044b \\u0438 \\u043f\\u0440\\u0435\\u0434\\u0443\\u043f\\u0440\\u0435\\u0436\\u0434\\u0430\\u0435\\u0442 \\u043e \\u0433\\u0440\\u044f\\u0434\\u0443\\u0449\\u0438\\u0445 \\u043d\\u0430\\u043f\\u0430\\u0434\\u0435\\u043d\\u0438\\u044f\\u0445, \\u0435\\u0441\\u043b\\u0438 \\u0432\\u0440\\u0430\\u0436\\u0435\\u0441\\u043a\\u0430\\u044f \\u0431\\u0430\\u0437\\u0430 \\u043d\\u0430\\u0445\\u043e\\u0434\\u0438\\u0442\\u0441\\u044f \\u0432 \\u043e\\u0431\\u043b\\u0430\\u0441\\u0442\\u0438 \\u0432\\u043b\\u0438\\u044f\\u043d\\u0438\\u044f \\u0432\\u0430\\u0448\\u0435\\u0439 \\u0431\\u0430\\u0437\\u044b.</li>\"],[\"Locations.Stone_Watchtower.UpgradeDescription.VisionIncrease\",\"<li>Vision is increased by {0} when within the base effect radius.</li>\",\"<li>\\u0412 \\u043e\\u0431\\u043b\\u0430\\u0441\\u0442\\u0438 \\u0432\\u043b\\u0438\\u044f\\u043d\\u0438\\u044f \\u0431\\u0430\\u0437\\u044b \\u0434\\u0430\\u043b\\u044c\\u043d\\u043e\\u0441\\u0442\\u044c \\u043e\\u0431\\u0437\\u043e\\u0440\\u0430 \\u0443\\u0432\\u0435\\u043b\\u0438\\u0447\\u0438\\u0432\\u0430\\u0435\\u0442\\u0441\\u044f \\u043d\\u0430 {0}.</li>\"],[\"Locations.Stone_Watchtower.UpgradeDescription.MovementSpeedIncrease\",\"<li>Party movement speed is increased by {0}% when within the base effect radius.</li>\",\"<li>\\u0421\\u043a\\u043e\\u0440\\u043e\\u0441\\u0442\\u044c \\u043f\\u0435\\u0440\\u0435\\u043c\\u0435\\u0449\\u0435\\u043d\\u0438\\u044f \\u043e\\u0442\\u0440\\u044f\\u0434\\u0430 \\u0432 \\u043e\\u0431\\u043b\\u0430\\u0441\\u0442\\u0438 \\u0432\\u043b\\u0438\\u044f\\u043d\\u0438\\u044f \\u0431\\u0430\\u0437\\u044b \\u0443\\u0432\\u0435\\u043b\\u0438\\u0447\\u0438\\u0432\\u0430\\u0435\\u0442\\u0441\\u044f \\u043d\\u0430 {0}%.</li>\"],[\"Locations.Troop_Quarters.UpgradeDescription.Slots\",\"<li>This location provides housing for your brothers, allowing you to leave up to {0} brothers at your base.</li>\",\"<li>\\u041a\\u0430\\u0437\\u0430\\u0440\\u043c\\u044b \\u043f\\u043e\\u0437\\u0432\\u043e\\u043b\\u044f\\u044e\\u0442 \\u043e\\u0441\\u0442\\u0430\\u0432\\u043b\\u044f\\u0442\\u044c \\u0431\\u043e\\u0439\\u0446\\u043e\\u0432 \\u043d\\u0430 \\u0431\\u0430\\u0437\\u0435. \\u0412\\u043c\\u0435\\u0441\\u0442\\u0438\\u043c\\u043e\\u0441\\u0442\\u044c: {0}.</li>\"],[\"Locations.Troop_Quarters.UpgradeDescription.WageCost\",\"<li>Brothers at the base cost only {0}% of their normal daily wage.</li>\",\"<li>\\u0411\\u043e\\u0439\\u0446\\u044b \\u043d\\u0430 \\u0431\\u0430\\u0437\\u0435 \\u043f\\u043e\\u043b\\u0443\\u0447\\u0430\\u044e\\u0442 \\u043b\\u0438\\u0448\\u044c {0}% \\u0441\\u0432\\u043e\\u0435\\u0439 \\u043e\\u0431\\u044b\\u0447\\u043d\\u043e\\u0439 \\u0434\\u043d\\u0435\\u0432\\u043d\\u043e\\u0439 \\u043f\\u043b\\u0430\\u0442\\u044b.</li>\"],[\"Locations.Troop_Quarters.UpgradeDescription.Mood\",\"<li>The mood of brothers housed at the base tends towards being {0} over time.</li>\",\"<li>\\u041d\\u0430\\u0441\\u0442\\u0440\\u043e\\u0435\\u043d\\u0438\\u0435 \\u0431\\u043e\\u0439\\u0446\\u043e\\u0432, \\u0440\\u0430\\u0437\\u043c\\u0435\\u0449\\u0451\\u043d\\u043d\\u044b\\u0445 \\u043d\\u0430 \\u0431\\u0430\\u0437\\u0435, \\u0441\\u043e \\u0432\\u0440\\u0435\\u043c\\u0435\\u043d\\u0435\\u043c \\u0441\\u0442\\u0440\\u0435\\u043c\\u0438\\u0442\\u0441\\u044f \\u043a \\u0441\\u043e\\u0441\\u0442\\u043e\\u044f\\u043d\\u0438\\u044e \\u00ab{0}\\u00bb.</li>\"],[\"Locations.Militia_Trainingcamp.UpgradeDescription.DailyIncome\",\"<li>The trainingcamp generates {0} experience per day, which is divided over all stored brothers below level {1}.</li>\",\"<li>\\u0423\\u0447\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043b\\u0430\\u0433\\u0435\\u0440\\u044c \\u0435\\u0436\\u0435\\u0434\\u043d\\u0435\\u0432\\u043d\\u043e \\u043f\\u0440\\u0438\\u043d\\u043e\\u0441\\u0438\\u0442 {0} \\u043e\\u043f\\u044b\\u0442\\u0430, \\u0440\\u0430\\u0441\\u043f\\u0440\\u0435\\u0434\\u0435\\u043b\\u044f\\u0435\\u043c\\u043e\\u0433\\u043e \\u043c\\u0435\\u0436\\u0434\\u0443 \\u0432\\u0441\\u0435\\u043c\\u0438 \\u0431\\u043e\\u0439\\u0446\\u0430\\u043c\\u0438 \\u043d\\u0430 \\u0431\\u0430\\u0437\\u0435 \\u043d\\u0438\\u0436\\u0435 \\u0443\\u0440\\u043e\\u0432\\u043d\\u044f {1}.</li>\"],[\"Locations.Militia_Trainingcamp.UpgradeDescription.NPC\",\"<li>Your allied mercenaries and auxiliaries will train here, increasing the strength of mercenary parties and caravans.</li>\",\"<li>\\u0417\\u0434\\u0435\\u0441\\u044c \\u0442\\u0440\\u0435\\u043d\\u0438\\u0440\\u0443\\u044e\\u0442\\u0441\\u044f \\u0432\\u0430\\u0448\\u0438 \\u0441\\u043e\\u044e\\u0437\\u043d\\u044b\\u0435 \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u0438 \\u0438 \\u0432\\u0441\\u043f\\u043e\\u043c\\u043e\\u0433\\u0430\\u0442\\u0435\\u043b\\u044c\\u043d\\u044b\\u0435 \\u0432\\u043e\\u0439\\u0441\\u043a\\u0430, \\u0447\\u0442\\u043e \\u043f\\u043e\\u0432\\u044b\\u0448\\u0430\\u0435\\u0442 \\u0441\\u0438\\u043b\\u0443 \\u043e\\u0442\\u0440\\u044f\\u0434\\u043e\\u0432 \\u043d\\u0430\\u0451\\u043c\\u043d\\u0438\\u043a\\u043e\\u0432 \\u0438 \\u043a\\u0430\\u0440\\u0430\\u0432\\u0430\\u043d\\u043e\\u0432.</li>\"],[\"Locations.Militia_Trainingcamp.UpgradeDescription.Hamlet\",\"<li>If your base has a hamlet, each trainingcamp will also increase the amount of recruits that will line up to join you by {0}.</li>\",\"<li>\\u0415\\u0441\\u043b\\u0438 \\u0441 \\u0431\\u0430\\u0437\\u043e\\u0439 \\u0441\\u0432\\u044f\\u0437\\u0430\\u043d \\u043f\\u043e\\u0441\\u0451\\u043b\\u043e\\u043a, \\u043a\\u0430\\u0436\\u0434\\u044b\\u0439 \\u0443\\u0447\\u0435\\u0431\\u043d\\u044b\\u0439 \\u043b\\u0430\\u0433\\u0435\\u0440\\u044c \\u0443\\u0432\\u0435\\u043b\\u0438\\u0447\\u0438\\u0432\\u0430\\u0435\\u0442 \\u0447\\u0438\\u0441\\u043b\\u043e \\u0434\\u043e\\u0441\\u0442\\u0443\\u043f\\u043d\\u044b\\u0445 \\u0434\\u043b\\u044f \\u043d\\u0430\\u0439\\u043c\\u0430 \\u043d\\u043e\\u0432\\u043e\\u0431\\u0440\\u0430\\u043d\\u0446\\u0435\\u0432 \\u043d\\u0430 {0}.</li>\"],[\"Locations.Wheat_Fields.UpgradeDescription.StatBuff\",\"<li>The brothers in your party get the 'Well Fed' buff, increasing their Resolve, Hitpoints and Fatigue by {0}. This effect lasts for {1} days after leaving the radius of the base.</li>\",\"<li>\\u0411\\u043e\\u0439\\u0446\\u044b \\u043e\\u0442\\u0440\\u044f\\u0434\\u0430 \\u043f\\u043e\\u043b\\u0443\\u0447\\u0430\\u044e\\u0442 \\u044d\\u0444\\u0444\\u0435\\u043a\\u0442 \\u00ab\\u0421\\u044b\\u0442\\u044b\\u0439\\u00bb, \\u043f\\u043e\\u0432\\u044b\\u0448\\u0430\\u044e\\u0449\\u0438\\u0439 \\u0440\\u0435\\u0448\\u0438\\u043c\\u043e\\u0441\\u0442\\u044c, \\u0437\\u0434\\u043e\\u0440\\u043e\\u0432\\u044c\\u0435 \\u0438 \\u0432\\u044b\\u043d\\u043e\\u0441\\u043b\\u0438\\u0432\\u043e\\u0441\\u0442\\u044c \\u043d\\u0430 {0}. \\u041f\\u043e\\u0441\\u043b\\u0435 \\u0432\\u044b\\u0445\\u043e\\u0434\\u0430 \\u0438\\u0437 \\u043e\\u0431\\u043b\\u0430\\u0441\\u0442\\u0438 \\u0432\\u043b\\u0438\\u044f\\u043d\\u0438\\u044f \\u0431\\u0430\\u0437\\u044b \\u044d\\u0444\\u0444\\u0435\\u043a\\u0442 \\u0441\\u043e\\u0445\\u0440\\u0430\\u043d\\u044f\\u0435\\u0442\\u0441\\u044f \\u0432 \\u0442\\u0435\\u0447\\u0435\\u043d\\u0438\\u0435 \\u0443\\u043a\\u0430\\u0437\\u0430\\u043d\\u043d\\u043e\\u0433\\u043e \\u0447\\u0438\\u0441\\u043b\\u0430 \\u0434\\u043d\\u0435\\u0439: {1}.</li>\"],[\"Locations.Gold_Mine.UpgradeDescription.DailyIncome\",\"<li>The gold mine generates {0} crowns a day, which are added to your coffers when you visit the base.</li>\",\"<li>\\u0417\\u043e\\u043b\\u043e\\u0442\\u0430\\u044f \\u0448\\u0430\\u0445\\u0442\\u0430 \\u0435\\u0436\\u0435\\u0434\\u043d\\u0435\\u0432\\u043d\\u043e \\u043f\\u0440\\u0438\\u043d\\u043e\\u0441\\u0438\\u0442 {0} \\u043a\\u0440\\u043e\\u043d, \\u043a\\u043e\\u0442\\u043e\\u0440\\u044b\\u0435 \\u043f\\u043e\\u0441\\u0442\\u0443\\u043f\\u0430\\u044e\\u0442 \\u0432 \\u043a\\u0430\\u0437\\u043d\\u0443 \\u043f\\u0440\\u0438 \\u043f\\u043e\\u0441\\u0435\\u0449\\u0435\\u043d\\u0438\\u0438 \\u0431\\u0430\\u0437\\u044b.</li>\"]],\"ru\",\"73a85ea5acfcbe596c20b0b0916113c4a400190084a7942a57a0eae26f022fd0\");\n}());\n\nObject.defineProperty(Stronghold.Text, \"BBRU_UI_2181\", {value:true, enumerable:false, writable:false, configurable:false});\n",
+          "offset": 13862,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "ui/mods/const/bbru_stronghold_text_ru.js",
+      "sha256": "016ba6dab9a313ea27dbfc3621370bc7fffa1c52f7d394ca881043d71d967694",
+      "source_path": "ui/mods/const/stronghold_text.js",
+      "source_sha256": "73a85ea5acfcbe596c20b0b0916113c4a400190084a7942a57a0eae26f022fd0"
+    },
+    {
+      "bytes": 11910,
+      "edits": [
+        {
+          "delete_bytes": 6,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Обзор\" : \"Main\")",
+          "offset": 253,
+          "removed_sha256": "1f46c0f59ce84579193611f1d7e1a965a72a21e71348e6f544bc40c36908dfe9"
+        },
+        {
+          "delete_bytes": 9,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Облик\" : \"Visuals\")",
+          "offset": 330,
+          "removed_sha256": "da3e216adfbb37d1ae6f7a3fe69fa5d9a96f60acf99f905ebf5e55829377e371"
+        },
+        {
+          "delete_bytes": 11,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Склад\" : \"Warehouse\")",
+          "offset": 408,
+          "removed_sha256": "50ce57fd6d9707c9511b3ed1c860a274f05f32621b7d9b4c6add3bb1ebb4639e"
+        },
+        {
+          "delete_bytes": 8,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Гарнизон\" : \"Roster\")",
+          "offset": 489,
+          "removed_sha256": "61cf1a198ec04ff89df379ad2375a79899e210bf1f0d56eb7802f6f3afd7c6f1"
+        },
+        {
+          "delete_bytes": 11,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Здания\" : \"Buildings\")",
+          "offset": 570,
+          "removed_sha256": "e02f016a6019b707492387ab1904c7896bcae67fb4e96f168ffda9ab70b44c7f"
+        },
+        {
+          "delete_bytes": 11,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Объекты\" : \"Locations\")",
+          "offset": 654,
+          "removed_sha256": "16e638d808b3d8a6835dc2a63221b20049f0a8cb3e693324c06effa9ac60580e"
+        },
+        {
+          "delete_bytes": 9,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Улучшение\" : \"Upgrade\")",
+          "offset": 736,
+          "removed_sha256": "0b218c631e22108a6d46ffa9d418bfb8bd92fc7e07648ec5c6051f7506eb4991"
+        },
+        {
+          "delete_bytes": 6,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"Разное\" : \"Misc\")",
+          "offset": 813,
+          "removed_sha256": "0cfa1cec221bccb1c9c6e6abdd69da89d3b7472cb542d6240acc11cd51ed5418"
+        },
+        {
+          "delete_bytes": 119,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"<div class=\\\"title has-no-sub-title title-font-very-big font-bold font-bottom-shadow font-color-title\\\">\\u0412\\u0430\\u0448\\u0430 \\u0431\\u0430\\u0437\\u0430</div>\" : '<div class=\"title has-no-sub-title title-font-very-big font-bold font-bottom-shadow font-color-title\">Your Base</div>')",
+          "offset": 3371,
+          "removed_sha256": "7b7bd8164fc89ba3b8d08613f08dee106add71fe02af75818bb67ac04b7276d6"
+        },
+        {
+          "delete_bytes": 7,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0412\\u044b\\u0439\\u0442\\u0438\" : \"Leave\")",
+          "offset": 4219,
+          "removed_sha256": "9477f663422698ae61e917c83393fdae640b565c6aab759204c1f6353e9d448c"
+        }
+      ],
+      "path": "ui/mods/stronghold_screen.js",
+      "sha256": "6b921f29d04c9559b77bf0d48da4ea1f68dc4a550055fa9f6c21274edbd3f7e7",
+      "source_path": "ui/mods/stronghold_screen.js",
+      "source_sha256": "b49a7610d149b78e8d0410724a55b6f7b06f0431a9d88c5c62bbb77dca74ac57"
+    },
+    {
+      "bytes": 10096,
+      "edits": [
+        {
+          "delete_bytes": 10,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? Stronghold.Text.MainModule.Title : \"Overview\")",
+          "offset": 175,
+          "removed_sha256": "f82745f8413486e55c821975f8bbd6bc25eaa22e620d4ba1d2c8c6122121e7d4"
+        },
+        {
+          "delete_bytes": 10,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u041d\\u0430\\u0441\\u0442\\u0440\\u043e\\u0439\\u043a\\u0438\" : \"Settings\")",
+          "offset": 4969,
+          "removed_sha256": "83909f82446ee9c3e82a04ace7c904f1b6a4b230d1b970b55932d62959fbe73d"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_main_dialog_module.js",
+      "sha256": "cc43181e8aab3a1c74989e95a4586ca31665125311ee5b3cc9425b8063ee90dd",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_main_dialog_module.js",
+      "source_sha256": "b48e7b080667481d7b1adaf322d74b5a507a46910f01fe4d9db1defa16bb5b12"
+    },
+    {
+      "bytes": 23248,
+      "edits": [
+        {
+          "delete_bytes": 15,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0420\\u0430\\u0437\\u043d\\u043e\\u0435\" : \"Miscellaneous\")",
+          "offset": 168,
+          "removed_sha256": "32e7b00d9ebe47a982bd2daa4c12c999cea8257b8f3e1db426f3614ecd6597ca"
+        },
+        {
+          "delete_bytes": 9,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0411\\u043e\\u0435\\u0446\" : \"Brother\")",
+          "offset": 11801,
+          "removed_sha256": "5344a3e7493ac448723f9df596647db7625c5a4eae50712d340449c7e4390ad6"
+        },
+        {
+          "delete_bytes": 24,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0423\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c: \" + _entry.Level : \"Level: \" + _entry.Level)",
+          "offset": 14621,
+          "removed_sha256": "e3b16b373ef30bf5527db32ff8ff4aefc7f1e910f6e9d5eb2e4bc4d1f61d8649"
+        },
+        {
+          "delete_bytes": 24,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0423\\u0440\\u043e\\u0432\\u0435\\u043d\\u044c: \" + _entry.Level : \"Level: \" + _entry.Level)",
+          "offset": 15396,
+          "removed_sha256": "e3b16b373ef30bf5527db32ff8ff4aefc7f1e910f6e9d5eb2e4bc4d1f61d8649"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_misc_dialog_module.js",
+      "sha256": "e6f43895eea67b3308981d915e708fba6537c7360bf6c4f6afa9a05cb0ba17c7",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_misc_dialog_module.js",
+      "source_sha256": "2c59efe51594fa992e54d25d7c7cd36665aa844a0c66bc405ace4a7d3a05f35c"
+    },
+    {
+      "bytes": 63971,
+      "edits": [
+        {
+          "delete_bytes": 13,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0412\\u0430\\u0448 \\u0433\\u0430\\u0440\\u043d\\u0438\\u0437\\u043e\\u043d\" : \"Your Roster\")",
+          "offset": 175,
+          "removed_sha256": "de024ba1f82391460f3357df3206f81f5226ffdb6993027ecd419e34ad52fbee"
+        },
+        {
+          "delete_bytes": 0,
+          "insert_utf8": "    if (isDifferenceRoster &&\r\n        ((_tagA === Stronghold.Roster.RosterOwner.Player && slotA.data('child') != null && slotA.data('child').data('player') === true) ||\r\n         (_tagB === Stronghold.Roster.RosterOwner.Player && slotB.data('child') != null && slotB.data('child').data('player') === true)))\r\n    {\r\n        return false;\r\n    }\r\n",
+          "offset": 38695,
+          "removed_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_roster_dialog_module.js",
+      "sha256": "75746b839b2f1a450d0fa69f67797f0ff65b4874947bdb0cf10f81724020f27b",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_roster_dialog_module.js",
+      "source_sha256": "66f6788fdef64a3174cfefdf6e4cd1f29794c6a51c0737fbde1a96317743e8f1"
+    },
+    {
+      "bytes": 25745,
+      "edits": [
+        {
+          "delete_bytes": 16,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0412\\u0430\\u0448 \\u0441\\u043a\\u043b\\u0430\\u0434\" : \"Your Warehouse\")",
+          "offset": 167,
+          "removed_sha256": "e5f3894a2c730b6f0e58bfaec8696c58ab07537b68865784d742f617039f41e2"
+        },
+        {
+          "delete_bytes": 96,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u041f\\u0435\\u0440\\u0435\\u043a\\u043e\\u0432\\u0430\\u0442\\u044c \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442 \\u00ab\" + _itemName + \"\\u00bb? \\u0421\\u0442\\u043e\\u0438\\u043c\\u043e\\u0441\\u0442\\u044c: \" + _price + \" \\u043a\\u0440\\u043e\\u043d.\" : \"Are you sure you want to reforge the \" + _itemName + \" ? This will cost \" + _price + \" crowns.\")",
+          "offset": 19393,
+          "removed_sha256": "24a9d6e79d1e199f78cf431477c023e7de9c2ea0274b6b5e8abd3ad366b8311c"
+        },
+        {
+          "delete_bytes": 78,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u041d\\u0435 \\u0445\\u0432\\u0430\\u0442\\u0430\\u0435\\u0442 \\u0434\\u0435\\u043d\\u0435\\u0433, \\u0447\\u0442\\u043e\\u0431\\u044b \\u043f\\u0435\\u0440\\u0435\\u043a\\u043e\\u0432\\u0430\\u0442\\u044c \\u043f\\u0440\\u0435\\u0434\\u043c\\u0435\\u0442 \\u00ab\" + _itemName + \"\\u00bb. \\u0421\\u0442\\u043e\\u0438\\u043c\\u043e\\u0441\\u0442\\u044c: \" + _price + \" \\u043a\\u0440\\u043e\\u043d.\" : \"You can't afford to reforge the \" + _itemName + \" ! (\" + _price + \" crowns.)\")",
+          "offset": 19526,
+          "removed_sha256": "8b9ad01c1310baa9414e706b42c60f37d3b12c7958c98aea4421ed497ffe915b"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_stash_dialog_module.js",
+      "sha256": "b299f32e15ea25f864515aa4ff1ad3bfc3595b8e9d0d8d31130c056167d77423",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_stash_dialog_module.js",
+      "source_sha256": "e3669e1a23403223f8c30a97e180b1342db74c0734a03606d84a377aed853a1e"
+    },
+    {
+      "bytes": 5554,
+      "edits": [
+        {
+          "delete_bytes": 12,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? Stronghold.Text.Advantages : \"Advantages\")",
+          "offset": 1864,
+          "removed_sha256": "562d183778b29c4e21d894a1c54bd652c77d3b3b0a80198bbea131e0bbc115bb"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_structure_dialog_module.js",
+      "sha256": "bb11a653654b5dbe4f6b68596cbd661ab8cd22e21130b6967685bcac778f2b51",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_structure_dialog_module.js",
+      "source_sha256": "89ebf5dec58ec614026f030142006dd71847da7c7f9453b8a8f745c9cf8e5366"
+    },
+    {
+      "bytes": 4535,
+      "edits": [
+        {
+          "delete_bytes": 19,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? Stronghold.Text.UpgradeModule.Title : \"Upgrade your base\")",
+          "offset": 183,
+          "removed_sha256": "6afba9d63d5dcbecd9890f0eefd2386ab91b33759224f66e7a600da347869815"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_upgrade_dialog_module.js",
+      "sha256": "bbb83098bddd2d132e7b643491cf10c8d13ee7aac5cb3b0d7d8a9f845497895f",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_upgrade_dialog_module.js",
+      "source_sha256": "5e8fb4f37475347f6e9257e104ca9fb88156b340fd45fd32026ec05ff3be3061"
+    },
+    {
+      "bytes": 4718,
+      "edits": [
+        {
+          "delete_bytes": 16,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? Stronghold.Text.VisualsModule.Title : \"Change Visuals\")",
+          "offset": 173,
+          "removed_sha256": "feb9d51df64b3ade0b729b41544a6215a366222165abffb616a40fbab3deedd3"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_visuals_dialog_module.js",
+      "sha256": "3edbd7958e4663d6e22e62977a7f0dd7a3989393cb2c52aa0182c14755524b56",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_visuals_dialog_module.js",
+      "source_sha256": "fd2ee3394a3a5576a9ae3779874c1ceb1af802f6bff198ef8e500847e431cdb5"
+    },
+    {
+      "bytes": 2332,
+      "edits": [
+        {
+          "delete_bytes": 16,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0412\\u0430\\u0448\\u0438 \\u0437\\u0434\\u0430\\u043d\\u0438\\u044f\" : \"Your Buildings\")",
+          "offset": 186,
+          "removed_sha256": "eb5c6b38b66ec2ce490ca1ed25d200370286e9ee353fff33c965d7a14b5a7e26"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_zbuildings_dialog_module.js",
+      "sha256": "6100c304af6710973f33d6d10dd428bdeffb80d48e1b933ddc360ed65c6e9853",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_zbuildings_dialog_module.js",
+      "source_sha256": "421a567b3783a4fa6c009fb3521736751530983b9abac753110fe6fb1c3c9065"
+    },
+    {
+      "bytes": 5585,
+      "edits": [
+        {
+          "delete_bytes": 16,
+          "insert_utf8": "((Stronghold.Text && Stronghold.Text.BBRU_UI_2181 === true) ? \"\\u0412\\u0430\\u0448\\u0438 \\u043e\\u0431\\u044a\\u0435\\u043a\\u0442\\u044b\" : \"Your Locations\")",
+          "offset": 186,
+          "removed_sha256": "b1df7e593439e2dcd7627e0b7f9a1a23c09d061a4628be404e8b5240c6daca8f"
+        }
+      ],
+      "path": "ui/mods/stronghold_ui_modules/stronghold_screen_zlocations_dialog_module.js",
+      "sha256": "50bacda6ad059e832cb3977a7490e2529dfc29b99461b853a443cfc54ca1f15f",
+      "source_path": "ui/mods/stronghold_ui_modules/stronghold_screen_zlocations_dialog_module.js",
+      "source_sha256": "e2cd53929b30cd35370d29ee5330158530692cbb92016106d34c6f3ca0423735"
+    }
+  ],
+  "profile": "VP5",
+  "public_payload_policy": "Only pinned byte-edit insertions and hashes; no whole modified vendor files or binary archives. The added RU text sidecar copies the exact original stronghold_text.js before applying its append operation.",
+  "revision": "Stronghold2181-review-fixed",
+  "schema": 1,
+  "source": {
+    "bytes": 10110064,
+    "file": "mod_stronghold_2.18.1.zip",
+    "sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358",
+    "url": "https://github.com/TaroEld/mod_stronghold",
+    "version": "2.18.1"
+  },
+  "source_members": {
+    "brushes/stronghold_tactical.brush": {
+      "bytes": 212,
+      "sha256": "24e216604d44e31286fffc25412826918c74ffd0eff1467ae74d8396a2d47550"
+    },
+    "brushes/stronghold_worldmap.brush": {
+      "bytes": 15633,
+      "sha256": "0b5b047e2c98612ab64c2bb06a0fb615c23503377298db6d2cedbd5f434a82e5"
+    },
+    "gfx/skills/stronghold_well_fed.png": {
+      "bytes": 6031,
+      "sha256": "a830e0911097179b9dde305c9f6cc807de4f0257f411ec15bdc146981dcb1b6d"
+    },
+    "gfx/stronghold_tactical.png": {
+      "bytes": 6731,
+      "sha256": "66ea2783a3592a8288a3fe61d086ef6b057c587a8703a679b98b4cc70f0432d7"
+    },
+    "gfx/stronghold_worldmap.png": {
+      "bytes": 3844605,
+      "sha256": "a4096282a13634d042c626da2edd3d25d95d568756f5f3a44c232cc9507ae9e6"
+    },
+    "gfx/ui/locations/blast_furnace_location.png": {
+      "bytes": 46447,
+      "sha256": "5f333152a4dfa7560d3b178a1e38a24909a524021af19c051c771a0f49d85647"
+    },
+    "gfx/ui/locations/collector_location.png": {
+      "bytes": 59925,
+      "sha256": "998274ca24500f7311b6baf9187d4b325cca7e299f2cbce402c0df11e5fdc11d"
+    },
+    "gfx/ui/locations/fortified_outpost_location.png": {
+      "bytes": 86731,
+      "sha256": "1eb7cd38f5c9fdb5d9fbe04c373afccf1fc377218b03a81f0a629248bf5e1c9c"
+    },
+    "gfx/ui/locations/gold_mine_location.png": {
+      "bytes": 59804,
+      "sha256": "5d0707486187cad337d6db36f48bbbf5632bd15eedd6f4dca0a0762160884810"
+    },
+    "gfx/ui/locations/militia_trainingcamp_location.png": {
+      "bytes": 68506,
+      "sha256": "6b7a55fd70ec4e582a7a54c31bcf61e3d18148d791e5c9a71daa0ebb0cca77b3"
+    },
+    "gfx/ui/locations/ore_smelters_location.png": {
+      "bytes": 63011,
+      "sha256": "08a65355c02aca97d31c7910b60d6ab60856433b5764500a066a5d1a434d3f8b"
+    },
+    "gfx/ui/locations/stone_watchtower_location.png": {
+      "bytes": 60206,
+      "sha256": "d16f654a07a0a48605414ed689455f0722e27722ce2a01c89c7b44a5d12a5373"
+    },
+    "gfx/ui/locations/troop_quarters_location.png": {
+      "bytes": 86731,
+      "sha256": "1eb7cd38f5c9fdb5d9fbe04c373afccf1fc377218b03a81f0a629248bf5e1c9c"
+    },
+    "gfx/ui/locations/warehouse_location.png": {
+      "bytes": 78673,
+      "sha256": "0f5af249cac169b13bf726e2fc01ac001c47136b6e1f9d8d53c1769a705ff917"
+    },
+    "gfx/ui/locations/wheat_fields_location.png": {
+      "bytes": 63476,
+      "sha256": "4f40a8ebc4a46a0f66ec44147ba729cc8c04a548b27eef3f21aa6fd433d35c6b"
+    },
+    "gfx/ui/locations/workshop_location.png": {
+      "bytes": 56794,
+      "sha256": "f0edd674dab7fa1bd5e88f32212cdf6195521db33b7b8193167a3bf9c09281ae"
+    },
+    "gfx/ui/selection-gold.png": {
+      "bytes": 8618,
+      "sha256": "7ac63771c21ac871296aa92c04e4b08d80d570fe156a567eb6bf4ae1960b8407"
+    },
+    "gfx/ui/selection.png": {
+      "bytes": 8700,
+      "sha256": "48c6a2fd5bfd10911bf50c9ad6a8b30e0c496bbbfd111312409166b5b1e2bc8c"
+    },
+    "gfx/ui/settlement_sprites/figure_mercenary_01.png": {
+      "bytes": 13142,
+      "sha256": "e0832eb1d0daf175fd3da601d6195d0759076ef7de3ecedfa40e5128ff864853"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_01.png": {
+      "bytes": 71576,
+      "sha256": "5c6a94c19cc1cc177d5e2316ac64f644601f63470b5182e87cd41c13ba891b9f"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_02.png": {
+      "bytes": 75846,
+      "sha256": "044e831519cac5a2a92e30fbd6c2d68fbbec38c836a34f55b39fdb597835ad2e"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_03.png": {
+      "bytes": 99633,
+      "sha256": "c86b7dbf1d89d00c985348bb97d1b6be5a2f97d1efd565add68c5c3622974908"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_04.png": {
+      "bytes": 105811,
+      "sha256": "92aa4ec5c835a05b6c978850e490fbad1c1334def8d85d9fe92b8ffe784eafd5"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_01.png": {
+      "bytes": 55864,
+      "sha256": "145e727db64f1112ddd45f6136d865ab5b77f2c40fea6319a44d5db96db6c4bf"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_02.png": {
+      "bytes": 59597,
+      "sha256": "5447a36c5a0f793b2c92695562eec25b55832991f73c0d4a98a5200580b8e6fc"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_03.png": {
+      "bytes": 43881,
+      "sha256": "65bae1f6ac972597b52d07370f04787459ff1d1b17dbde4ad9d3be4ae9a4d801"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_houses_04.png": {
+      "bytes": 36223,
+      "sha256": "d421c3a603327ba22707b0ede30dc1804e18c247d3dfe2c2ed09f541b82b5495"
+    },
+    "gfx/ui/settlement_sprites/luft_basic_patrol.png": {
+      "bytes": 24161,
+      "sha256": "84b3c2c95447bc81cf81bd41770f692e71e7ebf366d755b2be15edebb4c33879"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_01.png": {
+      "bytes": 99009,
+      "sha256": "0441dece9395d815946942f01150bb9c839229b2b87906de339f84a6045cc33f"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_02.png": {
+      "bytes": 85369,
+      "sha256": "23e4bd50fa947c5d926d02c4ea9d90b0f9ca10d867eeeef08634bcbee2e9fe96"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_03.png": {
+      "bytes": 89516,
+      "sha256": "645c2f42bc23397e28e9a46b4bce50a585dfc6f332a8a373b33ffec14048de46"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_04.png": {
+      "bytes": 97931,
+      "sha256": "cd99170e37d528836e1550cd3cf2811cde1cc26a8332a204b4844577c7d8250a"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_houses_01.png": {
+      "bytes": 42181,
+      "sha256": "1febd1b3b69f6f6ae1c7308f1f67706d09d747526d4506cb23a734f01e8adb42"
+    },
+    "gfx/ui/settlement_sprites/luft_fishing_patrol.png": {
+      "bytes": 25036,
+      "sha256": "ca05ed5103ca7bcfaed0c778438423606d4005d953a034bddd12e7738d8d00d7"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_01.png": {
+      "bytes": 80682,
+      "sha256": "5f720a9a303a3df56093f1625e0201aa5a3f76a0ae923b128a34de8a45017542"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_02.png": {
+      "bytes": 78094,
+      "sha256": "96c12869889295aece1f75bb91ebf5b893d427c5d17df13317d905ff01f4cdf3"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_03.png": {
+      "bytes": 79102,
+      "sha256": "6684f423fa8b36092657492a913c994a1d4ae8151ba1fb9260f857f8064d2a64"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_04.png": {
+      "bytes": 75039,
+      "sha256": "b82f40bac03177cc338d41b9a7f2ff9afcd21eb4885c95ed12390913817161be"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_houses_01.png": {
+      "bytes": 53098,
+      "sha256": "57c2ce332ebf1b4155947a0dd4ae7d6da8d7a76133f931c929cc1f3f111fd2f3"
+    },
+    "gfx/ui/settlement_sprites/luft_fort_patrol.png": {
+      "bytes": 24038,
+      "sha256": "2a6a3725e9127ae0257ad01caf454e928126e2e2f0a703df669787acc81b14ea"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_01.png": {
+      "bytes": 52644,
+      "sha256": "12ad3eeac50cfe8c88768a9c1cd052870cf48340aa06ff1fedc3ce6a68d3ccf5"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_02.png": {
+      "bytes": 52644,
+      "sha256": "12ad3eeac50cfe8c88768a9c1cd052870cf48340aa06ff1fedc3ce6a68d3ccf5"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_03.png": {
+      "bytes": 59238,
+      "sha256": "96073b3c77dfe0439fe98392ccbc373702c0c65647af5e5c3153199329ee45d3"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_04.png": {
+      "bytes": 49602,
+      "sha256": "1f28990750171aff105cbaca476cb121cd379ab7bdd3c6e3f43f7853c712cdc6"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_houses_01.png": {
+      "bytes": 81307,
+      "sha256": "c57ebd1f591564ba0a3e597ea77a146fe2e059fa70a15bb623d13d7e229677c1"
+    },
+    "gfx/ui/settlement_sprites/luft_necro_patrol.png": {
+      "bytes": 24086,
+      "sha256": "b2e0a1af9d3d33ac556947c8ed443a6cc9e031c480bf82c840b323cedd068338"
+    },
+    "gfx/ui/settlement_sprites/stronghold_00.png": {
+      "bytes": 40015,
+      "sha256": "b927483a6452cefbee4705fb44b98052b291999b781d522e500d0fd5215577a3"
+    },
+    "gfx/ui/settlement_sprites/world_houses_03_01.png": {
+      "bytes": 86618,
+      "sha256": "1207f6cd83166abea29996bc6727560e40be40a4e8b863bf9a1c50002929ef32"
+    },
+    "gfx/ui/settlement_status/stronghold_overflow.png": {
+      "bytes": 5161,
+      "sha256": "f56f3a363ae0701c41a2ff8b14cd76d23bcfad7f60bc95cf22583e049929e80c"
+    },
+    "gfx/ui/settlements/stronghold_00.png": {
+      "bytes": 206225,
+      "sha256": "41243b1ab3de955cac022abe63a4cba3d310c76726b876f419ed450bd3bb0b0b"
+    },
+    "gfx/ui/settlements/stronghold_00_management.png": {
+      "bytes": 52057,
+      "sha256": "ded3f84ee8360bdf856f965b4243b8dceccaac9e59093df4c2927abde3524fd7"
+    },
+    "gfx/ui/settlements/stronghold_00_management_b.png": {
+      "bytes": 52016,
+      "sha256": "16d0b9f4fd651715605e3ce2f1c5365059398cbccb7eb669acef83ed353d483d"
+    },
+    "gfx/ui/settlements/stronghold_01_management.png": {
+      "bytes": 74533,
+      "sha256": "8bc9dbe93a9edd4f54703ed854919a6a164e48020bd41a1d61ea69fda332e14c"
+    },
+    "gfx/ui/settlements/stronghold_01_management_b.png": {
+      "bytes": 76197,
+      "sha256": "1872a58141dc62c7984468e21b46a17791fcc8b0604fe46c29e109edec2a1830"
+    },
+    "gfx/ui/settlements/stronghold_01_night_management.png": {
+      "bytes": 54500,
+      "sha256": "dc5fc69c9a3c7fc9df2fc967c4946da6b511c7bcf57edd6074ed160b82014f8d"
+    },
+    "gfx/ui/settlements/stronghold_01_night_management_b.png": {
+      "bytes": 55106,
+      "sha256": "cb5c78b924a93ab87d05a0b552884a4bdadaef2da10fe203da6d9d625c8f0d59"
+    },
+    "gfx/ui/settlements/stronghold_01_retinue.png": {
+      "bytes": 232620,
+      "sha256": "5ed01b096c63daf83f42fceaaacb1593e71601a9b1cdb15a229f41460165ddd4"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_management.png": {
+      "bytes": 83838,
+      "sha256": "3052d6c6e5d55d226506017a496c1c6b142c0bd2ad257edb2376976b151c907c"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_management_b.png": {
+      "bytes": 83718,
+      "sha256": "50e82cd83fdfd0dac43454a55388cb76cffab3e35da66ef601e74f945430fe3c"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_night_management.png": {
+      "bytes": 57576,
+      "sha256": "6ec9ee77298137c36c17106c627fba05a19904694198bfa33c54b6cf1bb16674"
+    },
+    "gfx/ui/settlements/stronghold_01_snow_night_management_b.png": {
+      "bytes": 40128,
+      "sha256": "247ef004cf9f4705dedd89682654b33131f0611ebb759c15a0354337e749a7e7"
+    },
+    "gfx/ui/settlements/stronghold_02_management.png": {
+      "bytes": 77171,
+      "sha256": "2a10124978382cc046d7252e74e532e95058484de06ba462935fb592e921f3dc"
+    },
+    "gfx/ui/settlements/stronghold_02_management_b.png": {
+      "bytes": 78348,
+      "sha256": "db1f99b47a800a8162f4df7e49eeeed02c09c7b29d80fff014c59d4e5c497ca0"
+    },
+    "gfx/ui/settlements/stronghold_02_night_management.png": {
+      "bytes": 73471,
+      "sha256": "90b70b650bc46052ea45cde2178294ab7aa5799d9e244fb3acedb548f7ce5375"
+    },
+    "gfx/ui/settlements/stronghold_02_night_management_b.png": {
+      "bytes": 74145,
+      "sha256": "d6f2770b2187a0949568dccd6631323c59ff3535bb1171de28f466b679edc9e3"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_management.png": {
+      "bytes": 89938,
+      "sha256": "cfca27f03e25f011c4bb5d437ee5e5022070786b1c0f257da940b05dfc0be8f2"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_management_b.png": {
+      "bytes": 88392,
+      "sha256": "0490dff2e169e820c2341ab166f7503db8b7f3b38b5eba0ee97128b34bf5c91a"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_night_management.png": {
+      "bytes": 92047,
+      "sha256": "bb69488c392bc5fe44af04e283a8f42f2ecc71c1323a91e4134675d09887a452"
+    },
+    "gfx/ui/settlements/stronghold_02_snow_night_management_b.png": {
+      "bytes": 92627,
+      "sha256": "be71beb17db60605a3a7f14f5469b859b58b37083d60080ea1f2797ad66912e7"
+    },
+    "gfx/ui/settlements/stronghold_03_management.png": {
+      "bytes": 82270,
+      "sha256": "c8c26e5f9e86178d97fe34a972a91699ebaefd250c588e7dc0bc582b8b5e82e3"
+    },
+    "gfx/ui/settlements/stronghold_03_management_b.png": {
+      "bytes": 83313,
+      "sha256": "c093820e6dfab00f196b96ab6d0eb906393353afadae89f878df8dbdc28676ea"
+    },
+    "gfx/ui/settlements/stronghold_03_night_management.png": {
+      "bytes": 75488,
+      "sha256": "fda048b0a0cbefaecafe7d72b03a7a0790ced8f57c7d1429ddad8d49cffc826b"
+    },
+    "gfx/ui/settlements/stronghold_03_night_management_b.png": {
+      "bytes": 76250,
+      "sha256": "4c5808193778d8ef770aeefb444518ee6667f62e70036d93f3ef97a6153b6e13"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_management.png": {
+      "bytes": 102222,
+      "sha256": "cf4c5ca9a1f78614e975ecf21b8fe7996213a84be562f980c63630b17470a3b7"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_management_b.png": {
+      "bytes": 102767,
+      "sha256": "ba4bebe27fb81a4fef1e1200039bd63950e90fedc6c7be953ff45cac476097b3"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_night_management.png": {
+      "bytes": 79926,
+      "sha256": "4afe9066c5ea046cace671c22e8126a29cd48eb48947570a79e499cb95049bc5"
+    },
+    "gfx/ui/settlements/stronghold_03_snow_night_management_b.png": {
+      "bytes": 80731,
+      "sha256": "edd79906ceed550132e54133f1022496ea5fbd1dcf61248d3ea0eb37f198ca79"
+    },
+    "gfx/ui/settlements/townhall_01_management.png": {
+      "bytes": 1729,
+      "sha256": "a54a7a7022861600dd4ab1a4d0a512ad0b42644950c96d7624c4a257555c8044"
+    },
+    "gfx/ui/settlements/townhall_01_management_b.png": {
+      "bytes": 1723,
+      "sha256": "90e3cce6aa6b7144f70cfe6fb1e54aa90782261e982af6fc5257035b4129ab74"
+    },
+    "gfx/ui/settlements/townhall_01_night_management.png": {
+      "bytes": 1732,
+      "sha256": "8129a6849b4666cdb858d4231a4d3917b7def0a8b1c478addd323ac01b91829b"
+    },
+    "gfx/ui/settlements/townhall_01_night_management_b.png": {
+      "bytes": 1721,
+      "sha256": "93335d2a9731f1863c38e6ec918bb4d72afb15d605f3da1069333a933409f711"
+    },
+    "gfx/ui/settlements/townhall_01_snow_management.png": {
+      "bytes": 1729,
+      "sha256": "b9943ca64cfcc25475539e9cb57a0d654b611492e9f2de5e31397feebcb9ebea"
+    },
+    "gfx/ui/settlements/townhall_01_snow_management_b.png": {
+      "bytes": 1734,
+      "sha256": "6b683f30d1b8980c237fbc34de8d6173ba0596fbf9fb4ed0335670cf613a8fce"
+    },
+    "gfx/ui/settlements/townhall_01_snow_night_management.png": {
+      "bytes": 1726,
+      "sha256": "99a4b2bde0924f5231820efb5786e6fb2203d4a50668d38006b0e6a64c0cf4d6"
+    },
+    "gfx/ui/settlements/townhall_01_snow_night_management_b.png": {
+      "bytes": 1726,
+      "sha256": "32d988797c9ed1b7b396a49aa92ccc906440372717146151ee5cd12df61ceeae"
+    },
+    "gfx/ui/skin/button_02_inactive.png": {
+      "bytes": 2255,
+      "sha256": "c892ed0f73aa375f40adcc881baed27ba9388761b6976c624f0b8b43c4c663a3"
+    },
+    "gfx/ui/skin/custom_background_698_40.png": {
+      "bytes": 25463,
+      "sha256": "3fbfeffbab43242b7efb12dabad313b92b5cf1e0c206ec231b74a6c38aa5d26f"
+    },
+    "gfx/ui/skin/custom_background_698_40_disabled.png": {
+      "bytes": 10889,
+      "sha256": "2e2e83c6fa53f50b6642fe33d4e1f162f7c0fd3202157c1a54156de7f2921648"
+    },
+    "gfx/ui/skin/custom_background_698_40_selected.png": {
+      "bytes": 33374,
+      "sha256": "f19b0af5d0dae3a815386a982eb30133f4137a0acc5c0d25ab37f53e8e5df104"
+    },
+    "gfx/ui/skin/dialog_background_stronghold.png": {
+      "bytes": 1035886,
+      "sha256": "5c85dced9b4007249be08012b8602e798879eac1d8e3855ebdf6bbad1dfd8e62"
+    },
+    "gfx/ui/skin/line_gold_vertical.png": {
+      "bytes": 3864,
+      "sha256": "d0e183acb75f58a114c3ece4fac61bc3a8165b4500bbaa59760744c10daa7c89"
+    },
+    "gfx/ui/skin/small_icons.png": {
+      "bytes": 3088,
+      "sha256": "a3a8fa543e52f1c9cc3a39caf188d06944cc5af6992a8bc711c8a92e77979f50"
+    },
+    "gfx/ui/skin/switch_next.png": {
+      "bytes": 1872,
+      "sha256": "57ad45771906bafd54abe61b3f2b808ed68b9e3d6112ec940906f0bf35a87ec6"
+    },
+    "gfx/ui/skin/switch_previous.png": {
+      "bytes": 1802,
+      "sha256": "d69d354769b4e369de2fe9574e53ecafaa5fb4eb0a465562caa9a2112bb4e647"
+    },
+    "mod_stronghold/const/stronghold_base_visuals.nut": {
+      "bytes": 5006,
+      "sha256": "4632dbae90e21f2107b8d9a683bf9cba244dc6c2fbc39b8cd1816fd16a5729be"
+    },
+    "mod_stronghold/const/stronghold_building_defs.nut": {
+      "bytes": 4925,
+      "sha256": "07c095f9ef34ef22d2106c7928d79562b3bf290c13314ed8ab4efdc4c16e992c"
+    },
+    "mod_stronghold/const/stronghold_collector_items.nut": {
+      "bytes": 3343,
+      "sha256": "b99298252b0d0814ea3cade7666f6b82c48fc6921da6f2c13aaf753676562947"
+    },
+    "mod_stronghold/const/stronghold_faction_defs.nut": {
+      "bytes": 1784,
+      "sha256": "2de7d95f04059d1ddc8def033fb44d73921e29992db34272e82482d7c264e3fa"
+    },
+    "mod_stronghold/const/stronghold_flags.nut": {
+      "bytes": 609,
+      "sha256": "5aae7b88e9abd240e69e2b9b1e780cb868b39f065b67237d78fa4d2f1cbdff55"
+    },
+    "mod_stronghold/const/stronghold_location_defs.nut": {
+      "bytes": 2720,
+      "sha256": "ad6db0dd310b5434e1656316af49a10e7c2804e707c47972849385559ee4ab04"
+    },
+    "mod_stronghold/const/stronghold_settings_defs.nut": {
+      "bytes": 24016,
+      "sha256": "7d152bb9b8e0dc97f5c89ab65e09633fc9bbccd3d21da46f45bc65656989a960"
+    },
+    "mod_stronghold/const/stronghold_various.nut": {
+      "bytes": 7888,
+      "sha256": "dc661658d4f16818654cda5cda661345633732e548f4aa2e7d02e0ac080c607f"
+    },
+    "mod_stronghold/hooks/ai_world_attack.nut": {
+      "bytes": 654,
+      "sha256": "d2feb175401fc5ab2bea951c6535a06878848efe7bb6fb76f890e007a5451a29"
+    },
+    "mod_stronghold/hooks/asset_manager.nut": {
+      "bytes": 1292,
+      "sha256": "623c6a87a3fc7ec7bb9778bf7d59ff2b4025719f4cbf7af820ff8c543b45ff32"
+    },
+    "mod_stronghold/hooks/attached_location.nut": {
+      "bytes": 6162,
+      "sha256": "755edd3b62c9c3718eca94c23ba1c6723e51914b7aa04e09e816a641556d3503"
+    },
+    "mod_stronghold/hooks/blueprint.nut": {
+      "bytes": 3965,
+      "sha256": "6937264b2a1e8f3c6ba33f36244e17c915af1c1713bd4bd93077f3f65be17c1c"
+    },
+    "mod_stronghold/hooks/campfire_main_dialog_module.nut": {
+      "bytes": 319,
+      "sha256": "7ff6b04fb69ec4620b425db1e51b78cb39fa6f1ddffb5c6e51873105065fab2d"
+    },
+    "mod_stronghold/hooks/event_manager.nut": {
+      "bytes": 114,
+      "sha256": "2a9d6fc3444c9b141431ce64763abdb04c1cdb2d08d5c2040d62f1a0307adcbb"
+    },
+    "mod_stronghold/hooks/faction_action.nut": {
+      "bytes": 1578,
+      "sha256": "73bb495638250d29cc0e4c8430203b1f78fe66f16153820d8c010e472cf20e9b"
+    },
+    "mod_stronghold/hooks/location.nut": {
+      "bytes": 504,
+      "sha256": "cf9e365b225be048afac752b505c431eefb9ba7e203da3f7b102f171e87974b1"
+    },
+    "mod_stronghold/hooks/patrol_roads_action.nut": {
+      "bytes": 3298,
+      "sha256": "2cc71582673a0b25add2ec067cac279f855b8184a74a5e9c4cab8547a931338d"
+    },
+    "mod_stronghold/hooks/send_caravan_action.nut": {
+      "bytes": 1124,
+      "sha256": "11ffba4d5518c9a7ce5915c5dbd83156e0aee60eb61269e7ceea5d97d3de3364"
+    },
+    "mod_stronghold/hooks/tooltip_events.nut": {
+      "bytes": 4053,
+      "sha256": "9c8e00f07519ca36c4a736c2510c862f692204d4562d4d44e1b4308c62d91929"
+    },
+    "mod_stronghold/hooks/unload_order.nut": {
+      "bytes": 751,
+      "sha256": "6ca6e57cbbc3d42eec8743958a54adffb31ca6030bee15fb51993e50f909e50c"
+    },
+    "mod_stronghold/hooks/world_campfire_screen.nut": {
+      "bytes": 344,
+      "sha256": "75c9dacb3b26e9e932a311554e84592414b9ba86960fe40e5651a9eca84da0c4"
+    },
+    "mod_stronghold/hooks/world_town_screen.nut": {
+      "bytes": 362,
+      "sha256": "06a14c6f498a4d6a0af61dbfd086875ec1f9980edc31478e2bd0095b0d103d42"
+    },
+    "mod_stronghold/keybinds.nut": {
+      "bytes": 387,
+      "sha256": "6e0b772310514ea5ab869356c169d83000023938f1685cb4fe3a6ec15c439b64"
+    },
+    "mod_stronghold/load.nut": {
+      "bytes": 327,
+      "sha256": "2f8ca1760875a8e94442f83a7e60552838cf5189fd3be0012872cbd689239bdd"
+    },
+    "mod_stronghold/stronghold_settings.nut": {
+      "bytes": 9108,
+      "sha256": "d8d3c739ed26015efe211edd32d81ba6af6c15a22a62acec97d7d49563b2bd7f"
+    },
+    "mod_stronghold/tooltips.nut": {
+      "bytes": 1512,
+      "sha256": "dec73d90f508fc9e272ef8ae7fe7cd961863e7c05941219cb0eee235ab3e3283"
+    },
+    "mod_stronghold/vanilla_additions.nut": {
+      "bytes": 284,
+      "sha256": "dd55cb3290490f03fa2edc8231c406eb6b247dcad46e0ca74a3188cd6c95308a"
+    },
+    "scripts/!mods_preload/mod_stronghold.nut": {
+      "bytes": 1776,
+      "sha256": "8d364669bb890c6accb18233e3ab15d30bfc7e5fad9b59217830b7c39405160f"
+    },
+    "scripts/ai/world/orders/stronghold_destroy_order.nut": {
+      "bytes": 4085,
+      "sha256": "b9b6e36c6467e5af6680027d0702b5544d39b6784d35f3a386de8eedb4b3db25"
+    },
+    "scripts/ai/world/orders/stronghold_follow_order.nut": {
+      "bytes": 1647,
+      "sha256": "0b67ca06bd9acac381c6c680771f835700995d5aa768860b2aab4249aa00f209"
+    },
+    "scripts/ai/world/orders/stronghold_unload_gifts_order.nut": {
+      "bytes": 1898,
+      "sha256": "e8ededb357f004b1164dce60818f742e7653af2897e766ea8cd133f41420ffaa"
+    },
+    "scripts/ai/world/orders/stronghold_unload_order.nut": {
+      "bytes": 825,
+      "sha256": "e35f8ad48b8bcf2662c29bc9b41ec6de721ad518c23b05ec3ae71a8b5a5ce395"
+    },
+    "scripts/contracts/contracts/stronghold_defeat_assailant_contract.nut": {
+      "bytes": 15656,
+      "sha256": "1d3cf9b1c89a215f202b595d936a8dab191a0d05680f0f39aac59308b78caba0"
+    },
+    "scripts/contracts/contracts/stronghold_find_waterskin_recipe_contract.nut": {
+      "bytes": 9418,
+      "sha256": "9ba788e75e2d3acbd325e431d8acf421b72dffb78300a29aedf2bf2063f518ba"
+    },
+    "scripts/contracts/contracts/stronghold_free_mercenaries_contract.nut": {
+      "bytes": 18377,
+      "sha256": "dbf112b4e0a9018d7dc5e0138bdf30705adcb759472c76e8a1858e7169017b86"
+    },
+    "scripts/contracts/contracts/stronghold_free_trainer_contract.nut": {
+      "bytes": 15600,
+      "sha256": "e2cc3b2a2e9c694ebddfc188600155322275a9998952f7bb0cf934e0e27a689e"
+    },
+    "scripts/entity/world/attached_location/collector_location.nut": {
+      "bytes": 1232,
+      "sha256": "7fbd746c85580191fd51e9ec4dfde13e040ca7ee2aede11f5ba369971647cf86"
+    },
+    "scripts/entity/world/attached_location/troop_quarters_location.nut": {
+      "bytes": 2351,
+      "sha256": "458abcb2bb29b29a64322a5cc1a49e584a7c02b47fb7d7f6fb86c5c50cc4f03c"
+    },
+    "scripts/entity/world/attached_location/warehouse_location.nut": {
+      "bytes": 2940,
+      "sha256": "2ee4333f320d015d4c05afc2d5432c3b70afc428a838435d7e0a1f092828090c"
+    },
+    "scripts/entity/world/locations/legendary/stronghold_trainer_location.nut": {
+      "bytes": 809,
+      "sha256": "780920ec6dac82086c482b07a56af75f5c42a375dd741512b3a61d3bb7cb77cb"
+    },
+    "scripts/entity/world/locations/legendary/stronghold_waterskin_location.nut": {
+      "bytes": 2424,
+      "sha256": "c1457723db0c2d3c9dbce7d20a9270a25798cb6184bbef474147bdfbef3cb0ff"
+    },
+    "scripts/entity/world/settlements/buildings/stronghold_management_building.nut": {
+      "bytes": 992,
+      "sha256": "f7b9ab527abab840b68d84488c337ce101f90fdaf6b903ecf3cd295f20b46ebb"
+    },
+    "scripts/entity/world/settlements/situations/stronghold_overflow_situation.nut": {
+      "bytes": 553,
+      "sha256": "188ead1eb5b124af4dfdb5f663515e6bbd65376ca9b95ed7c563b7f80f4261d5"
+    },
+    "scripts/entity/world/settlements/situations/stronghold_well_supplied_ai_situation.nut": {
+      "bytes": 1181,
+      "sha256": "61563c8f129d0f77ca25f459e7735955d386f0bcd0f9e9760e31298c7bdd7320"
+    },
+    "scripts/entity/world/settlements/situations/stronghold_well_supplied_situation.nut": {
+      "bytes": 2321,
+      "sha256": "817ef02dde222869df5c924f0a07cb27abc9406f620fc7c051ef3415dd83a83e"
+    },
+    "scripts/entity/world/settlements/stronghold_hamlet.nut": {
+      "bytes": 5979,
+      "sha256": "aca33862b46a5fd5b54d234e2eab77d6113b5fa04ba781090a6eca38530ca822"
+    },
+    "scripts/entity/world/settlements/stronghold_player_base.nut": {
+      "bytes": 35816,
+      "sha256": "0c6e07d9ffea4e59ee0eff0d6a7d8834d8ec18d2cba00dd45e02771cafe37dcf"
+    },
+    "scripts/events/events/stronghold_attackers_event.nut": {
+      "bytes": 1541,
+      "sha256": "2ced78bccff76012f1ffc4e15066041501fea7e705a2e99eb3028e77eb56bb46"
+    },
+    "scripts/events/mod_stronghold/stronghold_caravan_gifts_event.nut": {
+      "bytes": 1454,
+      "sha256": "ebc3bfd5704948af279f3cf784351f2471e5aef62bb65c915a5433c503e31fea"
+    },
+    "scripts/events/mod_stronghold/stronghold_intro_event.nut": {
+      "bytes": 6859,
+      "sha256": "139a6d578cf302e8ade407d99f6a4d0c8e7aaf8c80c4c833749aa29c9c5dd9f2"
+    },
+    "scripts/factions/actions/stronghold_guard_base_action.nut": {
+      "bytes": 3717,
+      "sha256": "a8177e5df3bcf636de716ae86ba587729cbcc9ab54976eaa0bb77ba23e230d61"
+    },
+    "scripts/factions/actions/stronghold_patrol_roads_action.nut": {
+      "bytes": 3978,
+      "sha256": "534f94dbf9a3c732ee59208d25669c12447e80ac5f76a88c00b2f78282e58991"
+    },
+    "scripts/factions/actions/stronghold_send_attacker_action.nut": {
+      "bytes": 6160,
+      "sha256": "b2043f1558acda6d54174c4a6da3e89da82c00b80bcdf88e2647d9f3d0b37f19"
+    },
+    "scripts/factions/actions/stronghold_send_caravan_action.nut": {
+      "bytes": 4968,
+      "sha256": "dc7ef33391c85a7f1559d855256330843b5eef6e5dd9dacfb15a071e65079911"
+    },
+    "scripts/factions/stronghold_enemy_faction.nut": {
+      "bytes": 3382,
+      "sha256": "e0e3a1c4b6d86e7d7ed6e19dcd9b02175d7448f5c0e772c03109741854d67828"
+    },
+    "scripts/factions/stronghold_player_faction.nut": {
+      "bytes": 7743,
+      "sha256": "623235968a05f6ce63f0f47b9712bae6e0b4e8cef6e101e41f52e34583daa373"
+    },
+    "scripts/mapgen/templates/tactical/locations/stronghold_fortress_defense.nut": {
+      "bytes": 3142,
+      "sha256": "d7eaf261a17e3595a0c6f9f825e3cf842a9dc74916a5248b9c1d02b9ddf23519"
+    },
+    "scripts/skills/effects_world/stronghold_well_fed_effect.nut": {
+      "bytes": 2481,
+      "sha256": "f68aab491b27ff260fab31bcf61e0596a22c54d8ce10fd9a3cc5b913eb1fcb98"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_buildings_module.nut": {
+      "bytes": 1965,
+      "sha256": "bae2dd9123b1b007b9242df36baa3c279896bc4e2d63428b424820991570a56a"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_locations_module.nut": {
+      "bytes": 2765,
+      "sha256": "3472850a4b14a9849a9229393db15f8506724f5b9a521878d90d8b730d1dfc36"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_main_module.nut": {
+      "bytes": 1431,
+      "sha256": "33001eb8d0f17213419ae85c736d7633ac514fc7eb947b7f65e580b9cfb5d8cb"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_misc_module.nut": {
+      "bytes": 15614,
+      "sha256": "ba05df187d295fd8e267aed2473a364cecd16241390e2d3e7a526dcbcb13e973"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_module.nut": {
+      "bytes": 398,
+      "sha256": "bf51786c6c9725e4203edd5cba0e3991c5952cb8c79e78190fdabff165f4e4be"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_roster_module.nut": {
+      "bytes": 5553,
+      "sha256": "5e7912e8bbfd97d7d49573242968f9a331b10e11f896c10df0adb9d039880079"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_stash_module.nut": {
+      "bytes": 7507,
+      "sha256": "0791217fbec2758b4ec3931d67123f15a89aa362f8a0b8848c107ebc4035af25"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_upgrade_module.nut": {
+      "bytes": 1848,
+      "sha256": "f018e322d49a0e61e170409a74feb447f0c3b4ca4f20dc534bc806622e3e60cf"
+    },
+    "scripts/ui/screens/stronghold/modules/stronghold_screen_visuals_module.nut": {
+      "bytes": 294,
+      "sha256": "c4a327515ac6e9abc85ec886b90eb02b696f1ee0e4491baf0d77862b3316a35d"
+    },
+    "scripts/ui/screens/stronghold/stronghold_screen.nut": {
+      "bytes": 6028,
+      "sha256": "eb4e1cc535966aa3619c273805dd33dd0b52d62a91f683495f20da5fa611f5f2"
+    },
+    "ui/mods/const/stronghold_text.js": {
+      "bytes": 13862,
+      "sha256": "73a85ea5acfcbe596c20b0b0916113c4a400190084a7942a57a0eae26f022fd0"
+    },
+    "ui/mods/dropdown.css": {
+      "bytes": 1265,
+      "sha256": "090f9ae72b09575f9eb6021c2702925001189e99808427c59b33192e4416d4f8"
+    },
+    "ui/mods/dropdown.js": {
+      "bytes": 3905,
+      "sha256": "1e2e3a512de59fd00aa3e9cbe07af5bdd05ce48b2ab045f0a5246fe60b1f72e3"
+    },
+    "ui/mods/mod_stronghold.css": {
+      "bytes": 3961,
+      "sha256": "e9dccf7b1b86a05fef5da40ba74ab88742a31e3d9b0cf8afda3a8c41b642579d"
+    },
+    "ui/mods/mod_stronghold.js": {
+      "bytes": 8372,
+      "sha256": "518064498af0b4c82238a4aa2e4d4727801d8cefa50e14c377bd4eacf6a48ea6"
+    },
+    "ui/mods/stronghold_screen.css": {
+      "bytes": 4495,
+      "sha256": "19fbb8e5606ab35fb4f2b531fd17c5c51f92635e13d79de0d29c9b9a68986abf"
+    },
+    "ui/mods/stronghold_screen.js": {
+      "bytes": 10939,
+      "sha256": "b49a7610d149b78e8d0410724a55b6f7b06f0431a9d88c5c62bbb77dca74ac57"
+    },
+    "ui/mods/stronghold_screen_module_template.js": {
+      "bytes": 5395,
+      "sha256": "a19f0d741e769664c8f23cb02fb411c66ea3eff4167a90e8f0a745eb248d95cc"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_main_dialog_module.css": {
+      "bytes": 1067,
+      "sha256": "cadf29c7185e99f66ca093b8f1b310f0ac475d3ffac7f96eef134b5e04b43ad3"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_main_dialog_module.js": {
+      "bytes": 9876,
+      "sha256": "b48e7b080667481d7b1adaf322d74b5a507a46910f01fe4d9db1defa16bb5b12"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_misc_dialog_module.css": {
+      "bytes": 2011,
+      "sha256": "e8ed8b73e1f460825399431eee95eeedc4bac2fed3edbeda590ea21c36d188c4"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_misc_dialog_module.js": {
+      "bytes": 22798,
+      "sha256": "2c59efe51594fa992e54d25d7c7cd36665aa844a0c66bc405ace4a7d3a05f35c"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_roster_dialog_module.css": {
+      "bytes": 16544,
+      "sha256": "754bcefdf7486a5b418c18a49c2dc07832b296f64f2c420fc7f66c4872953238"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_roster_dialog_module.js": {
+      "bytes": 63489,
+      "sha256": "66f6788fdef64a3174cfefdf6e4cd1f29794c6a51c0737fbde1a96317743e8f1"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_stash_dialog_module.css": {
+      "bytes": 4281,
+      "sha256": "a8d78eb809eb6db551a423a951428d281962e7aaa755135d0ea8d1eaf5489a50"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_stash_dialog_module.js": {
+      "bytes": 24911,
+      "sha256": "e3669e1a23403223f8c30a97e180b1342db74c0734a03606d84a377aed853a1e"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_structure_dialog_module.css": {
+      "bytes": 1425,
+      "sha256": "613ba15c536100597200bece4aac6d53898d360ceff004beb1cb8bed4398cf53"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_structure_dialog_module.js": {
+      "bytes": 5462,
+      "sha256": "89ebf5dec58ec614026f030142006dd71847da7c7f9453b8a8f745c9cf8e5366"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_upgrade_dialog_module.css": {
+      "bytes": 685,
+      "sha256": "3450741295fe126d7c794ee2922d7a1b86b237a71d53043478293fa9149a568d"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_upgrade_dialog_module.js": {
+      "bytes": 4434,
+      "sha256": "5e8fb4f37475347f6e9257e104ca9fb88156b340fd45fd32026ec05ff3be3061"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_visuals_dialog_module.css": {
+      "bytes": 1221,
+      "sha256": "360c93b55055f84885d285fba844ceadbe25db859083d8e84db383dfa7b8d6d5"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_visuals_dialog_module.js": {
+      "bytes": 4617,
+      "sha256": "fd2ee3394a3a5576a9ae3779874c1ceb1af802f6bff198ef8e500847e431cdb5"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_zbuildings_dialog_module.js": {
+      "bytes": 2203,
+      "sha256": "421a567b3783a4fa6c009fb3521736751530983b9abac753110fe6fb1c3c9065"
+    },
+    "ui/mods/stronghold_ui_modules/stronghold_screen_zlocations_dialog_module.js": {
+      "bytes": 5450,
+      "sha256": "e2cd53929b30cd35370d29ee5330158530692cbb92016106d34c6f3ca0423735"
+    }
+  },
+  "translation_scope_sha256": "066287f6375c86114e2121b88b448fb9b6886311cd5cc85994de5d0da645e832",
+  "vp4": {
+    "builder": "../vp4/build.py",
+    "builder_sha256": "25589c9230da153957230355962143769073c7582b1ecccd0a6e2e40d59632fa",
+    "input_archives": 15,
+    "manifest": "../vp4/manifest.json",
+    "manifest_sha256": "23fbf7ee6c63896d74aa72229788fdde09764a4e7fc50b259014749935a4991e",
+    "unchanged_archives": 15
+  },
+  "zip_format": {
+    "compression": "deflate",
+    "compresslevel": 9,
+    "create_system": 3,
+    "member_order": "lexicographic",
+    "mode": "0100644",
+    "timestamp": [
+      1980,
+      1,
+      1,
+      0,
+      0,
+      0
+    ]
+  }
+}

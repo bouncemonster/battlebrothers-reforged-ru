@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-06",
+  "checked_on": "2026-12-07",
   "translation_order": [
     "original_dlc",
     "reforged",
@@ -2758,6 +2758,303 @@
       "enabled_addons": [],
       "public_release": null,
       "private_profile": {
+        "base_candidate": 471,
+        "base_translation": "ZoG2.94",
+        "gameplay_mods": [
+          {
+            "name": "Camps and Artifacts",
+            "version": "3.6.1"
+          },
+          {
+            "name": "More Backgrounds and Events Updated",
+            "version": "0.9"
+          },
+          {
+            "name": "Starting Perks by Background",
+            "version": "2.6.2"
+          },
+          {
+            "name": "Hackflow’s Perks",
+            "version": "1.6.3"
+          },
+          {
+            "name": "Standout Enemies",
+            "version": "1.4.1"
+          },
+          {
+            "name": "Retinue Promotions",
+            "version": "1.3.0"
+          },
+          {
+            "name": "Accessory Companions fixed",
+            "version": "2.1"
+          },
+          {
+            "name": "Stronghold",
+            "version": "2.18.1",
+            "scoped_ru_fields": 225
+          }
+        ],
+        "xbe_ru": {
+          "version": "1.0.0",
+          "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
+          "bytes": 12202,
+          "new_unique_pairs": 57,
+          "source_records": 60,
+          "literal_pairs": 51,
+          "pattern_pairs": 6,
+          "baseline_pairs_preserved": 8,
+          "regression_cases": 65,
+          "locale_off_cases": 65,
+          "isolated_paired_assertions": 106,
+          "dependency_guard_scenarios": 6,
+          "builder_tests": 7,
+          "isolated_platforms": [
+            "Linux",
+            "Windows"
+          ],
+          "private_corpus_sha256": "ff01800ded67d1089e249ba65416b6dc574e7ccedd0730a8294416fa61ac4a49",
+          "regression_corpus_sha256": "37e8212e2e24d12279a239201d5cc2addcabd8fb997734c7577883a7ef62dd08"
+        },
+        "standout_fix": {
+          "version": "1.0.0",
+          "target_version": "1.4.1",
+          "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+          "upstream_failure_reproduced": true,
+          "focused_scenarios": 5,
+          "focused_assertions": 62,
+          "focused_platform": "Linux",
+          "vendor_archive_modified": false,
+          "checks": [
+            "visible and hidden resisting actor",
+            "failed roll and non-resistant actor",
+            "RNG call count",
+            "existing Russian translation",
+            "other locale",
+            "Rosetta absent",
+            "wrong Standout version"
+          ]
+        },
+        "revision": "VP5",
+        "state": "prepared_windows_verified_delivery_pending",
+        "installed": false,
+        "staged": false,
+        "native_verified": false,
+        "locale_complete": false,
+        "gameplay_mod_count": 8,
+        "framework_count": 5,
+        "archive_count": 16,
+        "own_additions": 3,
+        "build": {
+          "sha256": "9c67ffa6afaeec8a5f46c007df4c647356aac0a86069e9d7f3d48b58bbfb8bca",
+          "bytes": 16289468,
+          "archive_count": 16,
+          "gameplay_mod_count": 8,
+          "framework_count": 5,
+          "preserved_own_modules": 3,
+          "vp4_archives_byte_unchanged": 15,
+          "identical_exact_windows_builds": 2,
+          "receipt_sha256": "b4770c9585d6848b533356b0f5e196d106afd0134c401ca393810dc43321385a",
+          "source_builder_sha256": "3a3c31d340988eebf14ae29b3256383dd72bf8b1d7adb78bd6a38ec91518d84d"
+        },
+        "vm": {
+          "receipt_sha256": "e77df3e1fbd68a5211d0484cd11064ff876bf192ce8f2ca7595bdec947c3a725",
+          "runner_sha256": "f4205e9ee206d03ed7e3a3e2be0dc130b730d3d67d012105a79f8b5bac9292d6",
+          "sq_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+          "harness_sha256": {
+            "harness.nut": "590883948334d52b190a5699b10db24c25c23e54c585498c8a1b5dfacf973f19",
+            "checks_xbe.nut": "c9f13ef4c4ac5f1940d641a7b603b15385461a06c66d3e66cc03dae76b963317",
+            "checks_vp4.nut": "43ece2c83fdc9ffb76294d816ff13417a51ab8528b226be04eec588ea39020c0",
+            "checks_curse.nut": "a6eb476f5b9837f29d6de59b540aff985685ec7759c66293b36a6922bb76743c"
+          },
+          "checks_pass": true,
+          "baseline_archive_count": 15,
+          "candidate_archive_count": 16,
+          "baseline_checks": 67,
+          "candidate_checks": 142,
+          "baseline_executed_sources": 190,
+          "candidate_executed_sources": 192,
+          "baseline_excludes_only": "mod_bbru_xbe_ru_1.0.0.zip",
+          "stderr_bytes": 0,
+          "loader_errors": 0,
+          "consumers": {
+            "hero_ui": {
+              "pass": true,
+              "stdout_sha256": "134b28a9de2a0974dcb27d46c36bc281690f9c914084d32ef6f9ed9aac4a2f56",
+              "stderr_bytes": 0
+            },
+            "sidebar": {
+              "pass": true,
+              "stdout_sha256": "95dff0fa1c0da2827f9d9fec8df0fdebbcb4b0d903d662389bf904cbe4b45934",
+              "stderr_bytes": 0
+            },
+            "hero_backend": {
+              "pass": true,
+              "stdout_sha256": "8633d57b2b1a2b8a94fd95f994f16e14d3521703cc82958617f6bc410558df20",
+              "stderr_bytes": 0
+            },
+            "faction_restore": {
+              "pass": true,
+              "stdout_sha256": "87a4d98d5b6f56be690c39e1d20f0687c227dd1ac78424986b95b334dcad3e6e",
+              "stderr_bytes": 0
+            }
+          },
+          "consumer_assertions": {
+            "faction_restore_candidate": 124,
+            "hero_backend_with_two_xbe_origins": 18,
+            "sidebar": 15
+          },
+          "synthetic_boundaries": [
+            "GameInfo, Time, Const enum/data and RNG",
+            "IO discovery/include and engine new/inherit",
+            "registered class prototypes, World/Tactical and DOM/SQ transports",
+            "MSU bootstrap narrowed to real registry/mod/settings/tooltips/keybinds; unrelated add-ons register sinks",
+            "Stronghold screen prototype loaded without native create/Coherent connection; JS registration is not browser execution order"
+          ]
+        },
+        "stronghold": {
+          "added_members": 1,
+          "changed_members": 20,
+          "effective_members": 187,
+          "replaced_members": 19,
+          "source_members": 186,
+          "unchanged_members": 167,
+          "source_sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358",
+          "delta_sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0",
+          "delta_bytes": 65077,
+          "archive_sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e",
+          "archive_bytes": 10134359,
+          "staged": false,
+          "installed": false,
+          "native_verified": false,
+          "round_complete": false,
+          "locale_complete": false
+        },
+        "stronghold_translation": {
+          "total": 225,
+          "breakdown": {
+            "static_js_dictionary_leaves": 132,
+            "sidebar_tooltips_and_titles": 23,
+            "structure_display_fields": 49,
+            "dynamic_slot_value": 1,
+            "direct_ui_new_values": 12,
+            "sidebar_button_names": 8
+          },
+          "count_policy": "Selected translation entries/fields in the audited inventory; reused table values and repeated direct Level expression are not new direct translations. This is not a unique-phrase total or full-mod coverage percentage.",
+          "direct_ui_sites_before_sidebar": 17,
+          "direct_ui_reused_table_values": 4,
+          "direct_ui_repeated_value": 1,
+          "locale": "Russian at startup; restart required for a locale change",
+          "complete": false
+        },
+        "delivery": {
+          "staged": false,
+          "installed": false,
+          "native_game_verified": false,
+          "save_load_verified": false,
+          "round_complete": false,
+          "deck_writes": 0,
+          "last_confirmed_installed_profile": "VP1",
+          "last_confirmed_installed_base": "Original363",
+          "last_confirmed_legends": "029",
+          "legends031_delivery_first": true,
+          "resource_readback_at_utc": "2026-12-07T07:35:19Z",
+          "free_bytes": 13523349504,
+          "battle_brothers_installer_reserve_bytes": 21474836480,
+          "shortfall_before_payload_bytes": 7951486976,
+          "ssh_available_at_readback": true,
+          "current_game_lock_state": "not_rechecked_for_publication; acquire existing ownership and both locks before game work",
+          "mac_fresh_primary_connection_receipt": null,
+          "reason": "Battle Brothers installer reserve not met; existing profiles and QA donors preserved"
+        },
+        "source_repository_path": "patches/vanilla-plus/vp5/",
+        "roadmap_repository_path": "docs/VANILLA_PLUS_NEXT_GAMEPLAY.md",
+        "game_acceptance_complete": false,
+        "round_complete": false
+      },
+      "historical_private_profile_VP2": {
+        "revision": "VP2",
+        "base_candidate": 452,
+        "state": "private_file_cycle_verified",
+        "windows_steamos_profile_states_checked": 11,
+        "settlement_situations": 43,
+        "localized_hint_rows": 96,
+        "native_settlement_tooltip_verified": false
+      },
+      "last_confirmed_installed_profile": "VP1",
+      "historical_private_profile_VP3": {
+        "revision": "VP3",
+        "base_candidate": 471,
+        "base_translation": "ZoG2.94",
+        "state": "prepared_windows_verified_delivery_pending",
+        "installed": false,
+        "staged": false,
+        "native_verified": false,
+        "locale_complete": false,
+        "gameplay_mod_count": 4,
+        "gameplay_mods": [
+          {
+            "name": "Camps and Artifacts",
+            "version": "3.6.1"
+          },
+          {
+            "name": "More Backgrounds and Events Updated",
+            "version": "0.9"
+          },
+          {
+            "name": "Starting Perks by Background",
+            "version": "2.6.2"
+          },
+          {
+            "name": "Hackflow’s Perks",
+            "version": "1.6.3"
+          }
+        ],
+        "framework_count": 5,
+        "archive_count": 10,
+        "build": {
+          "sha256": "b70c190facfc24b9e21a4b082f9fdbcadc87bf43076d5b85d31e44bee80fa439",
+          "bytes": 4252847,
+          "deterministic_rebuild": true,
+          "platform": "Windows",
+          "unit_tests_passed": 9
+        },
+        "vm": {
+          "engine": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (32 bits)",
+          "engine_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+          "harness_sha256": "9018bc7913ed5c0d6604a0cef57828a0c81e1c70d93e7ac90f5ff049e5b49d4b",
+          "exact_archive_inputs": true,
+          "positive_assertions": 33,
+          "negative_dependency_scenarios": 3,
+          "executed_source_files": 117,
+          "receipt_sha256": "4206a7e7bf49fffe432a7942ae7829be61ef9a8660f15eb55ba437717fdf6b40",
+          "scope": "standalone Squirrel, synthetic game boundaries, partial MSU services, no UI/save/game runtime",
+          "pass": true,
+          "paired_errors": 0,
+          "xbe_empty_ru_warnings": 15,
+          "camps_diagnostic_warnings": 4
+        },
+        "delivery": {
+          "staged": false,
+          "installed": false,
+          "native_verified": false,
+          "last_confirmed_installed_profile": "VP1",
+          "last_confirmed_installed_base": "Original363",
+          "last_readback_at_utc": "2026-12-06T16:31:05.070721+00:00",
+          "games_lock": "busy",
+          "installation_lock": "free",
+          "free_bytes": 15055122432,
+          "launcher_reserve_bytes": 21474836480,
+          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+          "preflight_receipt_sha256": "1a3e819dab45f6258351e663635bc7674973d5d393719b709db3094070385ae4",
+          "reason": "Foreign game holds the shared game lock; free disk is below launcher reserve. No Deck writes performed."
+        },
+        "source_repository_path": "patches/vanilla-plus/vp3/",
+        "roadmap_repository_path": "docs/VANILLA_PLUS_GAMEPLAY_PLAN.md",
+        "game_acceptance_complete": false,
+        "round_complete": false
+      },
+      "historical_private_profile_VP4": {
         "revision": "VP4",
         "base_candidate": 471,
         "base_translation": "ZoG2.94",
@@ -2917,90 +3214,8 @@
         "roadmap_repository_path": "docs/VANILLA_PLUS_NEXT_GAMEPLAY.md",
         "game_acceptance_complete": false,
         "round_complete": false
-      },
-      "historical_private_profile_VP2": {
-        "revision": "VP2",
-        "base_candidate": 452,
-        "state": "private_file_cycle_verified",
-        "windows_steamos_profile_states_checked": 11,
-        "settlement_situations": 43,
-        "localized_hint_rows": 96,
-        "native_settlement_tooltip_verified": false
-      },
-      "last_confirmed_installed_profile": "VP1",
-      "historical_private_profile_VP3": {
-        "revision": "VP3",
-        "base_candidate": 471,
-        "base_translation": "ZoG2.94",
-        "state": "prepared_windows_verified_delivery_pending",
-        "installed": false,
-        "staged": false,
-        "native_verified": false,
-        "locale_complete": false,
-        "gameplay_mod_count": 4,
-        "gameplay_mods": [
-          {
-            "name": "Camps and Artifacts",
-            "version": "3.6.1"
-          },
-          {
-            "name": "More Backgrounds and Events Updated",
-            "version": "0.9"
-          },
-          {
-            "name": "Starting Perks by Background",
-            "version": "2.6.2"
-          },
-          {
-            "name": "Hackflow’s Perks",
-            "version": "1.6.3"
-          }
-        ],
-        "framework_count": 5,
-        "archive_count": 10,
-        "build": {
-          "sha256": "b70c190facfc24b9e21a4b082f9fdbcadc87bf43076d5b85d31e44bee80fa439",
-          "bytes": 4252847,
-          "deterministic_rebuild": true,
-          "platform": "Windows",
-          "unit_tests_passed": 9
-        },
-        "vm": {
-          "engine": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (32 bits)",
-          "engine_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
-          "harness_sha256": "9018bc7913ed5c0d6604a0cef57828a0c81e1c70d93e7ac90f5ff049e5b49d4b",
-          "exact_archive_inputs": true,
-          "positive_assertions": 33,
-          "negative_dependency_scenarios": 3,
-          "executed_source_files": 117,
-          "receipt_sha256": "4206a7e7bf49fffe432a7942ae7829be61ef9a8660f15eb55ba437717fdf6b40",
-          "scope": "standalone Squirrel, synthetic game boundaries, partial MSU services, no UI/save/game runtime",
-          "pass": true,
-          "paired_errors": 0,
-          "xbe_empty_ru_warnings": 15,
-          "camps_diagnostic_warnings": 4
-        },
-        "delivery": {
-          "staged": false,
-          "installed": false,
-          "native_verified": false,
-          "last_confirmed_installed_profile": "VP1",
-          "last_confirmed_installed_base": "Original363",
-          "last_readback_at_utc": "2026-12-06T16:31:05.070721+00:00",
-          "games_lock": "busy",
-          "installation_lock": "free",
-          "free_bytes": 15055122432,
-          "launcher_reserve_bytes": 21474836480,
-          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
-          "preflight_receipt_sha256": "1a3e819dab45f6258351e663635bc7674973d5d393719b709db3094070385ae4",
-          "reason": "Foreign game holds the shared game lock; free disk is below launcher reserve. No Deck writes performed."
-        },
-        "source_repository_path": "patches/vanilla-plus/vp3/",
-        "roadmap_repository_path": "docs/VANILLA_PLUS_GAMEPLAY_PLAN.md",
-        "game_acceptance_complete": false,
-        "round_complete": false
       }
     }
   },
-  "site_revision": 491
+  "site_revision": 492
 }

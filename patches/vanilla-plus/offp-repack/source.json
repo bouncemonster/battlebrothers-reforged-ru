@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "package": "Of Flesh and Faith+",
+  "version": "4.0.7",
+  "release_url": "https://github.com/jcsato/of_flesh_and_faith_plus/releases/tag/v4.0.7",
+  "source_repository": "https://github.com/jcsato/of_flesh_and_faith_plus",
+  "source_tag": "v4.0.7",
+  "source_commit": "016a575df2c76540c129bdf36cd535aa6e7cf453",
+  "archive": {
+    "saved_filename": "of_flesh_and_faith_plus_4.0.7.zip",
+    "bytes": 2672922,
+    "sha256": "3d1df7a6bb7a84c37153b7299c381633ee53d5cf4e819e57764721b61659ba06"
+  },
+  "inventory": {
+    "entries": 255,
+    "files": 238,
+    "directories": 17,
+    "payload_bytes": 3102160,
+    "names_containing_backslash": 255,
+    "cnut_files": 142,
+    "nut_files": 0
+  },
+  "provenance": "Saved release identity and Git ref from the existing round 492/493 checkpoint; archive hash, size, inventory and CRC rechecked locally on 2026-12-07.",
+  "distribution": "The original and derived author ZIPs remain private and are not included in Git.",
+  "limits": [
+    "The source commit is provenance, not proof that its source is equivalent to the compiled .cnut payload.",
+    "This pin authorizes only packaging normalization; it does not accept game compatibility or localization."
+  ]
+}

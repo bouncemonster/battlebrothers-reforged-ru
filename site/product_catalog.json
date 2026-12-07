@@ -893,7 +893,7 @@
           ],
           "whole_game_accepted": false
         },
-        "private_candidate_installed_in_game": true,
+        "private_candidate_installed_in_game": false,
         "native_run_484": {
           "candidate": "027",
           "module_version": "0.1.26",
@@ -3217,5 +3217,5 @@
       }
     }
   },
-  "site_revision": 492
+  "site_revision": 493
 }

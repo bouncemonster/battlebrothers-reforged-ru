@@ -1,0 +1,2449 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "source_base_commit": "b3a49e9e52af455db72712c307f7ec990c6274a9",
+  "status": "packaging_verified_linux_and_windows_independent_review_complete",
+  "scope": "Exact-source packaging only: canonical slash paths, fixed ZIP metadata and identical file payloads.",
+  "implementation_files": {
+    "repack.py": {
+      "bytes": 7128,
+      "sha256": "beaed09c9f50b73bdaab2a52dd9f7fd11030c39273e45b2d3cbcc13629ef9411"
+    },
+    "test_repack.py": {
+      "bytes": 18097,
+      "sha256": "252547d27bec463a18ec0af3aab262572c0bdea7f3da9ce26fb10366840ddcb5"
+    },
+    "README.md": {
+      "bytes": 9446,
+      "sha256": "8b2dde55ca8318f0abc296ef5d2c1a171df81cec991be1d06e42be0752ea6ed6"
+    },
+    "source.json": {
+      "bytes": 1219,
+      "sha256": "b0c9a08bde788c12de0ebb2e996d70c8c5cfc2eceb4144397a5ea36dfaee8080"
+    }
+  },
+  "linux": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "focused_tests": {
+      "command": "BBRU_OFFP_ZIP=../offp-input/of_flesh_and_faith_plus_4.0.7.zip python3 -B patches/vanilla-plus/offp-repack/test_repack.py",
+      "tests_run": 28,
+      "passed": 28,
+      "skipped": 0,
+      "exit_code": 0,
+      "evidence": {
+        "file": "green-repack.log",
+        "sha256": "79533d4ef71a591368cdf71d161f5bc15294140632e9499e8e866c711a1b99a8",
+        "test_results": [
+          "test_reads_all_file_and_directory_bytes_without_extracting (__main__.ArchiveReadingTests.test_reads_all_file_and_directory_bytes_without_extracting) ... ok",
+          "test_rejects_corrupted_payload_crc (__main__.ArchiveReadingTests.test_rejects_corrupted_payload_crc) ... ok",
+          "test_rejects_non_zip_input (__main__.ArchiveReadingTests.test_rejects_non_zip_input) ... ok",
+          "test_rejects_unsafe_archive_before_reading_any_member_payload (__main__.ArchiveReadingTests.test_rejects_unsafe_archive_before_reading_any_member_payload) ... ok",
+          "test_cli_emits_complete_json_manifest_and_only_the_requested_zip (__main__.ExactReleaseTests.test_cli_emits_complete_json_manifest_and_only_the_requested_zip) ... ok",
+          "test_repack_preserves_every_member_and_all_source_bytes (__main__.ExactReleaseTests.test_repack_preserves_every_member_and_all_source_bytes) ... ok",
+          "test_two_builds_are_byte_identical_and_have_same_member_evidence (__main__.ExactReleaseTests.test_two_builds_are_byte_identical_and_have_same_member_evidence) ... ok",
+          "test_exclusive_open_preserves_a_destination_created_after_preflight (__main__.ExclusiveWriteTests.test_exclusive_open_preserves_a_destination_created_after_preflight) ... ok",
+          "test_failed_readback_removes_its_unverified_output (__main__.ExclusiveWriteTests.test_failed_readback_removes_its_unverified_output) ... ok",
+          "test_write_failure_removes_its_partial_output (__main__.ExclusiveWriteTests.test_write_failure_removes_its_partial_output) ... ok",
+          "test_accepts_regular_file_and_directory_modes (__main__.MemberValidationTests.test_accepts_regular_file_and_directory_modes) ... ok",
+          "test_explicit_and_implicit_directories_can_coexist (__main__.MemberValidationTests.test_explicit_and_implicit_directories_can_coexist) ... ok",
+          "test_normalizes_separators_and_keeps_source_metadata_unchanged (__main__.MemberValidationTests.test_normalizes_separators_and_keeps_source_metadata_unchanged) ... ok",
+          "test_rejects_conflicting_directory_metadata_and_nonempty_directory (__main__.MemberValidationTests.test_rejects_conflicting_directory_metadata_and_nonempty_directory) ... ok",
+          "test_rejects_duplicate_and_separator_collisions (__main__.MemberValidationTests.test_rejects_duplicate_and_separator_collisions) ... ok",
+          "test_rejects_encryption_flags (__main__.MemberValidationTests.test_rejects_encryption_flags) ... ok",
+          "test_rejects_file_and_parent_directory_case_aliases (__main__.MemberValidationTests.test_rejects_file_and_parent_directory_case_aliases) ... ok",
+          "test_rejects_file_directory_conflicts_in_both_entry_orders (__main__.MemberValidationTests.test_rejects_file_directory_conflicts_in_both_entry_orders) ... ok",
+          "test_rejects_symlink_and_other_special_file_types (__main__.MemberValidationTests.test_rejects_symlink_and_other_special_file_types) ... ok",
+          "test_rejects_traversal_absolute_and_noncanonical_names (__main__.MemberValidationTests.test_rejects_traversal_absolute_and_noncanonical_names) ... ok",
+          "test_cli_failure_has_nonzero_status_and_no_success_json (__main__.RepackBoundaryTests.test_cli_failure_has_nonzero_status_and_no_success_json) ... ok",
+          "test_preserves_dangling_output_symlink (__main__.RepackBoundaryTests.test_preserves_dangling_output_symlink) ... ok",
+          "test_preserves_existing_output_before_attempting_source_read (__main__.RepackBoundaryTests.test_preserves_existing_output_before_attempting_source_read) ... ok",
+          "test_preserves_source_when_source_and_output_are_same_path (__main__.RepackBoundaryTests.test_preserves_source_when_source_and_output_are_same_path) ... ok",
+          "test_rejects_existing_output_directory (__main__.RepackBoundaryTests.test_rejects_existing_output_directory) ... ok",
+          "test_rejects_source_symlink_without_modifying_target (__main__.RepackBoundaryTests.test_rejects_source_symlink_without_modifying_target) ... ok",
+          "test_rejects_wrong_hash_at_pinned_length_before_creating_output (__main__.RepackBoundaryTests.test_rejects_wrong_hash_at_pinned_length_before_creating_output) ... ok",
+          "test_rejects_wrong_length_before_creating_output (__main__.RepackBoundaryTests.test_rejects_wrong_length_before_creating_output) ... ok"
+        ],
+        "full_output_retained_privately": true
+      }
+    },
+    "tdd": {
+      "validation_red": {
+        "tests_run": 14,
+        "failures": 14,
+        "errors": 0,
+        "exit_code": 1,
+        "reason": "Repacker module not yet implemented.",
+        "evidence": {
+          "file": "red-validation.log",
+          "sha256": "28b78618cd958360c8ba7dfa95c072dff99ef961215a287ece4d4f6585b1e39f",
+          "test_results": [
+            "test_reads_all_file_and_directory_bytes_without_extracting (__main__.ArchiveReadingTests.test_reads_all_file_and_directory_bytes_without_extracting) ... FAIL",
+            "test_rejects_corrupted_payload_crc (__main__.ArchiveReadingTests.test_rejects_corrupted_payload_crc) ... FAIL",
+            "test_rejects_non_zip_input (__main__.ArchiveReadingTests.test_rejects_non_zip_input) ... FAIL",
+            "test_rejects_unsafe_archive_before_reading_any_member_payload (__main__.ArchiveReadingTests.test_rejects_unsafe_archive_before_reading_any_member_payload) ... FAIL",
+            "test_accepts_regular_file_and_directory_modes (__main__.MemberValidationTests.test_accepts_regular_file_and_directory_modes) ... FAIL",
+            "test_explicit_and_implicit_directories_can_coexist (__main__.MemberValidationTests.test_explicit_and_implicit_directories_can_coexist) ... FAIL",
+            "test_normalizes_separators_and_keeps_source_metadata_unchanged (__main__.MemberValidationTests.test_normalizes_separators_and_keeps_source_metadata_unchanged) ... FAIL",
+            "test_rejects_conflicting_directory_metadata_and_nonempty_directory (__main__.MemberValidationTests.test_rejects_conflicting_directory_metadata_and_nonempty_directory) ... FAIL",
+            "test_rejects_duplicate_and_separator_collisions (__main__.MemberValidationTests.test_rejects_duplicate_and_separator_collisions) ... FAIL",
+            "test_rejects_encryption_flags (__main__.MemberValidationTests.test_rejects_encryption_flags) ... FAIL",
+            "test_rejects_file_and_parent_directory_case_aliases (__main__.MemberValidationTests.test_rejects_file_and_parent_directory_case_aliases) ... FAIL",
+            "test_rejects_file_directory_conflicts_in_both_entry_orders (__main__.MemberValidationTests.test_rejects_file_directory_conflicts_in_both_entry_orders) ... FAIL",
+            "test_rejects_symlink_and_other_special_file_types (__main__.MemberValidationTests.test_rejects_symlink_and_other_special_file_types) ... FAIL",
+            "test_rejects_traversal_absolute_and_noncanonical_names (__main__.MemberValidationTests.test_rejects_traversal_absolute_and_noncanonical_names) ... FAIL"
+          ],
+          "full_output_retained_privately": true
+        }
+      },
+      "validation_green": {
+        "tests_run": 14,
+        "passed": 14,
+        "exit_code": 0,
+        "evidence": {
+          "file": "green-validation.log",
+          "sha256": "705059b9293a20b7f346da5674669fe491fce3ef8fb9a831e72c375e573f5283",
+          "test_results": [
+            "test_reads_all_file_and_directory_bytes_without_extracting (__main__.ArchiveReadingTests.test_reads_all_file_and_directory_bytes_without_extracting) ... ok",
+            "test_rejects_corrupted_payload_crc (__main__.ArchiveReadingTests.test_rejects_corrupted_payload_crc) ... ok",
+            "test_rejects_non_zip_input (__main__.ArchiveReadingTests.test_rejects_non_zip_input) ... ok",
+            "test_rejects_unsafe_archive_before_reading_any_member_payload (__main__.ArchiveReadingTests.test_rejects_unsafe_archive_before_reading_any_member_payload) ... ok",
+            "test_accepts_regular_file_and_directory_modes (__main__.MemberValidationTests.test_accepts_regular_file_and_directory_modes) ... ok",
+            "test_explicit_and_implicit_directories_can_coexist (__main__.MemberValidationTests.test_explicit_and_implicit_directories_can_coexist) ... ok",
+            "test_normalizes_separators_and_keeps_source_metadata_unchanged (__main__.MemberValidationTests.test_normalizes_separators_and_keeps_source_metadata_unchanged) ... ok",
+            "test_rejects_conflicting_directory_metadata_and_nonempty_directory (__main__.MemberValidationTests.test_rejects_conflicting_directory_metadata_and_nonempty_directory) ... ok",
+            "test_rejects_duplicate_and_separator_collisions (__main__.MemberValidationTests.test_rejects_duplicate_and_separator_collisions) ... ok",
+            "test_rejects_encryption_flags (__main__.MemberValidationTests.test_rejects_encryption_flags) ... ok",
+            "test_rejects_file_and_parent_directory_case_aliases (__main__.MemberValidationTests.test_rejects_file_and_parent_directory_case_aliases) ... ok",
+            "test_rejects_file_directory_conflicts_in_both_entry_orders (__main__.MemberValidationTests.test_rejects_file_directory_conflicts_in_both_entry_orders) ... ok",
+            "test_rejects_symlink_and_other_special_file_types (__main__.MemberValidationTests.test_rejects_symlink_and_other_special_file_types) ... ok",
+            "test_rejects_traversal_absolute_and_noncanonical_names (__main__.MemberValidationTests.test_rejects_traversal_absolute_and_noncanonical_names) ... ok"
+          ],
+          "full_output_retained_privately": true
+        }
+      },
+      "repack_red": {
+        "tests_run": 28,
+        "failures": 14,
+        "passed": 14,
+        "errors": 0,
+        "exit_code": 1,
+        "reason": "Pinned repack entry point and exclusive writer not yet implemented.",
+        "evidence": {
+          "file": "red-repack.log",
+          "sha256": "ababaf433a846a2847eada4005471919b46aa05d71b71185630b34b2dfff2fae",
+          "test_results": [
+            "test_reads_all_file_and_directory_bytes_without_extracting (__main__.ArchiveReadingTests.test_reads_all_file_and_directory_bytes_without_extracting) ... ok",
+            "test_rejects_corrupted_payload_crc (__main__.ArchiveReadingTests.test_rejects_corrupted_payload_crc) ... ok",
+            "test_rejects_non_zip_input (__main__.ArchiveReadingTests.test_rejects_non_zip_input) ... ok",
+            "test_rejects_unsafe_archive_before_reading_any_member_payload (__main__.ArchiveReadingTests.test_rejects_unsafe_archive_before_reading_any_member_payload) ... ok",
+            "test_cli_emits_complete_json_manifest_and_only_the_requested_zip (__main__.ExactReleaseTests.test_cli_emits_complete_json_manifest_and_only_the_requested_zip) ... FAIL",
+            "test_repack_preserves_every_member_and_all_source_bytes (__main__.ExactReleaseTests.test_repack_preserves_every_member_and_all_source_bytes) ... FAIL",
+            "test_two_builds_are_byte_identical_and_have_same_member_evidence (__main__.ExactReleaseTests.test_two_builds_are_byte_identical_and_have_same_member_evidence) ... FAIL",
+            "test_exclusive_open_preserves_a_destination_created_after_preflight (__main__.ExclusiveWriteTests.test_exclusive_open_preserves_a_destination_created_after_preflight) ... FAIL",
+            "test_failed_readback_removes_its_unverified_output (__main__.ExclusiveWriteTests.test_failed_readback_removes_its_unverified_output) ... FAIL",
+            "test_write_failure_removes_its_partial_output (__main__.ExclusiveWriteTests.test_write_failure_removes_its_partial_output) ... FAIL",
+            "test_accepts_regular_file_and_directory_modes (__main__.MemberValidationTests.test_accepts_regular_file_and_directory_modes) ... ok",
+            "test_explicit_and_implicit_directories_can_coexist (__main__.MemberValidationTests.test_explicit_and_implicit_directories_can_coexist) ... ok",
+            "test_normalizes_separators_and_keeps_source_metadata_unchanged (__main__.MemberValidationTests.test_normalizes_separators_and_keeps_source_metadata_unchanged) ... ok",
+            "test_rejects_conflicting_directory_metadata_and_nonempty_directory (__main__.MemberValidationTests.test_rejects_conflicting_directory_metadata_and_nonempty_directory) ... ok",
+            "test_rejects_duplicate_and_separator_collisions (__main__.MemberValidationTests.test_rejects_duplicate_and_separator_collisions) ... ok",
+            "test_rejects_encryption_flags (__main__.MemberValidationTests.test_rejects_encryption_flags) ... ok",
+            "test_rejects_file_and_parent_directory_case_aliases (__main__.MemberValidationTests.test_rejects_file_and_parent_directory_case_aliases) ... ok",
+            "test_rejects_file_directory_conflicts_in_both_entry_orders (__main__.MemberValidationTests.test_rejects_file_directory_conflicts_in_both_entry_orders) ... ok",
+            "test_rejects_symlink_and_other_special_file_types (__main__.MemberValidationTests.test_rejects_symlink_and_other_special_file_types) ... ok",
+            "test_rejects_traversal_absolute_and_noncanonical_names (__main__.MemberValidationTests.test_rejects_traversal_absolute_and_noncanonical_names) ... ok",
+            "test_cli_failure_has_nonzero_status_and_no_success_json (__main__.RepackBoundaryTests.test_cli_failure_has_nonzero_status_and_no_success_json) ... FAIL",
+            "test_preserves_dangling_output_symlink (__main__.RepackBoundaryTests.test_preserves_dangling_output_symlink) ... FAIL",
+            "test_preserves_existing_output_before_attempting_source_read (__main__.RepackBoundaryTests.test_preserves_existing_output_before_attempting_source_read) ... FAIL",
+            "test_preserves_source_when_source_and_output_are_same_path (__main__.RepackBoundaryTests.test_preserves_source_when_source_and_output_are_same_path) ... FAIL",
+            "test_rejects_existing_output_directory (__main__.RepackBoundaryTests.test_rejects_existing_output_directory) ... FAIL",
+            "test_rejects_source_symlink_without_modifying_target (__main__.RepackBoundaryTests.test_rejects_source_symlink_without_modifying_target) ... FAIL",
+            "test_rejects_wrong_hash_at_pinned_length_before_creating_output (__main__.RepackBoundaryTests.test_rejects_wrong_hash_at_pinned_length_before_creating_output) ... FAIL",
+            "test_rejects_wrong_length_before_creating_output (__main__.RepackBoundaryTests.test_rejects_wrong_length_before_creating_output) ... FAIL"
+          ],
+          "full_output_retained_privately": true
+        }
+      }
+    },
+    "builds": [
+      {
+        "command": "python3 -B patches/vanilla-plus/offp-repack/repack.py --source ../offp-input/of_flesh_and_faith_plus_4.0.7.zip --output ../offp-work/of_flesh_and_faith_plus_4.0.7_canonical-a.zip",
+        "exit_code": 0,
+        "receipt_file": "build-a.json",
+        "receipt_sha256": "455103051a4b37952ea520a60bda26a438e6b98845e5006ae049300e8c7e4d4d",
+        "archive": {
+          "bytes": 3145446,
+          "compression": "ZIP_STORED",
+          "sha256": "2baf3249fa5a9161a2f12652022ddba0ec9dbb4da43b7da08e65d484c26096d8"
+        }
+      },
+      {
+        "command": "python3 -B patches/vanilla-plus/offp-repack/repack.py --source ../offp-input/of_flesh_and_faith_plus_4.0.7.zip --output ../offp-work/of_flesh_and_faith_plus_4.0.7_canonical-b.zip",
+        "exit_code": 0,
+        "receipt_file": "build-b.json",
+        "receipt_sha256": "455103051a4b37952ea520a60bda26a438e6b98845e5006ae049300e8c7e4d4d",
+        "archive": {
+          "bytes": 3145446,
+          "compression": "ZIP_STORED",
+          "sha256": "2baf3249fa5a9161a2f12652022ddba0ec9dbb4da43b7da08e65d484c26096d8"
+        }
+      }
+    ],
+    "direct_comparison": {
+      "archives_byte_identical": true,
+      "receipts_byte_identical": true,
+      "all_255_members_byte_equal_to_normalized_original": true,
+      "all_238_file_payloads_byte_equal": true,
+      "source_unchanged": true
+    },
+    "existing_package_suites": [
+      {
+        "command": "python3 -B -m unittest discover -s patches/vanilla-plus/vp3 -p test_build.py -v",
+        "tests_run": 9,
+        "passed": 9,
+        "skipped": 0,
+        "exit_code": 0,
+        "evidence": {
+          "file": "regression-vp3.log",
+          "sha256": "144a9834b6cee3383f72ee658e1ee61a3921c07207c9c69b24766b4cbd484d78",
+          "test_results": [
+            "test_case_alias_between_archives_is_rejected (test_build.PackTests.test_case_alias_between_archives_is_rejected) ... ok",
+            "test_case_alias_inside_archive_is_rejected (test_build.PackTests.test_case_alias_inside_archive_is_rejected) ... ok",
+            "test_changed_input_is_rejected_before_output (test_build.PackTests.test_changed_input_is_rejected_before_output) ... ok",
+            "test_different_members_at_same_game_path_are_rejected (test_build.PackTests.test_different_members_at_same_game_path_are_rejected) ... ok",
+            "test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation (test_build.PackTests.test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation) ... ok",
+            "test_existing_deliverable_is_preserved (test_build.PackTests.test_existing_deliverable_is_preserved) ... ok",
+            "test_input_name_cannot_escape_inputs_directory (test_build.PackTests.test_input_name_cannot_escape_inputs_directory) ... ok",
+            "test_noncanonical_members_are_rejected_before_output (test_build.PackTests.test_noncanonical_members_are_rejected_before_output) ... ok",
+            "test_validly_hashed_zip_with_traversal_is_rejected (test_build.PackTests.test_validly_hashed_zip_with_traversal_is_rejected) ... ok"
+          ],
+          "full_output_retained_privately": true
+        }
+      },
+      {
+        "command": "python3 -B -m unittest discover -s patches/vanilla-plus/vp4 -p test_build.py -v",
+        "tests_run": 9,
+        "passed": 9,
+        "skipped": 0,
+        "exit_code": 0,
+        "evidence": {
+          "file": "regression-vp4.log",
+          "sha256": "70b8775075c43afd23a6d5f79be1d6520aa02cef64826495f2f865d6a432835b",
+          "test_results": [
+            "test_case_alias_between_archives_is_rejected (test_build.PackTests.test_case_alias_between_archives_is_rejected) ... ok",
+            "test_case_alias_inside_archive_is_rejected (test_build.PackTests.test_case_alias_inside_archive_is_rejected) ... ok",
+            "test_changed_input_is_rejected_before_output (test_build.PackTests.test_changed_input_is_rejected_before_output) ... ok",
+            "test_different_members_at_same_game_path_are_rejected (test_build.PackTests.test_different_members_at_same_game_path_are_rejected) ... ok",
+            "test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation (test_build.PackTests.test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation) ... ok",
+            "test_existing_deliverable_is_preserved (test_build.PackTests.test_existing_deliverable_is_preserved) ... ok",
+            "test_input_name_cannot_escape_inputs_directory (test_build.PackTests.test_input_name_cannot_escape_inputs_directory) ... ok",
+            "test_noncanonical_members_are_rejected_before_output (test_build.PackTests.test_noncanonical_members_are_rejected_before_output) ... ok",
+            "test_validly_hashed_zip_with_traversal_is_rejected (test_build.PackTests.test_validly_hashed_zip_with_traversal_is_rejected) ... ok"
+          ],
+          "full_output_retained_privately": true
+        }
+      },
+      {
+        "command": "python3 -B -m unittest discover -s patches/vanilla-plus/vp4/xbe-ru/tests -p test_build.py -v",
+        "tests_run": 7,
+        "passed": 7,
+        "skipped": 0,
+        "exit_code": 0,
+        "evidence": {
+          "file": "regression-xbe-ru.log",
+          "sha256": "7550fa879884a8450e6e1904bb3a26dd9522b1dd2e51136e50dff9abd55ac5f9",
+          "test_results": [
+            "test_archive_reproducibility_and_truthful_status (test_build.BuildTests.test_archive_reproducibility_and_truthful_status) ... ok",
+            "test_conflicting_shared_key_is_rejected (test_build.BuildTests.test_conflicting_shared_key_is_rejected) ... ok",
+            "test_display_contract_rejects_lost_variables_tags_and_numbers (test_build.BuildTests.test_display_contract_rejects_lost_variables_tags_and_numbers) ... ok",
+            "test_existing_deliverable_is_preserved (test_build.BuildTests.test_existing_deliverable_is_preserved) ... ok",
+            "test_hash_change_stops_before_output (test_build.BuildTests.test_hash_change_stops_before_output) ... ok",
+            "test_pattern_requires_unique_and_preserved_captures (test_build.BuildTests.test_pattern_requires_unique_and_preserved_captures) ... ok",
+            "test_technical_sprite_key_is_rejected (test_build.BuildTests.test_technical_sprite_key_is_rejected) ... ok"
+          ],
+          "full_output_retained_privately": true
+        }
+      },
+      {
+        "command": "python3 -B -m unittest discover -s patches/vanilla-plus/vp5 -p test_build.py -v",
+        "tests_run": 9,
+        "passed": 5,
+        "skipped": 4,
+        "exit_code": 0,
+        "evidence": {
+          "file": "regression-vp5.log",
+          "sha256": "ed5147e5384bedd4aafac3a0f44d76f770b35a87bf4ed87621d198153b62b854",
+          "test_results": [
+            "test_changed_author_archive_fails_before_output (test_build.ExactReleaseTests.test_changed_author_archive_fails_before_output) ... skipped 'Set BBRU_STRONGHOLD_ZIP for exact private-release checks'",
+            "test_full_pack_fixture_keeps_fifteen_archives_and_false_delivery_flags (test_build.ExactReleaseTests.test_full_pack_fixture_keeps_fifteen_archives_and_false_delivery_flags) ... skipped 'Set BBRU_STRONGHOLD_ZIP for exact private-release checks'",
+            "test_recipe_reproduces_accepted_delta_twice_and_all_effective_bytes (test_build.ExactReleaseTests.test_recipe_reproduces_accepted_delta_twice_and_all_effective_bytes) ... skipped 'Set BBRU_STRONGHOLD_ZIP for exact private-release checks'",
+            "test_wrong_vp4_hash_fails_without_final_output (test_build.ExactReleaseTests.test_wrong_vp4_hash_fails_without_final_output) ... skipped 'Set BBRU_STRONGHOLD_ZIP for exact private-release checks'",
+            "test_exact_byte_edits_and_copy_source_preserve_originals (test_build.RecipeTests.test_exact_byte_edits_and_copy_source_preserve_originals) ... ok",
+            "test_existing_output_is_preserved_before_reading_inputs (test_build.RecipeTests.test_existing_output_is_preserved_before_reading_inputs) ... ok",
+            "test_overlapping_out_of_bounds_and_wrong_removed_bytes_fail (test_build.RecipeTests.test_overlapping_out_of_bounds_and_wrong_removed_bytes_fail) ... ok",
+            "test_unsafe_or_case_alias_paths_fail (test_build.RecipeTests.test_unsafe_or_case_alias_paths_fail) ... ok",
+            "test_wrong_source_and_wrong_target_pins_fail (test_build.RecipeTests.test_wrong_source_and_wrong_target_pins_fail) ... ok"
+          ],
+          "full_output_retained_privately": true
+        }
+      }
+    ]
+  },
+  "windows": {
+    "verified": true,
+    "verification_time_utc": "2026-12-07T09:25:35.818824Z",
+    "python": "3.12.10",
+    "evidence": "Coordinator executed the same pinned implementation on Windows; private receipt windows-repack-receipt.json retains the actual invocation and full results.",
+    "implementation_sha256": {
+      "repack.py": "beaed09c9f50b73bdaab2a52dd9f7fd11030c39273e45b2d3cbcc13629ef9411",
+      "test_repack.py": "252547d27bec463a18ec0af3aab262572c0bdea7f3da9ce26fb10366840ddcb5"
+    },
+    "focused_tests": {
+      "tests_run": 28,
+      "passed": 26,
+      "skipped": 2,
+      "failed": 0,
+      "exit_code": 0,
+      "skipped_tests": [
+        "RepackBoundaryTests.test_preserves_dangling_output_symlink",
+        "RepackBoundaryTests.test_rejects_source_symlink_without_modifying_target"
+      ],
+      "skip_reason": "WinError 1314: the Windows process lacks the privilege to create filesystem symlinks. Both tests pass on Linux."
+    },
+    "output": {
+      "bytes": 3145446,
+      "compression": "ZIP_STORED",
+      "sha256": "2baf3249fa5a9161a2f12652022ddba0ec9dbb4da43b7da08e65d484c26096d8"
+    },
+    "counts": {
+      "changed_names": 255,
+      "directories": 17,
+      "entries": 255,
+      "file_payloads_verified": 238,
+      "files": 238,
+      "payload_bytes": 3102160
+    },
+    "archive_byte_identity_with_linux": true,
+    "source_unchanged": true,
+    "all_member_payload_sha256_equal": true,
+    "native_manifest_sha256": "455103051a4b37952ea520a60bda26a438e6b98845e5006ae049300e8c7e4d4d",
+    "manifest_note": "This digest identifies the private Windows JSON bytes. JSON formatting may differ from Linux; the derived ZIP SHA-256 is identical."
+  },
+  "independent_review": {
+    "complete": true,
+    "reviewer_role": "independent source and package reviewer",
+    "source_base_commit": "b3a49e9e52af455db72712c307f7ec990c6274a9",
+    "decision": "accepted_for_exact_source_packaging_only",
+    "scope": "Pinned repacker and tests; both saved Linux ZIPs and all 255 manifest rows independently read and compared. Windows structured receipt inspected; native Windows run belongs to coordinator.",
+    "reviewed_code_sha256": "beaed09c9f50b73bdaab2a52dd9f7fd11030c39273e45b2d3cbcc13629ef9411",
+    "reviewed_tests_sha256": "252547d27bec463a18ec0af3aab262572c0bdea7f3da9ce26fb10366840ddcb5",
+    "focused_tests": {
+      "platform": "Linux",
+      "passed": 28,
+      "skipped": 0
+    },
+    "critical": 0,
+    "important": 0,
+    "minor_resolved": [
+      {
+        "finding": "README still described Windows verification as pending.",
+        "resolution": "README now records actual matching Windows output, 26 passing tests and two filesystem-symlink privilege skips. Its current SHA is recorded in implementation_files."
+      }
+    ],
+    "excluded": [
+      "game integration",
+      "localization completeness",
+      "game installation",
+      "gameplay acceptance",
+      "source-to-cnut equivalence"
+    ]
+  },
+  "repack": {
+    "counts": {
+      "changed_names": 255,
+      "directories": 17,
+      "entries": 255,
+      "file_payloads_verified": 238,
+      "files": 238,
+      "payload_bytes": 3102160
+    },
+    "gameplay_verified": false,
+    "installed": false,
+    "integrated_into_vp5": false,
+    "locale_complete": false,
+    "members": [
+      {
+        "bytes": 8908,
+        "kind": "file",
+        "output_sha256": "4e2a48d9a6ebf7d50a06ade24a545d22f1795fbc5a8d269d7ca3b13441f1b250",
+        "path": "brushes/of_flesh_and_faith_plus.brush",
+        "source_path": "brushes\\of_flesh_and_faith_plus.brush",
+        "source_sha256": "4e2a48d9a6ebf7d50a06ade24a545d22f1795fbc5a8d269d7ca3b13441f1b250"
+      },
+      {
+        "bytes": 269196,
+        "kind": "file",
+        "output_sha256": "2220f4d1aab1e9292c787df46de4ae5fb64322e5ab6ddee9d1ebebc149169483",
+        "path": "gfx/of_flesh_and_faith_plus.png",
+        "source_path": "gfx\\of_flesh_and_faith_plus.png",
+        "source_sha256": "2220f4d1aab1e9292c787df46de4ae5fb64322e5ab6ddee9d1ebebc149169483"
+      },
+      {
+        "bytes": 8946,
+        "kind": "file",
+        "output_sha256": "6ff38b26bf9d920caff7015cc8806bf20382d5dd3c8c214632745512047179af",
+        "path": "gfx/skills/status_effect_plus_01.png",
+        "source_path": "gfx\\skills\\status_effect_plus_01.png",
+        "source_sha256": "6ff38b26bf9d920caff7015cc8806bf20382d5dd3c8c214632745512047179af"
+      },
+      {
+        "bytes": 9210,
+        "kind": "file",
+        "output_sha256": "3b5d9f6a83a4b18bb6d942bf9c339e858d159fb7aefec764c94d0799e55e6a7f",
+        "path": "gfx/skills/status_effect_plus_02.png",
+        "source_path": "gfx\\skills\\status_effect_plus_02.png",
+        "source_sha256": "3b5d9f6a83a4b18bb6d942bf9c339e858d159fb7aefec764c94d0799e55e6a7f"
+      },
+      {
+        "bytes": 8699,
+        "kind": "file",
+        "output_sha256": "bc7f23a9c72d259c0dbfcc87e484ebb495ff4e6239bd569aa85ac7499bfa9767",
+        "path": "gfx/skills/status_effect_plus_03.png",
+        "source_path": "gfx\\skills\\status_effect_plus_03.png",
+        "source_sha256": "bc7f23a9c72d259c0dbfcc87e484ebb495ff4e6239bd569aa85ac7499bfa9767"
+      },
+      {
+        "bytes": 8943,
+        "kind": "file",
+        "output_sha256": "cfb9e4ae376b49d9d0997bd33ccaf1d2bd00ade9898f5cf83305f0c0285875c2",
+        "path": "gfx/skills/status_effect_plus_04.png",
+        "source_path": "gfx\\skills\\status_effect_plus_04.png",
+        "source_sha256": "cfb9e4ae376b49d9d0997bd33ccaf1d2bd00ade9898f5cf83305f0c0285875c2"
+      },
+      {
+        "bytes": 9278,
+        "kind": "file",
+        "output_sha256": "a67cb9d77c574e61b425b68fa8c0a32c19a0c2be00f7c149b2538451e104afde",
+        "path": "gfx/skills/status_effect_plus_05.png",
+        "source_path": "gfx\\skills\\status_effect_plus_05.png",
+        "source_sha256": "a67cb9d77c574e61b425b68fa8c0a32c19a0c2be00f7c149b2538451e104afde"
+      },
+      {
+        "bytes": 8759,
+        "kind": "file",
+        "output_sha256": "decd37b98640bfd6d7b1ca05b7b2fff6c053ada1e028adc351160249189595dd",
+        "path": "gfx/skills/status_effect_plus_06.png",
+        "source_path": "gfx\\skills\\status_effect_plus_06.png",
+        "source_sha256": "decd37b98640bfd6d7b1ca05b7b2fff6c053ada1e028adc351160249189595dd"
+      },
+      {
+        "bytes": 8783,
+        "kind": "file",
+        "output_sha256": "41e1d45a18693c3c935c10424808043cd8a68ba0c238e005caf793fa2691062c",
+        "path": "gfx/skills/status_effect_plus_07.png",
+        "source_path": "gfx\\skills\\status_effect_plus_07.png",
+        "source_sha256": "41e1d45a18693c3c935c10424808043cd8a68ba0c238e005caf793fa2691062c"
+      },
+      {
+        "bytes": 8779,
+        "kind": "file",
+        "output_sha256": "01c301d77dae047c1ccbeaad30b7a4844544022b6479d015a4793a9421b97314",
+        "path": "gfx/skills/status_effect_plus_08.png",
+        "source_path": "gfx\\skills\\status_effect_plus_08.png",
+        "source_sha256": "01c301d77dae047c1ccbeaad30b7a4844544022b6479d015a4793a9421b97314"
+      },
+      {
+        "bytes": 9004,
+        "kind": "file",
+        "output_sha256": "ccb9f986aa86d53551a15cffca1f4ff40586c1c04db2c66fea65ffc2da77e299",
+        "path": "gfx/skills/status_effect_plus_09.png",
+        "source_path": "gfx\\skills\\status_effect_plus_09.png",
+        "source_sha256": "ccb9f986aa86d53551a15cffca1f4ff40586c1c04db2c66fea65ffc2da77e299"
+      },
+      {
+        "bytes": 9045,
+        "kind": "file",
+        "output_sha256": "ee4656886a7accf7f17bc921e9a2ed611227b7badd7f2c04038a80c95890b0a0",
+        "path": "gfx/skills/status_effect_plus_10.png",
+        "source_path": "gfx\\skills\\status_effect_plus_10.png",
+        "source_sha256": "ee4656886a7accf7f17bc921e9a2ed611227b7badd7f2c04038a80c95890b0a0"
+      },
+      {
+        "bytes": 9117,
+        "kind": "file",
+        "output_sha256": "a9b4edc232f7096d627c8f18faf7eb625b286a879b1f10eed07da990a7d770c3",
+        "path": "gfx/skills/status_effect_plus_11.png",
+        "source_path": "gfx\\skills\\status_effect_plus_11.png",
+        "source_sha256": "a9b4edc232f7096d627c8f18faf7eb625b286a879b1f10eed07da990a7d770c3"
+      },
+      {
+        "bytes": 9399,
+        "kind": "file",
+        "output_sha256": "0f55c3b49a65f40525419eaa624c02216ade9f6f09aaf30db33107f055ea857a",
+        "path": "gfx/skills/status_effect_plus_12.png",
+        "source_path": "gfx\\skills\\status_effect_plus_12.png",
+        "source_sha256": "0f55c3b49a65f40525419eaa624c02216ade9f6f09aaf30db33107f055ea857a"
+      },
+      {
+        "bytes": 8996,
+        "kind": "file",
+        "output_sha256": "64b96dce7aca1baeda33ee81575ef2cc572a8185b2f038d0ffb7d7e38bdf4df3",
+        "path": "gfx/skills/status_effect_plus_13.png",
+        "source_path": "gfx\\skills\\status_effect_plus_13.png",
+        "source_sha256": "64b96dce7aca1baeda33ee81575ef2cc572a8185b2f038d0ffb7d7e38bdf4df3"
+      },
+      {
+        "bytes": 9181,
+        "kind": "file",
+        "output_sha256": "954c8f1a135bedb7acc587a63dc92717136aa3eefc0397475b59feb2c1e0c1cf",
+        "path": "gfx/skills/status_effect_plus_14.png",
+        "source_path": "gfx\\skills\\status_effect_plus_14.png",
+        "source_sha256": "954c8f1a135bedb7acc587a63dc92717136aa3eefc0397475b59feb2c1e0c1cf"
+      },
+      {
+        "bytes": 8817,
+        "kind": "file",
+        "output_sha256": "494c661a762e534a43990bacc97679c3ed0272340fa0f4fa69197fffe0d972f5",
+        "path": "gfx/skills/status_effect_plus_15.png",
+        "source_path": "gfx\\skills\\status_effect_plus_15.png",
+        "source_sha256": "494c661a762e534a43990bacc97679c3ed0272340fa0f4fa69197fffe0d972f5"
+      },
+      {
+        "bytes": 9087,
+        "kind": "file",
+        "output_sha256": "29c5efc46605b83eb22be235d96c35024602d25cdb8968a31eec2ab2556995a4",
+        "path": "gfx/skills/status_effect_plus_16.png",
+        "source_path": "gfx\\skills\\status_effect_plus_16.png",
+        "source_sha256": "29c5efc46605b83eb22be235d96c35024602d25cdb8968a31eec2ab2556995a4"
+      },
+      {
+        "bytes": 8887,
+        "kind": "file",
+        "output_sha256": "c67a77ecae27ce9fc30b267ff1c10a263b3464f5572ca3f3dea3f6b4e63dfb10",
+        "path": "gfx/skills/status_effect_plus_17.png",
+        "source_path": "gfx\\skills\\status_effect_plus_17.png",
+        "source_sha256": "c67a77ecae27ce9fc30b267ff1c10a263b3464f5572ca3f3dea3f6b4e63dfb10"
+      },
+      {
+        "bytes": 9225,
+        "kind": "file",
+        "output_sha256": "dd8a30d29f4566c1880fd6b7becd2cc9e46a9cb40e9858c6644c7ba8fbec1a98",
+        "path": "gfx/skills/status_effect_plus_18.png",
+        "source_path": "gfx\\skills\\status_effect_plus_18.png",
+        "source_sha256": "dd8a30d29f4566c1880fd6b7becd2cc9e46a9cb40e9858c6644c7ba8fbec1a98"
+      },
+      {
+        "bytes": 9115,
+        "kind": "file",
+        "output_sha256": "8d0c19fc21cff44c1d81c7324d77f8cb636a47835a6775a45e872edb8305151c",
+        "path": "gfx/skills/status_effect_plus_19.png",
+        "source_path": "gfx\\skills\\status_effect_plus_19.png",
+        "source_sha256": "8d0c19fc21cff44c1d81c7324d77f8cb636a47835a6775a45e872edb8305151c"
+      },
+      {
+        "bytes": 8947,
+        "kind": "file",
+        "output_sha256": "f199929641c3b22d0ceb594cfc81248d7043e0c2a4711827bbaec4bef6157a81",
+        "path": "gfx/skills/status_effect_plus_20.png",
+        "source_path": "gfx\\skills\\status_effect_plus_20.png",
+        "source_sha256": "f199929641c3b22d0ceb594cfc81248d7043e0c2a4711827bbaec4bef6157a81"
+      },
+      {
+        "bytes": 9310,
+        "kind": "file",
+        "output_sha256": "e7d9e318c5d35ad8e06ce1ae7333967b47fd131e0d3ffd997f72601e4ef00d69",
+        "path": "gfx/skills/status_effect_plus_21.png",
+        "source_path": "gfx\\skills\\status_effect_plus_21.png",
+        "source_sha256": "e7d9e318c5d35ad8e06ce1ae7333967b47fd131e0d3ffd997f72601e4ef00d69"
+      },
+      {
+        "bytes": 9681,
+        "kind": "file",
+        "output_sha256": "5307a82138f62735b81b903731d2a036f9b944fe1e3739364eac6bfebfeeffdc",
+        "path": "gfx/skills/status_effect_plus_22.png",
+        "source_path": "gfx\\skills\\status_effect_plus_22.png",
+        "source_sha256": "5307a82138f62735b81b903731d2a036f9b944fe1e3739364eac6bfebfeeffdc"
+      },
+      {
+        "bytes": 9015,
+        "kind": "file",
+        "output_sha256": "6337c7605292ee37d9ff600f31f52773062e0aa681e8ea14bd81e96469e95912",
+        "path": "gfx/skills/status_effect_plus_23.png",
+        "source_path": "gfx\\skills\\status_effect_plus_23.png",
+        "source_sha256": "6337c7605292ee37d9ff600f31f52773062e0aa681e8ea14bd81e96469e95912"
+      },
+      {
+        "bytes": 9115,
+        "kind": "file",
+        "output_sha256": "1930a41c2e0ae468d0a4303ce610e645eab110d73741cdc783294cceefc057e1",
+        "path": "gfx/skills/status_effect_plus_24.png",
+        "source_path": "gfx\\skills\\status_effect_plus_24.png",
+        "source_sha256": "1930a41c2e0ae468d0a4303ce610e645eab110d73741cdc783294cceefc057e1"
+      },
+      {
+        "bytes": 9744,
+        "kind": "file",
+        "output_sha256": "2e9069af57b4fc7a8636078305bb0b930e8cca039296ccc49499f828c986be08",
+        "path": "gfx/skills/status_effect_plus_25.png",
+        "source_path": "gfx\\skills\\status_effect_plus_25.png",
+        "source_sha256": "2e9069af57b4fc7a8636078305bb0b930e8cca039296ccc49499f828c986be08"
+      },
+      {
+        "bytes": 9975,
+        "kind": "file",
+        "output_sha256": "f6d424371cc3666acaa0cbf95806d310e5fa9508ed13078430161243dfc339b7",
+        "path": "gfx/skills/status_effect_plus_26.png",
+        "source_path": "gfx\\skills\\status_effect_plus_26.png",
+        "source_sha256": "f6d424371cc3666acaa0cbf95806d310e5fa9508ed13078430161243dfc339b7"
+      },
+      {
+        "bytes": 10072,
+        "kind": "file",
+        "output_sha256": "f549a506b29e216b51adb4603bb9ec45e357e9efc07e15ac2c1d41c0424e27c6",
+        "path": "gfx/skills/status_effect_plus_27.png",
+        "source_path": "gfx\\skills\\status_effect_plus_27.png",
+        "source_sha256": "f549a506b29e216b51adb4603bb9ec45e357e9efc07e15ac2c1d41c0424e27c6"
+      },
+      {
+        "bytes": 9985,
+        "kind": "file",
+        "output_sha256": "dc7468da4e0418115c1f6711de4cb11491a190bc4487618da13edda0731e4890",
+        "path": "gfx/skills/status_effect_plus_28.png",
+        "source_path": "gfx\\skills\\status_effect_plus_28.png",
+        "source_sha256": "dc7468da4e0418115c1f6711de4cb11491a190bc4487618da13edda0731e4890"
+      },
+      {
+        "bytes": 9857,
+        "kind": "file",
+        "output_sha256": "5fb1bc09c6e9d968ccc290537d4baf33de847e941c512d085738e72213f14b81",
+        "path": "gfx/skills/status_effect_plus_29.png",
+        "source_path": "gfx\\skills\\status_effect_plus_29.png",
+        "source_sha256": "5fb1bc09c6e9d968ccc290537d4baf33de847e941c512d085738e72213f14b81"
+      },
+      {
+        "bytes": 9973,
+        "kind": "file",
+        "output_sha256": "ee4d3d49663ec8eefddb527083f432e2a5d71a6f55cb2db76cadf1b0188957d3",
+        "path": "gfx/skills/status_effect_plus_30.png",
+        "source_path": "gfx\\skills\\status_effect_plus_30.png",
+        "source_sha256": "ee4d3d49663ec8eefddb527083f432e2a5d71a6f55cb2db76cadf1b0188957d3"
+      },
+      {
+        "bytes": 9916,
+        "kind": "file",
+        "output_sha256": "33b9b90e73f80eb3e9d1033807ebebbf9a7d56c3c3c1f181b8b3dfe1f67e50a6",
+        "path": "gfx/skills/status_effect_plus_31.png",
+        "source_path": "gfx\\skills\\status_effect_plus_31.png",
+        "source_sha256": "33b9b90e73f80eb3e9d1033807ebebbf9a7d56c3c3c1f181b8b3dfe1f67e50a6"
+      },
+      {
+        "bytes": 9910,
+        "kind": "file",
+        "output_sha256": "81a51488c31f7be9d0a40bf627b751386f7bdad17df9659b2498643b9c638a67",
+        "path": "gfx/skills/status_effect_plus_32.png",
+        "source_path": "gfx\\skills\\status_effect_plus_32.png",
+        "source_sha256": "81a51488c31f7be9d0a40bf627b751386f7bdad17df9659b2498643b9c638a67"
+      },
+      {
+        "bytes": 10089,
+        "kind": "file",
+        "output_sha256": "0a139a57f39fa3803bb2fea8dae5ea0b41bcaf2fbfd06b3cd769ae060470fa02",
+        "path": "gfx/skills/status_effect_plus_33.png",
+        "source_path": "gfx\\skills\\status_effect_plus_33.png",
+        "source_sha256": "0a139a57f39fa3803bb2fea8dae5ea0b41bcaf2fbfd06b3cd769ae060470fa02"
+      },
+      {
+        "bytes": 10235,
+        "kind": "file",
+        "output_sha256": "b2a17c920ee0161f0912a31562b375120eb9bf335d053b8cb6d507764c9cd101",
+        "path": "gfx/skills/status_effect_plus_34.png",
+        "source_path": "gfx\\skills\\status_effect_plus_34.png",
+        "source_sha256": "b2a17c920ee0161f0912a31562b375120eb9bf335d053b8cb6d507764c9cd101"
+      },
+      {
+        "bytes": 9951,
+        "kind": "file",
+        "output_sha256": "8c124222606fa6aac88d491f0ba7ce8c10c56cf9d59e226956fde0d23bc82720",
+        "path": "gfx/skills/status_effect_plus_35.png",
+        "source_path": "gfx\\skills\\status_effect_plus_35.png",
+        "source_sha256": "8c124222606fa6aac88d491f0ba7ce8c10c56cf9d59e226956fde0d23bc82720"
+      },
+      {
+        "bytes": 10058,
+        "kind": "file",
+        "output_sha256": "9a362b61faac6cb33cc6c9c61544b6bace7e5e0b4dddbb2fff36cf4736faf3c9",
+        "path": "gfx/skills/status_effect_plus_36.png",
+        "source_path": "gfx\\skills\\status_effect_plus_36.png",
+        "source_sha256": "9a362b61faac6cb33cc6c9c61544b6bace7e5e0b4dddbb2fff36cf4736faf3c9"
+      },
+      {
+        "bytes": 9997,
+        "kind": "file",
+        "output_sha256": "fbfb53360cc546670d66eaf7b3904f88dde602418d43ba4eea8a281b294c0c9d",
+        "path": "gfx/skills/status_effect_plus_37.png",
+        "source_path": "gfx\\skills\\status_effect_plus_37.png",
+        "source_sha256": "fbfb53360cc546670d66eaf7b3904f88dde602418d43ba4eea8a281b294c0c9d"
+      },
+      {
+        "bytes": 9516,
+        "kind": "file",
+        "output_sha256": "fece4b78b54e394c044dc4a4c38b9ccc65091049052b691db9f9b2688ce06c0f",
+        "path": "gfx/skills/status_effect_plus_38.png",
+        "source_path": "gfx\\skills\\status_effect_plus_38.png",
+        "source_sha256": "fece4b78b54e394c044dc4a4c38b9ccc65091049052b691db9f9b2688ce06c0f"
+      },
+      {
+        "bytes": 9843,
+        "kind": "file",
+        "output_sha256": "a3b5ae3bd8c1cb3040e59959bf661336426b068b1103572b8b84e84b6d21e415",
+        "path": "gfx/skills/status_effect_plus_39.png",
+        "source_path": "gfx\\skills\\status_effect_plus_39.png",
+        "source_sha256": "a3b5ae3bd8c1cb3040e59959bf661336426b068b1103572b8b84e84b6d21e415"
+      },
+      {
+        "bytes": 9484,
+        "kind": "file",
+        "output_sha256": "c2f16704af67990e1e694c2713b646f803ec66cdfb5c70f585073882ad80a46d",
+        "path": "gfx/skills/status_effect_plus_40.png",
+        "source_path": "gfx\\skills\\status_effect_plus_40.png",
+        "source_sha256": "c2f16704af67990e1e694c2713b646f803ec66cdfb5c70f585073882ad80a46d"
+      },
+      {
+        "bytes": 9817,
+        "kind": "file",
+        "output_sha256": "a0b13e1091fecdf323b64bbdf408c44171d347ff58fabd256925caa763598ecb",
+        "path": "gfx/skills/status_effect_plus_41.png",
+        "source_path": "gfx\\skills\\status_effect_plus_41.png",
+        "source_sha256": "a0b13e1091fecdf323b64bbdf408c44171d347ff58fabd256925caa763598ecb"
+      },
+      {
+        "bytes": 8393,
+        "kind": "file",
+        "output_sha256": "4017d9d742963e6f37b6530a13013f04debf6bba2880dd4a03fb7eb766125704",
+        "path": "gfx/skills/status_effect_plus_42.png",
+        "source_path": "gfx\\skills\\status_effect_plus_42.png",
+        "source_sha256": "4017d9d742963e6f37b6530a13013f04debf6bba2880dd4a03fb7eb766125704"
+      },
+      {
+        "bytes": 8976,
+        "kind": "file",
+        "output_sha256": "6fa870e6271031bc2193460bce429be58d407fa7e7b604c091bf90187acbd8b9",
+        "path": "gfx/skills/status_effect_plus_43.png",
+        "source_path": "gfx\\skills\\status_effect_plus_43.png",
+        "source_sha256": "6fa870e6271031bc2193460bce429be58d407fa7e7b604c091bf90187acbd8b9"
+      },
+      {
+        "bytes": 9749,
+        "kind": "file",
+        "output_sha256": "d85f4d41e2ed2f527e00dc318c31c983495cc128acb50033520d3839e715eda8",
+        "path": "gfx/skills/status_effect_plus_44.png",
+        "source_path": "gfx\\skills\\status_effect_plus_44.png",
+        "source_sha256": "d85f4d41e2ed2f527e00dc318c31c983495cc128acb50033520d3839e715eda8"
+      },
+      {
+        "bytes": 9342,
+        "kind": "file",
+        "output_sha256": "3bf484d2a27b91e06539e9d8c4890068952798d317bf99f524f100483a679eb8",
+        "path": "gfx/skills/status_effect_plus_45.png",
+        "source_path": "gfx\\skills\\status_effect_plus_45.png",
+        "source_sha256": "3bf484d2a27b91e06539e9d8c4890068952798d317bf99f524f100483a679eb8"
+      },
+      {
+        "bytes": 9660,
+        "kind": "file",
+        "output_sha256": "4afe3a852acc25d5eea82d65d2953d12b3cae2d256bc1dd63805fa32bdeb5e08",
+        "path": "gfx/skills/status_effect_plus_46.png",
+        "source_path": "gfx\\skills\\status_effect_plus_46.png",
+        "source_sha256": "4afe3a852acc25d5eea82d65d2953d12b3cae2d256bc1dd63805fa32bdeb5e08"
+      },
+      {
+        "bytes": 9056,
+        "kind": "file",
+        "output_sha256": "3e0e5a6e92ef701d00a54f733b1ccb07de2f68e34943886b6bdfd2fffaba5b23",
+        "path": "gfx/skills/status_effect_plus_47.png",
+        "source_path": "gfx\\skills\\status_effect_plus_47.png",
+        "source_sha256": "3e0e5a6e92ef701d00a54f733b1ccb07de2f68e34943886b6bdfd2fffaba5b23"
+      },
+      {
+        "bytes": 9291,
+        "kind": "file",
+        "output_sha256": "1ae26210e8dfe2f1946511b9a329f534ba2d48da18e6aa6373efc60144fd7564",
+        "path": "gfx/skills/status_effect_plus_48.png",
+        "source_path": "gfx\\skills\\status_effect_plus_48.png",
+        "source_sha256": "1ae26210e8dfe2f1946511b9a329f534ba2d48da18e6aa6373efc60144fd7564"
+      },
+      {
+        "bytes": 9204,
+        "kind": "file",
+        "output_sha256": "44127592821e2ea09734e29b9988d8ff180f06ad8588d84ee06a0d19a6efd516",
+        "path": "gfx/skills/status_effect_plus_49.png",
+        "source_path": "gfx\\skills\\status_effect_plus_49.png",
+        "source_sha256": "44127592821e2ea09734e29b9988d8ff180f06ad8588d84ee06a0d19a6efd516"
+      },
+      {
+        "bytes": 9883,
+        "kind": "file",
+        "output_sha256": "66a76443b6c90d346ffacc995fa3619f513858121f055ffcc74c80d69eeeb3e7",
+        "path": "gfx/skills/status_effect_plus_50.png",
+        "source_path": "gfx\\skills\\status_effect_plus_50.png",
+        "source_sha256": "66a76443b6c90d346ffacc995fa3619f513858121f055ffcc74c80d69eeeb3e7"
+      },
+      {
+        "bytes": 8720,
+        "kind": "file",
+        "output_sha256": "6116c1c1941ce08f78d07787a2b74c9d4daa0f2f248b1e7b81aa21008614df96",
+        "path": "gfx/skills/status_effect_plus_51.png",
+        "source_path": "gfx\\skills\\status_effect_plus_51.png",
+        "source_sha256": "6116c1c1941ce08f78d07787a2b74c9d4daa0f2f248b1e7b81aa21008614df96"
+      },
+      {
+        "bytes": 9426,
+        "kind": "file",
+        "output_sha256": "eedee90a53bd42e687790a72a49f53b6b0189f11607ede54b77a7f446ff8ebd9",
+        "path": "gfx/skills/status_effect_plus_52.png",
+        "source_path": "gfx\\skills\\status_effect_plus_52.png",
+        "source_sha256": "eedee90a53bd42e687790a72a49f53b6b0189f11607ede54b77a7f446ff8ebd9"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "gfx/ui/",
+        "source_path": "gfx\\ui\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 9431,
+        "kind": "file",
+        "output_sha256": "523713ca60b8f3551244bf7e07438356f7784462413a1ad9a049c7ffa68ccbc5",
+        "path": "gfx/ui/backgrounds/background_plus_01.png",
+        "source_path": "gfx\\ui\\backgrounds\\background_plus_01.png",
+        "source_sha256": "523713ca60b8f3551244bf7e07438356f7784462413a1ad9a049c7ffa68ccbc5"
+      },
+      {
+        "bytes": 159519,
+        "kind": "file",
+        "output_sha256": "380e77d557133714e8083c5cf2be26738a6c42034f3d57d99311eeb51a7769c2",
+        "path": "gfx/ui/campfire/assassin_master_01.png",
+        "source_path": "gfx\\ui\\campfire\\assassin_master_01.png",
+        "source_sha256": "380e77d557133714e8083c5cf2be26738a6c42034f3d57d99311eeb51a7769c2"
+      },
+      {
+        "bytes": 169070,
+        "kind": "file",
+        "output_sha256": "0822908a6a26d90daabf629709691f1efcb933becb3ac77fcc3c13d37aa1a726",
+        "path": "gfx/ui/campfire/assassin_master_01_b.png",
+        "source_path": "gfx\\ui\\campfire\\assassin_master_01_b.png",
+        "source_sha256": "0822908a6a26d90daabf629709691f1efcb933becb3ac77fcc3c13d37aa1a726"
+      },
+      {
+        "bytes": 104510,
+        "kind": "file",
+        "output_sha256": "fa2053e492fd3f467562626787b80b6b315024bcd03d667a97f5ea8fe6964258",
+        "path": "gfx/ui/campfire/poison_master_01.png",
+        "source_path": "gfx\\ui\\campfire\\poison_master_01.png",
+        "source_sha256": "fa2053e492fd3f467562626787b80b6b315024bcd03d667a97f5ea8fe6964258"
+      },
+      {
+        "bytes": 111492,
+        "kind": "file",
+        "output_sha256": "acfdf44dabb7becb9bdce908a1774dfd2be86b6dbb6bc6a13320475451e58e01",
+        "path": "gfx/ui/campfire/poison_master_01_b.png",
+        "source_path": "gfx\\ui\\campfire\\poison_master_01_b.png",
+        "source_sha256": "acfdf44dabb7becb9bdce908a1774dfd2be86b6dbb6bc6a13320475451e58e01"
+      },
+      {
+        "bytes": 101890,
+        "kind": "file",
+        "output_sha256": "7c696e3f58e64fef9d2efed4a904e6da985f65f7b359fd332258198a64ab93c6",
+        "path": "gfx/ui/campfire/poison_master_02.png",
+        "source_path": "gfx\\ui\\campfire\\poison_master_02.png",
+        "source_sha256": "7c696e3f58e64fef9d2efed4a904e6da985f65f7b359fd332258198a64ab93c6"
+      },
+      {
+        "bytes": 111116,
+        "kind": "file",
+        "output_sha256": "577faba9e2fe97c0968f5ba37764112e8e3483c5b4880774d0cfa6e78e2e77fd",
+        "path": "gfx/ui/campfire/poison_master_02_b.png",
+        "source_path": "gfx\\ui\\campfire\\poison_master_02_b.png",
+        "source_sha256": "577faba9e2fe97c0968f5ba37764112e8e3483c5b4880774d0cfa6e78e2e77fd"
+      },
+      {
+        "bytes": 68901,
+        "kind": "file",
+        "output_sha256": "a8b38df00284d177e78929954aef3375154453789f811f9c92fbb71953e1dc0c",
+        "path": "gfx/ui/events/event_plus_01.png",
+        "source_path": "gfx\\ui\\events\\event_plus_01.png",
+        "source_sha256": "a8b38df00284d177e78929954aef3375154453789f811f9c92fbb71953e1dc0c"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "gfx/ui/items/",
+        "source_path": "gfx\\ui\\items\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 15367,
+        "kind": "file",
+        "output_sha256": "b1d7f87b6d07b5ec3ef2217315cdcf4e0cad6fb127ac92295e707bcc7518d8ce",
+        "path": "gfx/ui/items/consumables/potion_plus_01.png",
+        "source_path": "gfx\\ui\\items\\consumables\\potion_plus_01.png",
+        "source_sha256": "b1d7f87b6d07b5ec3ef2217315cdcf4e0cad6fb127ac92295e707bcc7518d8ce"
+      },
+      {
+        "bytes": 12146,
+        "kind": "file",
+        "output_sha256": "b65a471031ded19c425056b77de7fb8839fa4d308cce5577cf160c20961ecaed",
+        "path": "gfx/ui/items/consumables/rune_01.png",
+        "source_path": "gfx\\ui\\items\\consumables\\rune_01.png",
+        "source_sha256": "b65a471031ded19c425056b77de7fb8839fa4d308cce5577cf160c20961ecaed"
+      },
+      {
+        "bytes": 12028,
+        "kind": "file",
+        "output_sha256": "a77d0c797999b6adfaab02b09ef9d00cc748f2e212021684d128e6f1385a495d",
+        "path": "gfx/ui/items/consumables/rune_02.png",
+        "source_path": "gfx\\ui\\items\\consumables\\rune_02.png",
+        "source_sha256": "a77d0c797999b6adfaab02b09ef9d00cc748f2e212021684d128e6f1385a495d"
+      },
+      {
+        "bytes": 11955,
+        "kind": "file",
+        "output_sha256": "ab80ea295ea842b074b6d2d003f579ba0f5c9222ee601d76c280a4fa706de03a",
+        "path": "gfx/ui/items/consumables/rune_03.png",
+        "source_path": "gfx\\ui\\items\\consumables\\rune_03.png",
+        "source_sha256": "ab80ea295ea842b074b6d2d003f579ba0f5c9222ee601d76c280a4fa706de03a"
+      },
+      {
+        "bytes": 11882,
+        "kind": "file",
+        "output_sha256": "572cc54bdb73d7ff7a100c6b08157a8d87fec3018c22c0aae50c9376a315d23b",
+        "path": "gfx/ui/items/consumables/rune_04.png",
+        "source_path": "gfx\\ui\\items\\consumables\\rune_04.png",
+        "source_sha256": "572cc54bdb73d7ff7a100c6b08157a8d87fec3018c22c0aae50c9376a315d23b"
+      },
+      {
+        "bytes": 11977,
+        "kind": "file",
+        "output_sha256": "82960e00d3494476cf3c659dc62813d2e3238d607bf8584d151989618e67a9f3",
+        "path": "gfx/ui/items/consumables/rune_05.png",
+        "source_path": "gfx\\ui\\items\\consumables\\rune_05.png",
+        "source_sha256": "82960e00d3494476cf3c659dc62813d2e3238d607bf8584d151989618e67a9f3"
+      },
+      {
+        "bytes": 11957,
+        "kind": "file",
+        "output_sha256": "cc34052044491452f5f340341a9fc69186cbb64685ec2fa0c589f8aeb60748f6",
+        "path": "gfx/ui/items/consumables/rune_06.png",
+        "source_path": "gfx\\ui\\items\\consumables\\rune_06.png",
+        "source_sha256": "cc34052044491452f5f340341a9fc69186cbb64685ec2fa0c589f8aeb60748f6"
+      },
+      {
+        "bytes": 11902,
+        "kind": "file",
+        "output_sha256": "5cb9bae488d8387837acb94babe47e901faac0339ac601e32e726debe3d77c3d",
+        "path": "gfx/ui/items/consumables/rune_07.png",
+        "source_path": "gfx\\ui\\items\\consumables\\rune_07.png",
+        "source_sha256": "5cb9bae488d8387837acb94babe47e901faac0339ac601e32e726debe3d77c3d"
+      },
+      {
+        "bytes": 12500,
+        "kind": "file",
+        "output_sha256": "c356a3dcc62987b0460acf585b7efb6b465721eedff50ac3d976fd520e5e7cc4",
+        "path": "gfx/ui/items/misc/inventory_book_of_oaths.png",
+        "source_path": "gfx\\ui\\items\\misc\\inventory_book_of_oaths.png",
+        "source_sha256": "c356a3dcc62987b0460acf585b7efb6b465721eedff50ac3d976fd520e5e7cc4"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "gfx/ui/items/weapons/",
+        "source_path": "gfx\\ui\\items\\weapons\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 15282,
+        "kind": "file",
+        "output_sha256": "034bc15cbd2a87d82d1062993967b68f85787d29bd0ed15a79adc8ee6b8aabe3",
+        "path": "gfx/ui/items/weapons/melee/barbarian_runeblade_01.png",
+        "source_path": "gfx\\ui\\items\\weapons\\melee\\barbarian_runeblade_01.png",
+        "source_sha256": "034bc15cbd2a87d82d1062993967b68f85787d29bd0ed15a79adc8ee6b8aabe3"
+      },
+      {
+        "bytes": 11068,
+        "kind": "file",
+        "output_sha256": "a13a67e7074085a986014269290f6c86d1da1838ae04bc8e4d5b3a1a3638d389",
+        "path": "gfx/ui/items/weapons/melee/barbarian_runeblade_01_70x70.png",
+        "source_path": "gfx\\ui\\items\\weapons\\melee\\barbarian_runeblade_01_70x70.png",
+        "source_sha256": "a13a67e7074085a986014269290f6c86d1da1838ae04bc8e4d5b3a1a3638d389"
+      },
+      {
+        "bytes": 8664,
+        "kind": "file",
+        "output_sha256": "17bdf753bc95b6228862de53f8ea5641b525c1849e9d35fc9d9fe0bd21a34c01",
+        "path": "gfx/ui/traits/trait_icon_plus_01.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_01.png",
+        "source_sha256": "17bdf753bc95b6228862de53f8ea5641b525c1849e9d35fc9d9fe0bd21a34c01"
+      },
+      {
+        "bytes": 8896,
+        "kind": "file",
+        "output_sha256": "2221d29275a7dcc2b73eb78c7653a17ed8417df7014c21e4c05584f860d7bb4b",
+        "path": "gfx/ui/traits/trait_icon_plus_02.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_02.png",
+        "source_sha256": "2221d29275a7dcc2b73eb78c7653a17ed8417df7014c21e4c05584f860d7bb4b"
+      },
+      {
+        "bytes": 9288,
+        "kind": "file",
+        "output_sha256": "0d38edb1b442f683fa46e81994fa2d28be1f76ec193b740c31e7a57855d52d57",
+        "path": "gfx/ui/traits/trait_icon_plus_03.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_03.png",
+        "source_sha256": "0d38edb1b442f683fa46e81994fa2d28be1f76ec193b740c31e7a57855d52d57"
+      },
+      {
+        "bytes": 9111,
+        "kind": "file",
+        "output_sha256": "82932ea0bb489c26d6bcf22c6348c0c34a5cf34613690d780fef610f2cc57f67",
+        "path": "gfx/ui/traits/trait_icon_plus_04.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_04.png",
+        "source_sha256": "82932ea0bb489c26d6bcf22c6348c0c34a5cf34613690d780fef610f2cc57f67"
+      },
+      {
+        "bytes": 8302,
+        "kind": "file",
+        "output_sha256": "224ba1fd7119621c042556cadfa4efb72f906c04b9cd616479a3418801f4b231",
+        "path": "gfx/ui/traits/trait_icon_plus_05.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_05.png",
+        "source_sha256": "224ba1fd7119621c042556cadfa4efb72f906c04b9cd616479a3418801f4b231"
+      },
+      {
+        "bytes": 7057,
+        "kind": "file",
+        "output_sha256": "d8ed69792d9f0d9249e9b6ad22be0a8b36129a2e26d2c7c7f092c0fa7d276f33",
+        "path": "gfx/ui/traits/trait_icon_plus_07.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_07.png",
+        "source_sha256": "d8ed69792d9f0d9249e9b6ad22be0a8b36129a2e26d2c7c7f092c0fa7d276f33"
+      },
+      {
+        "bytes": 7145,
+        "kind": "file",
+        "output_sha256": "18ae31cfaa212e950ceee4477d1da3175753d3823e6366a26c91e6e3574374e8",
+        "path": "gfx/ui/traits/trait_icon_plus_08.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_08.png",
+        "source_sha256": "18ae31cfaa212e950ceee4477d1da3175753d3823e6366a26c91e6e3574374e8"
+      },
+      {
+        "bytes": 6449,
+        "kind": "file",
+        "output_sha256": "d41b8a71a0c0eca7d75eb41349c6b1ac716db99c8f46189ad769004696bab3d5",
+        "path": "gfx/ui/traits/trait_icon_plus_09.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_09.png",
+        "source_sha256": "d41b8a71a0c0eca7d75eb41349c6b1ac716db99c8f46189ad769004696bab3d5"
+      },
+      {
+        "bytes": 7152,
+        "kind": "file",
+        "output_sha256": "d165a3e4d0ab16df4b4598d6b43bf40133148582eb2662551a452d5c089645ce",
+        "path": "gfx/ui/traits/trait_icon_plus_10.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_10.png",
+        "source_sha256": "d165a3e4d0ab16df4b4598d6b43bf40133148582eb2662551a452d5c089645ce"
+      },
+      {
+        "bytes": 6939,
+        "kind": "file",
+        "output_sha256": "2f9340f98ac4bd79d0eb63025ef8aac0093880e0848672dbd663970c7d427a11",
+        "path": "gfx/ui/traits/trait_icon_plus_11.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_11.png",
+        "source_sha256": "2f9340f98ac4bd79d0eb63025ef8aac0093880e0848672dbd663970c7d427a11"
+      },
+      {
+        "bytes": 7857,
+        "kind": "file",
+        "output_sha256": "c65a6331b99572a4b46c3f01ed0d7112ac993ef4a957b1b010bf03d9dec27e87",
+        "path": "gfx/ui/traits/trait_icon_plus_12.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_12.png",
+        "source_sha256": "c65a6331b99572a4b46c3f01ed0d7112ac993ef4a957b1b010bf03d9dec27e87"
+      },
+      {
+        "bytes": 7997,
+        "kind": "file",
+        "output_sha256": "dae3e78a469d62cc44b972587c65aee9b53604e8762b4fdb7ea0205e44f04834",
+        "path": "gfx/ui/traits/trait_icon_plus_13.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_13.png",
+        "source_sha256": "dae3e78a469d62cc44b972587c65aee9b53604e8762b4fdb7ea0205e44f04834"
+      },
+      {
+        "bytes": 7847,
+        "kind": "file",
+        "output_sha256": "0e301159df5cb61e33bf4f344e23905a0e6bff5a1123570c581464d65c33905f",
+        "path": "gfx/ui/traits/trait_icon_plus_14.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_14.png",
+        "source_sha256": "0e301159df5cb61e33bf4f344e23905a0e6bff5a1123570c581464d65c33905f"
+      },
+      {
+        "bytes": 7362,
+        "kind": "file",
+        "output_sha256": "a6cf2df211e509f44416dbd2852a82566d04f39a042a410af16ee1a08c615afb",
+        "path": "gfx/ui/traits/trait_icon_plus_15.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_15.png",
+        "source_sha256": "a6cf2df211e509f44416dbd2852a82566d04f39a042a410af16ee1a08c615afb"
+      },
+      {
+        "bytes": 7642,
+        "kind": "file",
+        "output_sha256": "13d1cf31d59e5cb5c5ae511a6be3c0be56928f124d224d20ef029e800fbf5ef9",
+        "path": "gfx/ui/traits/trait_icon_plus_16.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_16.png",
+        "source_sha256": "13d1cf31d59e5cb5c5ae511a6be3c0be56928f124d224d20ef029e800fbf5ef9"
+      },
+      {
+        "bytes": 9433,
+        "kind": "file",
+        "output_sha256": "1175155511a57119898a7befb7b366f19567651bb14ea39f79436bd6e05f0af4",
+        "path": "gfx/ui/traits/trait_icon_plus_17.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_17.png",
+        "source_sha256": "1175155511a57119898a7befb7b366f19567651bb14ea39f79436bd6e05f0af4"
+      },
+      {
+        "bytes": 9349,
+        "kind": "file",
+        "output_sha256": "766276a8c972404274ee7e6cc2d350c35ca026fb3b5a432a97a64b209c553256",
+        "path": "gfx/ui/traits/trait_icon_plus_18.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_18.png",
+        "source_sha256": "766276a8c972404274ee7e6cc2d350c35ca026fb3b5a432a97a64b209c553256"
+      },
+      {
+        "bytes": 7383,
+        "kind": "file",
+        "output_sha256": "0e5dff85dd26c8572841bf079fc2d78dd223c76695124d2c414d9124558ed508",
+        "path": "gfx/ui/traits/trait_icon_plus_19.png",
+        "source_path": "gfx\\ui\\traits\\trait_icon_plus_19.png",
+        "source_sha256": "0e5dff85dd26c8572841bf079fc2d78dd223c76695124d2c414d9124558ed508"
+      },
+      {
+        "bytes": 9599,
+        "kind": "file",
+        "output_sha256": "52f71609974629b7b58975905b226c44146a55ce174bf7bb15e97d48e99de065",
+        "path": "script_hooks/!offp_constants.cnut",
+        "source_path": "script_hooks\\!offp_constants.cnut",
+        "source_sha256": "52f71609974629b7b58975905b226c44146a55ce174bf7bb15e97d48e99de065"
+      },
+      {
+        "bytes": 29920,
+        "kind": "file",
+        "output_sha256": "f3d031814e362c3cc57676e9dacca29736679c058822b48925a1bdfa70c9dc55",
+        "path": "script_hooks/!offp_helpers.cnut",
+        "source_path": "script_hooks\\!offp_helpers.cnut",
+        "source_sha256": "f3d031814e362c3cc57676e9dacca29736679c058822b48925a1bdfa70c9dc55"
+      },
+      {
+        "bytes": 9207,
+        "kind": "file",
+        "output_sha256": "cef9f51c6e8f331180db6996936859b82cc23ba1df3c32a6e667b145afd41d77",
+        "path": "script_hooks/offp_add_assassin_respec_screen.cnut",
+        "source_path": "script_hooks\\offp_add_assassin_respec_screen.cnut",
+        "source_sha256": "cef9f51c6e8f331180db6996936859b82cc23ba1df3c32a6e667b145afd41d77"
+      },
+      {
+        "bytes": 9218,
+        "kind": "file",
+        "output_sha256": "7435fc1e7638e070c9f6f8133c4f8dce749d70f614991d0ad024f4b5b1676264",
+        "path": "script_hooks/offp_add_oath_management_screen.cnut",
+        "source_path": "script_hooks\\offp_add_oath_management_screen.cnut",
+        "source_sha256": "7435fc1e7638e070c9f6f8133c4f8dce749d70f614991d0ad024f4b5b1676264"
+      },
+      {
+        "bytes": 5337,
+        "kind": "file",
+        "output_sha256": "a79fd26a846d2af9b21e8b18f6dee7e3ea9aac300970b5de8daeb63077f08e34",
+        "path": "script_hooks/offp_anatomists.cnut",
+        "source_path": "script_hooks\\offp_anatomists.cnut",
+        "source_sha256": "a79fd26a846d2af9b21e8b18f6dee7e3ea9aac300970b5de8daeb63077f08e34"
+      },
+      {
+        "bytes": 3424,
+        "kind": "file",
+        "output_sha256": "30138ff1cf506f04e73dd00e7d8221ecb9b57651ded61a62d46f1ac248f52a28",
+        "path": "script_hooks/offp_assassin_retirement.cnut",
+        "source_path": "script_hooks\\offp_assassin_retirement.cnut",
+        "source_sha256": "30138ff1cf506f04e73dd00e7d8221ecb9b57651ded61a62d46f1ac248f52a28"
+      },
+      {
+        "bytes": 9578,
+        "kind": "file",
+        "output_sha256": "008c05376324c516cac324af1435cde29c7343b392f4cc420437ef634b633a84",
+        "path": "script_hooks/offp_assassin_skills.cnut",
+        "source_path": "script_hooks\\offp_assassin_skills.cnut",
+        "source_sha256": "008c05376324c516cac324af1435cde29c7343b392f4cc420437ef634b633a84"
+      },
+      {
+        "bytes": 1601,
+        "kind": "file",
+        "output_sha256": "436a1e7cd75f31864817f6c30dca5239e1817cba857568bce90315cf9b9b870a",
+        "path": "script_hooks/offp_disable_og_oathtakers.cnut",
+        "source_path": "script_hooks\\offp_disable_og_oathtakers.cnut",
+        "source_sha256": "436a1e7cd75f31864817f6c30dca5239e1817cba857568bce90315cf9b9b870a"
+      },
+      {
+        "bytes": 3457,
+        "kind": "file",
+        "output_sha256": "fabfefb0c83610425db96b05bc07f0d26ae6c537f9d301b7877f124fa0231ba4",
+        "path": "script_hooks/offp_explorers_ambitions.cnut",
+        "source_path": "script_hooks\\offp_explorers_ambitions.cnut",
+        "source_sha256": "fabfefb0c83610425db96b05bc07f0d26ae6c537f9d301b7877f124fa0231ba4"
+      },
+      {
+        "bytes": 7367,
+        "kind": "file",
+        "output_sha256": "20ffc2851c5e2cc4dca5ecb6d91ee010f17c49e05c55739e43acab4030bf37f9",
+        "path": "script_hooks/offp_explorers_locations.cnut",
+        "source_path": "script_hooks\\offp_explorers_locations.cnut",
+        "source_sha256": "20ffc2851c5e2cc4dca5ecb6d91ee010f17c49e05c55739e43acab4030bf37f9"
+      },
+      {
+        "bytes": 41767,
+        "kind": "file",
+        "output_sha256": "13ce7f8d0f3ac59379f35ae11d56c6dcd13bcf60abe59f610abeaf254353df76",
+        "path": "script_hooks/offp_legendary_events.cnut",
+        "source_path": "script_hooks\\offp_legendary_events.cnut",
+        "source_sha256": "13ce7f8d0f3ac59379f35ae11d56c6dcd13bcf60abe59f610abeaf254353df76"
+      },
+      {
+        "bytes": 24991,
+        "kind": "file",
+        "output_sha256": "312d26995a400bddc49484f3a649aca414dc303fa0ebcf69f905aee96222db02",
+        "path": "script_hooks/offp_oath_effects.cnut",
+        "source_path": "script_hooks\\offp_oath_effects.cnut",
+        "source_sha256": "312d26995a400bddc49484f3a649aca414dc303fa0ebcf69f905aee96222db02"
+      },
+      {
+        "bytes": 1412,
+        "kind": "file",
+        "output_sha256": "4d15d231dc3ce8d15c5b70ea582f608cdadb49f0e24dfe8636bf8c3da7132619",
+        "path": "script_hooks/offp_oathtakers_ambitions.cnut",
+        "source_path": "script_hooks\\offp_oathtakers_ambitions.cnut",
+        "source_sha256": "4d15d231dc3ce8d15c5b70ea582f608cdadb49f0e24dfe8636bf8c3da7132619"
+      },
+      {
+        "bytes": 28664,
+        "kind": "file",
+        "output_sha256": "81135ef7ff63f0118bc8618c1173d05db03a29eab46e2e10d0d083b9a712f99d",
+        "path": "script_hooks/offp_oathtakers_events.cnut",
+        "source_path": "script_hooks\\offp_oathtakers_events.cnut",
+        "source_sha256": "81135ef7ff63f0118bc8618c1173d05db03a29eab46e2e10d0d083b9a712f99d"
+      },
+      {
+        "bytes": 2745,
+        "kind": "file",
+        "output_sha256": "d4384e04cfe239a790158628e58421bc68fd841ed3d339c7cd0deeb9cc576523",
+        "path": "script_hooks/offp_retinue.cnut",
+        "source_path": "script_hooks\\offp_retinue.cnut",
+        "source_sha256": "d4384e04cfe239a790158628e58421bc68fd841ed3d339c7cd0deeb9cc576523"
+      },
+      {
+        "bytes": 1416,
+        "kind": "file",
+        "output_sha256": "bd3a686fc910e926c444f9c367a64deb3953994701738a0e830a3719ad594ddf",
+        "path": "script_hooks/offp_runechosen_events.cnut",
+        "source_path": "script_hooks\\offp_runechosen_events.cnut",
+        "source_sha256": "bd3a686fc910e926c444f9c367a64deb3953994701738a0e830a3719ad594ddf"
+      },
+      {
+        "bytes": 1467,
+        "kind": "file",
+        "output_sha256": "0d1687fc8f2e4ca889814d16b3a8151b304d79a795b20a5ee665bbfa038f38e2",
+        "path": "script_hooks/offp_runeknight_deaths.cnut",
+        "source_path": "script_hooks\\offp_runeknight_deaths.cnut",
+        "source_sha256": "0d1687fc8f2e4ca889814d16b3a8151b304d79a795b20a5ee665bbfa038f38e2"
+      },
+      {
+        "bytes": 2647,
+        "kind": "file",
+        "output_sha256": "99ef96b0d69efb86d7e1c7af81ba4306a3784e113ba7634729987d44c2532ad6",
+        "path": "scripts/!mods_preload/!mod_off_plus.cnut",
+        "source_path": "scripts\\!mods_preload\\!mod_off_plus.cnut",
+        "source_sha256": "99ef96b0d69efb86d7e1c7af81ba4306a3784e113ba7634729987d44c2532ad6"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/events/",
+        "source_path": "scripts\\events\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 13363,
+        "kind": "file",
+        "output_sha256": "af5cbfe2d290db32d8908358d474d769f74c157c4d2f4bb1a0c94f077d98efed",
+        "path": "scripts/events/events/offp_anatomist_vs_oathtaker_event.cnut",
+        "source_path": "scripts\\events\\events\\offp_anatomist_vs_oathtaker_event.cnut",
+        "source_sha256": "af5cbfe2d290db32d8908358d474d769f74c157c4d2f4bb1a0c94f077d98efed"
+      },
+      {
+        "bytes": 6851,
+        "kind": "file",
+        "output_sha256": "f613ef8edc71c97279f8dc8147dd13288dbb350c4a17189543ed66a6b4fbb1ca",
+        "path": "scripts/events/events/offp_anatomists_experimental_integrity_event.cnut",
+        "source_path": "scripts\\events\\events\\offp_anatomists_experimental_integrity_event.cnut",
+        "source_sha256": "f613ef8edc71c97279f8dc8147dd13288dbb350c4a17189543ed66a6b4fbb1ca"
+      },
+      {
+        "bytes": 17206,
+        "kind": "file",
+        "output_sha256": "9de199d7e3402262039569cea8186e016f55d582de9e44049916197f76c93340",
+        "path": "scripts/events/events/offp_dead_necromancer_event.cnut",
+        "source_path": "scripts\\events\\events\\offp_dead_necromancer_event.cnut",
+        "source_sha256": "9de199d7e3402262039569cea8186e016f55d582de9e44049916197f76c93340"
+      },
+      {
+        "bytes": 11261,
+        "kind": "file",
+        "output_sha256": "f9c4cf4e7374c695e702cd761eeb37e321c5426c7949dee97c8108b0414a0345",
+        "path": "scripts/events/events/offp_mutant_wants_hazard_pay_event.cnut",
+        "source_path": "scripts\\events\\events\\offp_mutant_wants_hazard_pay_event.cnut",
+        "source_sha256": "f9c4cf4e7374c695e702cd761eeb37e321c5426c7949dee97c8108b0414a0345"
+      },
+      {
+        "bytes": 6821,
+        "kind": "file",
+        "output_sha256": "f6b499de74fa0f19cb28a4fa53a42cb487a73328b8820961392764dcbbc5053d",
+        "path": "scripts/events/events/offp_oathtaker_complains_event.cnut",
+        "source_path": "scripts\\events\\events\\offp_oathtaker_complains_event.cnut",
+        "source_sha256": "f6b499de74fa0f19cb28a4fa53a42cb487a73328b8820961392764dcbbc5053d"
+      },
+      {
+        "bytes": 12307,
+        "kind": "file",
+        "output_sha256": "bb422014be1e4e1ef5bb8085f1e9bccd8e321409270b713752996220ba53ca28",
+        "path": "scripts/events/events/offp_oathtaker_vs_cultist_event.cnut",
+        "source_path": "scripts\\events\\events\\offp_oathtaker_vs_cultist_event.cnut",
+        "source_sha256": "bb422014be1e4e1ef5bb8085f1e9bccd8e321409270b713752996220ba53ca28"
+      },
+      {
+        "bytes": 14184,
+        "kind": "file",
+        "output_sha256": "8571f27ff89d595c993b45da93b9eb2447f2ec9ebd063a71b66cbc0c4ee31423",
+        "path": "scripts/events/events/offp_oathtaker_vs_flagellant_event.cnut",
+        "source_path": "scripts\\events\\events\\offp_oathtaker_vs_flagellant_event.cnut",
+        "source_sha256": "8571f27ff89d595c993b45da93b9eb2447f2ec9ebd063a71b66cbc0c4ee31423"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/events/offplus_assassins_events/",
+        "source_path": "scripts\\events\\offplus_assassins_events\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 7826,
+        "kind": "file",
+        "output_sha256": "9f4442ce1c2da9e8042d7dc4975bf9510b3d654111681d5156334be764b3da9c",
+        "path": "scripts/events/offplus_assassins_events/events/assassins_poison_sickness_event.cnut",
+        "source_path": "scripts\\events\\offplus_assassins_events\\events\\assassins_poison_sickness_event.cnut",
+        "source_sha256": "9f4442ce1c2da9e8042d7dc4975bf9510b3d654111681d5156334be764b3da9c"
+      },
+      {
+        "bytes": 8524,
+        "kind": "file",
+        "output_sha256": "993c55e86cc96f726ab81780cc46209a782983cf446b13162015ab99fee76706",
+        "path": "scripts/events/offplus_assassins_events/events/assassins_prophet_summons_event.cnut",
+        "source_path": "scripts\\events\\offplus_assassins_events\\events\\assassins_prophet_summons_event.cnut",
+        "source_sha256": "993c55e86cc96f726ab81780cc46209a782983cf446b13162015ab99fee76706"
+      },
+      {
+        "bytes": 8583,
+        "kind": "file",
+        "output_sha256": "909d293f7a502e383fa5e7efc9bde2b36fd8c4b2a2ca48884e3c7bcd0711f066",
+        "path": "scripts/events/offplus_assassins_events/events/assassins_training_accident_event.cnut",
+        "source_path": "scripts\\events\\offplus_assassins_events\\events\\assassins_training_accident_event.cnut",
+        "source_sha256": "909d293f7a502e383fa5e7efc9bde2b36fd8c4b2a2ca48884e3c7bcd0711f066"
+      },
+      {
+        "bytes": 12945,
+        "kind": "file",
+        "output_sha256": "d80fe79f85933ca6abcbd83dde43b6279d13854c1bbe0e8afaaf76a56fa901a2",
+        "path": "scripts/events/offplus_assassins_events/events/northern_assassin_offers_to_join_event.cnut",
+        "source_path": "scripts\\events\\offplus_assassins_events\\events\\northern_assassin_offers_to_join_event.cnut",
+        "source_sha256": "d80fe79f85933ca6abcbd83dde43b6279d13854c1bbe0e8afaaf76a56fa901a2"
+      },
+      {
+        "bytes": 5516,
+        "kind": "file",
+        "output_sha256": "a27c447697976567cdc830ff1c763445b3decaa6425dc9ce2515f3824c7cdd45",
+        "path": "scripts/events/offplus_assassins_events/scenario/southern_assassins_intro_event.cnut",
+        "source_path": "scripts\\events\\offplus_assassins_events\\scenario\\southern_assassins_intro_event.cnut",
+        "source_sha256": "a27c447697976567cdc830ff1c763445b3decaa6425dc9ce2515f3824c7cdd45"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/events/offplus_explorers_events/",
+        "source_path": "scripts\\events\\offplus_explorers_events\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 10793,
+        "kind": "file",
+        "output_sha256": "136d75ae6b9939bd5eaaf5314c8a73139004697aa01aad7f5233afc430b370d0",
+        "path": "scripts/events/offplus_explorers_events/events/explorers_anatomist_joins_event.cnut",
+        "source_path": "scripts\\events\\offplus_explorers_events\\events\\explorers_anatomist_joins_event.cnut",
+        "source_sha256": "136d75ae6b9939bd5eaaf5314c8a73139004697aa01aad7f5233afc430b370d0"
+      },
+      {
+        "bytes": 8463,
+        "kind": "file",
+        "output_sha256": "51768ea4e0d3dd9bb6247103f34662e1adf854be12972ea402fd757010682ac5",
+        "path": "scripts/events/offplus_explorers_events/events/explorers_legendary_location_rumor_event.cnut",
+        "source_path": "scripts\\events\\offplus_explorers_events\\events\\explorers_legendary_location_rumor_event.cnut",
+        "source_sha256": "51768ea4e0d3dd9bb6247103f34662e1adf854be12972ea402fd757010682ac5"
+      },
+      {
+        "bytes": 37676,
+        "kind": "file",
+        "output_sha256": "cb00576899009239b5bf7ad3792e032db0c32ed489e46ab26edaf3e67c9987b9",
+        "path": "scripts/events/offplus_explorers_events/events/explorers_paladin_mob_event.cnut",
+        "source_path": "scripts\\events\\offplus_explorers_events\\events\\explorers_paladin_mob_event.cnut",
+        "source_sha256": "cb00576899009239b5bf7ad3792e032db0c32ed489e46ab26edaf3e67c9987b9"
+      },
+      {
+        "bytes": 5885,
+        "kind": "file",
+        "output_sha256": "f7de297d129982356a5dc92f8291c1b3f5306649ae611200559f45e8fefec161",
+        "path": "scripts/events/offplus_explorers_events/scenario/explorers_intro_event.cnut",
+        "source_path": "scripts\\events\\offplus_explorers_events\\scenario\\explorers_intro_event.cnut",
+        "source_sha256": "f7de297d129982356a5dc92f8291c1b3f5306649ae611200559f45e8fefec161"
+      },
+      {
+        "bytes": 9409,
+        "kind": "file",
+        "output_sha256": "910a7d371d9e1189a273f53769c9b2c6e8f499dee2aafde469d8d0cad22f780c",
+        "path": "scripts/events/offplus_explorers_events/special/bros_contract_rot_event.cnut",
+        "source_path": "scripts\\events\\offplus_explorers_events\\special\\bros_contract_rot_event.cnut",
+        "source_sha256": "910a7d371d9e1189a273f53769c9b2c6e8f499dee2aafde469d8d0cad22f780c"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/events/offplus_oathtakers_events/",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 19694,
+        "kind": "file",
+        "output_sha256": "4a8df7ce5da73f3cde6e23c47a3d73bc246ee9c7badda29ab2c6882ca9548e75",
+        "path": "scripts/events/offplus_oathtakers_events/events/oathtakers_ruined_priory_event.cnut",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\events\\oathtakers_ruined_priory_event.cnut",
+        "source_sha256": "4a8df7ce5da73f3cde6e23c47a3d73bc246ee9c7badda29ab2c6882ca9548e75"
+      },
+      {
+        "bytes": 5983,
+        "kind": "file",
+        "output_sha256": "b3026dc1b171560414b99b52cb6f7ee96f0f0003a40153a036cf9361baea64c6",
+        "path": "scripts/events/offplus_oathtakers_events/scenario/oathtakers_intro_event.cnut",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\scenario\\oathtakers_intro_event.cnut",
+        "source_sha256": "b3026dc1b171560414b99b52cb6f7ee96f0f0003a40153a036cf9361baea64c6"
+      },
+      {
+        "bytes": 34681,
+        "kind": "file",
+        "output_sha256": "72e576ff7da9c6d6240aae060cb196da7fde393f50c8c0292934a8c702d27463",
+        "path": "scripts/events/offplus_oathtakers_events/special/oathtaker_brings_oaths_event.cnut",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\special\\oathtaker_brings_oaths_event.cnut",
+        "source_sha256": "72e576ff7da9c6d6240aae060cb196da7fde393f50c8c0292934a8c702d27463"
+      },
+      {
+        "bytes": 7611,
+        "kind": "file",
+        "output_sha256": "149ab19835c09f079f62a75d914c7827e242541e7df33b02f96fd2a53de7613b",
+        "path": "scripts/events/offplus_oathtakers_events/special/oathtakers_book_copied_event.cnut",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\special\\oathtakers_book_copied_event.cnut",
+        "source_sha256": "149ab19835c09f079f62a75d914c7827e242541e7df33b02f96fd2a53de7613b"
+      },
+      {
+        "bytes": 6694,
+        "kind": "file",
+        "output_sha256": "94b486174826eed72c0b984e5fe5e2906b7b61cef321d4cdd443c106cf02e7ca",
+        "path": "scripts/events/offplus_oathtakers_events/special/oathtakers_book_missing_event.cnut",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\special\\oathtakers_book_missing_event.cnut",
+        "source_sha256": "94b486174826eed72c0b984e5fe5e2906b7b61cef321d4cdd443c106cf02e7ca"
+      },
+      {
+        "bytes": 9406,
+        "kind": "file",
+        "output_sha256": "3ad837248b9fc71c0dcba117c2ffaf0af2687f18c30051955868b243d3c6f3d4",
+        "path": "scripts/events/offplus_oathtakers_events/special/oathtakers_skull_copied_event.cnut",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\special\\oathtakers_skull_copied_event.cnut",
+        "source_sha256": "3ad837248b9fc71c0dcba117c2ffaf0af2687f18c30051955868b243d3c6f3d4"
+      },
+      {
+        "bytes": 6628,
+        "kind": "file",
+        "output_sha256": "f63b724028ce97774a1fda030504bfb62b63dcfb8c0be2b11f3dde5ec452f597",
+        "path": "scripts/events/offplus_oathtakers_events/special/oathtakers_skull_missing_event.cnut",
+        "source_path": "scripts\\events\\offplus_oathtakers_events\\special\\oathtakers_skull_missing_event.cnut",
+        "source_sha256": "f63b724028ce97774a1fda030504bfb62b63dcfb8c0be2b11f3dde5ec452f597"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/events/offplus_runeknights_events/",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 23553,
+        "kind": "file",
+        "output_sha256": "6ec2178483112f237ac97c721241da15aff69c0054f723e46006dc6c69746e30",
+        "path": "scripts/events/offplus_runeknights_events/events/death_knight_confrontation_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\events\\death_knight_confrontation_event.cnut",
+        "source_sha256": "6ec2178483112f237ac97c721241da15aff69c0054f723e46006dc6c69746e30"
+      },
+      {
+        "bytes": 8417,
+        "kind": "file",
+        "output_sha256": "44db139e9218396fda61e98b428e3da384ecb2479a63360b939197be5792d928",
+        "path": "scripts/events/offplus_runeknights_events/events/ironhand_dream_01_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\events\\ironhand_dream_01_event.cnut",
+        "source_sha256": "44db139e9218396fda61e98b428e3da384ecb2479a63360b939197be5792d928"
+      },
+      {
+        "bytes": 9048,
+        "kind": "file",
+        "output_sha256": "7bf717ee39f2e877c0fcf47a5f84d6032ed9c32ecc03ee682f3fb295f50e44bc",
+        "path": "scripts/events/offplus_runeknights_events/events/ironhand_dream_02_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\events\\ironhand_dream_02_event.cnut",
+        "source_sha256": "7bf717ee39f2e877c0fcf47a5f84d6032ed9c32ecc03ee682f3fb295f50e44bc"
+      },
+      {
+        "bytes": 9937,
+        "kind": "file",
+        "output_sha256": "eb9c468d9d2503bad994331d753fafb6fed4a301bf3f7ae4525c0c696fed15c2",
+        "path": "scripts/events/offplus_runeknights_events/events/ironhand_dream_03_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\events\\ironhand_dream_03_event.cnut",
+        "source_sha256": "eb9c468d9d2503bad994331d753fafb6fed4a301bf3f7ae4525c0c696fed15c2"
+      },
+      {
+        "bytes": 9184,
+        "kind": "file",
+        "output_sha256": "220deb0a39c8f044b9ae1ddffb297ff056911a69ee14d946f0825431031067e9",
+        "path": "scripts/events/offplus_runeknights_events/events/ironhand_dream_04_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\events\\ironhand_dream_04_event.cnut",
+        "source_sha256": "220deb0a39c8f044b9ae1ddffb297ff056911a69ee14d946f0825431031067e9"
+      },
+      {
+        "bytes": 8921,
+        "kind": "file",
+        "output_sha256": "a272036de0e60baf92aaf6cb3523a6ec4b1e0d1a4d4cdab6d922ef1659312f16",
+        "path": "scripts/events/offplus_runeknights_events/events/runeseeker_joins_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\events\\runeseeker_joins_event.cnut",
+        "source_sha256": "a272036de0e60baf92aaf6cb3523a6ec4b1e0d1a4d4cdab6d922ef1659312f16"
+      },
+      {
+        "bytes": 15799,
+        "kind": "file",
+        "output_sha256": "159d64b803f9cc116512b49252c147cbb3162b4cefe75560e73315d652818c21",
+        "path": "scripts/events/offplus_runeknights_events/events/trickster_god_emissary_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\events\\trickster_god_emissary_event.cnut",
+        "source_sha256": "159d64b803f9cc116512b49252c147cbb3162b4cefe75560e73315d652818c21"
+      },
+      {
+        "bytes": 5951,
+        "kind": "file",
+        "output_sha256": "9bcfe452a06606e42ed80eb56a2280bb5de9e37c7804960096129a3e7a972441",
+        "path": "scripts/events/offplus_runeknights_events/scenario/runeknights_intro_event.cnut",
+        "source_path": "scripts\\events\\offplus_runeknights_events\\scenario\\runeknights_intro_event.cnut",
+        "source_sha256": "9bcfe452a06606e42ed80eb56a2280bb5de9e37c7804960096129a3e7a972441"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/items/",
+        "source_path": "scripts\\items\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/items/misc/",
+        "source_path": "scripts\\items\\misc\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 4748,
+        "kind": "file",
+        "output_sha256": "e5224ec8f03b1aefbf7efb0d942e5a6259db6f29281162bdbf6f43071676928e",
+        "path": "scripts/items/misc/anatomist/conquerer_potion_item.cnut",
+        "source_path": "scripts\\items\\misc\\anatomist\\conquerer_potion_item.cnut",
+        "source_sha256": "e5224ec8f03b1aefbf7efb0d942e5a6259db6f29281162bdbf6f43071676928e"
+      },
+      {
+        "bytes": 5734,
+        "kind": "file",
+        "output_sha256": "38236881fc5e81c594afcbbdb9c2312c70e38378781b55ee0814c0a76d958706",
+        "path": "scripts/items/misc/oathtakers/book_of_oaths.cnut",
+        "source_path": "scripts\\items\\misc\\oathtakers\\book_of_oaths.cnut",
+        "source_sha256": "38236881fc5e81c594afcbbdb9c2312c70e38378781b55ee0814c0a76d958706"
+      },
+      {
+        "bytes": 5242,
+        "kind": "file",
+        "output_sha256": "4e67bcb7ee878a7d740f69b81f64bab6d8b9d0c9e59f5fc2c79b753a8165c5e6",
+        "path": "scripts/items/misc/runeknights/rune_01_item.cnut",
+        "source_path": "scripts\\items\\misc\\runeknights\\rune_01_item.cnut",
+        "source_sha256": "4e67bcb7ee878a7d740f69b81f64bab6d8b9d0c9e59f5fc2c79b753a8165c5e6"
+      },
+      {
+        "bytes": 5526,
+        "kind": "file",
+        "output_sha256": "b03e7dc96e3eb2ed55b8a71b073eaec5e8f0e11b0720366b00d6fedebc4076d1",
+        "path": "scripts/items/misc/runeknights/rune_02_item.cnut",
+        "source_path": "scripts\\items\\misc\\runeknights\\rune_02_item.cnut",
+        "source_sha256": "b03e7dc96e3eb2ed55b8a71b073eaec5e8f0e11b0720366b00d6fedebc4076d1"
+      },
+      {
+        "bytes": 5383,
+        "kind": "file",
+        "output_sha256": "3b843a6c44ea737f9b63f08fc160300f87af06a8eb96e0db3c6a044092703928",
+        "path": "scripts/items/misc/runeknights/rune_03_item.cnut",
+        "source_path": "scripts\\items\\misc\\runeknights\\rune_03_item.cnut",
+        "source_sha256": "3b843a6c44ea737f9b63f08fc160300f87af06a8eb96e0db3c6a044092703928"
+      },
+      {
+        "bytes": 5688,
+        "kind": "file",
+        "output_sha256": "da3d5a14d519974756c4df0195ae59467f2fe613666da940c482d5c99639f1d7",
+        "path": "scripts/items/misc/runeknights/rune_04_item.cnut",
+        "source_path": "scripts\\items\\misc\\runeknights\\rune_04_item.cnut",
+        "source_sha256": "da3d5a14d519974756c4df0195ae59467f2fe613666da940c482d5c99639f1d7"
+      },
+      {
+        "bytes": 5917,
+        "kind": "file",
+        "output_sha256": "2492020b7ad8f86931b74696261e72edb09299cb1d624af889a4cc632341973b",
+        "path": "scripts/items/misc/runeknights/rune_05_item.cnut",
+        "source_path": "scripts\\items\\misc\\runeknights\\rune_05_item.cnut",
+        "source_sha256": "2492020b7ad8f86931b74696261e72edb09299cb1d624af889a4cc632341973b"
+      },
+      {
+        "bytes": 5832,
+        "kind": "file",
+        "output_sha256": "881492c24e304c4c996af9983ab57de5591a7be8c407bff8fa07e9c57bfcd4d0",
+        "path": "scripts/items/misc/runeknights/rune_06_item.cnut",
+        "source_path": "scripts\\items\\misc\\runeknights\\rune_06_item.cnut",
+        "source_sha256": "881492c24e304c4c996af9983ab57de5591a7be8c407bff8fa07e9c57bfcd4d0"
+      },
+      {
+        "bytes": 6098,
+        "kind": "file",
+        "output_sha256": "17f272c7ce30fe1e24f4bfc00c0f2325324465b00ffbd28e62ae595aeea5153f",
+        "path": "scripts/items/misc/runeknights/rune_07_item.cnut",
+        "source_path": "scripts\\items\\misc\\runeknights\\rune_07_item.cnut",
+        "source_sha256": "17f272c7ce30fe1e24f4bfc00c0f2325324465b00ffbd28e62ae595aeea5153f"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/items/weapons/",
+        "source_path": "scripts\\items\\weapons\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 7677,
+        "kind": "file",
+        "output_sha256": "5a2ec2b3325ae32b2a48062f42a77c8b6ef88eb331bb8dbefc8356f3ee3a9f54",
+        "path": "scripts/items/weapons/legendary/barbarian_runeblade.cnut",
+        "source_path": "scripts\\items\\weapons\\legendary\\barbarian_runeblade.cnut",
+        "source_sha256": "5a2ec2b3325ae32b2a48062f42a77c8b6ef88eb331bb8dbefc8356f3ee3a9f54"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/retinue/",
+        "source_path": "scripts\\retinue\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 4262,
+        "kind": "file",
+        "output_sha256": "271aa8aa4ba2c441a226ac34b50a9e32f3c9b93e3e8c200ea4e37e82bf575f85",
+        "path": "scripts/retinue/followers/assassin_master_follower.cnut",
+        "source_path": "scripts\\retinue\\followers\\assassin_master_follower.cnut",
+        "source_sha256": "271aa8aa4ba2c441a226ac34b50a9e32f3c9b93e3e8c200ea4e37e82bf575f85"
+      },
+      {
+        "bytes": 4018,
+        "kind": "file",
+        "output_sha256": "037a8b9885c1bf897779a1d8c9b59edf3e637b677eb86f2ea08c1334c853dabb",
+        "path": "scripts/retinue/followers/poison_master_follower.cnut",
+        "source_path": "scripts\\retinue\\followers\\poison_master_follower.cnut",
+        "source_sha256": "037a8b9885c1bf897779a1d8c9b59edf3e637b677eb86f2ea08c1334c853dabb"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/scenarios/",
+        "source_path": "scripts\\scenarios\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 17214,
+        "kind": "file",
+        "output_sha256": "231920085ae3a38a1a342d07d6bb88b030e1f90a84833e4d666ae86b006deec4",
+        "path": "scripts/scenarios/world/explorers_scenario.cnut",
+        "source_path": "scripts\\scenarios\\world\\explorers_scenario.cnut",
+        "source_sha256": "231920085ae3a38a1a342d07d6bb88b030e1f90a84833e4d666ae86b006deec4"
+      },
+      {
+        "bytes": 25059,
+        "kind": "file",
+        "output_sha256": "ebe6adea930cd85ae4c2d52686ba4609acb4d921e904508457f78869a01d750d",
+        "path": "scripts/scenarios/world/oathtakers_scenario.cnut",
+        "source_path": "scripts\\scenarios\\world\\oathtakers_scenario.cnut",
+        "source_sha256": "ebe6adea930cd85ae4c2d52686ba4609acb4d921e904508457f78869a01d750d"
+      },
+      {
+        "bytes": 22175,
+        "kind": "file",
+        "output_sha256": "30aa80fac1628401c7dd4c35c66ee6d2ea084ed98cc4388ea7fc0dddf8b3f355",
+        "path": "scripts/scenarios/world/runeknights_scenario.cnut",
+        "source_path": "scripts\\scenarios\\world\\runeknights_scenario.cnut",
+        "source_sha256": "30aa80fac1628401c7dd4c35c66ee6d2ea084ed98cc4388ea7fc0dddf8b3f355"
+      },
+      {
+        "bytes": 20308,
+        "kind": "file",
+        "output_sha256": "a1fe12222a2e40faa2c906f576b2fb0cb3ee8a0d79f6737c747c622cffc2398a",
+        "path": "scripts/scenarios/world/southern_assassins_scenario.cnut",
+        "source_path": "scripts\\scenarios\\world\\southern_assassins_scenario.cnut",
+        "source_sha256": "a1fe12222a2e40faa2c906f576b2fb0cb3ee8a0d79f6737c747c622cffc2398a"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/skills/",
+        "source_path": "scripts\\skills\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 10901,
+        "kind": "file",
+        "output_sha256": "bb6cbdb10e7d01cd479ebfdd9dabc6d5860016fdcf84859e95e939fbadebe65a",
+        "path": "scripts/skills/backgrounds/oathbreaker_background.cnut",
+        "source_path": "scripts\\skills\\backgrounds\\oathbreaker_background.cnut",
+        "source_sha256": "bb6cbdb10e7d01cd479ebfdd9dabc6d5860016fdcf84859e95e939fbadebe65a"
+      },
+      {
+        "bytes": 5937,
+        "kind": "file",
+        "output_sha256": "d4738ee36d5a87537359ea28ae0441f71238e89cdb9dfc291e544a4ab27bb5a9",
+        "path": "scripts/skills/effects/assassin_poison_01_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poison_01_effect.cnut",
+        "source_sha256": "d4738ee36d5a87537359ea28ae0441f71238e89cdb9dfc291e544a4ab27bb5a9"
+      },
+      {
+        "bytes": 5906,
+        "kind": "file",
+        "output_sha256": "aaa582114e7f099a8d302dcde4f680203c8a6cea10529de268db2cea5cb6c983",
+        "path": "scripts/skills/effects/assassin_poison_02_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poison_02_effect.cnut",
+        "source_sha256": "aaa582114e7f099a8d302dcde4f680203c8a6cea10529de268db2cea5cb6c983"
+      },
+      {
+        "bytes": 6429,
+        "kind": "file",
+        "output_sha256": "2a68aaf608ceb6fa472b0877d33d3f75e9672ee82bb2ecf1c1c452e4f8eebc60",
+        "path": "scripts/skills/effects/assassin_poison_03_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poison_03_effect.cnut",
+        "source_sha256": "2a68aaf608ceb6fa472b0877d33d3f75e9672ee82bb2ecf1c1c452e4f8eebc60"
+      },
+      {
+        "bytes": 6459,
+        "kind": "file",
+        "output_sha256": "4235c19e7a44199436057fffc86c41cf19f3992617a60115183567f7876aec3d",
+        "path": "scripts/skills/effects/assassin_poison_04_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poison_04_effect.cnut",
+        "source_sha256": "4235c19e7a44199436057fffc86c41cf19f3992617a60115183567f7876aec3d"
+      },
+      {
+        "bytes": 6115,
+        "kind": "file",
+        "output_sha256": "b94b5af0c8d97637e05c2b3c0344531a8d9290adef8ad3e12412ac9024cdda37",
+        "path": "scripts/skills/effects/assassin_poison_05_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poison_05_effect.cnut",
+        "source_sha256": "b94b5af0c8d97637e05c2b3c0344531a8d9290adef8ad3e12412ac9024cdda37"
+      },
+      {
+        "bytes": 6328,
+        "kind": "file",
+        "output_sha256": "0ee48f70028679bbb20fbd384beefd27fdae9deeacec108f11643b41c82208c7",
+        "path": "scripts/skills/effects/assassin_poison_06_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poison_06_effect.cnut",
+        "source_sha256": "0ee48f70028679bbb20fbd384beefd27fdae9deeacec108f11643b41c82208c7"
+      },
+      {
+        "bytes": 6906,
+        "kind": "file",
+        "output_sha256": "808349f69971dfc721aaa5cb99c60f25dd2334a1af57d765b31b7e7ce8e02bf2",
+        "path": "scripts/skills/effects/assassin_poisoned_01_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poisoned_01_effect.cnut",
+        "source_sha256": "808349f69971dfc721aaa5cb99c60f25dd2334a1af57d765b31b7e7ce8e02bf2"
+      },
+      {
+        "bytes": 3999,
+        "kind": "file",
+        "output_sha256": "84759b611339e1b74defb302a898366d264615d76850ec7884c6b788b578ba11",
+        "path": "scripts/skills/effects/assassin_poisoned_02_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poisoned_02_effect.cnut",
+        "source_sha256": "84759b611339e1b74defb302a898366d264615d76850ec7884c6b788b578ba11"
+      },
+      {
+        "bytes": 4606,
+        "kind": "file",
+        "output_sha256": "26fe4cb36e8c868e42aa01876ad2d47ab9d1ef7e61cc5de08557eb0c8363ed4f",
+        "path": "scripts/skills/effects/assassin_poisoned_03_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poisoned_03_effect.cnut",
+        "source_sha256": "26fe4cb36e8c868e42aa01876ad2d47ab9d1ef7e61cc5de08557eb0c8363ed4f"
+      },
+      {
+        "bytes": 2946,
+        "kind": "file",
+        "output_sha256": "b39c9bb5d695160530d2682b2334f33733ecb269f92e714f07600895943ba05d",
+        "path": "scripts/skills/effects/assassin_poisoned_04_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poisoned_04_effect.cnut",
+        "source_sha256": "b39c9bb5d695160530d2682b2334f33733ecb269f92e714f07600895943ba05d"
+      },
+      {
+        "bytes": 5033,
+        "kind": "file",
+        "output_sha256": "cb79136fa657d309208dc7e67dd7993ddf650a12eb63727322e4a3f9f36202d4",
+        "path": "scripts/skills/effects/assassin_poisoned_05_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_poisoned_05_effect.cnut",
+        "source_sha256": "cb79136fa657d309208dc7e67dd7993ddf650a12eb63727322e4a3f9f36202d4"
+      },
+      {
+        "bytes": 5180,
+        "kind": "file",
+        "output_sha256": "a29efbc0d9753245c4850f6e33c38700ada737103ea02b2b7b6b809ac6a47f9b",
+        "path": "scripts/skills/effects/assassin_specialty_01_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_specialty_01_effect.cnut",
+        "source_sha256": "a29efbc0d9753245c4850f6e33c38700ada737103ea02b2b7b6b809ac6a47f9b"
+      },
+      {
+        "bytes": 2833,
+        "kind": "file",
+        "output_sha256": "ee874ad99aa3c9bed7697b9e62bd14562de5a43498906a392e4c6af6e5ee0175",
+        "path": "scripts/skills/effects/assassin_specialty_02_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_specialty_02_effect.cnut",
+        "source_sha256": "ee874ad99aa3c9bed7697b9e62bd14562de5a43498906a392e4c6af6e5ee0175"
+      },
+      {
+        "bytes": 4996,
+        "kind": "file",
+        "output_sha256": "a2dd7182059afa2932a262ee51372c570490b278f838bb05b5e8dd0f876eed9e",
+        "path": "scripts/skills/effects/assassin_specialty_03_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_specialty_03_effect.cnut",
+        "source_sha256": "a2dd7182059afa2932a262ee51372c570490b278f838bb05b5e8dd0f876eed9e"
+      },
+      {
+        "bytes": 5156,
+        "kind": "file",
+        "output_sha256": "91dd1d403b393bc33038a33288f6227fb36869f01de399f9945e4574a0bf86bb",
+        "path": "scripts/skills/effects/assassin_specialty_04_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_specialty_04_effect.cnut",
+        "source_sha256": "91dd1d403b393bc33038a33288f6227fb36869f01de399f9945e4574a0bf86bb"
+      },
+      {
+        "bytes": 5612,
+        "kind": "file",
+        "output_sha256": "7dcb606923fd8c9cc8d0525eddd36aba913a3d3f64e8b09703e1631c6a8a4556",
+        "path": "scripts/skills/effects/assassin_specialty_05_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_specialty_05_effect.cnut",
+        "source_sha256": "7dcb606923fd8c9cc8d0525eddd36aba913a3d3f64e8b09703e1631c6a8a4556"
+      },
+      {
+        "bytes": 5236,
+        "kind": "file",
+        "output_sha256": "0c61a10ea71ef1cc38bb478e71af64ddf81fdeeb1a8b07790065f2160e9dbaf4",
+        "path": "scripts/skills/effects/assassin_specialty_06_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_specialty_06_effect.cnut",
+        "source_sha256": "0c61a10ea71ef1cc38bb478e71af64ddf81fdeeb1a8b07790065f2160e9dbaf4"
+      },
+      {
+        "bytes": 6854,
+        "kind": "file",
+        "output_sha256": "144ea6978a08c235c9ad902f6a4816bbaaddcfbb637bb77b331a59329ca3c64a",
+        "path": "scripts/skills/effects/assassin_spider_poison_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassin_spider_poison_effect.cnut",
+        "source_sha256": "144ea6978a08c235c9ad902f6a4816bbaaddcfbb637bb77b331a59329ca3c64a"
+      },
+      {
+        "bytes": 2478,
+        "kind": "file",
+        "output_sha256": "a34bd695735c12cd0c3bc85222ad37a424d058ccd6ca9208b12250a62951e62f",
+        "path": "scripts/skills/effects/assassins_prophet_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\assassins_prophet_effect.cnut",
+        "source_sha256": "a34bd695735c12cd0c3bc85222ad37a424d058ccd6ca9208b12250a62951e62f"
+      },
+      {
+        "bytes": 8143,
+        "kind": "file",
+        "output_sha256": "e9f65bf04b81355ea9844cd4d520578b2290e9172d96d2ab932544e45e07532a",
+        "path": "scripts/skills/effects/conquerer_potion_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\conquerer_potion_effect.cnut",
+        "source_sha256": "e9f65bf04b81355ea9844cd4d520578b2290e9172d96d2ab932544e45e07532a"
+      },
+      {
+        "bytes": 5718,
+        "kind": "file",
+        "output_sha256": "2f538c28176b7410db35a96ebbe45bd5b3e199d58a90cf8f135c70ba465c7cc2",
+        "path": "scripts/skills/effects/inspired_by_hero_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\inspired_by_hero_effect.cnut",
+        "source_sha256": "2f538c28176b7410db35a96ebbe45bd5b3e199d58a90cf8f135c70ba465c7cc2"
+      },
+      {
+        "bytes": 5836,
+        "kind": "file",
+        "output_sha256": "69eb24a0469e24e4c4e991a0ad9feba3ce452f28beafe93550cc04d63c90ce04",
+        "path": "scripts/skills/effects/nerverot_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\nerverot_effect.cnut",
+        "source_sha256": "69eb24a0469e24e4c4e991a0ad9feba3ce452f28beafe93550cc04d63c90ce04"
+      },
+      {
+        "bytes": 5650,
+        "kind": "file",
+        "output_sha256": "c695a2101b4dae799c96f594a9db50a11a93f8269ae59f4b7d55e14a1825cbcd",
+        "path": "scripts/skills/effects/oath_of_distinction_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_distinction_active_effect.cnut",
+        "source_sha256": "c695a2101b4dae799c96f594a9db50a11a93f8269ae59f4b7d55e14a1825cbcd"
+      },
+      {
+        "bytes": 5216,
+        "kind": "file",
+        "output_sha256": "0d812f476963e0c0cf01928292e20f405a42992b7d1c1aeb37e877e13bda225c",
+        "path": "scripts/skills/effects/oath_of_distinction_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_distinction_completed_effect.cnut",
+        "source_sha256": "0d812f476963e0c0cf01928292e20f405a42992b7d1c1aeb37e877e13bda225c"
+      },
+      {
+        "bytes": 12073,
+        "kind": "file",
+        "output_sha256": "b7aa36c9d9ae14ed8117ab94fd882797b66f5b0c225946f3eedf31391c9f5610",
+        "path": "scripts/skills/effects/oath_of_dominion_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_dominion_active_effect.cnut",
+        "source_sha256": "b7aa36c9d9ae14ed8117ab94fd882797b66f5b0c225946f3eedf31391c9f5610"
+      },
+      {
+        "bytes": 3799,
+        "kind": "file",
+        "output_sha256": "f54fecc60bd432af484d93fae9e80defa863cda20368ae9b0507c4ec7e539ffe",
+        "path": "scripts/skills/effects/oath_of_dominion_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_dominion_completed_effect.cnut",
+        "source_sha256": "f54fecc60bd432af484d93fae9e80defa863cda20368ae9b0507c4ec7e539ffe"
+      },
+      {
+        "bytes": 4064,
+        "kind": "file",
+        "output_sha256": "ba50f030c59883311cc5fe108cdb20ff5b0e2aa50c238013819236752df15ddd",
+        "path": "scripts/skills/effects/oath_of_endurance_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_endurance_active_effect.cnut",
+        "source_sha256": "ba50f030c59883311cc5fe108cdb20ff5b0e2aa50c238013819236752df15ddd"
+      },
+      {
+        "bytes": 3798,
+        "kind": "file",
+        "output_sha256": "e758ec89ce8af195d4a703af6e87bfccc52b805684a2227cbfb7b3f431381678",
+        "path": "scripts/skills/effects/oath_of_endurance_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_endurance_completed_effect.cnut",
+        "source_sha256": "e758ec89ce8af195d4a703af6e87bfccc52b805684a2227cbfb7b3f431381678"
+      },
+      {
+        "bytes": 5943,
+        "kind": "file",
+        "output_sha256": "7452739c892b61743f2768b16787be7b58a3caaa5725a0d44c25ce99f9c29a55",
+        "path": "scripts/skills/effects/oath_of_fortification_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_fortification_active_effect.cnut",
+        "source_sha256": "7452739c892b61743f2768b16787be7b58a3caaa5725a0d44c25ce99f9c29a55"
+      },
+      {
+        "bytes": 6044,
+        "kind": "file",
+        "output_sha256": "b079aaa1f6bab0d661e64a151bb5ffccd94dc3b8a065836b9f5a2468c0c959d3",
+        "path": "scripts/skills/effects/oath_of_fortification_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_fortification_completed_effect.cnut",
+        "source_sha256": "b079aaa1f6bab0d661e64a151bb5ffccd94dc3b8a065836b9f5a2468c0c959d3"
+      },
+      {
+        "bytes": 3332,
+        "kind": "file",
+        "output_sha256": "356fea129aab461b7bd0b2669ed6428814eb0e9cba545e24419f5ebd15275937",
+        "path": "scripts/skills/effects/oath_of_honor_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_honor_active_effect.cnut",
+        "source_sha256": "356fea129aab461b7bd0b2669ed6428814eb0e9cba545e24419f5ebd15275937"
+      },
+      {
+        "bytes": 4492,
+        "kind": "file",
+        "output_sha256": "380d7d2bb9fbc345651adc7e1d05bed37996b7b542123696fd66d6264053707e",
+        "path": "scripts/skills/effects/oath_of_honor_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_honor_completed_effect.cnut",
+        "source_sha256": "380d7d2bb9fbc345651adc7e1d05bed37996b7b542123696fd66d6264053707e"
+      },
+      {
+        "bytes": 4226,
+        "kind": "file",
+        "output_sha256": "662f924cf966852192c8ffe27e5f4852bd0c7b91746a8a78cb0cd809f7e91baf",
+        "path": "scripts/skills/effects/oath_of_loyalty_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_loyalty_active_effect.cnut",
+        "source_sha256": "662f924cf966852192c8ffe27e5f4852bd0c7b91746a8a78cb0cd809f7e91baf"
+      },
+      {
+        "bytes": 2967,
+        "kind": "file",
+        "output_sha256": "22bcaf9792e4f05fdf4c316d00eb422eeeade9a78722a5defea4281c3fbe41ee",
+        "path": "scripts/skills/effects/oath_of_loyalty_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_loyalty_completed_effect.cnut",
+        "source_sha256": "22bcaf9792e4f05fdf4c316d00eb422eeeade9a78722a5defea4281c3fbe41ee"
+      },
+      {
+        "bytes": 6000,
+        "kind": "file",
+        "output_sha256": "b35e6c8954724b0bab75a9144493335add23a6dec555c93e0c13d10743687bcc",
+        "path": "scripts/skills/effects/oath_of_proving_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_proving_active_effect.cnut",
+        "source_sha256": "b35e6c8954724b0bab75a9144493335add23a6dec555c93e0c13d10743687bcc"
+      },
+      {
+        "bytes": 5431,
+        "kind": "file",
+        "output_sha256": "44553e3f799555562a5f755babfc748d08740b31055a9f7d617192ff8d6ea030",
+        "path": "scripts/skills/effects/oath_of_proving_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_proving_completed_effect.cnut",
+        "source_sha256": "44553e3f799555562a5f755babfc748d08740b31055a9f7d617192ff8d6ea030"
+      },
+      {
+        "bytes": 4318,
+        "kind": "file",
+        "output_sha256": "9d3689aac0480b687e6a4d504ec09fa2d3e6c5af72d520d1aafbcf120735c887",
+        "path": "scripts/skills/effects/oath_of_redemption_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_redemption_active_effect.cnut",
+        "source_sha256": "9d3689aac0480b687e6a4d504ec09fa2d3e6c5af72d520d1aafbcf120735c887"
+      },
+      {
+        "bytes": 5279,
+        "kind": "file",
+        "output_sha256": "5c04c5f18654e963415341eb8a747448cd45c6bb38384e68c1caaaf7be32d5a1",
+        "path": "scripts/skills/effects/oath_of_redemption_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_redemption_completed_effect.cnut",
+        "source_sha256": "5c04c5f18654e963415341eb8a747448cd45c6bb38384e68c1caaaf7be32d5a1"
+      },
+      {
+        "bytes": 6220,
+        "kind": "file",
+        "output_sha256": "d85668db6922535f81dcafb32e34789bb8124be4267992babd5bf7af95f50329",
+        "path": "scripts/skills/effects/oath_of_righteousness_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_righteousness_active_effect.cnut",
+        "source_sha256": "d85668db6922535f81dcafb32e34789bb8124be4267992babd5bf7af95f50329"
+      },
+      {
+        "bytes": 5937,
+        "kind": "file",
+        "output_sha256": "26b2cc5c491916ed410479e492a439ca6c482db5795cfca0f46e5c2fce875001",
+        "path": "scripts/skills/effects/oath_of_righteousness_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_righteousness_completed_effect.cnut",
+        "source_sha256": "26b2cc5c491916ed410479e492a439ca6c482db5795cfca0f46e5c2fce875001"
+      },
+      {
+        "bytes": 7392,
+        "kind": "file",
+        "output_sha256": "b92f3ed538a3d5630f92c3ea4009f5cb206b3de9ff3c6bfa9161e4dc307f5e2a",
+        "path": "scripts/skills/effects/oath_of_sacrifice_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_sacrifice_active_effect.cnut",
+        "source_sha256": "b92f3ed538a3d5630f92c3ea4009f5cb206b3de9ff3c6bfa9161e4dc307f5e2a"
+      },
+      {
+        "bytes": 4404,
+        "kind": "file",
+        "output_sha256": "c79863e3acc5d906065f8d19ef8e36d21161fce9e6faf41ba5ca4598f10fb7ca",
+        "path": "scripts/skills/effects/oath_of_sacrifice_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_sacrifice_completed_effect.cnut",
+        "source_sha256": "c79863e3acc5d906065f8d19ef8e36d21161fce9e6faf41ba5ca4598f10fb7ca"
+      },
+      {
+        "bytes": 3481,
+        "kind": "file",
+        "output_sha256": "567c5a64aac2548f4025dd64a3e707772e26e3ca8590c4d270b59971cf8793ae",
+        "path": "scripts/skills/effects/oath_of_tithing_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_tithing_active_effect.cnut",
+        "source_sha256": "567c5a64aac2548f4025dd64a3e707772e26e3ca8590c4d270b59971cf8793ae"
+      },
+      {
+        "bytes": 3029,
+        "kind": "file",
+        "output_sha256": "bacc1dd8a8d5b44623fd8866cff43b41cd74b890f33be542bf367e7b36a5c5a6",
+        "path": "scripts/skills/effects/oath_of_tithing_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_tithing_completed_effect.cnut",
+        "source_sha256": "bacc1dd8a8d5b44623fd8866cff43b41cd74b890f33be542bf367e7b36a5c5a6"
+      },
+      {
+        "bytes": 3340,
+        "kind": "file",
+        "output_sha256": "3c33fd86a849469e3887a86768a35e74ff5e03f9c5c1a85b541dd13321212c03",
+        "path": "scripts/skills/effects/oath_of_valor_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_valor_active_effect.cnut",
+        "source_sha256": "3c33fd86a849469e3887a86768a35e74ff5e03f9c5c1a85b541dd13321212c03"
+      },
+      {
+        "bytes": 4704,
+        "kind": "file",
+        "output_sha256": "61ea2c3407d8e669b348fcab697e7b9920eddf5b8f04d684af3cf0ddbe8d104e",
+        "path": "scripts/skills/effects/oath_of_valor_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_valor_completed_effect.cnut",
+        "source_sha256": "61ea2c3407d8e669b348fcab697e7b9920eddf5b8f04d684af3cf0ddbe8d104e"
+      },
+      {
+        "bytes": 6195,
+        "kind": "file",
+        "output_sha256": "b21129ffd66a968c1a9a2933b670d8f532744028f3d94fd95e40992604e59162",
+        "path": "scripts/skills/effects/oath_of_vengeance_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_vengeance_active_effect.cnut",
+        "source_sha256": "b21129ffd66a968c1a9a2933b670d8f532744028f3d94fd95e40992604e59162"
+      },
+      {
+        "bytes": 5728,
+        "kind": "file",
+        "output_sha256": "d91faf7753f32f7e3523823983be3139bc7aba424b2fba7b78f96512e820b8b8",
+        "path": "scripts/skills/effects/oath_of_vengeance_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_vengeance_completed_effect.cnut",
+        "source_sha256": "d91faf7753f32f7e3523823983be3139bc7aba424b2fba7b78f96512e820b8b8"
+      },
+      {
+        "bytes": 4755,
+        "kind": "file",
+        "output_sha256": "82de47d545bac318d3733239130f88fe5151525c8e1d2679dc7be70ff49c3d87",
+        "path": "scripts/skills/effects/oath_of_wrath_active_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_wrath_active_effect.cnut",
+        "source_sha256": "82de47d545bac318d3733239130f88fe5151525c8e1d2679dc7be70ff49c3d87"
+      },
+      {
+        "bytes": 5142,
+        "kind": "file",
+        "output_sha256": "c77db28a465dea37021b7d9d63bf7ffc08e2955050bc659604125c29199c455b",
+        "path": "scripts/skills/effects/oath_of_wrath_completed_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\oath_of_wrath_completed_effect.cnut",
+        "source_sha256": "c77db28a465dea37021b7d9d63bf7ffc08e2955050bc659604125c29199c455b"
+      },
+      {
+        "bytes": 3499,
+        "kind": "file",
+        "output_sha256": "850f7f312eaf25b96888eeb1a65ca963e85150102d84470ed05e30a66dba7765",
+        "path": "scripts/skills/effects/rune_01_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\rune_01_effect.cnut",
+        "source_sha256": "850f7f312eaf25b96888eeb1a65ca963e85150102d84470ed05e30a66dba7765"
+      },
+      {
+        "bytes": 5038,
+        "kind": "file",
+        "output_sha256": "1e7cc8fc96d5e9b5697c6b6a1f77291e0ca955fe95188b62a57e248277ca1247",
+        "path": "scripts/skills/effects/rune_02_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\rune_02_effect.cnut",
+        "source_sha256": "1e7cc8fc96d5e9b5697c6b6a1f77291e0ca955fe95188b62a57e248277ca1247"
+      },
+      {
+        "bytes": 6695,
+        "kind": "file",
+        "output_sha256": "6037ed801bb3492d3eea718176c6d34499988020d8bead5ced15bdc45df92c15",
+        "path": "scripts/skills/effects/rune_03_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\rune_03_effect.cnut",
+        "source_sha256": "6037ed801bb3492d3eea718176c6d34499988020d8bead5ced15bdc45df92c15"
+      },
+      {
+        "bytes": 4066,
+        "kind": "file",
+        "output_sha256": "e1f0cff74e6bc4974b1a7c75bae0fe28edf0815310d325b0e2f30320ec114811",
+        "path": "scripts/skills/effects/rune_04_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\rune_04_effect.cnut",
+        "source_sha256": "e1f0cff74e6bc4974b1a7c75bae0fe28edf0815310d325b0e2f30320ec114811"
+      },
+      {
+        "bytes": 6769,
+        "kind": "file",
+        "output_sha256": "739b6eeb8149b34b1593b58a4e13b8b2d412d56c018f2ad14eac6b9a1299edbf",
+        "path": "scripts/skills/effects/rune_05_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\rune_05_effect.cnut",
+        "source_sha256": "739b6eeb8149b34b1593b58a4e13b8b2d412d56c018f2ad14eac6b9a1299edbf"
+      },
+      {
+        "bytes": 4699,
+        "kind": "file",
+        "output_sha256": "b25b0980685893a1269e5c9c83c4b473443a8af60f6689da656a1de682501b97",
+        "path": "scripts/skills/effects/rune_06_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\rune_06_effect.cnut",
+        "source_sha256": "b25b0980685893a1269e5c9c83c4b473443a8af60f6689da656a1de682501b97"
+      },
+      {
+        "bytes": 10622,
+        "kind": "file",
+        "output_sha256": "771641adcc74f0dc0d75313d033fe6f8a658e67e9a337307ad9f70173f94ffca",
+        "path": "scripts/skills/effects/rune_07_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\rune_07_effect.cnut",
+        "source_sha256": "771641adcc74f0dc0d75313d033fe6f8a658e67e9a337307ad9f70173f94ffca"
+      },
+      {
+        "bytes": 4428,
+        "kind": "file",
+        "output_sha256": "0c15d20b996f3edb62f3e90ae3eda9e497ad156fe8d02ed090126fe81ddfd7d6",
+        "path": "scripts/skills/effects/true_strike_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\true_strike_effect.cnut",
+        "source_sha256": "0c15d20b996f3edb62f3e90ae3eda9e497ad156fe8d02ed090126fe81ddfd7d6"
+      },
+      {
+        "bytes": 5121,
+        "kind": "file",
+        "output_sha256": "9803f8a20829fc36fcf4b1d9789f9b691320c7480b952568cddb2bab2c9c4b7f",
+        "path": "scripts/skills/effects/way_of_the_gilder_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\way_of_the_gilder_effect.cnut",
+        "source_sha256": "9803f8a20829fc36fcf4b1d9789f9b691320c7480b952568cddb2bab2c9c4b7f"
+      },
+      {
+        "bytes": 9046,
+        "kind": "file",
+        "output_sha256": "0fdca9593a07437374e8730fa99338637861c777a25bf7c01967c5af4e3b0d80",
+        "path": "scripts/skills/effects/way_of_the_owl_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\way_of_the_owl_effect.cnut",
+        "source_sha256": "0fdca9593a07437374e8730fa99338637861c777a25bf7c01967c5af4e3b0d80"
+      },
+      {
+        "bytes": 5510,
+        "kind": "file",
+        "output_sha256": "ffb19c44fde44811642de92c9728fadf5a7945755a759f0c97255e9d12370b30",
+        "path": "scripts/skills/effects/way_of_the_scorpion_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\way_of_the_scorpion_effect.cnut",
+        "source_sha256": "ffb19c44fde44811642de92c9728fadf5a7945755a759f0c97255e9d12370b30"
+      },
+      {
+        "bytes": 4973,
+        "kind": "file",
+        "output_sha256": "617397d41ce76b6b32e7ef27d4c4be2af150bd771e359bfb70337b2b438fcc8c",
+        "path": "scripts/skills/effects/way_of_the_shadow_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\way_of_the_shadow_effect.cnut",
+        "source_sha256": "617397d41ce76b6b32e7ef27d4c4be2af150bd771e359bfb70337b2b438fcc8c"
+      },
+      {
+        "bytes": 7929,
+        "kind": "file",
+        "output_sha256": "abd3529a99998e5e04b4934bf5982a8c819120850c86a629a47d4eb8be5a4769",
+        "path": "scripts/skills/effects/way_of_the_spider_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\way_of_the_spider_effect.cnut",
+        "source_sha256": "abd3529a99998e5e04b4934bf5982a8c819120850c86a629a47d4eb8be5a4769"
+      },
+      {
+        "bytes": 8185,
+        "kind": "file",
+        "output_sha256": "015536554d1e79d8dc976f3da2fef3e44233c19db4423f2dc826b7464fd0b0c1",
+        "path": "scripts/skills/effects/way_of_the_wolf_effect.cnut",
+        "source_path": "scripts\\skills\\effects\\way_of_the_wolf_effect.cnut",
+        "source_sha256": "015536554d1e79d8dc976f3da2fef3e44233c19db4423f2dc826b7464fd0b0c1"
+      },
+      {
+        "bytes": 2375,
+        "kind": "file",
+        "output_sha256": "930c62879bc1fedda19e98f97b3e5a1a4ce2a6eb1a129556601547913e9d2bc1",
+        "path": "scripts/skills/items/runeblade_skill.cnut",
+        "source_path": "scripts\\skills\\items\\runeblade_skill.cnut",
+        "source_sha256": "930c62879bc1fedda19e98f97b3e5a1a4ce2a6eb1a129556601547913e9d2bc1"
+      },
+      {
+        "bytes": 3550,
+        "kind": "file",
+        "output_sha256": "24243bda0ebba54695ee88b47abdc78b3d255f115e17cba16b8828ee120c8f68",
+        "path": "scripts/skills/traits/oath_of_death_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\oath_of_death_trait.cnut",
+        "source_sha256": "24243bda0ebba54695ee88b47abdc78b3d255f115e17cba16b8828ee120c8f68"
+      },
+      {
+        "bytes": 4191,
+        "kind": "file",
+        "output_sha256": "e403ada828a925de75d2dd967b64da98b1f978d1118d815fc415d3865877bffb",
+        "path": "scripts/skills/traits/oath_of_penitence_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\oath_of_penitence_trait.cnut",
+        "source_sha256": "e403ada828a925de75d2dd967b64da98b1f978d1118d815fc415d3865877bffb"
+      },
+      {
+        "bytes": 3198,
+        "kind": "file",
+        "output_sha256": "a8e5a6154499f6977a7b58b700a52761917582298ea2f962af61f48109dc5b2a",
+        "path": "scripts/skills/traits/rot_01_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\rot_01_trait.cnut",
+        "source_sha256": "a8e5a6154499f6977a7b58b700a52761917582298ea2f962af61f48109dc5b2a"
+      },
+      {
+        "bytes": 3238,
+        "kind": "file",
+        "output_sha256": "b034445336a5e11a8771d31f8f04f6439a909714442bb6ac5a71e9b56a66c4ff",
+        "path": "scripts/skills/traits/rot_02_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\rot_02_trait.cnut",
+        "source_sha256": "b034445336a5e11a8771d31f8f04f6439a909714442bb6ac5a71e9b56a66c4ff"
+      },
+      {
+        "bytes": 3813,
+        "kind": "file",
+        "output_sha256": "3abc8de1fcb3764d514b632aa20635d6386e761a052a5072c51f5484fc3a1539",
+        "path": "scripts/skills/traits/rot_03_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\rot_03_trait.cnut",
+        "source_sha256": "3abc8de1fcb3764d514b632aa20635d6386e761a052a5072c51f5484fc3a1539"
+      },
+      {
+        "bytes": 3175,
+        "kind": "file",
+        "output_sha256": "6769e2291a35988b4d69c276f799dabdad21c228dc96b2f98cf0f73aa2484f26",
+        "path": "scripts/skills/traits/rot_04_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\rot_04_trait.cnut",
+        "source_sha256": "6769e2291a35988b4d69c276f799dabdad21c228dc96b2f98cf0f73aa2484f26"
+      },
+      {
+        "bytes": 6363,
+        "kind": "file",
+        "output_sha256": "a65d419ce23ef2984e0488a71e09820aa3e7c78ed9c1eedaca2bb7ac503f2cda",
+        "path": "scripts/skills/traits/rot_05_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\rot_05_trait.cnut",
+        "source_sha256": "a65d419ce23ef2984e0488a71e09820aa3e7c78ed9c1eedaca2bb7ac503f2cda"
+      },
+      {
+        "bytes": 6182,
+        "kind": "file",
+        "output_sha256": "2675fca63cd79b90dde335dec95377031bcb37ff17f01f267898bf6c54e5fa0a",
+        "path": "scripts/skills/traits/volition_of_the_cursed_trait.cnut",
+        "source_path": "scripts\\skills\\traits\\volition_of_the_cursed_trait.cnut",
+        "source_sha256": "2675fca63cd79b90dde335dec95377031bcb37ff17f01f267898bf6c54e5fa0a"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/ui/",
+        "source_path": "scripts\\ui\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "scripts/ui/screens/",
+        "source_path": "scripts\\ui\\screens\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 16075,
+        "kind": "file",
+        "output_sha256": "05d68c820036ca59e0839da959be848f46901c24feca4dc18fea8fe00b775f4e",
+        "path": "scripts/ui/screens/world/assassin_respec_screen.cnut",
+        "source_path": "scripts\\ui\\screens\\world\\assassin_respec_screen.cnut",
+        "source_sha256": "05d68c820036ca59e0839da959be848f46901c24feca4dc18fea8fe00b775f4e"
+      },
+      {
+        "bytes": 22544,
+        "kind": "file",
+        "output_sha256": "440f5f88ee30d7292ec186d3fe0b9f98481883866306f278811ad75198211800",
+        "path": "scripts/ui/screens/world/oath_management_screen.cnut",
+        "source_path": "scripts\\ui\\screens\\world\\oath_management_screen.cnut",
+        "source_sha256": "440f5f88ee30d7292ec186d3fe0b9f98481883866306f278811ad75198211800"
+      },
+      {
+        "bytes": 1447,
+        "kind": "file",
+        "output_sha256": "e3bc072b16869c46cc6a7d55c4df542e37cf45555da172c00b84ad87f24cd485",
+        "path": "ui/mods/offp_shim.js",
+        "source_path": "ui\\mods\\offp_shim.js",
+        "source_sha256": "e3bc072b16869c46cc6a7d55c4df542e37cf45555da172c00b84ad87f24cd485"
+      },
+      {
+        "bytes": 0,
+        "kind": "directory",
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "path": "ui/mods/screens/",
+        "source_path": "ui\\mods\\screens\\",
+        "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 10898,
+        "kind": "file",
+        "output_sha256": "b887ea0208944e067f1de2ef1913071c04647f1a901f43d9e6ec8d67cc5c3113",
+        "path": "ui/mods/screens/world/assassin_respec_screen.css",
+        "source_path": "ui\\mods\\screens\\world\\assassin_respec_screen.css",
+        "source_sha256": "b887ea0208944e067f1de2ef1913071c04647f1a901f43d9e6ec8d67cc5c3113"
+      },
+      {
+        "bytes": 17931,
+        "kind": "file",
+        "output_sha256": "22e1b4d4f888ebf5c374c367476b448870d58ccc6ae4e3289b8e76774302501b",
+        "path": "ui/mods/screens/world/assassin_respec_screen.js",
+        "source_path": "ui\\mods\\screens\\world\\assassin_respec_screen.js",
+        "source_sha256": "22e1b4d4f888ebf5c374c367476b448870d58ccc6ae4e3289b8e76774302501b"
+      },
+      {
+        "bytes": 10880,
+        "kind": "file",
+        "output_sha256": "834e8d0354b2ddd9ef689d41af2c4317794ec73638b0023f431456e58220c50f",
+        "path": "ui/mods/screens/world/oath_management_screen.css",
+        "source_path": "ui\\mods\\screens\\world\\oath_management_screen.css",
+        "source_sha256": "834e8d0354b2ddd9ef689d41af2c4317794ec73638b0023f431456e58220c50f"
+      },
+      {
+        "bytes": 19906,
+        "kind": "file",
+        "output_sha256": "4eb6931a5e9ea217f79ddeab0e0ecb0360b76d1c06af51fc45a13a988a93d8a3",
+        "path": "ui/mods/screens/world/oath_management_screen.js",
+        "source_path": "ui\\mods\\screens\\world\\oath_management_screen.js",
+        "source_sha256": "4eb6931a5e9ea217f79ddeab0e0ecb0360b76d1c06af51fc45a13a988a93d8a3"
+      }
+    ],
+    "operation": "path_normalization_only",
+    "output": {
+      "bytes": 3145446,
+      "compression": "ZIP_STORED",
+      "sha256": "2baf3249fa5a9161a2f12652022ddba0ec9dbb4da43b7da08e65d484c26096d8"
+    },
+    "package": "Of Flesh and Faith+",
+    "schema": 1,
+    "source": {
+      "bytes": 2672922,
+      "sha256": "3d1df7a6bb7a84c37153b7299c381633ee53d5cf4e819e57764721b61659ba06"
+    },
+    "source_to_cnut_equivalence_verified": false,
+    "version": "4.0.7"
+  },
+  "vp5": {
+    "modified": false,
+    "gameplay_mod_count": 8,
+    "input_archive_count": 16
+  },
+  "installed": false,
+  "native_game_verified": false,
+  "locale_complete": false,
+  "gameplay_verified": false,
+  "source_to_cnut_equivalence_verified": false,
+  "remaining": [
+    "Complete independent source/package review.",
+    "Check compiled .cnut payload compatibility and the combined retinue scenario against VP5.",
+    "Audit and implement the separately scoped Russian localization.",
+    "Accept new campaigns, saving/loading and actual game delivery through the existing project workflow."
+  ],
+  "evidence_storage": "Original and derived ZIPs and complete execution logs remain private. This public receipt contains hashes, per-member evidence and structured test results."
+}

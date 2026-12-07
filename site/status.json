@@ -1,5 +1,5 @@
 {
-  "revision": 492,
+  "revision": 493,
   "date": "2026-12-07",
   "public_beta": {
     "profile": "reforged",
@@ -1682,7 +1682,7 @@
       "catalogue_guides_are_separate_from_workshop_collections": true
     }
   },
-  "latest_change": "/changelog/492.md",
+  "latest_change": "/changelog/493.md",
   "history": {
     "description": "Preserved status315 evidence; runtime flags below belong to earlier candidates.",
     "status_315": {
@@ -2135,9 +2135,9 @@
     }
   },
   "site_update": {
-    "base_revision": 491,
-    "revision": 492,
-    "kind": "vanilla_plus_vp5_stronghold_ru_prepared",
+    "base_revision": 492,
+    "revision": 493,
+    "kind": "offp_package_and_project_state",
     "product_catalog_url": "/product_catalog.json",
     "public_game_release_changed": false,
     "public_addon_patch_added": false,

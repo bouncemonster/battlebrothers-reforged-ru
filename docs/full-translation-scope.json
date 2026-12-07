@@ -202,5 +202,12 @@
     "all_structural_rows_have_one_status": true,
     "packages_partition_members_and_structural_rows": true,
     "counts_sum_without_overlap_inside_each_index": true
+  },
+  "measurement_scope": {
+    "kind": "historical_baseline_before_031",
+    "comparison_candidate": "030",
+    "includes_candidate_031": false,
+    "remaining_after_031": null,
+    "note": "Counts and source pins are the preserved 0.1.29 baseline. Candidate031 adds 1052 item fields; overlap must be reconciled before a new remaining-count claim."
   }
 }

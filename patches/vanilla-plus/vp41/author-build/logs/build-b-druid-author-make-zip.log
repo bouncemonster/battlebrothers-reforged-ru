@@ -1,0 +1,64 @@
+cwd: /workspace/scratch/1a6d74ded98a/vp41-candidates/work/build-b/druid/druid
+command: make zip
+Syntax OK
+isPerkBlocked OK
+perkBlockReason OK
+beastformAllows OK
+config OK
+wolfChance OK
+Tests OK
+GFX OK
+[32mProcessed 21 files, skipped 3[0m
+[32mRosetta OK[0m
+  adding: brushes/druid_beast.brush (deflated 75%)
+  adding: brushes/druid_icons.brush (deflated 49%)
+  adding: druid/helpers.nut (deflated 57%)
+  adding: druid/rosetta_ru.nut (deflated 70%)
+  adding: gfx/druid/active_entangle.png (deflated 0%)
+  adding: gfx/druid/active_entangle_sw.png (deflated 6%)
+  adding: gfx/druid/active_regrowth.png (deflated 0%)
+  adding: gfx/druid/active_regrowth_sw.png (deflated 6%)
+  adding: gfx/druid/active_summon.png (deflated 0%)
+  adding: gfx/druid/active_summon_sw.png (deflated 7%)
+  adding: gfx/druid/background_druid.png (deflated 0%)
+  adding: gfx/druid/background_druid_sw.png (deflated 2%)
+  adding: gfx/druid/perk_apex.png (deflated 0%)
+  adding: gfx/druid/perk_apex_sw.png (deflated 5%)
+  adding: gfx/druid/perk_beast_aura.png (deflated 0%)
+  adding: gfx/druid/perk_beast_aura_sw.png (deflated 5%)
+  adding: gfx/druid/perk_beast_rage.png (deflated 1%)
+  adding: gfx/druid/perk_beast_rage_sw.png (deflated 4%)
+  adding: gfx/druid/perk_beastform.png (deflated 1%)
+  adding: gfx/druid/perk_beastform_sw.png (deflated 3%)
+  adding: gfx/druid/perk_entangle.png (deflated 0%)
+  adding: gfx/druid/perk_entangle_sw.png (deflated 5%)
+  adding: gfx/druid/perk_hatch.png (deflated 0%)
+  adding: gfx/druid/perk_hatch_sw.png (deflated 5%)
+  adding: gfx/druid/perk_regrowth.png (deflated 0%)
+  adding: gfx/druid/perk_regrowth_sw.png (deflated 5%)
+  adding: gfx/druid/perk_venom.png (deflated 0%)
+  adding: gfx/druid/perk_venom_sw.png (deflated 4%)
+  adding: gfx/druid_beast.png (deflated 1%)
+  adding: gfx/druid_icons.png (stored 0%)
+  adding: scripts/!mods_preload/mod_druid.nut (deflated 65%)
+  adding: scripts/config/z_druid.nut (deflated 69%)
+  adding: scripts/druid_load.nut (deflated 31%)
+  adding: scripts/druid_pg.nut (deflated 46%)
+  adding: scripts/scenarios/world/druid_scenario.nut (deflated 66%)
+  adding: scripts/skills/actives/druid_entangle.nut (deflated 65%)
+  adding: scripts/skills/actives/druid_regrowth.nut (deflated 63%)
+  adding: scripts/skills/actives/druid_summon_beast.nut (deflated 65%)
+  adding: scripts/skills/backgrounds/druid_background.nut (deflated 65%)
+  adding: scripts/skills/effects/druid_beast_aura_effect.nut (deflated 65%)
+  adding: scripts/skills/effects/druid_regrowth_effect.nut (deflated 60%)
+  adding: scripts/skills/perks/perk_druid_apex.nut (deflated 50%)
+  adding: scripts/skills/perks/perk_druid_beast_aura.nut (deflated 52%)
+  adding: scripts/skills/perks/perk_druid_beast_rage.nut (deflated 70%)
+  adding: scripts/skills/perks/perk_druid_beastform.nut (deflated 53%)
+  adding: scripts/skills/perks/perk_druid_entangle.nut (deflated 58%)
+  adding: scripts/skills/perks/perk_druid_hatch.nut (deflated 49%)
+  adding: scripts/skills/perks/perk_druid_regrowth.nut (deflated 58%)
+  adding: scripts/skills/perks/perk_druid_venom.nut (deflated 54%)
+  adding: scripts/skills/racial/druid_venom.nut (deflated 51%)
+  adding: ui/mods/druid.css (deflated 30%)
+  adding: ui/mods/druid.js (deflated 63%)

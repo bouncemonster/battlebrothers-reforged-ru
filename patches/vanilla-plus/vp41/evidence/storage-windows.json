@@ -1,0 +1,27 @@
+{
+  "archive": "windows-raw18-evidence.private.zip",
+  "bytes": 3664972,
+  "candidate_audit_bytes": 7537548,
+  "members": 2213,
+  "readback": "all member bytes exact before deleting generated VFS copies",
+  "removed_only_generated_vfs": [
+    {
+      "files": 508,
+      "path": "package\\vm\\runs\\windows-raw18\\baseline14\\vfs"
+    },
+    {
+      "files": 550,
+      "path": "package\\vm\\runs\\windows-raw18\\joint17\\vfs"
+    },
+    {
+      "files": 551,
+      "path": "package\\vm\\runs\\windows-raw18\\joint18\\vfs"
+    },
+    {
+      "files": 551,
+      "path": "package\\vm\\runs\\windows-raw18\\missing-msu\\vfs"
+    }
+  ],
+  "sha256": "484f80347de2257cd8293b00ef1f51f66050474153bdcd6424fa239ea0b8815e",
+  "sources_retained": "all exact original input ZIPs plus full evidence ZIP"
+}

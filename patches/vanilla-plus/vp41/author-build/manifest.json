@@ -1,0 +1,112 @@
+{
+  "scope": "private isolated VP4.1 candidates only",
+  "repository": "https://github.com/Suor/battle-brothers-mods.git",
+  "source_version_date": "2026-12-07",
+  "artifacts": [
+    {
+      "key": "druid",
+      "tag": "druid-0.5.2",
+      "commit": "3b19f145c721e21de33740586cc2eeb8d13ed368",
+      "tree": "source/druid",
+      "commit_subject": "druid: up to 0.5.2",
+      "commit_timestamp": 1785552724,
+      "read_before_make": true,
+      "build_input_sha256": {
+        "LICENSE": "a55268d78040e2ed1e46215d611f6136e1a91438350c7008ee1e3dce7bdeba47",
+        "Makefile.common": "04f73bbb9718b5b4bed700d46a323365abe1977cee7e2964a24288a0b39b13e6",
+        "druid/Makefile": "825936576aa262a3280a5a36f94ed1c7b1bff3448b7bdb4a9ccdf4aee2c1da18",
+        "druid/scripts/!mods_preload/mod_druid.nut": "bab5dfdb9b9db019eab1ecab672d1a5dd894fa6a8fd8a81166d92b58fa17d93e",
+        "druid/druid/rosetta_ru.nut": "87f077ac1d202a28fde33a64f9327301a599ae0724298880dffd4a90b756b098"
+      },
+      "declarations": {
+        "require_lines": [
+          "mod.require(\"mod_msu >= 1.6.0\", \"stdlib >= 2.1\");"
+        ],
+        "modern_hooks": true,
+        "rosetta_dictionary_initial_lines": [
+          "if (!(\"Rosetta\" in getroottable())) return;",
+          "",
+          "local rosetta = {",
+          "    mod = {id = ::Druid.ID, version = ::Druid.Version}",
+          "    author = \"hackflow\"",
+          "    lang = \"ru\"",
+          "}",
+          "local pairs = ["
+        ]
+      },
+      "archive": "dist/mod_druid_0.5.2.zip",
+      "sha256": "c8b43aa2716f7d7f9fd475ac3275588c42b8a2c0813fa44a3fc89dfd1a138e29",
+      "bytes": 381675,
+      "file_count": 52,
+      "uncompressed_bytes": 452277,
+      "author_make_zip_runs": 2,
+      "two_clean_canonical_archives_equal": true,
+      "all_payload_bytes_match_pinned_git": true,
+      "dictionary_sha256": "87f077ac1d202a28fde33a64f9327301a599ae0724298880dffd4a90b756b098"
+    },
+    {
+      "key": "necro",
+      "tag": "necro-0.5.2",
+      "commit": "b1e3905b20d0376315d86cedc14fa73c5bbf3432",
+      "tree": "source/necro",
+      "commit_subject": "necro: up to 0.5.2",
+      "commit_timestamp": 1783258745,
+      "read_before_make": true,
+      "build_input_sha256": {
+        "LICENSE": "a55268d78040e2ed1e46215d611f6136e1a91438350c7008ee1e3dce7bdeba47",
+        "Makefile.common": "04f73bbb9718b5b4bed700d46a323365abe1977cee7e2964a24288a0b39b13e6",
+        "necro/Makefile": "89fa631bacc3f3c7dad46e54ae9bb7c6098c7b281e39b68032c7b279c473dc05",
+        "necro/scripts/!mods_preload/mod_necro.nut": "c41a9ebb7ed178640cfa0f819ee48b7990ae349e74d69c9cf148215722cffd8f",
+        "necro/necro/rosetta_ru.nut": "3fb20ffd323e53ef58c2359e5490466ad69b135fc563e1b3299a58d1688ec7cb"
+      },
+      "declarations": {
+        "require_lines": [
+          "mod.require(\"mod_msu >= 1.6.0\", \"stdlib >= 2.1\");"
+        ],
+        "modern_hooks": true,
+        "rosetta_dictionary_initial_lines": [
+          "if (!(\"Rosetta\" in getroottable())) return;",
+          "",
+          "local rosetta = {",
+          "    mod = {id = ::Necro.ID, version = ::Necro.Version}",
+          "    author = \"hackflow\"",
+          "    lang = \"ru\"",
+          "}",
+          "local pairs = ["
+        ]
+      },
+      "archive": "dist/mod_necro_0.5.2.zip",
+      "sha256": "3761f05593604756b9290d59895d2c4ef256c1c51e5ec32dcabc5c0ea8811987",
+      "bytes": 167618,
+      "file_count": 40,
+      "uncompressed_bytes": 210479,
+      "author_make_zip_runs": 2,
+      "two_clean_canonical_archives_equal": true,
+      "all_payload_bytes_match_pinned_git": true,
+      "dictionary_sha256": "3fb20ffd323e53ef58c2359e5490466ad69b135fc563e1b3299a58d1688ec7cb"
+    }
+  ],
+  "dependencies": {
+    "Modern Hooks": "registration through ::Hooks.register; no declared minimum in these tags",
+    "MSU": ">=1.6.0; both use ::MSU.asWeakTableRef",
+    "stdlib": ">=2.1",
+    "Rosetta": "needed for Russian display; dictionaries return early without ::Rosetta; no version floor in these dictionaries"
+  },
+  "vp4_baseline_reported_by_parent": {
+    "Modern Hooks": "0.7",
+    "MSU": "1.9.0",
+    "stdlib": "2.6",
+    "Rosetta": "0.5",
+    "MSU_asWeakTableRef": {
+      "status": "verified by parent against exact VP4 MSU archive",
+      "member": "msu/utils/globals.nut",
+      "member_sha256": "b15f5cfe5f2420d8462a1b7aa1abd5a938ab7302892a1042f532aeca6707fbd0"
+    }
+  },
+  "verification_limits": [
+    "No native game launch or save/load performed",
+    "No script integration into the complete VP4 archive set performed in this build task",
+    "Rosetta checker passed; standalone Necro smoke does not execute translation runtime without Rosetta",
+    "Reproducibility proven in recorded Python/zlib environment, not universally across compression-library versions"
+  ]
+}

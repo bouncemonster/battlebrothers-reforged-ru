@@ -1,0 +1,10 @@
+$ ['git', '-C', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/upstream.git', 'worktree', 'add', '--detach', '--no-checkout', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/druid', '3b19f145c721e21de33740586cc2eeb8d13ed368']
+Preparing worktree (detached HEAD 3b19f14)
+$ ['git', '-C', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/druid', 'sparse-checkout', 'set', '--no-cone', '/*', '!/*/', '/druid/', '/_includes/', '/_scripts/', '/_docs/']
+$ ['git', '-C', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/druid', 'checkout', '--detach', '3b19f145c721e21de33740586cc2eeb8d13ed368']
+HEAD is now at 3b19f14 druid: up to 0.5.2
+$ ['git', '-C', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/upstream.git', 'worktree', 'add', '--detach', '--no-checkout', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/necro', 'b1e3905b20d0376315d86cedc14fa73c5bbf3432']
+Preparing worktree (detached HEAD b1e3905)
+$ ['git', '-C', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/necro', 'sparse-checkout', 'set', '--no-cone', '/*', '!/*/', '/necro/', '/_includes/', '/_scripts/', '/_docs/']
+$ ['git', '-C', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/necro', 'checkout', '--detach', 'b1e3905b20d0376315d86cedc14fa73c5bbf3432']
+HEAD is now at b1e3905 necro: up to 0.5.2

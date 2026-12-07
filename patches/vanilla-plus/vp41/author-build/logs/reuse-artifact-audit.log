@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "scope": "artifact and author-gate verification; no native game or complete VP4 integration test",
+  "results": [
+    {
+      "key": "druid",
+      "repetition": "build-a",
+      "file_count": 52,
+      "sha256": "c8b43aa2716f7d7f9fd475ac3275588c42b8a2c0813fa44a3fc89dfd1a138e29",
+      "dictionary_sha256": "87f077ac1d202a28fde33a64f9327301a599ae0724298880dffd4a90b756b098",
+      "required_log_markers_present": true,
+      "failure_markers": [],
+      "member_set_matches_pinned_git_and_author_sources": true,
+      "payload_unchanged_from_author_zip_and_git": true,
+      "tracked_diff": ""
+    },
+    {
+      "key": "necro",
+      "repetition": "build-a",
+      "file_count": 40,
+      "sha256": "3761f05593604756b9290d59895d2c4ef256c1c51e5ec32dcabc5c0ea8811987",
+      "dictionary_sha256": "3fb20ffd323e53ef58c2359e5490466ad69b135fc563e1b3299a58d1688ec7cb",
+      "required_log_markers_present": true,
+      "failure_markers": [],
+      "member_set_matches_pinned_git_and_author_sources": true,
+      "payload_unchanged_from_author_zip_and_git": true,
+      "tracked_diff": ""
+    },
+    {
+      "key": "druid",
+      "repetition": "build-b",
+      "file_count": 52,
+      "sha256": "c8b43aa2716f7d7f9fd475ac3275588c42b8a2c0813fa44a3fc89dfd1a138e29",
+      "dictionary_sha256": "87f077ac1d202a28fde33a64f9327301a599ae0724298880dffd4a90b756b098",
+      "required_log_markers_present": true,
+      "failure_markers": [],
+      "member_set_matches_pinned_git_and_author_sources": true,
+      "payload_unchanged_from_author_zip_and_git": true,
+      "tracked_diff": ""
+    },
+    {
+      "key": "necro",
+      "repetition": "build-b",
+      "file_count": 40,
+      "sha256": "3761f05593604756b9290d59895d2c4ef256c1c51e5ec32dcabc5c0ea8811987",
+      "dictionary_sha256": "3fb20ffd323e53ef58c2359e5490466ad69b135fc563e1b3299a58d1688ec7cb",
+      "required_log_markers_present": true,
+      "failure_markers": [],
+      "member_set_matches_pinned_git_and_author_sources": true,
+      "payload_unchanged_from_author_zip_and_git": true,
+      "tracked_diff": ""
+    }
+  ]
+}

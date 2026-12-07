@@ -1,0 +1,19 @@
+$ ['git', 'init', '--bare', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/upstream.git']
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: will change to "main" in Git 3.0. To configure the initial branch name
+hint: to use in all of your new repositories, which will suppress this warning,
+hint: call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+hint:
+hint: Disable this message with "git config set advice.defaultBranchName false"
+Initialized empty Git repository in /workspace/scratch/1a6d74ded98a/vp41-candidates/source/upstream.git/
+$ ['git', '-C', '/workspace/scratch/1a6d74ded98a/vp41-candidates/source/upstream.git', 'fetch', '--depth=1', 'https://github.com/Suor/battle-brothers-mods.git', 'refs/tags/druid-0.5.2:refs/tags/druid-0.5.2', 'refs/tags/necro-0.5.2:refs/tags/necro-0.5.2']
+From https://github.com/Suor/battle-brothers-mods
+ * [new tag]         druid-0.5.2 -> druid-0.5.2
+ * [new tag]         necro-0.5.2 -> necro-0.5.2

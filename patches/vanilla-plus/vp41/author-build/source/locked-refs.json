@@ -1,0 +1,7 @@
+{
+  "repository": "https://github.com/Suor/battle-brothers-mods.git",
+  "refs": {
+    "druid-0.5.2": "3b19f145c721e21de33740586cc2eeb8d13ed368",
+    "necro-0.5.2": "b1e3905b20d0376315d86cedc14fa73c5bbf3432"
+  }
+}

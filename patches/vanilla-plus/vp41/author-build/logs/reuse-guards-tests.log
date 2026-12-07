@@ -1,0 +1,9 @@
+test_changed_binary_copy_is_rejected_before_execution (__main__.ReuseGuards.test_changed_binary_copy_is_rejected_before_execution) ... ok
+test_changed_source_copy_is_rejected (__main__.ReuseGuards.test_changed_source_copy_is_rejected) ... ok
+test_exact_cache_is_accepted (__main__.ReuseGuards.test_exact_cache_is_accepted) ... ok
+test_exact_members_and_same_count_substitution (__main__.ReuseGuards.test_exact_members_and_same_count_substitution) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.068s
+
+OK

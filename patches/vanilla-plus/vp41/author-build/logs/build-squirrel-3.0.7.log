@@ -1,0 +1,97 @@
+cwd: /workspace/scratch/1a6d74ded98a/vp41-candidates/toolchain/squirrel-3.0.7/SQUIRREL3
+command: make sq64
+cd squirrel; make sq64
+make[1]: Entering directory '/workspace/scratch/1a6d74ded98a/vp41-candidates/toolchain/squirrel-3.0.7/SQUIRREL3/squirrel'
+gcc -O2 -m64 -D_SQ64 -fno-exceptions -fno-rtti -Wall -fno-strict-aliasing -c sqapi.cpp sqbaselib.cpp sqfuncstate.cpp sqdebug.cpp sqlexer.cpp sqobject.cpp sqcompiler.cpp sqstate.cpp sqtable.cpp sqmem.cpp sqvm.cpp sqclass.cpp -I../include -I. -Iinclude 
+sqapi.cpp: In function ‘SQRESULT sq_setdelegate(HSQUIRRELVM, SQInteger)’:
+sqapi.cpp:894:25: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  894 |                         if(!_table(self)->SetDelegate(_table(mt))) return sq_throwerror(v, _SC("delagate cycle")); v->Pop();}
+      |                         ^~
+sqapi.cpp:894:116: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  894 |                         if(!_table(self)->SetDelegate(_table(mt))) return sq_throwerror(v, _SC("delagate cycle")); v->Pop();}
+      |                                                                                                                    ^
+In file included from sqobject.h:5,
+                 from sqpcheader.h:16,
+                 from sqapi.cpp:4:
+squtils.h: In instantiation of ‘void sqvector<T>::remove(SQUnsignedInteger) [with T = SQObjectPtr; SQUnsignedInteger = long long unsigned int]’:
+sqarray.h:83:17:   required from here
+   83 |                 _values.remove(idx);
+      |                 ~~~~~~~~~~~~~~^~~~~
+squtils.h:97:32: warning: ‘void* memmove(void*, const void*, size_t)’ writing to an object of type ‘struct SQObjectPtr’ with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+   97 |                         memmove(&_vals[idx], &_vals[idx+1], sizeof(T) * (_size - idx - 1));
+      |                         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sqobject.h:206:8: note: ‘struct SQObjectPtr’ declared here
+  206 | struct SQObjectPtr : public SQObject
+      |        ^~~~~~~~~~~
+In file included from sqobject.h:5,
+                 from sqpcheader.h:16,
+                 from sqbaselib.cpp:4:
+squtils.h: In instantiation of ‘void sqvector<T>::remove(SQUnsignedInteger) [with T = SQObjectPtr; SQUnsignedInteger = long long unsigned int]’:
+sqarray.h:83:17:   required from here
+   83 |                 _values.remove(idx);
+      |                 ~~~~~~~~~~~~~~^~~~~
+squtils.h:97:32: warning: ‘void* memmove(void*, const void*, size_t)’ writing to an object of type ‘struct SQObjectPtr’ with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+   97 |                         memmove(&_vals[idx], &_vals[idx+1], sizeof(T) * (_size - idx - 1));
+      |                         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sqobject.h:206:8: note: ‘struct SQObjectPtr’ declared here
+  206 | struct SQObjectPtr : public SQObject
+      |        ^~~~~~~~~~~
+In file included from sqobject.h:5,
+                 from sqpcheader.h:16,
+                 from sqobject.cpp:4:
+squtils.h: In instantiation of ‘void sqvector<T>::remove(SQUnsignedInteger) [with T = SQObjectPtr; SQUnsignedInteger = long long unsigned int]’:
+sqarray.h:83:17:   required from here
+   83 |                 _values.remove(idx);
+      |                 ~~~~~~~~~~~~~~^~~~~
+squtils.h:97:32: warning: ‘void* memmove(void*, const void*, size_t)’ writing to an object of type ‘struct SQObjectPtr’ with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+   97 |                         memmove(&_vals[idx], &_vals[idx+1], sizeof(T) * (_size - idx - 1));
+      |                         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sqobject.h:206:8: note: ‘struct SQObjectPtr’ declared here
+  206 | struct SQObjectPtr : public SQObject
+      |        ^~~~~~~~~~~
+In file included from sqobject.h:5,
+                 from sqpcheader.h:16,
+                 from sqstate.cpp:4:
+squtils.h: In instantiation of ‘void sqvector<T>::remove(SQUnsignedInteger) [with T = SQObjectPtr; SQUnsignedInteger = long long unsigned int]’:
+sqarray.h:83:17:   required from here
+   83 |                 _values.remove(idx);
+      |                 ~~~~~~~~~~~~~~^~~~~
+squtils.h:97:32: warning: ‘void* memmove(void*, const void*, size_t)’ writing to an object of type ‘struct SQObjectPtr’ with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+   97 |                         memmove(&_vals[idx], &_vals[idx+1], sizeof(T) * (_size - idx - 1));
+      |                         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sqobject.h:206:8: note: ‘struct SQObjectPtr’ declared here
+  206 | struct SQObjectPtr : public SQObject
+      |        ^~~~~~~~~~~
+In file included from sqobject.h:5,
+                 from sqpcheader.h:16,
+                 from sqvm.cpp:4:
+squtils.h: In instantiation of ‘void sqvector<T>::remove(SQUnsignedInteger) [with T = SQObjectPtr; SQUnsignedInteger = long long unsigned int]’:
+sqarray.h:83:17:   required from here
+   83 |                 _values.remove(idx);
+      |                 ~~~~~~~~~~~~~~^~~~~
+squtils.h:97:32: warning: ‘void* memmove(void*, const void*, size_t)’ writing to an object of type ‘struct SQObjectPtr’ with no trivial copy-assignment; use copy-assignment or copy-initialization instead [-Wclass-memaccess]
+   97 |                         memmove(&_vals[idx], &_vals[idx+1], sizeof(T) * (_size - idx - 1));
+      |                         ~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+sqobject.h:206:8: note: ‘struct SQObjectPtr’ declared here
+  206 | struct SQObjectPtr : public SQObject
+      |        ^~~~~~~~~~~
+ar rc ../lib/libsquirrel.a *.o
+rm *.o
+make[1]: Leaving directory '/workspace/scratch/1a6d74ded98a/vp41-candidates/toolchain/squirrel-3.0.7/SQUIRREL3/squirrel'
+cd sqstdlib; make sq64
+make[1]: Entering directory '/workspace/scratch/1a6d74ded98a/vp41-candidates/toolchain/squirrel-3.0.7/SQUIRREL3/sqstdlib'
+gcc -O2 -m64 -fno-exceptions -D_SQ64 -fno-rtti -Wall -fno-strict-aliasing -c sqstdblob.cpp sqstdio.cpp sqstdstream.cpp sqstdmath.cpp sqstdsystem.cpp sqstdstring.cpp sqstdaux.cpp sqstdrex.cpp -I../include -I. -Iinclude
+sqstdblob.cpp: In function ‘SQInteger _g_blob_castf2i(HSQUIRRELVM)’:
+sqstdblob.cpp:194:23: warning: array subscript ‘SQInteger {aka long long int}[0]’ is partly outside array bounds of ‘SQFloat [1]’ {aka ‘float [1]’} [-Warray-bounds=]
+  194 |         sq_pushinteger(v,*((SQInteger *)&f));
+      |         ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+sqstdblob.cpp:192:17: note: object ‘f’ of size 4
+  192 |         SQFloat f;
+      |                 ^
+ar rc ../lib/libsqstdlib.a *.o
+rm *.o
+make[1]: Leaving directory '/workspace/scratch/1a6d74ded98a/vp41-candidates/toolchain/squirrel-3.0.7/SQUIRREL3/sqstdlib'
+cd sq; make sq64
+make[1]: Entering directory '/workspace/scratch/1a6d74ded98a/vp41-candidates/toolchain/squirrel-3.0.7/SQUIRREL3/sq'
+g++ -O2 -m64 -fno-exceptions -fno-rtti -D_SQ64 -o ../bin/sq sq.c -I../include -I. -I../sqlibs -L../lib  -lsquirrel -lsqstdlib
+make[1]: Leaving directory '/workspace/scratch/1a6d74ded98a/vp41-candidates/toolchain/squirrel-3.0.7/SQUIRREL3/sq'

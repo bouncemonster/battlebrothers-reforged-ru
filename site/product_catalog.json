@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-07",
+  "checked_on": "2026-12-08",
   "translation_order": [
     "original_dlc",
     "reforged",
@@ -598,7 +598,7 @@
       }
     },
     "legends": {
-      "name": "Legends RU",
+      "name": "Legends · Vanilla+",
       "kind": "standalone_translation",
       "page": "/mods/legends/",
       "guide": "/guides/legends/",
@@ -609,46 +609,37 @@
         "content_dlc": "all",
         "upstream": {
           "name": "Legends",
-          "version": "19.4.23",
-          "assets_version": "19.4.23",
-          "tag": "19.4.23",
-          "commit": "5bfcfb378d6082a76080fef338fc7cd3ab678361",
-          "release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/19.4.23",
+          "version": "20.0.2",
+          "assets_version": "20.0.0",
+          "tag": "20.0.2",
+          "commit": "792a7d054fb8389c2ec563861f3e7f236ebdf4c2",
+          "release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.2",
+          "assets_release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.0",
           "installation_guide_url": "https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide",
-          "registration_source_url": "https://github.com/Battle-Brothers-Legends/Legends-public/blob/19.4.23/scripts/%21mods_preload/register_legends.nut",
-          "release_metadata_url": "https://api.github.com/repos/Battle-Brothers-Legends/Legends-public/releases/440843555",
+          "published_at_utc": "2026-12-07T13:16:27Z",
+          "checked_on": "2026-12-08",
           "release_archive_hash_basis": "github_release_api_reported_digests",
           "required_release_archives": [
             {
-              "name": "mod_legends-19.4.23.zip",
-              "bytes": 5451084,
-              "sha256": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
-              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/19.4.23/mod_legends-19.4.23.zip"
+              "name": "mod_legends-20.0.2.zip",
+              "bytes": 8068292,
+              "sha256": "b149f2978d81c5fa4b1c11de52f43d2ea112fadbcb528b811659cb0b05cf6245",
+              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/20.0.2/mod_legends-20.0.2.zip"
             },
             {
-              "name": "mod_legends-assets-19.4.23.zip",
-              "bytes": 357981222,
-              "sha256": "fc5546becd1b7cc909a06e9b7db5b7262dc31ba5c70a7701dddf163e08da1473",
-              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/19.4.23/mod_legends-assets-19.4.23.zip"
+              "name": "mod_legends-assets-20.0.0.zip",
+              "bytes": 402474777,
+              "sha256": "8836ed56daa061f42cb91bc3092d48aae0a4f2b1468ef8ab6793981808f40459",
+              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/20.0.0/mod_legends-assets-20.0.0.zip"
             }
-          ],
-          "published_at_utc": "2026-11-10T20:20:00Z",
-          "checked_on": "2026-11-30"
+          ]
         }
       },
       "implementation": {
-        "type": "authored_runtime_with_credited_editorially_reviewed_references",
+        "type": "authored_partial_localization_and_selected_runtime_fixes",
         "legacy_russian_translation_required": false,
-        "item_text_reference_sources": {
-          "approved_by_reference_source": {
-            "Original471_delta_on_ZoG2.94": 11,
-            "ZoG2.94": 1041
-          },
-          "editorially_changed": 388,
-          "retained_after_review": 664,
-          "held": 0,
-          "documented_source_inconsistencies": 1
-        }
+        "current_deck_module": "0.2.10",
+        "public_source_boundary": "Historical 19.x recipes remain available; the current local game/translation archives are not published by this documentation change."
       },
       "installation": {
         "separate_profile": true,
@@ -686,19 +677,11 @@
         ]
       },
       "publication": {
-        "state": "private_test_candidate",
+        "state": "private_installed_partial_localization",
         "public_release": null,
         "own_install_package_available": false,
         "upstream_distribution_approval_complete": false,
         "upstream_distribution_policy_url": "https://www.nexusmods.com/battlebrothers/mods/60",
-        "source_fix": {
-          "kind": "authored_item_tooltip_projection_and_private_build_recipe",
-          "candidate": "031",
-          "module_version": "0.1.30",
-          "repository_path": "patches/legends/item-tooltips/",
-          "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/item-tooltips",
-          "install_archive_published": false
-        },
         "historical_source_fix_026": {
           "kind": "authored_display_patch_and_recipe",
           "candidate": "026",
@@ -738,786 +721,107 @@
           "repository_path": "patches/legends/background-tooltips/",
           "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/background-tooltips",
           "install_archive_published": false
-        }
+        },
+        "historical_source_fix_031": {
+          "kind": "authored_item_tooltip_projection_and_private_build_recipe",
+          "candidate": "031",
+          "module_version": "0.1.30",
+          "repository_path": "patches/legends/item-tooltips/",
+          "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/item-tooltips",
+          "install_archive_published": false
+        },
+        "current_delivery_note": "/mods/legends/"
       },
       "coverage": {
-        "scope": "private_reviewed_translation_sections",
+        "scope": "Legends 20.0.2 / RU 20.011",
         "full_corpus_accepted": false,
-        "historical_text_entries_361": {
-          "settings_text_entries": 108,
-          "melee_equipment_text_entries": 21
+        "whole_profile": {
+          "percent": null,
+          "numerator": null,
+          "denominator": null,
+          "status": "not_measured_for_complete_current_profile",
+          "complete": false
         },
-        "historical_candidate_004": {
-          "distinct_source_positions": 410,
-          "additional_positions_from_003": 256
-        },
-        "perk_catalog_029": {
-          "source_fields": 749,
-          "names": 371,
-          "descriptions": 378,
-          "group_names": 118,
-          "catalog_fields": 867,
-          "category_headings": 8,
-          "registrations": 375,
-          "distinct_ids": 368,
-          "registered_display_fields": 750,
-          "early_template_slots": 100,
-          "full_game_denominator": null
-        },
-        "background_tooltip_030": {
-          "group_fragment_slots": 194,
-          "group_owners": 112,
-          "distinct_source_texts": 188,
-          "direct_slots": 151,
-          "conditional_slots": 43,
-          "modifier_labels": 33,
-          "background_types": 18,
-          "heading_components": 3,
-          "list_prefix_slots": 5,
-          "empty_list_prefix_slots": 1,
-          "full_game_denominator": null
-        },
-        "item_tooltip_031": {
-          "item_tooltip_fields": 1052,
-          "item_classes": 584,
-          "name_fields": 584,
-          "description_fields": 468,
-          "full_game_denominator": null
-        }
+        "measured_subsets": [
+          {
+            "name": "Выбранные прямые названия и описания отрядов",
+            "translated": 77,
+            "total": 77,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Выбранные динамические цели контрактов",
+            "translated": 46,
+            "total": 46,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Производители выбранных подписей карты в RU010",
+            "translated": 26,
+            "total": 26,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Пять выбранных собственных событий Legends о кузнецах",
+            "translated": 66,
+            "total": 66,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Связанные общие сообщения и награды выбранных событий",
+            "translated": 7,
+            "total": 7,
+            "unit": "инвентаризированная позиция исходника"
+          }
+        ]
       },
       "runtime": {
         "game_accepted": false,
-        "install_update_rollback_accepted": true,
-        "verification_status": "installed029_scoped_perk_runtime_verified",
-        "display_fix": {
-          "scope": "commander_tent_subtitle_display_only",
-          "verification_status": "native_commander_1920x1080_verified",
-          "native_verified": true,
-          "commander_subtitle_clipped": false,
-          "browser_comparison": {
-            "engine": "Chromium",
-            "scope": "header_fixture_baseline_025_and_candidate_026",
-            "viewports": [
-              "1280x800",
-              "1920x1080"
-            ],
-            "guards_passed": 32,
-            "guards_total": 32,
-            "baseline_text_width_px": 810.59375,
-            "candidate_text_width_px": 632.078125,
-            "native_473_clipping_reproduced": false,
-            "native_coherent_verified": false
-          },
-          "verified_viewports": [
-            "1920x1080"
-          ],
-          "not_exercised_viewports": [
-            "1280x800"
-          ],
-          "native_evidence": "native_run_482"
-        },
+        "install_update_rollback_accepted": false,
+        "verification_status": "activation_source_review_startup_menu_normal_exit_accepted_full_game_not_accepted",
+        "private_candidate_installed_in_game": true,
+        "installed_candidate": "20.011",
+        "pending_candidate": null,
         "delivery": {
-          "round": 487,
-          "module_version": "0.1.28",
-          "cycle": [
-            "Legends028",
-            "Legends029",
-            "Legends028",
-            "Legends029"
-          ],
-          "archive_count": 11,
-          "changed_archives": 1,
-          "unchanged_archives": 10,
-          "rollback_restored_exact_metadata": true,
-          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
-          "save_inventory_unchanged": true,
-          "desktop_shortcut_unchanged": true,
-          "old_inputs_unchanged": true,
-          "other_profiles_unchanged": true,
-          "launcher_profile_verification": true,
-          "schema": 1,
-          "platform": "SteamOS",
-          "candidate": "029",
+          "installed_candidate": "20.011",
+          "installed_module_version": "0.2.10",
+          "installed_module_sha256": "a1445afb88eaee6c808fc06deb52fcf5f968716336dc3fe1016b3f7536a3d2be",
+          "installed_at_utc": "2026-12-08T14:39:34.817234+00:00",
           "installed": true,
-          "installation_status": "installed",
-          "installed_candidate": "029",
-          "installed_module_version": "0.1.28",
-          "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "module_bytes": 171324,
-          "state": "installed_rollback_reinstall_verified",
-          "actual_delivery_verified": true,
-          "verified_at_utc": "2026-12-06T13:54:20Z",
-          "receipt_sha256": "8035df6deadfc8e34d67e6ed6c85e5ae9effd11f26ce7c617144722de7090f3e",
-          "native_game_verification_scope": "separate_session"
+          "activation_verified": true,
+          "current_version_full_rollback_cycle_claimed": false
         },
-        "native_run_482": {
-          "candidate": "026",
-          "module_version": "0.1.25",
-          "module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
-          "scope": "commander_tent_subtitle_1920x1080",
-          "verified_viewports": [
-            "1920x1080"
-          ],
-          "commander_subtitle_fully_visible": true,
-          "final_period_visible": true,
-          "commander_subtitle_clipped": false,
-          "independent_visual_review_passed": true,
-          "screenshot_sha256": "ba0ccb86bed1a2917a735a2ab382e6bedde15e07305766486699317b929e077d",
-          "native_game_launches": 2,
-          "primary_session": {
-            "requested_viewport": "1920x1080",
-            "actual_viewport": "1920x1080",
-            "completed": true,
-            "game_exit_code": 0,
-            "script_errors": 0,
-            "module_version_logged": true,
-            "saves_restored": true,
-            "source_save_unchanged": true,
-            "source_settings_unchanged": true
-          },
-          "additional_session": {
-            "requested_viewport": "1280x800",
-            "actual_viewport": "1920x1080",
-            "fullscreen": true,
-            "scope": "main_menu_only",
-            "requested_viewport_result": "NOT_EXERCISED",
-            "settings_changes_cancelled": true,
-            "game_exit_code": 0,
-            "script_errors": 0,
-            "source_save_unchanged": true,
-            "source_settings_unchanged": true
-          },
-          "not_exercised_viewports": [
-            "1280x800"
-          ],
-          "whole_game_accepted": false
-        },
-        "private_candidate_installed_in_game": false,
-        "native_run_484": {
-          "candidate": "027",
-          "module_version": "0.1.26",
-          "module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
-          "status": "completed_with_script_errors",
-          "verified": false,
-          "scope": "repair_workshop_column_headers_1920x1080",
-          "whole_game_accepted": false,
-          "run_started": true,
-          "completed": true,
-          "cold_load_verified": true,
-          "actual_viewport": "1920x1080",
-          "verified_visual_viewports": [
-            "1920x1080"
-          ],
-          "header_occurrences_verified": 4,
-          "header_occurrences_total": 4,
-          "repair_workshop_headers_accepted": true,
-          "coherent_headers_verified": true,
-          "independent_visual_review_passed": true,
-          "visual_review_sha256": "94b8b19458667cdc7104810ad9e7d4876771344904406af5cd2e0e27b7bf401c",
-          "frames": [
-            {
-              "dialog": "Repair",
-              "headers": [
-                "Запас",
-                "Ремонт"
-              ],
-              "all_target_headers_fully_visible": true,
-              "frame_sha256": "4451204757d57284b84230fc9439b94bf2a1e549b51e1f4084646abc984c0f2b",
-              "frame_receipt_sha256": "a48040e594e4e249cf3aaa9ddb9a15db00bd4d033201346e148304dad9e6efa4"
-            },
-            {
-              "dialog": "Workshop",
-              "headers": [
-                "Запас",
-                "Разбор"
-              ],
-              "all_target_headers_fully_visible": true,
-              "frame_sha256": "16e41dd2f6d372d704cbb51ddee16ce6b17c477e65e126a2817581d0b6b73356",
-              "frame_receipt_sha256": "4dcc4b194c9df20ebb76b5b78d4d045effef061b82654a642e3b916c6ead3b29"
-            }
-          ],
-          "runtime_clean": false,
-          "script_errors": 2,
-          "type_errors": 0,
-          "runtime_defects": [
-            {
-              "id": "repair_description_const_lookup",
-              "status": "open",
-              "category": "localization_script",
-              "function": "repairDescription",
-              "source": "bbru/legends/equipment_work.nut",
-              "line": 11,
-              "caller_line": 135,
-              "message": "the index 'Const' does not exist",
-              "occurrences": 2,
-              "trigger": "hovering_the_Repair_camp_tooltip",
-              "game_log_sha256": "208ab667c10c1e3293a30aeb33a8452327657dd8fb3cba9343cc479c5e8f7cc0",
-              "game_log_bytes": 93470
-            }
-          ],
-          "other_visual_defects": [
-            {
-              "scope": "existing_long_dialog_subtitles",
-              "dialogs": [
-                "Repair",
-                "Workshop"
-              ],
-              "count": 2,
-              "clipped_at_right_edge": true,
-              "status": "open"
-            }
-          ],
-          "game_exit_code": 0,
-          "native_completed_at_utc": "2026-12-06T11:40:56.455843Z",
-          "readback_at_utc": "2026-12-06T11:41:59.486678Z",
-          "session_result_sha256": "1be559eb9fd4000adb0463b6f643b15b43e9d5a924ceda11d89b4fa3e9e14ea7",
-          "operational_readback_sha256": "869a290aa8faac25fdbbe1367a6ab5566070abc0d5b27f8d1f21bedfbfe11747",
-          "observations_sha256": "9682ab8bd3ecb5054135983238dd6b892b808ab264fe3b0fe85f328367f0f358",
-          "game_log_sha256": "208ab667c10c1e3293a30aeb33a8452327657dd8fb3cba9343cc479c5e8f7cc0",
-          "logged_module_version": "0.1.26",
-          "saves_restored": true,
-          "source_save_unchanged": true,
-          "source_settings_unchanged": true,
-          "configuration_restored": true,
-          "no_owned_game_remaining": true,
-          "profiles_sha256_after_restore": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b"
-        },
-        "display_fix_evidence_candidate": "026",
-        "historical_delivery_484": {
-          "state": "installed_native_defect_open",
-          "installation_status": "installed",
-          "platform": "SteamOS",
-          "staged": true,
-          "staged_at_utc": "2026-12-06T10:10:48.066525Z",
-          "staged_module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
-          "staged_module_bytes": 244945,
-          "stage_readback_sha256_matches": true,
-          "installed": true,
-          "installed_candidate": "027",
-          "installed_module_version": "0.1.26",
-          "installed_module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
-          "native_run_started": true,
-          "round_complete": false,
-          "dependency_round": 483,
-          "stage_readback_pins_verified": 4,
-          "stage_readback_pins_total": 4,
-          "delivery_manifest_path": "patches/legends/repair-workshop-headings/delivery-manifest.json",
-          "installed_at_utc": "2026-12-06T11:20:24Z",
-          "install_update_rollback_cycle": [
-            "Legends026",
-            "Legends027",
-            "Legends026",
-            "Legends027"
-          ],
-          "rollback_restored_exact_metadata": true,
-          "archive_count": 11,
-          "changed_archives": 1,
-          "unchanged_archives": 10,
-          "launcher_profile_verification": true,
-          "save_inventory_unchanged": true,
-          "desktop_shortcut_unchanged": true,
-          "old_inputs_unchanged": true,
-          "other_profiles_unchanged": true,
-          "native_verified": false,
-          "delivery_receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
-          "profile_configuration_sha256_after_install": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b",
-          "predecessor_receipt_sha256": "e2afe455068e2b298c309bc1e3afd8617d0c5c07ad24dbe98cac96acc1a05448",
-          "predecessor_delivery_verified": true,
-          "ready_metadata": {
-            "observed_module_version": "0.1.26",
-            "payload_module_version": "0.1.26",
-            "matches_payload": true,
-            "repair_applied": true,
-            "repair_state": "applied",
-            "repair_attempted": true,
-            "repair_entered_transaction": true,
-            "previous_observed_module_version": "0.1.25",
-            "repair_exit_code": 0,
-            "repair_completed_at_utc": "2026-12-06T11:49:12Z",
-            "repair_readback_at_utc": "2026-12-06T11:50:38Z",
-            "repair_receipt_sha256": "f0a5091edb10f759cf0fb6e047be645c3bf32c2ad69fb5f7722bd07e1a10cf53",
-            "changed_fields": [
-              "module_version"
-            ],
-            "changed_bytes": 1,
-            "ready_before_sha256": "74616f732633b0f4e3073408cebb028d9ee1908a867a4e0d3b7482bcfd83e5e9",
-            "ready_after_sha256": "0377d64d18803cf962ec1a7be2b73e8c243139e4360ce6e7e387df8555849c47",
-            "historical_delivery_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
-            "historical_delivery_unchanged": true,
-            "payloads_unchanged": true,
-            "save_inventory_unchanged": true,
-            "launcher_verification_before_and_after": true,
-            "repair_game_run": false,
-            "previous_attempt": {
-              "state": "blocked_shared_lock",
-              "entered_transaction": false,
-              "exit_code": 1
-            }
-          },
-          "native_session_completed": true,
-          "native_visual_verified": true,
-          "cold_load_verified": true,
-          "runtime_clean": false,
-          "script_errors": 2,
-          "type_errors": 0,
-          "blocking_defect": "repair_description_const_lookup",
-          "native_evidence": "native_run_484",
-          "executed_updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715"
-        },
-        "native_run_486": {
-          "candidate": "028",
-          "module_version": "0.1.27",
-          "module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
-          "status": "functional_const_fix_verified_visual_acceptance_partial",
-          "scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
-          "verified": true,
-          "scoped_runtime_verified": true,
-          "functional_const_remediation_verified": true,
-          "run_started": true,
-          "completed": true,
-          "session_count": 1,
-          "session_duration_seconds": 364.08,
-          "native_started_at_utc": "2026-12-06T12:13:47.856291Z",
-          "native_completed_at_utc": "2026-12-06T12:19:51.338482Z",
-          "readback_at_utc": "2026-12-06T12:20:52.821508Z",
-          "cold_load_verified": true,
-          "actual_viewport": "1920x1080",
-          "verified_viewports": [
-            "1920x1080"
-          ],
-          "not_exercised_viewports": [
-            "1280x800"
-          ],
-          "scenario": "cold_load_existing_campaign_Repair_hover_Repair_and_Workshop_columns_normal_exit",
-          "translated_repair_description_rendered": true,
-          "repair_tooltip_title": "Ремонтная палатка *Базовая*",
-          "repair_tooltip_title_fully_visible": true,
-          "expected_full_prefix": "Палатка чинит снаряжение в запасе и на бойцах.",
-          "expected_full_prefix_fully_visible": false,
-          "header_occurrences_verified": 4,
-          "header_occurrences_total": 4,
-          "four_equipment_headers_preserved": true,
-          "visual_acceptance": "partial",
-          "full_tooltip_layout_accepted": false,
-          "independent_visual_review_completed": true,
-          "independent_visual_review_verdict": "PARTIAL_VISUAL_ACCEPTANCE",
-          "visual_review_sha256": "7cfb249969da69c26e87f971c63b23754219abbba060f6537bca84b64329f33e",
-          "visual_review_json_sha256": "b85deaf2f48ed71732fc213c1f511a601c62a46e5687ba1a8237cef82c314bf5",
-          "frames": [
-            {
-              "frame": "repair-headers.png",
-              "sha256": "6e25391458522d0118c11e33e8b2f9a66db47b1e5593c73441089e0b1f086488",
-              "bytes": 2647055,
-              "companion_json_sha256": "1b10cb6dc0351890bf0501402efb26e4ca8ebb1a811c10e0b1c126afe1395885",
-              "actual_viewport": "1920x1080",
-              "headers": [
-                "Запас",
-                "Ремонт"
-              ],
-              "all_target_headers_fully_visible": true
-            },
-            {
-              "frame": "repair-tooltip.png",
-              "sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe",
-              "bytes": 3114759,
-              "companion_json_sha256": "dfab21f3aa323c72a74dd041aa6f140699cb8211ebc96334edcdef203694a039",
-              "actual_viewport": "1920x1080",
-              "title_fully_visible": true,
-              "translated_description_rendered": true,
-              "full_sentence_fully_visible": false,
-              "full_tooltip_layout_accepted": false
-            },
-            {
-              "frame": "workshop-headers.png",
-              "sha256": "661392099de0c3e27420756395509a11eacc8632c1a40e8e8461f09f1a069fba",
-              "bytes": 2649804,
-              "companion_json_sha256": "44923e65016d9f0fb0fc6f769ea41861ef40282b8b04cff55f37e6ad02a57bae",
-              "actual_viewport": "1920x1080",
-              "headers": [
-                "Запас",
-                "Разбор"
-              ],
-              "all_target_headers_fully_visible": true
-            }
-          ],
-          "open_layout_defects": [
-            {
-              "id": "repair_tooltip_description_right_clipping",
-              "status": "open",
-              "scope": "Repair_tooltip_description",
-              "first_observed_round": 486,
-              "right_edge_clipping": true,
-              "full_first_sentence_visible": false,
-              "frame_sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe"
-            },
-            {
-              "id": "repair_tooltip_bottom_metrics_overlap",
-              "status": "open",
-              "scope": "Repair_tooltip_bottom_metric_rows",
-              "first_observed_round": 486,
-              "affected_rows": 3,
-              "labels_overlap_values": true,
-              "labels": [
-                "В очереди ремонта",
-                "До конца ремонта",
-                "Общий темп ремонта"
-              ]
-            },
-            {
-              "id": "existing_repair_workshop_long_subtitles",
-              "status": "open",
-              "scope": "existing_long_dialog_subtitles",
-              "first_observed_round": 484,
-              "dialogs": [
-                "Repair",
-                "Workshop"
-              ],
-              "count": 2,
-              "right_edge_clipping": true,
-              "changed_by_486": false
-            }
-          ],
-          "runtime_clean": true,
-          "script_errors": 0,
-          "type_errors": 0,
-          "game_exit_code": 0,
-          "module_version_logged": true,
-          "logged_module_version": "0.1.27",
-          "module_registration": "Modern Hooks registered Legends — русский перевод (mod_bbru_legends_ru) version 0.1.27",
-          "game_log_sha256": "1fbc45b889042ac26250f20f8dbe770aa3ac28cae92f80b1204b387085a774f6",
-          "game_log_bytes": 85177,
-          "session_result_sha256": "7faa15e09b7f877f0e3d4f9530d21ae5c37f2a62ff5614e7a0ae6fcc49918f74",
-          "operational_readback_sha256": "12e385a509fde5d90925d26536d5a167c3b1d8a989d19140f1815bebb4962b4d",
-          "observations_sha256": "b1ab46e09a453efa7f55590ce4ecac13669ce246c7834a16f259b110479c5683",
-          "executed_native_helper_sha256": "4e80ce472cc13fb3f064da41f5cf8caa175a753ba7bf72e40aaba95c84b26fdc",
-          "saves_restored": true,
-          "saves_restored_by_hash": true,
-          "source_save_unchanged": true,
-          "source_settings_unchanged": true,
-          "configuration_restored": true,
-          "configuration_existed_before": false,
-          "configuration_exists_after": false,
-          "no_owned_game_remaining": true,
-          "current_games_empty_at_readback": true,
-          "shared_and_installation_locks_free_at_readback": true,
-          "profiles_sha256_after_restore": "9ee54ef99781cdfc0781e85305fc0f1202057b2d4b7b4235b06044b6e10a262b",
-          "ready_sha256_after_restore": "6e4afaafa257cd013dadccd20d4cec12fac1db19edca83ea8f7ac690b69a0c67",
-          "installation_receipt_unchanged": true,
-          "whole_game_accepted": false,
-          "full_translation_coverage_measured": false
-        },
-        "scoped_runtime_verified": true,
-        "visual_acceptance": "029_menu_observed_perk_tree_hover_pending",
-        "full_tooltip_layout_accepted": false,
-        "open_layout_defects": [
-          {
-            "id": "repair_tooltip_description_right_clipping",
-            "status": "open",
-            "scope": "Repair_tooltip_description",
-            "first_observed_round": 486,
-            "right_edge_clipping": true,
-            "full_first_sentence_visible": false,
-            "frame_sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe"
-          },
-          {
-            "id": "repair_tooltip_bottom_metrics_overlap",
-            "status": "open",
-            "scope": "Repair_tooltip_bottom_metric_rows",
-            "first_observed_round": 486,
-            "affected_rows": 3,
-            "labels_overlap_values": true,
-            "labels": [
-              "В очереди ремонта",
-              "До конца ремонта",
-              "Общий темп ремонта"
-            ]
-          },
-          {
-            "id": "existing_repair_workshop_long_subtitles",
-            "status": "open",
-            "scope": "existing_long_dialog_subtitles",
-            "first_observed_round": 484,
-            "dialogs": [
-              "Repair",
-              "Workshop"
-            ],
-            "count": 2,
-            "right_edge_clipping": true,
-            "changed_by_486": false
-          }
-        ],
-        "historical_delivery_486": {
-          "round": 486,
-          "state": "installed_scoped_const_fix_verified_layout_backlog_open",
-          "installation_status": "installed",
-          "platform": "SteamOS",
-          "staged": true,
-          "installed": true,
-          "candidate": "028",
-          "module_version": "0.1.27",
-          "module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
-          "module_bytes": 244938,
-          "installed_candidate": "028",
-          "installed_module_version": "0.1.27",
-          "installed_module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
-          "stable_storage_id": "legends025",
-          "predecessor_metadata_repair_required": true,
-          "predecessor_metadata_repair_verified": true,
-          "predecessor_metadata_repair_receipt_sha256": "f0a5091edb10f759cf0fb6e047be645c3bf32c2ad69fb5f7722bd07e1a10cf53",
-          "required_ready_module_version": "0.1.26",
-          "required_ready_sha256": "0377d64d18803cf962ec1a7be2b73e8c243139e4360ce6e7e387df8555849c47",
-          "native_run_started": true,
-          "native_verified": true,
-          "round_complete": true,
-          "staged_at_utc": "2026-12-06T12:11:49.404879Z",
-          "staged_module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
-          "staged_module_bytes": 244938,
-          "stage_readback_sha256_matches": true,
-          "stage_receipt_sha256": "6f456ac2f3cfa9b60cbff53837e19e7d769fced7418dc5db7db3c9d107a8ef70",
-          "stage_readback_pins_verified": 7,
-          "stage_readback_pins_total": 7,
-          "previous_installed_candidate": "027",
-          "installed_at_utc": "2026-12-06T12:12:25.861580Z",
-          "readback_at_utc": "2026-12-06T12:13:15.172330Z",
-          "install_exit_code": 0,
-          "install_update_rollback_cycle": [
-            "Legends027",
-            "Legends028",
-            "Legends027",
-            "Legends028"
-          ],
-          "rollback_restored_exact_metadata": true,
-          "archive_count": 11,
-          "changed_archives": 1,
-          "unchanged_archives": 10,
-          "renamed_archive": {
-            "before": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
-            "after": "mod_bbru_legends_ru-19.4.23-0.1.27.zip"
-          },
-          "launcher_profile_verification": true,
-          "save_inventory_unchanged": true,
-          "desktop_shortcut_unchanged": true,
-          "old_inputs_unchanged": true,
-          "other_profiles_unchanged": true,
-          "delivery_receipt_sha256": "7e336e72c905eb9b5f91d207bdc872bee37a23ea9f0fea78429fc51df76f8e6f",
-          "delivery_receipt_bytes": 1676,
-          "execution_receipt_sha256": "f6e279fe2f8c5afc0951c5b86f911a802202ba5cc8729f4ed49a380820e1d8f3",
-          "readback_receipt_sha256": "f23acde9db2e03ad3c66f68990bcc863ad091fca4b315acce9279a5f84799b4f",
-          "profile_configuration_sha256_after_install": "9ee54ef99781cdfc0781e85305fc0f1202057b2d4b7b4235b06044b6e10a262b",
-          "predecessor_configuration_sha256": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b",
-          "predecessor_receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
-          "ready_metadata": {
-            "observed_module_version": "0.1.27",
-            "payload_module_version": "0.1.27",
-            "matches_payload": true,
-            "ready_sha256": "6e4afaafa257cd013dadccd20d4cec12fac1db19edca83ea8f7ac690b69a0c67",
-            "ready_bytes": 211,
-            "set_by_current_updater": true
-          },
-          "executed_updater_sha256": "c659f513681967511a1f0308f4bc580f4c796e658c5097d6af796b0fa2012a6e",
-          "delivery_inputs_sha256": "873307616148d28112de3c0d1acf24c8bdb9f42515026a662db69f0999bac590",
-          "delivery_manifest_path": "patches/legends/repair-description-const/delivery-manifest.json",
-          "native_receipt_pending": false,
-          "native_verification_scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
-          "scoped_runtime_verified": true,
-          "native_session_completed": true,
-          "cold_load_verified": true,
-          "runtime_clean": true,
-          "script_errors": 0,
-          "type_errors": 0,
-          "visual_acceptance": "partial",
-          "full_tooltip_layout_accepted": false,
-          "native_completed_at_utc": "2026-12-06T12:19:51.338482Z",
-          "native_readback_at_utc": "2026-12-06T12:20:52.821508Z",
-          "native_session_result_sha256": "7faa15e09b7f877f0e3d4f9530d21ae5c37f2a62ff5614e7a0ae6fcc49918f74",
-          "native_readback_sha256": "12e385a509fde5d90925d26536d5a167c3b1d8a989d19140f1815bebb4962b4d",
-          "native_observations_sha256": "b1ab46e09a453efa7f55590ce4ecac13669ce246c7834a16f259b110479c5683",
-          "native_game_log_sha256": "1fbc45b889042ac26250f20f8dbe770aa3ac28cae92f80b1204b387085a774f6",
-          "round_completion_scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
-          "whole_game_accepted": false
-        },
-        "native_run_487": {
-          "state": "completed",
-          "scope": "module_registration_catalog_initialization_and_one_menu_callback",
-          "module_version": "0.1.28",
-          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "source_fields_completed": 749,
-          "registered_fields_completed": 750,
-          "early_template_slots_completed": 100,
-          "menu_refreshes_observed": 1,
-          "unrecognized_producers": 0,
-          "unmatched_groups": 0,
-          "unknown_groups": 0,
-          "suffix_occurrences": 592,
-          "script_errors": 0,
-          "type_errors": 0,
+        "native_session": {
+          "activation_manifest_sha256": "b4f2f7df357cac28ab22810e44159d41246866312c900e44b4fbf9ce71565b12",
+          "current_profile_configuration_sha256": "f4b00467ade487ec5272cd41fead4864e4f04433a9cacbb458443a467ab0acfe",
+          "campaign_files_preserved_on_install": 3,
+          "native_session_finished_at_utc": "2026-12-08T14:48:21.678915+00:00",
           "normal_exit": true,
-          "exit_code": 0,
-          "owned_game_remaining": false,
-          "runtime_clean": true,
-          "post_session_restoration": true,
-          "save_inventory_restored": true,
-          "source_save_unchanged": true,
-          "source_settings_unchanged": true,
-          "ended_at_utc": "2026-12-06T14:06:57.988827+00:00",
-          "session_result_sha256": "455e3beb07e5c0c084981f477939c2df9d9c136d6fe425f09313fcbebcaf9660",
-          "visual_verification": {
-            "status": "partial",
-            "viewport": "1920x1080",
-            "confirmed": [
-              "main_menu_029_version_0.1.28",
-              "main_menu_749_118_counter"
-            ],
-            "campaign_load_reached": false,
-            "perk_tree_observed": false,
-            "perk_tooltip_hover_observed": false,
-            "reason": "display_power_save_pause_and_input_coordinate_scaling"
-          },
-          "full_game_accepted": false,
-          "additional_post_session_launcher_check": "not_run_shared_lock_busy",
-          "delivery_launcher_profile_verification": true,
-          "game_log_sha256": "1de5c8e31f4ba9b9f0fee3a5b485751f435b2084d38b701ccda8bea03988e86f",
-          "post_session_readback": {
-            "verified_at_utc": "2026-12-06T14:12:13Z",
-            "sha256": "ec093a914b316a732112dcb289099cdcc0601dadc7c645ffb9199aa3d74a8fa6",
-            "verified_pins": 6,
-            "installed_archive_members": 27,
-            "qa_instrumentation": false,
-            "restored_config_absence": true,
-            "owned_resources_remaining": false
-          },
-          "native_full_acceptance": false,
-          "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
-        },
-        "historical_delivery_487": {
-          "round": 487,
-          "module_version": "0.1.28",
-          "cycle": [
-            "Legends028",
-            "Legends029",
-            "Legends028",
-            "Legends029"
-          ],
-          "archive_count": 11,
-          "changed_archives": 1,
-          "unchanged_archives": 10,
-          "rollback_restored_exact_metadata": true,
-          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
-          "save_inventory_unchanged": true,
-          "desktop_shortcut_unchanged": true,
-          "old_inputs_unchanged": true,
-          "other_profiles_unchanged": true,
-          "launcher_profile_verification": true,
-          "schema": 1,
-          "platform": "SteamOS",
-          "candidate": "029",
-          "installed": true,
-          "installation_status": "installed",
-          "installed_candidate": "029",
-          "installed_module_version": "0.1.28",
-          "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "module_bytes": 171324,
-          "state": "installed_rollback_reinstall_verified",
-          "actual_delivery_verified": true,
-          "verified_at_utc": "2026-12-06T13:54:20Z",
-          "receipt_sha256": "8035df6deadfc8e34d67e6ed6c85e5ae9effd11f26ce7c617144722de7090f3e",
-          "native_game_verification_scope": "separate_session"
-        },
-        "historical_delivery_488": {
-          "round": 488,
-          "state": "pending",
-          "candidate": "030",
-          "installed": false,
-          "last_confirmed_installed_candidate": "029",
-          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938"
-        },
-        "installed_candidate": "029",
-        "installed_module_version": "0.1.28",
-        "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-        "pending_delivery_489": {
-          "round": 489,
-          "state": "pending",
-          "candidate": "031",
-          "installed": false,
-          "last_confirmed_installed_candidate": "029",
-          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "planned_cycle": [
-            "Legends029",
-            "Legends031",
-            "Legends029",
-            "Legends031"
-          ]
-        },
-        "pending_candidate": "031"
+          "native_session_status": "startup_menu_and_normal_exit_accepted",
+          "full_game_acceptance": false,
+          "native_scope": "main_menu_1920x1080_not_campaign_or_all_translation_paths",
+          "menu_observed_at_utc": "2026-12-08T14:46:26Z",
+          "menu_frame_sha256": "1ee2f09b13a42e015307ad60ea56838647074916796d6acd45a8f104236f9efd",
+          "game_log_sha256": "54f9c24d969f7017ec489b8278280c8bb925dc819e905e557c4d2ce32e2cec50",
+          "game_log_module_version": "0.2.10",
+          "saved_campaign_unchanged": true
+        }
       },
       "private_candidate": {
-        "revision": "031",
-        "module_version": "0.1.30",
-        "previous_candidate": "030",
+        "revision": "20.011",
+        "module_version": "0.2.10",
         "availability": "private",
-        "scope": "item_tooltip_titles_and_descriptions",
-        "verification_status": "built_vm_verified_native_pending",
-        "coverage": {
-          "item_tooltip_fields": 1052,
-          "item_classes": 584,
-          "name_fields": 584,
-          "description_fields": 468,
-          "full_game_denominator": null
-        },
+        "installed": true,
+        "scope": "Legends20 cumulative partial RU plus five blacksmith event chains and seven shared reward/dependency fields",
+        "verification_status": "activation_source_review_startup_menu_normal_exit_accepted_full_game_not_accepted",
         "build": {
-          "sha256": "527da94a6c61a52180b74dae1e2f17310236f15ca548c0ad589eebba65215819",
-          "bytes": 252530,
-          "archive_members": 31,
-          "unchanged_members": 28,
-          "base_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
-          "added_members": 2,
-          "changed_members": 1,
-          "module": "mod_bbru_legends_ru-19.4.23-0.1.30.zip"
+          "module": "mod_bbru_legends_ru-20.0.2-0.2.10.zip",
+          "bytes": 624981,
+          "sha256": "a1445afb88eaee6c808fc06deb52fcf5f968716336dc3fe1016b3f7536a3d2be"
         },
-        "vm_regression": {
-          "platform": "Windows",
-          "passed": true,
-          "compiled": 5,
-          "checks": 3566,
-          "receipt_sha256": "b7b3727450fd2bcef4d264a606adcdfa992162575f6f5da1057bec7236594548",
-          "executed_at_utc": "2026-12-06T15:40:13.217364+00:00"
-        },
-        "editorial_provenance": {
-          "approved_by_reference_source": {
-            "Original471_delta_on_ZoG2.94": 11,
-            "ZoG2.94": 1041
-          },
-          "editorially_changed": 388,
-          "retained_after_review": 664,
-          "held": 0,
-          "documented_source_inconsistencies": 1
-        },
-        "source_repository_path": "patches/legends/item-tooltips/",
-        "rollback_target": "029",
-        "installed": false,
-        "install_update_rollback_accepted": false,
-        "scoped_runtime_verified": false,
-        "native_game_verified": false,
-        "visual_acceptance": false,
+        "full_corpus_accepted": false,
         "game_acceptance_complete": false,
-        "whole_game_accepted": false,
-        "round_complete": false,
-        "delivery": {
-          "round": 489,
-          "state": "pending",
-          "candidate": "031",
-          "installed": false,
-          "last_confirmed_installed_candidate": "029",
-          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-          "planned_cycle": [
-            "Legends029",
-            "Legends031",
-            "Legends029",
-            "Legends031"
-          ]
-        }
+        "public_download": null
       },
       "historical_private_candidate_364": {
         "revision": "004",
@@ -2609,6 +1913,985 @@
           "last_confirmed_installed_candidate": "029",
           "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938"
         }
+      },
+      "historical_private_candidate_031": {
+        "revision": "031",
+        "module_version": "0.1.30",
+        "previous_candidate": "030",
+        "availability": "private",
+        "scope": "item_tooltip_titles_and_descriptions",
+        "verification_status": "built_vm_verified_native_pending",
+        "coverage": {
+          "item_tooltip_fields": 1052,
+          "item_classes": 584,
+          "name_fields": 584,
+          "description_fields": 468,
+          "full_game_denominator": null
+        },
+        "build": {
+          "sha256": "527da94a6c61a52180b74dae1e2f17310236f15ca548c0ad589eebba65215819",
+          "bytes": 252530,
+          "archive_members": 31,
+          "unchanged_members": 28,
+          "base_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
+          "added_members": 2,
+          "changed_members": 1,
+          "module": "mod_bbru_legends_ru-19.4.23-0.1.30.zip"
+        },
+        "vm_regression": {
+          "platform": "Windows",
+          "passed": true,
+          "compiled": 5,
+          "checks": 3566,
+          "receipt_sha256": "b7b3727450fd2bcef4d264a606adcdfa992162575f6f5da1057bec7236594548",
+          "executed_at_utc": "2026-12-06T15:40:13.217364+00:00"
+        },
+        "editorial_provenance": {
+          "approved_by_reference_source": {
+            "Original471_delta_on_ZoG2.94": 11,
+            "ZoG2.94": 1041
+          },
+          "editorially_changed": 388,
+          "retained_after_review": 664,
+          "held": 0,
+          "documented_source_inconsistencies": 1
+        },
+        "source_repository_path": "patches/legends/item-tooltips/",
+        "rollback_target": "029",
+        "installed": false,
+        "install_update_rollback_accepted": false,
+        "scoped_runtime_verified": false,
+        "native_game_verified": false,
+        "visual_acceptance": false,
+        "game_acceptance_complete": false,
+        "whole_game_accepted": false,
+        "round_complete": false,
+        "delivery": {
+          "round": 489,
+          "state": "pending",
+          "candidate": "031",
+          "installed": false,
+          "last_confirmed_installed_candidate": "029",
+          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "planned_cycle": [
+            "Legends029",
+            "Legends031",
+            "Legends029",
+            "Legends031"
+          ]
+        }
+      },
+      "historical_runtime_19_4_23": {
+        "game_accepted": false,
+        "install_update_rollback_accepted": true,
+        "verification_status": "installed029_scoped_perk_runtime_verified",
+        "display_fix": {
+          "scope": "commander_tent_subtitle_display_only",
+          "verification_status": "native_commander_1920x1080_verified",
+          "native_verified": true,
+          "commander_subtitle_clipped": false,
+          "browser_comparison": {
+            "engine": "Chromium",
+            "scope": "header_fixture_baseline_025_and_candidate_026",
+            "viewports": [
+              "1280x800",
+              "1920x1080"
+            ],
+            "guards_passed": 32,
+            "guards_total": 32,
+            "baseline_text_width_px": 810.59375,
+            "candidate_text_width_px": 632.078125,
+            "native_473_clipping_reproduced": false,
+            "native_coherent_verified": false
+          },
+          "verified_viewports": [
+            "1920x1080"
+          ],
+          "not_exercised_viewports": [
+            "1280x800"
+          ],
+          "native_evidence": "native_run_482"
+        },
+        "delivery": {
+          "round": 487,
+          "module_version": "0.1.28",
+          "cycle": [
+            "Legends028",
+            "Legends029",
+            "Legends028",
+            "Legends029"
+          ],
+          "archive_count": 11,
+          "changed_archives": 1,
+          "unchanged_archives": 10,
+          "rollback_restored_exact_metadata": true,
+          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+          "save_inventory_unchanged": true,
+          "desktop_shortcut_unchanged": true,
+          "old_inputs_unchanged": true,
+          "other_profiles_unchanged": true,
+          "launcher_profile_verification": true,
+          "schema": 1,
+          "platform": "SteamOS",
+          "candidate": "029",
+          "installed": true,
+          "installation_status": "installed",
+          "installed_candidate": "029",
+          "installed_module_version": "0.1.28",
+          "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "module_bytes": 171324,
+          "state": "installed_rollback_reinstall_verified",
+          "actual_delivery_verified": true,
+          "verified_at_utc": "2026-12-06T13:54:20Z",
+          "receipt_sha256": "8035df6deadfc8e34d67e6ed6c85e5ae9effd11f26ce7c617144722de7090f3e",
+          "native_game_verification_scope": "separate_session"
+        },
+        "native_run_482": {
+          "candidate": "026",
+          "module_version": "0.1.25",
+          "module_sha256": "ad0c75c0dd6dcfee439f05858f7386cd55c879d995f326267baeac3b27ee5188",
+          "scope": "commander_tent_subtitle_1920x1080",
+          "verified_viewports": [
+            "1920x1080"
+          ],
+          "commander_subtitle_fully_visible": true,
+          "final_period_visible": true,
+          "commander_subtitle_clipped": false,
+          "independent_visual_review_passed": true,
+          "screenshot_sha256": "ba0ccb86bed1a2917a735a2ab382e6bedde15e07305766486699317b929e077d",
+          "native_game_launches": 2,
+          "primary_session": {
+            "requested_viewport": "1920x1080",
+            "actual_viewport": "1920x1080",
+            "completed": true,
+            "game_exit_code": 0,
+            "script_errors": 0,
+            "module_version_logged": true,
+            "saves_restored": true,
+            "source_save_unchanged": true,
+            "source_settings_unchanged": true
+          },
+          "additional_session": {
+            "requested_viewport": "1280x800",
+            "actual_viewport": "1920x1080",
+            "fullscreen": true,
+            "scope": "main_menu_only",
+            "requested_viewport_result": "NOT_EXERCISED",
+            "settings_changes_cancelled": true,
+            "game_exit_code": 0,
+            "script_errors": 0,
+            "source_save_unchanged": true,
+            "source_settings_unchanged": true
+          },
+          "not_exercised_viewports": [
+            "1280x800"
+          ],
+          "whole_game_accepted": false
+        },
+        "private_candidate_installed_in_game": false,
+        "native_run_484": {
+          "candidate": "027",
+          "module_version": "0.1.26",
+          "module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+          "status": "completed_with_script_errors",
+          "verified": false,
+          "scope": "repair_workshop_column_headers_1920x1080",
+          "whole_game_accepted": false,
+          "run_started": true,
+          "completed": true,
+          "cold_load_verified": true,
+          "actual_viewport": "1920x1080",
+          "verified_visual_viewports": [
+            "1920x1080"
+          ],
+          "header_occurrences_verified": 4,
+          "header_occurrences_total": 4,
+          "repair_workshop_headers_accepted": true,
+          "coherent_headers_verified": true,
+          "independent_visual_review_passed": true,
+          "visual_review_sha256": "94b8b19458667cdc7104810ad9e7d4876771344904406af5cd2e0e27b7bf401c",
+          "frames": [
+            {
+              "dialog": "Repair",
+              "headers": [
+                "Запас",
+                "Ремонт"
+              ],
+              "all_target_headers_fully_visible": true,
+              "frame_sha256": "4451204757d57284b84230fc9439b94bf2a1e549b51e1f4084646abc984c0f2b",
+              "frame_receipt_sha256": "a48040e594e4e249cf3aaa9ddb9a15db00bd4d033201346e148304dad9e6efa4"
+            },
+            {
+              "dialog": "Workshop",
+              "headers": [
+                "Запас",
+                "Разбор"
+              ],
+              "all_target_headers_fully_visible": true,
+              "frame_sha256": "16e41dd2f6d372d704cbb51ddee16ce6b17c477e65e126a2817581d0b6b73356",
+              "frame_receipt_sha256": "4dcc4b194c9df20ebb76b5b78d4d045effef061b82654a642e3b916c6ead3b29"
+            }
+          ],
+          "runtime_clean": false,
+          "script_errors": 2,
+          "type_errors": 0,
+          "runtime_defects": [
+            {
+              "id": "repair_description_const_lookup",
+              "status": "open",
+              "category": "localization_script",
+              "function": "repairDescription",
+              "source": "bbru/legends/equipment_work.nut",
+              "line": 11,
+              "caller_line": 135,
+              "message": "the index 'Const' does not exist",
+              "occurrences": 2,
+              "trigger": "hovering_the_Repair_camp_tooltip",
+              "game_log_sha256": "208ab667c10c1e3293a30aeb33a8452327657dd8fb3cba9343cc479c5e8f7cc0",
+              "game_log_bytes": 93470
+            }
+          ],
+          "other_visual_defects": [
+            {
+              "scope": "existing_long_dialog_subtitles",
+              "dialogs": [
+                "Repair",
+                "Workshop"
+              ],
+              "count": 2,
+              "clipped_at_right_edge": true,
+              "status": "open"
+            }
+          ],
+          "game_exit_code": 0,
+          "native_completed_at_utc": "2026-12-06T11:40:56.455843Z",
+          "readback_at_utc": "2026-12-06T11:41:59.486678Z",
+          "session_result_sha256": "1be559eb9fd4000adb0463b6f643b15b43e9d5a924ceda11d89b4fa3e9e14ea7",
+          "operational_readback_sha256": "869a290aa8faac25fdbbe1367a6ab5566070abc0d5b27f8d1f21bedfbfe11747",
+          "observations_sha256": "9682ab8bd3ecb5054135983238dd6b892b808ab264fe3b0fe85f328367f0f358",
+          "game_log_sha256": "208ab667c10c1e3293a30aeb33a8452327657dd8fb3cba9343cc479c5e8f7cc0",
+          "logged_module_version": "0.1.26",
+          "saves_restored": true,
+          "source_save_unchanged": true,
+          "source_settings_unchanged": true,
+          "configuration_restored": true,
+          "no_owned_game_remaining": true,
+          "profiles_sha256_after_restore": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b"
+        },
+        "display_fix_evidence_candidate": "026",
+        "historical_delivery_484": {
+          "state": "installed_native_defect_open",
+          "installation_status": "installed",
+          "platform": "SteamOS",
+          "staged": true,
+          "staged_at_utc": "2026-12-06T10:10:48.066525Z",
+          "staged_module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+          "staged_module_bytes": 244945,
+          "stage_readback_sha256_matches": true,
+          "installed": true,
+          "installed_candidate": "027",
+          "installed_module_version": "0.1.26",
+          "installed_module_sha256": "4825d97fd142e32362d7793f0aaf69effbea0baec7e95adacf9f77d730ed0967",
+          "native_run_started": true,
+          "round_complete": false,
+          "dependency_round": 483,
+          "stage_readback_pins_verified": 4,
+          "stage_readback_pins_total": 4,
+          "delivery_manifest_path": "patches/legends/repair-workshop-headings/delivery-manifest.json",
+          "installed_at_utc": "2026-12-06T11:20:24Z",
+          "install_update_rollback_cycle": [
+            "Legends026",
+            "Legends027",
+            "Legends026",
+            "Legends027"
+          ],
+          "rollback_restored_exact_metadata": true,
+          "archive_count": 11,
+          "changed_archives": 1,
+          "unchanged_archives": 10,
+          "launcher_profile_verification": true,
+          "save_inventory_unchanged": true,
+          "desktop_shortcut_unchanged": true,
+          "old_inputs_unchanged": true,
+          "other_profiles_unchanged": true,
+          "native_verified": false,
+          "delivery_receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
+          "profile_configuration_sha256_after_install": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b",
+          "predecessor_receipt_sha256": "e2afe455068e2b298c309bc1e3afd8617d0c5c07ad24dbe98cac96acc1a05448",
+          "predecessor_delivery_verified": true,
+          "ready_metadata": {
+            "observed_module_version": "0.1.26",
+            "payload_module_version": "0.1.26",
+            "matches_payload": true,
+            "repair_applied": true,
+            "repair_state": "applied",
+            "repair_attempted": true,
+            "repair_entered_transaction": true,
+            "previous_observed_module_version": "0.1.25",
+            "repair_exit_code": 0,
+            "repair_completed_at_utc": "2026-12-06T11:49:12Z",
+            "repair_readback_at_utc": "2026-12-06T11:50:38Z",
+            "repair_receipt_sha256": "f0a5091edb10f759cf0fb6e047be645c3bf32c2ad69fb5f7722bd07e1a10cf53",
+            "changed_fields": [
+              "module_version"
+            ],
+            "changed_bytes": 1,
+            "ready_before_sha256": "74616f732633b0f4e3073408cebb028d9ee1908a867a4e0d3b7482bcfd83e5e9",
+            "ready_after_sha256": "0377d64d18803cf962ec1a7be2b73e8c243139e4360ce6e7e387df8555849c47",
+            "historical_delivery_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
+            "historical_delivery_unchanged": true,
+            "payloads_unchanged": true,
+            "save_inventory_unchanged": true,
+            "launcher_verification_before_and_after": true,
+            "repair_game_run": false,
+            "previous_attempt": {
+              "state": "blocked_shared_lock",
+              "entered_transaction": false,
+              "exit_code": 1
+            }
+          },
+          "native_session_completed": true,
+          "native_visual_verified": true,
+          "cold_load_verified": true,
+          "runtime_clean": false,
+          "script_errors": 2,
+          "type_errors": 0,
+          "blocking_defect": "repair_description_const_lookup",
+          "native_evidence": "native_run_484",
+          "executed_updater_sha256": "19b767a3dfdc1295102b656a6b993522abff3f85137c22b668d29607b1d01715"
+        },
+        "native_run_486": {
+          "candidate": "028",
+          "module_version": "0.1.27",
+          "module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+          "status": "functional_const_fix_verified_visual_acceptance_partial",
+          "scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
+          "verified": true,
+          "scoped_runtime_verified": true,
+          "functional_const_remediation_verified": true,
+          "run_started": true,
+          "completed": true,
+          "session_count": 1,
+          "session_duration_seconds": 364.08,
+          "native_started_at_utc": "2026-12-06T12:13:47.856291Z",
+          "native_completed_at_utc": "2026-12-06T12:19:51.338482Z",
+          "readback_at_utc": "2026-12-06T12:20:52.821508Z",
+          "cold_load_verified": true,
+          "actual_viewport": "1920x1080",
+          "verified_viewports": [
+            "1920x1080"
+          ],
+          "not_exercised_viewports": [
+            "1280x800"
+          ],
+          "scenario": "cold_load_existing_campaign_Repair_hover_Repair_and_Workshop_columns_normal_exit",
+          "translated_repair_description_rendered": true,
+          "repair_tooltip_title": "Ремонтная палатка *Базовая*",
+          "repair_tooltip_title_fully_visible": true,
+          "expected_full_prefix": "Палатка чинит снаряжение в запасе и на бойцах.",
+          "expected_full_prefix_fully_visible": false,
+          "header_occurrences_verified": 4,
+          "header_occurrences_total": 4,
+          "four_equipment_headers_preserved": true,
+          "visual_acceptance": "partial",
+          "full_tooltip_layout_accepted": false,
+          "independent_visual_review_completed": true,
+          "independent_visual_review_verdict": "PARTIAL_VISUAL_ACCEPTANCE",
+          "visual_review_sha256": "7cfb249969da69c26e87f971c63b23754219abbba060f6537bca84b64329f33e",
+          "visual_review_json_sha256": "b85deaf2f48ed71732fc213c1f511a601c62a46e5687ba1a8237cef82c314bf5",
+          "frames": [
+            {
+              "frame": "repair-headers.png",
+              "sha256": "6e25391458522d0118c11e33e8b2f9a66db47b1e5593c73441089e0b1f086488",
+              "bytes": 2647055,
+              "companion_json_sha256": "1b10cb6dc0351890bf0501402efb26e4ca8ebb1a811c10e0b1c126afe1395885",
+              "actual_viewport": "1920x1080",
+              "headers": [
+                "Запас",
+                "Ремонт"
+              ],
+              "all_target_headers_fully_visible": true
+            },
+            {
+              "frame": "repair-tooltip.png",
+              "sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe",
+              "bytes": 3114759,
+              "companion_json_sha256": "dfab21f3aa323c72a74dd041aa6f140699cb8211ebc96334edcdef203694a039",
+              "actual_viewport": "1920x1080",
+              "title_fully_visible": true,
+              "translated_description_rendered": true,
+              "full_sentence_fully_visible": false,
+              "full_tooltip_layout_accepted": false
+            },
+            {
+              "frame": "workshop-headers.png",
+              "sha256": "661392099de0c3e27420756395509a11eacc8632c1a40e8e8461f09f1a069fba",
+              "bytes": 2649804,
+              "companion_json_sha256": "44923e65016d9f0fb0fc6f769ea41861ef40282b8b04cff55f37e6ad02a57bae",
+              "actual_viewport": "1920x1080",
+              "headers": [
+                "Запас",
+                "Разбор"
+              ],
+              "all_target_headers_fully_visible": true
+            }
+          ],
+          "open_layout_defects": [
+            {
+              "id": "repair_tooltip_description_right_clipping",
+              "status": "open",
+              "scope": "Repair_tooltip_description",
+              "first_observed_round": 486,
+              "right_edge_clipping": true,
+              "full_first_sentence_visible": false,
+              "frame_sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe"
+            },
+            {
+              "id": "repair_tooltip_bottom_metrics_overlap",
+              "status": "open",
+              "scope": "Repair_tooltip_bottom_metric_rows",
+              "first_observed_round": 486,
+              "affected_rows": 3,
+              "labels_overlap_values": true,
+              "labels": [
+                "В очереди ремонта",
+                "До конца ремонта",
+                "Общий темп ремонта"
+              ]
+            },
+            {
+              "id": "existing_repair_workshop_long_subtitles",
+              "status": "open",
+              "scope": "existing_long_dialog_subtitles",
+              "first_observed_round": 484,
+              "dialogs": [
+                "Repair",
+                "Workshop"
+              ],
+              "count": 2,
+              "right_edge_clipping": true,
+              "changed_by_486": false
+            }
+          ],
+          "runtime_clean": true,
+          "script_errors": 0,
+          "type_errors": 0,
+          "game_exit_code": 0,
+          "module_version_logged": true,
+          "logged_module_version": "0.1.27",
+          "module_registration": "Modern Hooks registered Legends — русский перевод (mod_bbru_legends_ru) version 0.1.27",
+          "game_log_sha256": "1fbc45b889042ac26250f20f8dbe770aa3ac28cae92f80b1204b387085a774f6",
+          "game_log_bytes": 85177,
+          "session_result_sha256": "7faa15e09b7f877f0e3d4f9530d21ae5c37f2a62ff5614e7a0ae6fcc49918f74",
+          "operational_readback_sha256": "12e385a509fde5d90925d26536d5a167c3b1d8a989d19140f1815bebb4962b4d",
+          "observations_sha256": "b1ab46e09a453efa7f55590ce4ecac13669ce246c7834a16f259b110479c5683",
+          "executed_native_helper_sha256": "4e80ce472cc13fb3f064da41f5cf8caa175a753ba7bf72e40aaba95c84b26fdc",
+          "saves_restored": true,
+          "saves_restored_by_hash": true,
+          "source_save_unchanged": true,
+          "source_settings_unchanged": true,
+          "configuration_restored": true,
+          "configuration_existed_before": false,
+          "configuration_exists_after": false,
+          "no_owned_game_remaining": true,
+          "current_games_empty_at_readback": true,
+          "shared_and_installation_locks_free_at_readback": true,
+          "profiles_sha256_after_restore": "9ee54ef99781cdfc0781e85305fc0f1202057b2d4b7b4235b06044b6e10a262b",
+          "ready_sha256_after_restore": "6e4afaafa257cd013dadccd20d4cec12fac1db19edca83ea8f7ac690b69a0c67",
+          "installation_receipt_unchanged": true,
+          "whole_game_accepted": false,
+          "full_translation_coverage_measured": false
+        },
+        "scoped_runtime_verified": true,
+        "visual_acceptance": "029_menu_observed_perk_tree_hover_pending",
+        "full_tooltip_layout_accepted": false,
+        "open_layout_defects": [
+          {
+            "id": "repair_tooltip_description_right_clipping",
+            "status": "open",
+            "scope": "Repair_tooltip_description",
+            "first_observed_round": 486,
+            "right_edge_clipping": true,
+            "full_first_sentence_visible": false,
+            "frame_sha256": "a334d212920735de121782a09d1eeee7cadac45083f6e19a2f6951d333127cbe"
+          },
+          {
+            "id": "repair_tooltip_bottom_metrics_overlap",
+            "status": "open",
+            "scope": "Repair_tooltip_bottom_metric_rows",
+            "first_observed_round": 486,
+            "affected_rows": 3,
+            "labels_overlap_values": true,
+            "labels": [
+              "В очереди ремонта",
+              "До конца ремонта",
+              "Общий темп ремонта"
+            ]
+          },
+          {
+            "id": "existing_repair_workshop_long_subtitles",
+            "status": "open",
+            "scope": "existing_long_dialog_subtitles",
+            "first_observed_round": 484,
+            "dialogs": [
+              "Repair",
+              "Workshop"
+            ],
+            "count": 2,
+            "right_edge_clipping": true,
+            "changed_by_486": false
+          }
+        ],
+        "historical_delivery_486": {
+          "round": 486,
+          "state": "installed_scoped_const_fix_verified_layout_backlog_open",
+          "installation_status": "installed",
+          "platform": "SteamOS",
+          "staged": true,
+          "installed": true,
+          "candidate": "028",
+          "module_version": "0.1.27",
+          "module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+          "module_bytes": 244938,
+          "installed_candidate": "028",
+          "installed_module_version": "0.1.27",
+          "installed_module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+          "stable_storage_id": "legends025",
+          "predecessor_metadata_repair_required": true,
+          "predecessor_metadata_repair_verified": true,
+          "predecessor_metadata_repair_receipt_sha256": "f0a5091edb10f759cf0fb6e047be645c3bf32c2ad69fb5f7722bd07e1a10cf53",
+          "required_ready_module_version": "0.1.26",
+          "required_ready_sha256": "0377d64d18803cf962ec1a7be2b73e8c243139e4360ce6e7e387df8555849c47",
+          "native_run_started": true,
+          "native_verified": true,
+          "round_complete": true,
+          "staged_at_utc": "2026-12-06T12:11:49.404879Z",
+          "staged_module_sha256": "9391e5e0325c537fe063afda03405fecefe22aa0a2b03c07f2bc55bae8f89ddf",
+          "staged_module_bytes": 244938,
+          "stage_readback_sha256_matches": true,
+          "stage_receipt_sha256": "6f456ac2f3cfa9b60cbff53837e19e7d769fced7418dc5db7db3c9d107a8ef70",
+          "stage_readback_pins_verified": 7,
+          "stage_readback_pins_total": 7,
+          "previous_installed_candidate": "027",
+          "installed_at_utc": "2026-12-06T12:12:25.861580Z",
+          "readback_at_utc": "2026-12-06T12:13:15.172330Z",
+          "install_exit_code": 0,
+          "install_update_rollback_cycle": [
+            "Legends027",
+            "Legends028",
+            "Legends027",
+            "Legends028"
+          ],
+          "rollback_restored_exact_metadata": true,
+          "archive_count": 11,
+          "changed_archives": 1,
+          "unchanged_archives": 10,
+          "renamed_archive": {
+            "before": "mod_bbru_legends_ru-19.4.23-0.1.26.zip",
+            "after": "mod_bbru_legends_ru-19.4.23-0.1.27.zip"
+          },
+          "launcher_profile_verification": true,
+          "save_inventory_unchanged": true,
+          "desktop_shortcut_unchanged": true,
+          "old_inputs_unchanged": true,
+          "other_profiles_unchanged": true,
+          "delivery_receipt_sha256": "7e336e72c905eb9b5f91d207bdc872bee37a23ea9f0fea78429fc51df76f8e6f",
+          "delivery_receipt_bytes": 1676,
+          "execution_receipt_sha256": "f6e279fe2f8c5afc0951c5b86f911a802202ba5cc8729f4ed49a380820e1d8f3",
+          "readback_receipt_sha256": "f23acde9db2e03ad3c66f68990bcc863ad091fca4b315acce9279a5f84799b4f",
+          "profile_configuration_sha256_after_install": "9ee54ef99781cdfc0781e85305fc0f1202057b2d4b7b4235b06044b6e10a262b",
+          "predecessor_configuration_sha256": "60e87c314bfb3f9b3c2f79607e33c355c47828e286b10cc07e12fdd43151a98b",
+          "predecessor_receipt_sha256": "28a854745c8436d894d7faf85c3471f7cc4a7f9cb4c2fe928d3956297bcae145",
+          "ready_metadata": {
+            "observed_module_version": "0.1.27",
+            "payload_module_version": "0.1.27",
+            "matches_payload": true,
+            "ready_sha256": "6e4afaafa257cd013dadccd20d4cec12fac1db19edca83ea8f7ac690b69a0c67",
+            "ready_bytes": 211,
+            "set_by_current_updater": true
+          },
+          "executed_updater_sha256": "c659f513681967511a1f0308f4bc580f4c796e658c5097d6af796b0fa2012a6e",
+          "delivery_inputs_sha256": "873307616148d28112de3c0d1acf24c8bdb9f42515026a662db69f0999bac590",
+          "delivery_manifest_path": "patches/legends/repair-description-const/delivery-manifest.json",
+          "native_receipt_pending": false,
+          "native_verification_scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
+          "scoped_runtime_verified": true,
+          "native_session_completed": true,
+          "cold_load_verified": true,
+          "runtime_clean": true,
+          "script_errors": 0,
+          "type_errors": 0,
+          "visual_acceptance": "partial",
+          "full_tooltip_layout_accepted": false,
+          "native_completed_at_utc": "2026-12-06T12:19:51.338482Z",
+          "native_readback_at_utc": "2026-12-06T12:20:52.821508Z",
+          "native_session_result_sha256": "7faa15e09b7f877f0e3d4f9530d21ae5c37f2a62ff5614e7a0ae6fcc49918f74",
+          "native_readback_sha256": "12e385a509fde5d90925d26536d5a167c3b1d8a989d19140f1815bebb4962b4d",
+          "native_observations_sha256": "b1ab46e09a453efa7f55590ce4ecac13669ce246c7834a16f259b110479c5683",
+          "native_game_log_sha256": "1fbc45b889042ac26250f20f8dbe770aa3ac28cae92f80b1204b387085a774f6",
+          "round_completion_scope": "repairDescription_Const_exception_remediation_and_four_column_headers_1920x1080",
+          "whole_game_accepted": false
+        },
+        "native_run_487": {
+          "state": "completed",
+          "scope": "module_registration_catalog_initialization_and_one_menu_callback",
+          "module_version": "0.1.28",
+          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "source_fields_completed": 749,
+          "registered_fields_completed": 750,
+          "early_template_slots_completed": 100,
+          "menu_refreshes_observed": 1,
+          "unrecognized_producers": 0,
+          "unmatched_groups": 0,
+          "unknown_groups": 0,
+          "suffix_occurrences": 592,
+          "script_errors": 0,
+          "type_errors": 0,
+          "normal_exit": true,
+          "exit_code": 0,
+          "owned_game_remaining": false,
+          "runtime_clean": true,
+          "post_session_restoration": true,
+          "save_inventory_restored": true,
+          "source_save_unchanged": true,
+          "source_settings_unchanged": true,
+          "ended_at_utc": "2026-12-06T14:06:57.988827+00:00",
+          "session_result_sha256": "455e3beb07e5c0c084981f477939c2df9d9c136d6fe425f09313fcbebcaf9660",
+          "visual_verification": {
+            "status": "partial",
+            "viewport": "1920x1080",
+            "confirmed": [
+              "main_menu_029_version_0.1.28",
+              "main_menu_749_118_counter"
+            ],
+            "campaign_load_reached": false,
+            "perk_tree_observed": false,
+            "perk_tooltip_hover_observed": false,
+            "reason": "display_power_save_pause_and_input_coordinate_scaling"
+          },
+          "full_game_accepted": false,
+          "additional_post_session_launcher_check": "not_run_shared_lock_busy",
+          "delivery_launcher_profile_verification": true,
+          "game_log_sha256": "1de5c8e31f4ba9b9f0fee3a5b485751f435b2084d38b701ccda8bea03988e86f",
+          "post_session_readback": {
+            "verified_at_utc": "2026-12-06T14:12:13Z",
+            "sha256": "ec093a914b316a732112dcb289099cdcc0601dadc7c645ffb9199aa3d74a8fa6",
+            "verified_pins": 6,
+            "installed_archive_members": 27,
+            "qa_instrumentation": false,
+            "restored_config_absence": true,
+            "owned_resources_remaining": false
+          },
+          "native_full_acceptance": false,
+          "summary_sha256": "6a632096d4cb57d429d0553e2d6e0c8ee8498c717318b4daa429b065a3e0783e"
+        },
+        "historical_delivery_487": {
+          "round": 487,
+          "module_version": "0.1.28",
+          "cycle": [
+            "Legends028",
+            "Legends029",
+            "Legends028",
+            "Legends029"
+          ],
+          "archive_count": 11,
+          "changed_archives": 1,
+          "unchanged_archives": 10,
+          "rollback_restored_exact_metadata": true,
+          "profile_configuration_sha256": "4b001a3981d5c15750c2d85b548b6ab3828850e867f2fad2c54c67fd74dc9c00",
+          "save_inventory_unchanged": true,
+          "desktop_shortcut_unchanged": true,
+          "old_inputs_unchanged": true,
+          "other_profiles_unchanged": true,
+          "launcher_profile_verification": true,
+          "schema": 1,
+          "platform": "SteamOS",
+          "candidate": "029",
+          "installed": true,
+          "installation_status": "installed",
+          "installed_candidate": "029",
+          "installed_module_version": "0.1.28",
+          "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "module_bytes": 171324,
+          "state": "installed_rollback_reinstall_verified",
+          "actual_delivery_verified": true,
+          "verified_at_utc": "2026-12-06T13:54:20Z",
+          "receipt_sha256": "8035df6deadfc8e34d67e6ed6c85e5ae9effd11f26ce7c617144722de7090f3e",
+          "native_game_verification_scope": "separate_session"
+        },
+        "historical_delivery_488": {
+          "round": 488,
+          "state": "pending",
+          "candidate": "030",
+          "installed": false,
+          "last_confirmed_installed_candidate": "029",
+          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938"
+        },
+        "installed_candidate": "029",
+        "installed_module_version": "0.1.28",
+        "installed_module_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+        "pending_delivery_489": {
+          "round": 489,
+          "state": "pending",
+          "candidate": "031",
+          "installed": false,
+          "last_confirmed_installed_candidate": "029",
+          "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+          "planned_cycle": [
+            "Legends029",
+            "Legends031",
+            "Legends029",
+            "Legends031"
+          ]
+        },
+        "pending_candidate": "031"
+      },
+      "historical_coverage_19_4_23": {
+        "scope": "private_reviewed_translation_sections",
+        "full_corpus_accepted": false,
+        "historical_text_entries_361": {
+          "settings_text_entries": 108,
+          "melee_equipment_text_entries": 21
+        },
+        "historical_candidate_004": {
+          "distinct_source_positions": 410,
+          "additional_positions_from_003": 256
+        },
+        "perk_catalog_029": {
+          "source_fields": 749,
+          "names": 371,
+          "descriptions": 378,
+          "group_names": 118,
+          "catalog_fields": 867,
+          "category_headings": 8,
+          "registrations": 375,
+          "distinct_ids": 368,
+          "registered_display_fields": 750,
+          "early_template_slots": 100,
+          "full_game_denominator": null
+        },
+        "background_tooltip_030": {
+          "group_fragment_slots": 194,
+          "group_owners": 112,
+          "distinct_source_texts": 188,
+          "direct_slots": 151,
+          "conditional_slots": 43,
+          "modifier_labels": 33,
+          "background_types": 18,
+          "heading_components": 3,
+          "list_prefix_slots": 5,
+          "empty_list_prefix_slots": 1,
+          "full_game_denominator": null
+        },
+        "item_tooltip_031": {
+          "item_tooltip_fields": 1052,
+          "item_classes": 584,
+          "name_fields": 584,
+          "description_fields": 468,
+          "full_game_denominator": null
+        }
+      },
+      "historical_target_19_4_23": {
+        "game": "Battle Brothers",
+        "game_version": "1.5.2.3",
+        "game_source_version_constraint": ">=1.5.2-3,<1.5.3",
+        "content_dlc": "all",
+        "upstream": {
+          "name": "Legends",
+          "version": "19.4.23",
+          "assets_version": "19.4.23",
+          "tag": "19.4.23",
+          "commit": "5bfcfb378d6082a76080fef338fc7cd3ab678361",
+          "release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/19.4.23",
+          "installation_guide_url": "https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide",
+          "registration_source_url": "https://github.com/Battle-Brothers-Legends/Legends-public/blob/19.4.23/scripts/%21mods_preload/register_legends.nut",
+          "release_metadata_url": "https://api.github.com/repos/Battle-Brothers-Legends/Legends-public/releases/440843555",
+          "release_archive_hash_basis": "github_release_api_reported_digests",
+          "required_release_archives": [
+            {
+              "name": "mod_legends-19.4.23.zip",
+              "bytes": 5451084,
+              "sha256": "09b3e37aca302ca48656a6156f8ba366f52468c6f3d4fdaaa7c1520712eb35ca",
+              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/19.4.23/mod_legends-19.4.23.zip"
+            },
+            {
+              "name": "mod_legends-assets-19.4.23.zip",
+              "bytes": 357981222,
+              "sha256": "fc5546becd1b7cc909a06e9b7db5b7262dc31ba5c70a7701dddf163e08da1473",
+              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/19.4.23/mod_legends-assets-19.4.23.zip"
+            }
+          ],
+          "published_at_utc": "2026-11-10T20:20:00Z",
+          "checked_on": "2026-11-30"
+        }
+      },
+      "historical_implementation_031": {
+        "type": "authored_runtime_with_credited_editorially_reviewed_references",
+        "legacy_russian_translation_required": false,
+        "item_text_reference_sources": {
+          "approved_by_reference_source": {
+            "Original471_delta_on_ZoG2.94": 11,
+            "ZoG2.94": 1041
+          },
+          "editorially_changed": 388,
+          "retained_after_review": 664,
+          "held": 0,
+          "documented_source_inconsistencies": 1
+        }
+      },
+      "current_deck_release": {
+        "as_of": "2026-12-08",
+        "brand": "Battle Brothers · Vanilla+",
+        "profile": "Legends 20.0.2 · RU 20.011",
+        "upstream_core": "20.0.2",
+        "upstream_assets": "20.0.0",
+        "localization_release": "20.011",
+        "module_version": "0.2.10",
+        "installed": true,
+        "installed_at_utc": "2026-12-08T14:39:34.817234+00:00",
+        "module_sha256": "a1445afb88eaee6c808fc06deb52fcf5f968716336dc3fe1016b3f7536a3d2be",
+        "installed_patched_core_sha256": "b53a266970ce908eb5862ede02a3c52937fcbef7485844652c2dbb9bfb792306",
+        "public_localization_download": null,
+        "ru_coverage": {
+          "percent": null,
+          "numerator": null,
+          "denominator": null,
+          "status": "not_measured_for_complete_current_profile",
+          "complete": false
+        },
+        "source_scopes": [
+          {
+            "name": "Выбранные прямые названия и описания отрядов",
+            "translated": 77,
+            "total": 77,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Выбранные динамические цели контрактов",
+            "translated": 46,
+            "total": 46,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Производители выбранных подписей карты в RU010",
+            "translated": 26,
+            "total": 26,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Пять выбранных собственных событий Legends о кузнецах",
+            "translated": 66,
+            "total": 66,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Связанные общие сообщения и награды выбранных событий",
+            "translated": 7,
+            "total": 7,
+            "unit": "инвентаризированная позиция исходника"
+          }
+        ],
+        "limits": [
+          "Часть событий и подписей остаётся английской.",
+          "Счётчики относятся только к указанным срезам, не ко всему тексту Legends.",
+          "Проверка всех 26 подписей карты в игровом интерфейсе этой сводкой не подтверждается.",
+          "Кампании 19.x сохраняются в отдельном профиле и не переносятся в 20.x."
+        ],
+        "delivery_evidence": {
+          "activation_manifest_sha256": "b4f2f7df357cac28ab22810e44159d41246866312c900e44b4fbf9ce71565b12",
+          "current_profile_configuration_sha256": "f4b00467ade487ec5272cd41fead4864e4f04433a9cacbb458443a467ab0acfe",
+          "campaign_files_preserved_on_install": 3,
+          "native_session_finished_at_utc": "2026-12-08T14:48:21.678915+00:00",
+          "normal_exit": true,
+          "native_session_status": "startup_menu_and_normal_exit_accepted",
+          "full_game_acceptance": false,
+          "native_scope": "main_menu_1920x1080_not_campaign_or_all_translation_paths",
+          "menu_observed_at_utc": "2026-12-08T14:46:26Z",
+          "menu_frame_sha256": "1ee2f09b13a42e015307ad60ea56838647074916796d6acd45a8f104236f9efd",
+          "game_log_sha256": "54f9c24d969f7017ec489b8278280c8bb925dc819e905e557c4d2ce32e2cec50",
+          "game_log_module_version": "0.2.10",
+          "saved_campaign_unchanged": true
+        }
+      },
+      "historical_runtime_ru010": {
+        "game_accepted": false,
+        "install_update_rollback_accepted": false,
+        "verification_status": "activation_verified_targeted_native_session_exited_full_game_not_accepted",
+        "private_candidate_installed_in_game": true,
+        "installed_candidate": "20.010",
+        "pending_candidate": null,
+        "delivery": {
+          "installed_candidate": "20.010",
+          "installed_module_version": "0.2.9",
+          "installed_module_sha256": "7735a255497ac1b62f3ed1039a32c44649b9f54f75b1ccf16292c65446005c65",
+          "installed_at_utc": "2026-12-08T13:59:36.387550+00:00",
+          "installed": true,
+          "activation_verified": true,
+          "current_version_full_rollback_cycle_claimed": false
+        },
+        "native_session": {
+          "activation_manifest_sha256": "783fcecafa23527c79bf4b0d257f25f2f8f41dfb81c9cec282ab6872d2132a6c",
+          "current_profile_configuration_sha256": "9f7d71eaad0a41df02a6e693c5f526e3a91b7907571c83ffbba7a26d62af432c",
+          "native_session_finished_at_utc": "2026-12-08T14:07:55.614905+00:00",
+          "normal_exit": true,
+          "full_game_acceptance": false
+        }
+      },
+      "historical_current_deck_release_ru010": {
+        "as_of": "2026-12-08",
+        "brand": "Battle Brothers · Vanilla+",
+        "profile": "Legends 20.0.2 · RU 20.010",
+        "upstream_core": "20.0.2",
+        "upstream_assets": "20.0.0",
+        "localization_release": "20.010",
+        "module_version": "0.2.9",
+        "installed": true,
+        "installed_at_utc": "2026-12-08T13:59:36.387550+00:00",
+        "module_sha256": "7735a255497ac1b62f3ed1039a32c44649b9f54f75b1ccf16292c65446005c65",
+        "installed_patched_core_sha256": "fa14c4a3c996074e0d76d12906b44e566fa1a0a0d11b4e5bad65a858f6eab43c",
+        "public_localization_download": null,
+        "ru_coverage": {
+          "percent": null,
+          "numerator": null,
+          "denominator": null,
+          "status": "not_measured_for_complete_current_profile",
+          "complete": false
+        },
+        "source_scopes": [
+          {
+            "name": "Выбранные прямые названия и описания отрядов",
+            "translated": 77,
+            "total": 77,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Выбранные динамические цели контрактов",
+            "translated": 46,
+            "total": 46,
+            "unit": "инвентаризированная позиция исходника"
+          },
+          {
+            "name": "Производители выбранных подписей карты в RU010",
+            "translated": 26,
+            "total": 26,
+            "unit": "инвентаризированная позиция исходника"
+          }
+        ],
+        "limits": [
+          "Часть событий и подписей остаётся английской.",
+          "Счётчики относятся только к указанным срезам, не ко всему тексту Legends.",
+          "Проверка всех 26 подписей карты в игровом интерфейсе этой сводкой не подтверждается.",
+          "Кампании 19.x сохраняются в отдельном профиле и не переносятся в 20.x."
+        ],
+        "delivery_evidence": {
+          "activation_manifest_sha256": "783fcecafa23527c79bf4b0d257f25f2f8f41dfb81c9cec282ab6872d2132a6c",
+          "current_profile_configuration_sha256": "9f7d71eaad0a41df02a6e693c5f526e3a91b7907571c83ffbba7a26d62af432c",
+          "native_session_finished_at_utc": "2026-12-08T14:07:55.614905+00:00",
+          "normal_exit": true,
+          "full_game_acceptance": false
+        }
       }
     },
     "addon_fixes": {
@@ -2754,223 +3037,33 @@
       "kind": "addon_collection",
       "page": "/collections/vanilla-plus/",
       "base_profile": "original_dlc",
-      "state": "private_prepared_gameplay_expansion",
+      "state": "installed_private_profile_native_campaign_pending",
       "enabled_addons": [],
       "public_release": null,
       "private_profile": {
-        "base_candidate": 471,
-        "base_translation": "ZoG2.94",
-        "gameplay_mods": [
-          {
-            "name": "Camps and Artifacts",
-            "version": "3.6.1"
-          },
-          {
-            "name": "More Backgrounds and Events Updated",
-            "version": "0.9"
-          },
-          {
-            "name": "Starting Perks by Background",
-            "version": "2.6.2"
-          },
-          {
-            "name": "Hackflow’s Perks",
-            "version": "1.6.3"
-          },
-          {
-            "name": "Standout Enemies",
-            "version": "1.4.1"
-          },
-          {
-            "name": "Retinue Promotions",
-            "version": "1.3.0"
-          },
-          {
-            "name": "Accessory Companions fixed",
-            "version": "2.1"
-          },
-          {
-            "name": "Stronghold",
-            "version": "2.18.1",
-            "scoped_ru_fields": 225
-          }
-        ],
-        "xbe_ru": {
-          "version": "1.0.0",
-          "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
-          "bytes": 12202,
-          "new_unique_pairs": 57,
-          "source_records": 60,
-          "literal_pairs": 51,
-          "pattern_pairs": 6,
-          "baseline_pairs_preserved": 8,
-          "regression_cases": 65,
-          "locale_off_cases": 65,
-          "isolated_paired_assertions": 106,
-          "dependency_guard_scenarios": 6,
-          "builder_tests": 7,
-          "isolated_platforms": [
-            "Linux",
-            "Windows"
-          ],
-          "private_corpus_sha256": "ff01800ded67d1089e249ba65416b6dc574e7ccedd0730a8294416fa61ac4a49",
-          "regression_corpus_sha256": "37e8212e2e24d12279a239201d5cc2addcabd8fb997734c7577883a7ef62dd08"
-        },
-        "standout_fix": {
-          "version": "1.0.0",
-          "target_version": "1.4.1",
-          "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
-          "upstream_failure_reproduced": true,
-          "focused_scenarios": 5,
-          "focused_assertions": 62,
-          "focused_platform": "Linux",
-          "vendor_archive_modified": false,
-          "checks": [
-            "visible and hidden resisting actor",
-            "failed roll and non-resistant actor",
-            "RNG call count",
-            "existing Russian translation",
-            "other locale",
-            "Rosetta absent",
-            "wrong Standout version"
-          ]
-        },
         "revision": "VP5",
-        "state": "prepared_windows_verified_delivery_pending",
-        "installed": false,
-        "staged": false,
-        "native_verified": false,
-        "locale_complete": false,
-        "gameplay_mod_count": 8,
-        "framework_count": 5,
+        "installed": true,
+        "availability": "private",
+        "base": "Original471 / ZoG2.94",
         "archive_count": 16,
-        "own_additions": 3,
-        "build": {
-          "sha256": "9c67ffa6afaeec8a5f46c007df4c647356aac0a86069e9d7f3d48b58bbfb8bca",
-          "bytes": 16289468,
-          "archive_count": 16,
-          "gameplay_mod_count": 8,
-          "framework_count": 5,
-          "preserved_own_modules": 3,
-          "vp4_archives_byte_unchanged": 15,
-          "identical_exact_windows_builds": 2,
-          "receipt_sha256": "b4770c9585d6848b533356b0f5e196d106afd0134c401ca393810dc43321385a",
-          "source_builder_sha256": "3a3c31d340988eebf14ae29b3256383dd72bf8b1d7adb78bd6a38ec91518d84d"
+        "gameplay_addons": 8,
+        "libraries": 5,
+        "project_modules": 3,
+        "updated_libraries": {
+          "StdLib": "2.7",
+          "Rosetta": "0.5.1"
         },
-        "vm": {
-          "receipt_sha256": "e77df3e1fbd68a5211d0484cd11064ff876bf192ce8f2ca7595bdec947c3a725",
-          "runner_sha256": "f4205e9ee206d03ed7e3a3e2be0dc130b730d3d67d012105a79f8b5bac9292d6",
-          "sq_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
-          "harness_sha256": {
-            "harness.nut": "590883948334d52b190a5699b10db24c25c23e54c585498c8a1b5dfacf973f19",
-            "checks_xbe.nut": "c9f13ef4c4ac5f1940d641a7b603b15385461a06c66d3e66cc03dae76b963317",
-            "checks_vp4.nut": "43ece2c83fdc9ffb76294d816ff13417a51ab8528b226be04eec588ea39020c0",
-            "checks_curse.nut": "a6eb476f5b9837f29d6de59b540aff985685ec7759c66293b36a6922bb76743c"
-          },
-          "checks_pass": true,
-          "baseline_archive_count": 15,
-          "candidate_archive_count": 16,
-          "baseline_checks": 67,
-          "candidate_checks": 142,
-          "baseline_executed_sources": 190,
-          "candidate_executed_sources": 192,
-          "baseline_excludes_only": "mod_bbru_xbe_ru_1.0.0.zip",
-          "stderr_bytes": 0,
-          "loader_errors": 0,
-          "consumers": {
-            "hero_ui": {
-              "pass": true,
-              "stdout_sha256": "134b28a9de2a0974dcb27d46c36bc281690f9c914084d32ef6f9ed9aac4a2f56",
-              "stderr_bytes": 0
-            },
-            "sidebar": {
-              "pass": true,
-              "stdout_sha256": "95dff0fa1c0da2827f9d9fec8df0fdebbcb4b0d903d662389bf904cbe4b45934",
-              "stderr_bytes": 0
-            },
-            "hero_backend": {
-              "pass": true,
-              "stdout_sha256": "8633d57b2b1a2b8a94fd95f994f16e14d3521703cc82958617f6bc410558df20",
-              "stderr_bytes": 0
-            },
-            "faction_restore": {
-              "pass": true,
-              "stdout_sha256": "87a4d98d5b6f56be690c39e1d20f0687c227dd1ac78424986b95b334dcad3e6e",
-              "stderr_bytes": 0
-            }
-          },
-          "consumer_assertions": {
-            "faction_restore_candidate": 124,
-            "hero_backend_with_two_xbe_origins": 18,
-            "sidebar": 15
-          },
-          "synthetic_boundaries": [
-            "GameInfo, Time, Const enum/data and RNG",
-            "IO discovery/include and engine new/inherit",
-            "registered class prototypes, World/Tactical and DOM/SQ transports",
-            "MSU bootstrap narrowed to real registry/mod/settings/tooltips/keybinds; unrelated add-ons register sinks",
-            "Stronghold screen prototype loaded without native create/Coherent connection; JS registration is not browser execution order"
-          ]
+        "updated_addons": {
+          "Camps & Artifacts": "3.6.2",
+          "Accessory Companions": "2.2",
+          "Stronghold": "2.18.1",
+          "Retinue Promotions": "1.3.0"
         },
-        "stronghold": {
-          "added_members": 1,
-          "changed_members": 20,
-          "effective_members": 187,
-          "replaced_members": 19,
-          "source_members": 186,
-          "unchanged_members": 167,
-          "source_sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358",
-          "delta_sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0",
-          "delta_bytes": 65077,
-          "archive_sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e",
-          "archive_bytes": 10134359,
-          "staged": false,
-          "installed": false,
-          "native_verified": false,
-          "round_complete": false,
-          "locale_complete": false
-        },
-        "stronghold_translation": {
-          "total": 225,
-          "breakdown": {
-            "static_js_dictionary_leaves": 132,
-            "sidebar_tooltips_and_titles": 23,
-            "structure_display_fields": 49,
-            "dynamic_slot_value": 1,
-            "direct_ui_new_values": 12,
-            "sidebar_button_names": 8
-          },
-          "count_policy": "Selected translation entries/fields in the audited inventory; reused table values and repeated direct Level expression are not new direct translations. This is not a unique-phrase total or full-mod coverage percentage.",
-          "direct_ui_sites_before_sidebar": 17,
-          "direct_ui_reused_table_values": 4,
-          "direct_ui_repeated_value": 1,
-          "locale": "Russian at startup; restart required for a locale change",
-          "complete": false
-        },
-        "delivery": {
-          "staged": false,
-          "installed": false,
-          "native_game_verified": false,
-          "save_load_verified": false,
-          "round_complete": false,
-          "deck_writes": 0,
-          "last_confirmed_installed_profile": "VP1",
-          "last_confirmed_installed_base": "Original363",
-          "last_confirmed_legends": "029",
-          "legends031_delivery_first": true,
-          "resource_readback_at_utc": "2026-12-07T07:35:19Z",
-          "free_bytes": 13523349504,
-          "battle_brothers_installer_reserve_bytes": 21474836480,
-          "shortfall_before_payload_bytes": 7951486976,
-          "ssh_available_at_readback": true,
-          "current_game_lock_state": "not_rechecked_for_publication; acquire existing ownership and both locks before game work",
-          "mac_fresh_primary_connection_receipt": null,
-          "reason": "Battle Brothers installer reserve not met; existing profiles and QA donors preserved"
-        },
-        "source_repository_path": "patches/vanilla-plus/vp5/",
-        "roadmap_repository_path": "docs/VANILLA_PLUS_NEXT_GAMEPLAY.md",
-        "game_acceptance_complete": false,
-        "round_complete": false
+        "source_profile_configuration_sha256": "9f7d71eaad0a41df02a6e693c5f526e3a91b7907571c83ffbba7a26d62af432c",
+        "native_campaign_accepted": false,
+        "complete_ru": false,
+        "whole_profile_ru_percent": null,
+        "legacy_profile_preserved": "VP1"
       },
       "historical_private_profile_VP2": {
         "revision": "VP2",
@@ -2981,7 +3074,7 @@
         "localized_hint_rows": 96,
         "native_settlement_tooltip_verified": false
       },
-      "last_confirmed_installed_profile": "VP1",
+      "last_confirmed_installed_profile": "VP5",
       "historical_private_profile_VP3": {
         "revision": "VP3",
         "base_candidate": 471,
@@ -3214,8 +3307,224 @@
         "roadmap_repository_path": "docs/VANILLA_PLUS_NEXT_GAMEPLAY.md",
         "game_acceptance_complete": false,
         "round_complete": false
+      },
+      "historical_private_profile_recipe_vp5": {
+        "base_candidate": 471,
+        "base_translation": "ZoG2.94",
+        "gameplay_mods": [
+          {
+            "name": "Camps and Artifacts",
+            "version": "3.6.1"
+          },
+          {
+            "name": "More Backgrounds and Events Updated",
+            "version": "0.9"
+          },
+          {
+            "name": "Starting Perks by Background",
+            "version": "2.6.2"
+          },
+          {
+            "name": "Hackflow’s Perks",
+            "version": "1.6.3"
+          },
+          {
+            "name": "Standout Enemies",
+            "version": "1.4.1"
+          },
+          {
+            "name": "Retinue Promotions",
+            "version": "1.3.0"
+          },
+          {
+            "name": "Accessory Companions fixed",
+            "version": "2.1"
+          },
+          {
+            "name": "Stronghold",
+            "version": "2.18.1",
+            "scoped_ru_fields": 225
+          }
+        ],
+        "xbe_ru": {
+          "version": "1.0.0",
+          "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
+          "bytes": 12202,
+          "new_unique_pairs": 57,
+          "source_records": 60,
+          "literal_pairs": 51,
+          "pattern_pairs": 6,
+          "baseline_pairs_preserved": 8,
+          "regression_cases": 65,
+          "locale_off_cases": 65,
+          "isolated_paired_assertions": 106,
+          "dependency_guard_scenarios": 6,
+          "builder_tests": 7,
+          "isolated_platforms": [
+            "Linux",
+            "Windows"
+          ],
+          "private_corpus_sha256": "ff01800ded67d1089e249ba65416b6dc574e7ccedd0730a8294416fa61ac4a49",
+          "regression_corpus_sha256": "37e8212e2e24d12279a239201d5cc2addcabd8fb997734c7577883a7ef62dd08"
+        },
+        "standout_fix": {
+          "version": "1.0.0",
+          "target_version": "1.4.1",
+          "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+          "upstream_failure_reproduced": true,
+          "focused_scenarios": 5,
+          "focused_assertions": 62,
+          "focused_platform": "Linux",
+          "vendor_archive_modified": false,
+          "checks": [
+            "visible and hidden resisting actor",
+            "failed roll and non-resistant actor",
+            "RNG call count",
+            "existing Russian translation",
+            "other locale",
+            "Rosetta absent",
+            "wrong Standout version"
+          ]
+        },
+        "revision": "VP5",
+        "state": "prepared_windows_verified_delivery_pending",
+        "installed": false,
+        "staged": false,
+        "native_verified": false,
+        "locale_complete": false,
+        "gameplay_mod_count": 8,
+        "framework_count": 5,
+        "archive_count": 16,
+        "own_additions": 3,
+        "build": {
+          "sha256": "9c67ffa6afaeec8a5f46c007df4c647356aac0a86069e9d7f3d48b58bbfb8bca",
+          "bytes": 16289468,
+          "archive_count": 16,
+          "gameplay_mod_count": 8,
+          "framework_count": 5,
+          "preserved_own_modules": 3,
+          "vp4_archives_byte_unchanged": 15,
+          "identical_exact_windows_builds": 2,
+          "receipt_sha256": "b4770c9585d6848b533356b0f5e196d106afd0134c401ca393810dc43321385a",
+          "source_builder_sha256": "3a3c31d340988eebf14ae29b3256383dd72bf8b1d7adb78bd6a38ec91518d84d"
+        },
+        "vm": {
+          "receipt_sha256": "e77df3e1fbd68a5211d0484cd11064ff876bf192ce8f2ca7595bdec947c3a725",
+          "runner_sha256": "f4205e9ee206d03ed7e3a3e2be0dc130b730d3d67d012105a79f8b5bac9292d6",
+          "sq_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+          "harness_sha256": {
+            "harness.nut": "590883948334d52b190a5699b10db24c25c23e54c585498c8a1b5dfacf973f19",
+            "checks_xbe.nut": "c9f13ef4c4ac5f1940d641a7b603b15385461a06c66d3e66cc03dae76b963317",
+            "checks_vp4.nut": "43ece2c83fdc9ffb76294d816ff13417a51ab8528b226be04eec588ea39020c0",
+            "checks_curse.nut": "a6eb476f5b9837f29d6de59b540aff985685ec7759c66293b36a6922bb76743c"
+          },
+          "checks_pass": true,
+          "baseline_archive_count": 15,
+          "candidate_archive_count": 16,
+          "baseline_checks": 67,
+          "candidate_checks": 142,
+          "baseline_executed_sources": 190,
+          "candidate_executed_sources": 192,
+          "baseline_excludes_only": "mod_bbru_xbe_ru_1.0.0.zip",
+          "stderr_bytes": 0,
+          "loader_errors": 0,
+          "consumers": {
+            "hero_ui": {
+              "pass": true,
+              "stdout_sha256": "134b28a9de2a0974dcb27d46c36bc281690f9c914084d32ef6f9ed9aac4a2f56",
+              "stderr_bytes": 0
+            },
+            "sidebar": {
+              "pass": true,
+              "stdout_sha256": "95dff0fa1c0da2827f9d9fec8df0fdebbcb4b0d903d662389bf904cbe4b45934",
+              "stderr_bytes": 0
+            },
+            "hero_backend": {
+              "pass": true,
+              "stdout_sha256": "8633d57b2b1a2b8a94fd95f994f16e14d3521703cc82958617f6bc410558df20",
+              "stderr_bytes": 0
+            },
+            "faction_restore": {
+              "pass": true,
+              "stdout_sha256": "87a4d98d5b6f56be690c39e1d20f0687c227dd1ac78424986b95b334dcad3e6e",
+              "stderr_bytes": 0
+            }
+          },
+          "consumer_assertions": {
+            "faction_restore_candidate": 124,
+            "hero_backend_with_two_xbe_origins": 18,
+            "sidebar": 15
+          },
+          "synthetic_boundaries": [
+            "GameInfo, Time, Const enum/data and RNG",
+            "IO discovery/include and engine new/inherit",
+            "registered class prototypes, World/Tactical and DOM/SQ transports",
+            "MSU bootstrap narrowed to real registry/mod/settings/tooltips/keybinds; unrelated add-ons register sinks",
+            "Stronghold screen prototype loaded without native create/Coherent connection; JS registration is not browser execution order"
+          ]
+        },
+        "stronghold": {
+          "added_members": 1,
+          "changed_members": 20,
+          "effective_members": 187,
+          "replaced_members": 19,
+          "source_members": 186,
+          "unchanged_members": 167,
+          "source_sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358",
+          "delta_sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0",
+          "delta_bytes": 65077,
+          "archive_sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e",
+          "archive_bytes": 10134359,
+          "staged": false,
+          "installed": false,
+          "native_verified": false,
+          "round_complete": false,
+          "locale_complete": false
+        },
+        "stronghold_translation": {
+          "total": 225,
+          "breakdown": {
+            "static_js_dictionary_leaves": 132,
+            "sidebar_tooltips_and_titles": 23,
+            "structure_display_fields": 49,
+            "dynamic_slot_value": 1,
+            "direct_ui_new_values": 12,
+            "sidebar_button_names": 8
+          },
+          "count_policy": "Selected translation entries/fields in the audited inventory; reused table values and repeated direct Level expression are not new direct translations. This is not a unique-phrase total or full-mod coverage percentage.",
+          "direct_ui_sites_before_sidebar": 17,
+          "direct_ui_reused_table_values": 4,
+          "direct_ui_repeated_value": 1,
+          "locale": "Russian at startup; restart required for a locale change",
+          "complete": false
+        },
+        "delivery": {
+          "staged": false,
+          "installed": false,
+          "native_game_verified": false,
+          "save_load_verified": false,
+          "round_complete": false,
+          "deck_writes": 0,
+          "last_confirmed_installed_profile": "VP1",
+          "last_confirmed_installed_base": "Original363",
+          "last_confirmed_legends": "029",
+          "legends031_delivery_first": true,
+          "resource_readback_at_utc": "2026-12-07T07:35:19Z",
+          "free_bytes": 13523349504,
+          "battle_brothers_installer_reserve_bytes": 21474836480,
+          "shortfall_before_payload_bytes": 7951486976,
+          "ssh_available_at_readback": true,
+          "current_game_lock_state": "not_rechecked_for_publication; acquire existing ownership and both locks before game work",
+          "mac_fresh_primary_connection_receipt": null,
+          "reason": "Battle Brothers installer reserve not met; existing profiles and QA donors preserved"
+        },
+        "source_repository_path": "patches/vanilla-plus/vp5/",
+        "roadmap_repository_path": "docs/VANILLA_PLUS_NEXT_GAMEPLAY.md",
+        "game_acceptance_complete": false,
+        "round_complete": false
       }
     }
   },
-  "site_revision": 493
+  "site_revision": "vanillaplus-current-20261208",
+  "current_player_brand": "Battle Brothers · Vanilla+"
 }

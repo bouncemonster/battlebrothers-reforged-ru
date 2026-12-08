@@ -1,6 +1,6 @@
 {
-  "revision": 493,
-  "date": "2026-12-07",
+  "revision": "vanillaplus-current-20261208",
+  "date": "2026-12-08",
   "public_beta": {
     "profile": "reforged",
     "version": "0.9.3-52",
@@ -416,13 +416,13 @@
     }
   },
   "legends": {
-    "availability": "private_test_candidate",
+    "availability": "private_installed_partial_localization",
     "own_translation_from_english": false,
-    "selected_upstream_core": "19.4.23",
-    "selected_assets": "19.4.23",
+    "selected_upstream_core": "20.0.2",
+    "selected_assets": "20.0.0",
     "target_pinned": true,
-    "upstream_commit": "5bfcfb378d6082a76080fef338fc7cd3ab678361",
-    "upstream_release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/19.4.23",
+    "upstream_commit": "792a7d054fb8389c2ec563861f3e7f236ebdf4c2",
+    "upstream_release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.2",
     "public_download": null,
     "upstream_distribution_approval_complete": false,
     "upstream_distribution_policy_url": "https://www.nexusmods.com/battlebrothers/mods/60",
@@ -437,71 +437,20 @@
       "melee_equipment_text_entries": 21
     },
     "private_candidate": {
-      "revision": "031",
-      "module_version": "0.1.30",
-      "previous_candidate": "030",
+      "revision": "20.011",
+      "module_version": "0.2.10",
       "availability": "private",
-      "scope": "item_tooltip_titles_and_descriptions",
-      "verification_status": "built_vm_verified_native_pending",
-      "coverage": {
-        "item_tooltip_fields": 1052,
-        "item_classes": 584,
-        "name_fields": 584,
-        "description_fields": 468,
-        "full_game_denominator": null
-      },
+      "installed": true,
+      "scope": "Legends20 cumulative partial RU plus five blacksmith event chains and seven shared reward/dependency fields",
+      "verification_status": "activation_source_review_startup_menu_normal_exit_accepted_full_game_not_accepted",
       "build": {
-        "sha256": "527da94a6c61a52180b74dae1e2f17310236f15ca548c0ad589eebba65215819",
-        "bytes": 252530,
-        "archive_members": 31,
-        "unchanged_members": 28,
-        "base_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
-        "added_members": 2,
-        "changed_members": 1,
-        "module": "mod_bbru_legends_ru-19.4.23-0.1.30.zip"
+        "module": "mod_bbru_legends_ru-20.0.2-0.2.10.zip",
+        "bytes": 624981,
+        "sha256": "a1445afb88eaee6c808fc06deb52fcf5f968716336dc3fe1016b3f7536a3d2be"
       },
-      "vm_regression": {
-        "platform": "Windows",
-        "passed": true,
-        "compiled": 5,
-        "checks": 3566,
-        "receipt_sha256": "b7b3727450fd2bcef4d264a606adcdfa992162575f6f5da1057bec7236594548",
-        "executed_at_utc": "2026-12-06T15:40:13.217364+00:00"
-      },
-      "editorial_provenance": {
-        "approved_by_reference_source": {
-          "Original471_delta_on_ZoG2.94": 11,
-          "ZoG2.94": 1041
-        },
-        "editorially_changed": 388,
-        "retained_after_review": 664,
-        "held": 0,
-        "documented_source_inconsistencies": 1
-      },
-      "source_repository_path": "patches/legends/item-tooltips/",
-      "rollback_target": "029",
-      "installed": false,
-      "install_update_rollback_accepted": false,
-      "scoped_runtime_verified": false,
-      "native_game_verified": false,
-      "visual_acceptance": false,
+      "full_corpus_accepted": false,
       "game_acceptance_complete": false,
-      "whole_game_accepted": false,
-      "round_complete": false,
-      "delivery": {
-        "round": 489,
-        "state": "pending",
-        "candidate": "031",
-        "installed": false,
-        "last_confirmed_installed_candidate": "029",
-        "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
-        "planned_cycle": [
-          "Legends029",
-          "Legends031",
-          "Legends029",
-          "Legends031"
-        ]
-      }
+      "public_download": null
     },
     "historical_private_candidate_025": {
       "revision": "025",
@@ -1595,8 +1544,203 @@
       "held": 0,
       "documented_source_inconsistencies": 1
     },
-    "installed_candidate": "029",
-    "pending_candidate": "031"
+    "installed_candidate": "20.011",
+    "pending_candidate": null,
+    "historical_private_candidate_031": {
+      "revision": "031",
+      "module_version": "0.1.30",
+      "previous_candidate": "030",
+      "availability": "private",
+      "scope": "item_tooltip_titles_and_descriptions",
+      "verification_status": "built_vm_verified_native_pending",
+      "coverage": {
+        "item_tooltip_fields": 1052,
+        "item_classes": 584,
+        "name_fields": 584,
+        "description_fields": 468,
+        "full_game_denominator": null
+      },
+      "build": {
+        "sha256": "527da94a6c61a52180b74dae1e2f17310236f15ca548c0ad589eebba65215819",
+        "bytes": 252530,
+        "archive_members": 31,
+        "unchanged_members": 28,
+        "base_sha256": "76db3d495b722a9bd366cc7d36db738247b9965b4a2ba841046b90a6290d6513",
+        "added_members": 2,
+        "changed_members": 1,
+        "module": "mod_bbru_legends_ru-19.4.23-0.1.30.zip"
+      },
+      "vm_regression": {
+        "platform": "Windows",
+        "passed": true,
+        "compiled": 5,
+        "checks": 3566,
+        "receipt_sha256": "b7b3727450fd2bcef4d264a606adcdfa992162575f6f5da1057bec7236594548",
+        "executed_at_utc": "2026-12-06T15:40:13.217364+00:00"
+      },
+      "editorial_provenance": {
+        "approved_by_reference_source": {
+          "Original471_delta_on_ZoG2.94": 11,
+          "ZoG2.94": 1041
+        },
+        "editorially_changed": 388,
+        "retained_after_review": 664,
+        "held": 0,
+        "documented_source_inconsistencies": 1
+      },
+      "source_repository_path": "patches/legends/item-tooltips/",
+      "rollback_target": "029",
+      "installed": false,
+      "install_update_rollback_accepted": false,
+      "scoped_runtime_verified": false,
+      "native_game_verified": false,
+      "visual_acceptance": false,
+      "game_acceptance_complete": false,
+      "whole_game_accepted": false,
+      "round_complete": false,
+      "delivery": {
+        "round": 489,
+        "state": "pending",
+        "candidate": "031",
+        "installed": false,
+        "last_confirmed_installed_candidate": "029",
+        "last_confirmed_installed_sha256": "b1fd29c84159c3c6244b4ce6e75b21ae94e07a6f4e14cc75894a0473a226c938",
+        "planned_cycle": [
+          "Legends029",
+          "Legends031",
+          "Legends029",
+          "Legends031"
+        ]
+      }
+    },
+    "current_deck_release": {
+      "as_of": "2026-12-08",
+      "brand": "Battle Brothers · Vanilla+",
+      "profile": "Legends 20.0.2 · RU 20.011",
+      "upstream_core": "20.0.2",
+      "upstream_assets": "20.0.0",
+      "localization_release": "20.011",
+      "module_version": "0.2.10",
+      "installed": true,
+      "installed_at_utc": "2026-12-08T14:39:34.817234+00:00",
+      "module_sha256": "a1445afb88eaee6c808fc06deb52fcf5f968716336dc3fe1016b3f7536a3d2be",
+      "installed_patched_core_sha256": "b53a266970ce908eb5862ede02a3c52937fcbef7485844652c2dbb9bfb792306",
+      "public_localization_download": null,
+      "ru_coverage": {
+        "percent": null,
+        "numerator": null,
+        "denominator": null,
+        "status": "not_measured_for_complete_current_profile",
+        "complete": false
+      },
+      "source_scopes": [
+        {
+          "name": "Выбранные прямые названия и описания отрядов",
+          "translated": 77,
+          "total": 77,
+          "unit": "инвентаризированная позиция исходника"
+        },
+        {
+          "name": "Выбранные динамические цели контрактов",
+          "translated": 46,
+          "total": 46,
+          "unit": "инвентаризированная позиция исходника"
+        },
+        {
+          "name": "Производители выбранных подписей карты в RU010",
+          "translated": 26,
+          "total": 26,
+          "unit": "инвентаризированная позиция исходника"
+        },
+        {
+          "name": "Пять выбранных собственных событий Legends о кузнецах",
+          "translated": 66,
+          "total": 66,
+          "unit": "инвентаризированная позиция исходника"
+        },
+        {
+          "name": "Связанные общие сообщения и награды выбранных событий",
+          "translated": 7,
+          "total": 7,
+          "unit": "инвентаризированная позиция исходника"
+        }
+      ],
+      "limits": [
+        "Часть событий и подписей остаётся английской.",
+        "Счётчики относятся только к указанным срезам, не ко всему тексту Legends.",
+        "Проверка всех 26 подписей карты в игровом интерфейсе этой сводкой не подтверждается.",
+        "Кампании 19.x сохраняются в отдельном профиле и не переносятся в 20.x."
+      ],
+      "delivery_evidence": {
+        "activation_manifest_sha256": "b4f2f7df357cac28ab22810e44159d41246866312c900e44b4fbf9ce71565b12",
+        "current_profile_configuration_sha256": "f4b00467ade487ec5272cd41fead4864e4f04433a9cacbb458443a467ab0acfe",
+        "campaign_files_preserved_on_install": 3,
+        "native_session_finished_at_utc": "2026-12-08T14:48:21.678915+00:00",
+        "normal_exit": true,
+        "native_session_status": "startup_menu_and_normal_exit_accepted",
+        "full_game_acceptance": false,
+        "native_scope": "main_menu_1920x1080_not_campaign_or_all_translation_paths",
+        "menu_observed_at_utc": "2026-12-08T14:46:26Z",
+        "menu_frame_sha256": "1ee2f09b13a42e015307ad60ea56838647074916796d6acd45a8f104236f9efd",
+        "game_log_sha256": "54f9c24d969f7017ec489b8278280c8bb925dc819e905e557c4d2ce32e2cec50",
+        "game_log_module_version": "0.2.10",
+        "saved_campaign_unchanged": true
+      }
+    },
+    "historical_current_deck_release_ru010": {
+      "as_of": "2026-12-08",
+      "brand": "Battle Brothers · Vanilla+",
+      "profile": "Legends 20.0.2 · RU 20.010",
+      "upstream_core": "20.0.2",
+      "upstream_assets": "20.0.0",
+      "localization_release": "20.010",
+      "module_version": "0.2.9",
+      "installed": true,
+      "installed_at_utc": "2026-12-08T13:59:36.387550+00:00",
+      "module_sha256": "7735a255497ac1b62f3ed1039a32c44649b9f54f75b1ccf16292c65446005c65",
+      "installed_patched_core_sha256": "fa14c4a3c996074e0d76d12906b44e566fa1a0a0d11b4e5bad65a858f6eab43c",
+      "public_localization_download": null,
+      "ru_coverage": {
+        "percent": null,
+        "numerator": null,
+        "denominator": null,
+        "status": "not_measured_for_complete_current_profile",
+        "complete": false
+      },
+      "source_scopes": [
+        {
+          "name": "Выбранные прямые названия и описания отрядов",
+          "translated": 77,
+          "total": 77,
+          "unit": "инвентаризированная позиция исходника"
+        },
+        {
+          "name": "Выбранные динамические цели контрактов",
+          "translated": 46,
+          "total": 46,
+          "unit": "инвентаризированная позиция исходника"
+        },
+        {
+          "name": "Производители выбранных подписей карты в RU010",
+          "translated": 26,
+          "total": 26,
+          "unit": "инвентаризированная позиция исходника"
+        }
+      ],
+      "limits": [
+        "Часть событий и подписей остаётся английской.",
+        "Счётчики относятся только к указанным срезам, не ко всему тексту Legends.",
+        "Проверка всех 26 подписей карты в игровом интерфейсе этой сводкой не подтверждается.",
+        "Кампании 19.x сохраняются в отдельном профиле и не переносятся в 20.x."
+      ],
+      "delivery_evidence": {
+        "activation_manifest_sha256": "783fcecafa23527c79bf4b0d257f25f2f8f41dfb81c9cec282ab6872d2132a6c",
+        "current_profile_configuration_sha256": "9f7d71eaad0a41df02a6e693c5f526e3a91b7907571c83ffbba7a26d62af432c",
+        "native_session_finished_at_utc": "2026-12-08T14:07:55.614905+00:00",
+        "normal_exit": true,
+        "full_game_acceptance": false
+      }
+    }
   },
   "typography": {
     "candidate": "Alegreya + Alegreya SC",
@@ -1682,7 +1826,7 @@
       "catalogue_guides_are_separate_from_workshop_collections": true
     }
   },
-  "latest_change": "/changelog/493.md",
+  "latest_change": "/changelog/2026-12-08-vanilla-plus.md",
   "history": {
     "description": "Preserved status315 evidence; runtime flags below belong to earlier candidates.",
     "status_315": {
@@ -2135,234 +2279,41 @@
     }
   },
   "site_update": {
-    "base_revision": 492,
-    "revision": 493,
-    "kind": "offp_package_and_project_state",
-    "product_catalog_url": "/product_catalog.json",
-    "public_game_release_changed": false,
-    "public_addon_patch_added": false,
-    "public_source_added": true
+    "revision": "vanillaplus-current-20261208",
+    "scope": "player_pages_and_current_installed_versions",
+    "game_files_changed": false,
+    "steam_guides_changed": false
   },
   "vanilla_plus": {
     "page": "/collections/vanilla-plus/",
     "base_profile": "original_dlc",
-    "state": "private_prepared_gameplay_expansion",
+    "state": "installed_private_profile_native_campaign_pending",
     "enabled_addons": [],
     "public_release": null,
     "private_profile": {
-      "base_candidate": 471,
-      "base_translation": "ZoG2.94",
-      "gameplay_mods": [
-        {
-          "name": "Camps and Artifacts",
-          "version": "3.6.1"
-        },
-        {
-          "name": "More Backgrounds and Events Updated",
-          "version": "0.9"
-        },
-        {
-          "name": "Starting Perks by Background",
-          "version": "2.6.2"
-        },
-        {
-          "name": "Hackflow’s Perks",
-          "version": "1.6.3"
-        },
-        {
-          "name": "Standout Enemies",
-          "version": "1.4.1"
-        },
-        {
-          "name": "Retinue Promotions",
-          "version": "1.3.0"
-        },
-        {
-          "name": "Accessory Companions fixed",
-          "version": "2.1"
-        },
-        {
-          "name": "Stronghold",
-          "version": "2.18.1",
-          "scoped_ru_fields": 225
-        }
-      ],
-      "xbe_ru": {
-        "version": "1.0.0",
-        "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
-        "bytes": 12202,
-        "new_unique_pairs": 57,
-        "source_records": 60,
-        "literal_pairs": 51,
-        "pattern_pairs": 6,
-        "baseline_pairs_preserved": 8,
-        "regression_cases": 65,
-        "locale_off_cases": 65,
-        "isolated_paired_assertions": 106,
-        "dependency_guard_scenarios": 6,
-        "builder_tests": 7,
-        "isolated_platforms": [
-          "Linux",
-          "Windows"
-        ],
-        "private_corpus_sha256": "ff01800ded67d1089e249ba65416b6dc574e7ccedd0730a8294416fa61ac4a49",
-        "regression_corpus_sha256": "37e8212e2e24d12279a239201d5cc2addcabd8fb997734c7577883a7ef62dd08"
-      },
-      "standout_fix": {
-        "version": "1.0.0",
-        "target_version": "1.4.1",
-        "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
-        "upstream_failure_reproduced": true,
-        "focused_scenarios": 5,
-        "focused_assertions": 62,
-        "focused_platform": "Linux",
-        "vendor_archive_modified": false,
-        "checks": [
-          "visible and hidden resisting actor",
-          "failed roll and non-resistant actor",
-          "RNG call count",
-          "existing Russian translation",
-          "other locale",
-          "Rosetta absent",
-          "wrong Standout version"
-        ]
-      },
       "revision": "VP5",
-      "state": "prepared_windows_verified_delivery_pending",
-      "installed": false,
-      "staged": false,
-      "native_verified": false,
-      "locale_complete": false,
-      "gameplay_mod_count": 8,
-      "framework_count": 5,
+      "installed": true,
+      "availability": "private",
+      "base": "Original471 / ZoG2.94",
       "archive_count": 16,
-      "own_additions": 3,
-      "build": {
-        "sha256": "9c67ffa6afaeec8a5f46c007df4c647356aac0a86069e9d7f3d48b58bbfb8bca",
-        "bytes": 16289468,
-        "archive_count": 16,
-        "gameplay_mod_count": 8,
-        "framework_count": 5,
-        "preserved_own_modules": 3,
-        "vp4_archives_byte_unchanged": 15,
-        "identical_exact_windows_builds": 2,
-        "receipt_sha256": "b4770c9585d6848b533356b0f5e196d106afd0134c401ca393810dc43321385a",
-        "source_builder_sha256": "3a3c31d340988eebf14ae29b3256383dd72bf8b1d7adb78bd6a38ec91518d84d"
+      "gameplay_addons": 8,
+      "libraries": 5,
+      "project_modules": 3,
+      "updated_libraries": {
+        "StdLib": "2.7",
+        "Rosetta": "0.5.1"
       },
-      "vm": {
-        "receipt_sha256": "e77df3e1fbd68a5211d0484cd11064ff876bf192ce8f2ca7595bdec947c3a725",
-        "runner_sha256": "f4205e9ee206d03ed7e3a3e2be0dc130b730d3d67d012105a79f8b5bac9292d6",
-        "sq_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
-        "harness_sha256": {
-          "harness.nut": "590883948334d52b190a5699b10db24c25c23e54c585498c8a1b5dfacf973f19",
-          "checks_xbe.nut": "c9f13ef4c4ac5f1940d641a7b603b15385461a06c66d3e66cc03dae76b963317",
-          "checks_vp4.nut": "43ece2c83fdc9ffb76294d816ff13417a51ab8528b226be04eec588ea39020c0",
-          "checks_curse.nut": "a6eb476f5b9837f29d6de59b540aff985685ec7759c66293b36a6922bb76743c"
-        },
-        "checks_pass": true,
-        "baseline_archive_count": 15,
-        "candidate_archive_count": 16,
-        "baseline_checks": 67,
-        "candidate_checks": 142,
-        "baseline_executed_sources": 190,
-        "candidate_executed_sources": 192,
-        "baseline_excludes_only": "mod_bbru_xbe_ru_1.0.0.zip",
-        "stderr_bytes": 0,
-        "loader_errors": 0,
-        "consumers": {
-          "hero_ui": {
-            "pass": true,
-            "stdout_sha256": "134b28a9de2a0974dcb27d46c36bc281690f9c914084d32ef6f9ed9aac4a2f56",
-            "stderr_bytes": 0
-          },
-          "sidebar": {
-            "pass": true,
-            "stdout_sha256": "95dff0fa1c0da2827f9d9fec8df0fdebbcb4b0d903d662389bf904cbe4b45934",
-            "stderr_bytes": 0
-          },
-          "hero_backend": {
-            "pass": true,
-            "stdout_sha256": "8633d57b2b1a2b8a94fd95f994f16e14d3521703cc82958617f6bc410558df20",
-            "stderr_bytes": 0
-          },
-          "faction_restore": {
-            "pass": true,
-            "stdout_sha256": "87a4d98d5b6f56be690c39e1d20f0687c227dd1ac78424986b95b334dcad3e6e",
-            "stderr_bytes": 0
-          }
-        },
-        "consumer_assertions": {
-          "faction_restore_candidate": 124,
-          "hero_backend_with_two_xbe_origins": 18,
-          "sidebar": 15
-        },
-        "synthetic_boundaries": [
-          "GameInfo, Time, Const enum/data and RNG",
-          "IO discovery/include and engine new/inherit",
-          "registered class prototypes, World/Tactical and DOM/SQ transports",
-          "MSU bootstrap narrowed to real registry/mod/settings/tooltips/keybinds; unrelated add-ons register sinks",
-          "Stronghold screen prototype loaded without native create/Coherent connection; JS registration is not browser execution order"
-        ]
+      "updated_addons": {
+        "Camps & Artifacts": "3.6.2",
+        "Accessory Companions": "2.2",
+        "Stronghold": "2.18.1",
+        "Retinue Promotions": "1.3.0"
       },
-      "stronghold": {
-        "added_members": 1,
-        "changed_members": 20,
-        "effective_members": 187,
-        "replaced_members": 19,
-        "source_members": 186,
-        "unchanged_members": 167,
-        "source_sha256": "de49aed889f489170ee5d1eb0fddec8091a1fa979fb1284c4a2a89d479dd0358",
-        "delta_sha256": "bbb8c876c175339bd95f34ee3c71ebb58a9c6b67412e13acd98d174e410102d0",
-        "delta_bytes": 65077,
-        "archive_sha256": "af9b8d7057e6403b35ce45201c2d6e622f17e2bfa39f9e105cfcad3c0c2f852e",
-        "archive_bytes": 10134359,
-        "staged": false,
-        "installed": false,
-        "native_verified": false,
-        "round_complete": false,
-        "locale_complete": false
-      },
-      "stronghold_translation": {
-        "total": 225,
-        "breakdown": {
-          "static_js_dictionary_leaves": 132,
-          "sidebar_tooltips_and_titles": 23,
-          "structure_display_fields": 49,
-          "dynamic_slot_value": 1,
-          "direct_ui_new_values": 12,
-          "sidebar_button_names": 8
-        },
-        "count_policy": "Selected translation entries/fields in the audited inventory; reused table values and repeated direct Level expression are not new direct translations. This is not a unique-phrase total or full-mod coverage percentage.",
-        "direct_ui_sites_before_sidebar": 17,
-        "direct_ui_reused_table_values": 4,
-        "direct_ui_repeated_value": 1,
-        "locale": "Russian at startup; restart required for a locale change",
-        "complete": false
-      },
-      "delivery": {
-        "staged": false,
-        "installed": false,
-        "native_game_verified": false,
-        "save_load_verified": false,
-        "round_complete": false,
-        "deck_writes": 0,
-        "last_confirmed_installed_profile": "VP1",
-        "last_confirmed_installed_base": "Original363",
-        "last_confirmed_legends": "029",
-        "legends031_delivery_first": true,
-        "resource_readback_at_utc": "2026-12-07T07:35:19Z",
-        "free_bytes": 13523349504,
-        "battle_brothers_installer_reserve_bytes": 21474836480,
-        "shortfall_before_payload_bytes": 7951486976,
-        "ssh_available_at_readback": true,
-        "current_game_lock_state": "not_rechecked_for_publication; acquire existing ownership and both locks before game work",
-        "mac_fresh_primary_connection_receipt": null,
-        "reason": "Battle Brothers installer reserve not met; existing profiles and QA donors preserved"
-      },
-      "source_repository_path": "patches/vanilla-plus/vp5/",
-      "roadmap_repository_path": "docs/VANILLA_PLUS_NEXT_GAMEPLAY.md",
-      "game_acceptance_complete": false,
-      "round_complete": false
+      "source_profile_configuration_sha256": "9f7d71eaad0a41df02a6e693c5f526e3a91b7907571c83ffbba7a26d62af432c",
+      "native_campaign_accepted": false,
+      "complete_ru": false,
+      "whole_profile_ru_percent": null,
+      "legacy_profile_preserved": "VP1"
     },
     "historical_private_profile_VP2": {
       "revision": "VP2",
@@ -2373,7 +2324,7 @@
       "localized_hint_rows": 96,
       "native_settlement_tooltip_verified": false
     },
-    "last_confirmed_installed_profile": "VP1",
+    "last_confirmed_installed_profile": "VP5",
     "historical_private_profile_VP3": {
       "revision": "VP3",
       "base_candidate": 471,
@@ -2607,5 +2558,6 @@
       "game_acceptance_complete": false,
       "round_complete": false
     }
-  }
+  },
+  "current_player_brand": "Battle Brothers · Vanilla+"
 }

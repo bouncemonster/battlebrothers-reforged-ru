@@ -39,13 +39,15 @@ class PublishedStateTests(unittest.TestCase):
         self.assertEqual(verify(self.fixture), [])
 
     def test_older_install_cannot_mark_newer_candidate_installed(self):
-        self.change_json("site/product_catalog.json", lambda data: data["products"]["legends"]["runtime"].update(private_candidate_installed_in_game=True))
+        self.change_json("site/product_catalog.json", lambda data: data["products"]["legends"]["runtime"].update(private_candidate_installed_in_game=not data["products"]["legends"]["private_candidate"]["installed"]))
         self.assertTrue(any("Legends current candidate installed flag" in error for error in verify(self.fixture)))
 
     def test_installed_claim_requires_matching_delivered_revision(self):
         self.change_json("site/product_catalog.json", lambda data: data["products"]["legends"]["private_candidate"].update(installed=True))
         self.change_json("site/product_catalog.json", lambda data: data["products"]["legends"]["runtime"].update(private_candidate_installed_in_game=True))
         self.change_json("site/status.json", lambda data: data["legends"]["private_candidate"].update(installed=True))
+        self.change_json("site/product_catalog.json", lambda data: data["products"]["legends"]["private_candidate"].update(revision="undelivered-candidate"))
+        self.change_json("site/status.json", lambda data: data["legends"]["private_candidate"].update(revision="undelivered-candidate"))
         self.assertTrue(any("Legends current installed identity" in error for error in verify(self.fixture)))
 
     def test_status_copy_cannot_advertise_different_candidate(self):

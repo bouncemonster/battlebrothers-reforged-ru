@@ -1,0 +1,764 @@
+{
+  "schema": "bbru-legends-camp-events-source-verification-v1",
+  "verified_date": "2026-12-11",
+  "source_repo_revision": "a824c8dd60bfa99120304113c2e704bdb5a273ec",
+  "scope": "source builds; native acceptance remains separate",
+  "profiles": [
+    {
+      "schema": "bbru-legends-camp-events-build-v1",
+      "status": "SOURCE_BUILD_VERIFIED",
+      "batch": "camp-events-r1",
+      "legends_version": "20.0.4",
+      "input_core_sha256": "ff73e4f320b24695a183b5c82cac1c45f520e847a62587c96e54524628a1e8fa",
+      "input_companion_sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73",
+      "dataset_sha256": "c72cb8b1bf2c110ec80e6c29c515cffe691596f4bdbc0c6a4e0353b7b5bc052d",
+      "builder_sha256": "ae2e407bce055c684d48ec14afb76178e0fd45cc92fac15c602be30e4819343c",
+      "output_core_sha256": "21faca09f0961d3b2ca52a9b0342011de47a237cc49e56f36d68a2caf0d7e116",
+      "output_core_bytes": 8093108,
+      "changed_members": 19,
+      "unchanged_members": 4520,
+      "translated_literal_locations": 252,
+      "distinct_source_literals": 223,
+      "translated_source_expression_lines": 249,
+      "pronoun_keys": 20,
+      "companion_changed": false,
+      "native_game_started": false,
+      "installed": true,
+      "gameplay_branches_and_values_changed": false,
+      "squirrel_compilation": "PASS: 19 changed sources; exact pinned offline compiler",
+      "members": [
+        {
+          "path": "scripts/events/events/legends/legends_minstrel_and_juggler_event.nut",
+          "before_sha256": "5b46542503af22aebdeb5259b979485f69a900765494543b69f9e87fb0b0f76e",
+          "after_sha256": "c490828e9a9273f2ed979bc7073a2ab7ec0e5eec929280c4b4f30eeff33456cb",
+          "before_bytes": 3300,
+          "after_bytes": 3819,
+          "translated_literals": 3,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_minstrel_and_troubador_event.nut",
+          "before_sha256": "f473547b5d1af3e6034ed0e9640f56262a54c2cd7d03364863ed25e3974846e8",
+          "after_sha256": "79194e502ea79cd6e19bd7ad7d8c88380993ec345b588900ac0b0faa4ba54e9d",
+          "before_bytes": 3812,
+          "after_bytes": 4675,
+          "translated_literals": 4,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_troubadour_and_juggler_event.nut",
+          "before_sha256": "80201040a49aedac6d6b1a3d990ca75d20cb3e816b0b22c356cdbcb0681884a9",
+          "after_sha256": "e852307482a10eefc892241420257c1487d3bfa2a95f40e36e5db69600f32945",
+          "before_bytes": 4817,
+          "after_bytes": 5749,
+          "translated_literals": 3,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_alchemist_crafts_thing_event.nut",
+          "before_sha256": "0ff786ded70a9380dbbcd1bdd853e0aaeb5213090e9fb3111ff8e0567bcf8e69",
+          "after_sha256": "e14df575497b61741c4f7d1c0a1ced078796d41be4a0bd9c4f49475e56f788c7",
+          "before_bytes": 3088,
+          "after_bytes": 3713,
+          "translated_literals": 3,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_anatomist_surgeon_exchange_notes_event.nut",
+          "before_sha256": "431e02acd108853a7dcd7f8bd5d08457c27518467a6b32061c9475971b835b6a",
+          "after_sha256": "f7118536a5fec04e13ab95438a129d068caf7dfc0e76694abf11c9d0ec50a9bd",
+          "before_bytes": 3439,
+          "after_bytes": 4027,
+          "translated_literals": 5,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_anatomist_vs_alchemist_event.nut",
+          "before_sha256": "f16f176716dbbb04cc131a5ac84646ded989244758d91599d132c6bf8d9884d7",
+          "after_sha256": "ee1b3318bfbd1e567c9edf54f27e20d333d858da871d8a7fab13e96558c81ebb",
+          "before_bytes": 4244,
+          "after_bytes": 5948,
+          "translated_literals": 5,
+          "pronoun_keys": 1,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_butcher_vs_donkey.nut",
+          "before_sha256": "bb434ab61a0a3789dc05e400cfa545f706d67def2421d6cddb8fd6d9a57e51b2",
+          "after_sha256": "aa3e85cb9ac860d645dd0ed4154f7a9a466d5e97132813ff9250e2acaebac4ce",
+          "before_bytes": 2680,
+          "after_bytes": 3105,
+          "translated_literals": 5,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_adopt_warbear_event.nut",
+          "before_sha256": "d34050f96111eada7a184eb30da4b7e31d7b63bdc0b160892c9f627c28fd874a",
+          "after_sha256": "b92b63eb2db1c953552a5d590bd5bd181a2657d90b1e5d97fb4b6e57bbb44e9b",
+          "before_bytes": 5427,
+          "after_bytes": 7108,
+          "translated_literals": 13,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_fletcher_crafts_masterwork_event.nut",
+          "before_sha256": "968c092dffa9614d935aa29991182ddc0a7e7c412aa3b14a1d011f91bcd3bd66",
+          "after_sha256": "7e4ac759d3a95a75173d9c341a06533a404be81323c910d746bb8c0a397ae014",
+          "before_bytes": 5801,
+          "after_bytes": 7796,
+          "translated_literals": 16,
+          "pronoun_keys": 2,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_houndmaster_tames_white_wolf_event.nut",
+          "before_sha256": "4cd4dab86e9bd24e117510d6a6b24823efc370606875b4776c394f8635923b4f",
+          "after_sha256": "1c23d65a85f62114b4bfd36c4e807c55afe10fec910b93a0672c6316eeed89e6",
+          "before_bytes": 4291,
+          "after_bytes": 5331,
+          "translated_literals": 9,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_falconflies_event.nut",
+          "before_sha256": "3e8e3692b9c73f79d09060cbd031d66a9f63b6f64871c8bfc773b713dad28cab",
+          "after_sha256": "c25cc398a98868a7fb7f72deaeba6482f273d3fc0cf96e472567604985a2ddd5",
+          "before_bytes": 6433,
+          "after_bytes": 8713,
+          "translated_literals": 14,
+          "pronoun_keys": 2,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_sighthoundtracks_event.nut",
+          "before_sha256": "8cc91f846655b1c92f0222ca7129c9f472f5311f9f7ad354079a5406ede73ad3",
+          "after_sha256": "e5f4221e3e8bddc7503b6767dcd5c7a91e0d9def75529e7fcc3ce19fa095e6eb",
+          "before_bytes": 8329,
+          "after_bytes": 10673,
+          "translated_literals": 15,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_warhoundowner_event.nut",
+          "before_sha256": "109d4f5173a5d1f12b5fcc5bf29a0df9724d4bafdb0d8becd0a5100c0a08bc28",
+          "after_sha256": "5c948a646038a7487cc4d687fa58b6b02f9a06c0bccad54bfa17899b2b3d65a2",
+          "before_bytes": 15306,
+          "after_bytes": 19188,
+          "translated_literals": 49,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_wolfhunts_event.nut",
+          "before_sha256": "537cf8cb6c7ac14cd2d347adde8796096d30dbc1da68869dfa873e6a7d2d8e1f",
+          "after_sha256": "51e20c475b803938f4f6ca202ed5c82074e462f5d50c65a5a75f5222eb0c1bf8",
+          "before_bytes": 9671,
+          "after_bytes": 13522,
+          "translated_literals": 15,
+          "pronoun_keys": 2,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_clothing_merchant_event.nut",
+          "before_sha256": "173a834fc8fa8dcda39e061879d6a6ddb2abada2df22ef3c231041a497e678b1",
+          "after_sha256": "3ef0bec7c7b8e23d376b5c990d6a7bddd41ae11ef719dfbfb95c395885a39daf",
+          "before_bytes": 7031,
+          "after_bytes": 8434,
+          "translated_literals": 13,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_old_man_sells.nut",
+          "before_sha256": "52f036f74d69cd5ce09f3b5543d6328e3b8a6698e393fbb0fc551898e24e8caa",
+          "after_sha256": "4ac559953fe1b82e0a818197677775a475f85b7808fa0e408ea3fb886d4886c6",
+          "before_bytes": 6886,
+          "after_bytes": 9040,
+          "translated_literals": 13,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_traveling_bard_event.nut",
+          "before_sha256": "9cd2bb7e957a9a1841dd246bad3e02027ec7633f6c60768fdfec6c97b17aa262",
+          "after_sha256": "c788346ca3aef17a36cfa0ddcabd1cfd2e4c3ff47e21be62b1191a37cd844091",
+          "before_bytes": 6778,
+          "after_bytes": 9408,
+          "translated_literals": 15,
+          "pronoun_keys": 3,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_golden_goose_superstitious_event.nut",
+          "before_sha256": "0501549cd45e6247e763e30322685fda95b0823ada4659c99ff979f520d049ec",
+          "after_sha256": "a547c51fffae2571cef1f56fe500695279035f336aadb2f59c14ae4a437ea520",
+          "before_bytes": 12129,
+          "after_bytes": 16647,
+          "translated_literals": 29,
+          "pronoun_keys": 10,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "mod_legends/config/event_list.nut",
+          "before_sha256": "d4f84589b4bab94d1a94f8b2c2227a12b20af5c361ec90ea3963a1f681a935b3",
+          "after_sha256": "b0392d17b664fe5098a9895e332e005a2c5741e46e8c8270c42154e2ca3cfc6f",
+          "before_bytes": 7447,
+          "after_bytes": 7804,
+          "translated_literals": 23,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        }
+      ],
+      "independent_windows_build_exact": true,
+      "offline_compile_receipt_sha256": "5cd2fa1839a82a0df1b17051e6780d52d1e7fb7bcca0c83c42b89a7d323c2889",
+      "offline_compile": {
+        "utc": "2026-12-11T17:38:54.357476+00:00",
+        "version": "20.0.4",
+        "source_builder_sha256": "ae2e407bce055c684d48ec14afb76178e0fd45cc92fac15c602be30e4819343c",
+        "dataset_sha256": "c72cb8b1bf2c110ec80e6c29c515cffe691596f4bdbc0c6a4e0353b7b5bc052d",
+        "output_core_sha256": "21faca09f0961d3b2ca52a9b0342011de47a237cc49e56f36d68a2caf0d7e116",
+        "independent_build_exact": true,
+        "compiled_sources": [
+          {
+            "path": "scripts/events/events/legends/legends_minstrel_and_juggler_event.nut",
+            "source_sha256": "c490828e9a9273f2ed979bc7073a2ab7ec0e5eec929280c4b4f30eeff33456cb",
+            "exit_code": 0,
+            "compiled_bytes": 9414,
+            "compiled_sha256": "94f43a54d7a4af703c5b911cc894a0fe7f02b55ecd9b52b97c8e86f7ddfaf0a0"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_minstrel_and_troubador_event.nut",
+            "source_sha256": "79194e502ea79cd6e19bd7ad7d8c88380993ec345b588900ac0b0faa4ba54e9d",
+            "exit_code": 0,
+            "compiled_bytes": 9293,
+            "compiled_sha256": "c3fe9fefd6018cb0bc5a15e6461f851e3e7d17a3bdcefd7a4293a0c38da15ce0"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_troubadour_and_juggler_event.nut",
+            "source_sha256": "e852307482a10eefc892241420257c1487d3bfa2a95f40e36e5db69600f32945",
+            "exit_code": 0,
+            "compiled_bytes": 11007,
+            "compiled_sha256": "6b7c5bf7e99393223fead1205e67c3a8de559ac8ec6ea39f32d27305a7145a74"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_alchemist_crafts_thing_event.nut",
+            "source_sha256": "e14df575497b61741c4f7d1c0a1ced078796d41be4a0bd9c4f49475e56f788c7",
+            "exit_code": 0,
+            "compiled_bytes": 8552,
+            "compiled_sha256": "5cb8048ef7295fcc6444ca17092a6fee5612ea802aa912f19122d970baf11494"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_anatomist_surgeon_exchange_notes_event.nut",
+            "source_sha256": "f7118536a5fec04e13ab95438a129d068caf7dfc0e76694abf11c9d0ec50a9bd",
+            "exit_code": 0,
+            "compiled_bytes": 9304,
+            "compiled_sha256": "ce2124015ead258a78366ed2cf1c3fa6b20a56f56c359d94bbdba6d483b87538"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_anatomist_vs_alchemist_event.nut",
+            "source_sha256": "ee1b3318bfbd1e567c9edf54f27e20d333d858da871d8a7fab13e96558c81ebb",
+            "exit_code": 0,
+            "compiled_bytes": 11087,
+            "compiled_sha256": "2bf706a3249d6fd941e3e1afe56b108679646428743d28757b064b93f8fe7e85"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_butcher_vs_donkey.nut",
+            "source_sha256": "aa3e85cb9ac860d645dd0ed4154f7a9a466d5e97132813ff9250e2acaebac4ce",
+            "exit_code": 0,
+            "compiled_bytes": 8212,
+            "compiled_sha256": "41a2487779147e9586c54c4e1373c5fc30239f7fffa1d83d29874e86de44244a"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_adopt_warbear_event.nut",
+            "source_sha256": "b92b63eb2db1c953552a5d590bd5bd181a2657d90b1e5d97fb4b6e57bbb44e9b",
+            "exit_code": 0,
+            "compiled_bytes": 15759,
+            "compiled_sha256": "6a0bc6514d25e6cbc3feecc0ef14498d603039b147f4bd6d6379831d44ac7877"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_fletcher_crafts_masterwork_event.nut",
+            "source_sha256": "7e4ac759d3a95a75173d9c341a06533a404be81323c910d746bb8c0a397ae014",
+            "exit_code": 0,
+            "compiled_bytes": 17116,
+            "compiled_sha256": "03f32e5cc524cdad3a669cf1fd9e87a208d3e9c8734f4350fda3ecab698655e5"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_houndmaster_tames_white_wolf_event.nut",
+            "source_sha256": "1c23d65a85f62114b4bfd36c4e807c55afe10fec910b93a0672c6316eeed89e6",
+            "exit_code": 0,
+            "compiled_bytes": 11614,
+            "compiled_sha256": "3cda8033a57b3a2c40fc5ab4a34ad6692ed3347b81fbcb504188a3502dc68e5a"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_falconflies_event.nut",
+            "source_sha256": "c25cc398a98868a7fb7f72deaeba6482f273d3fc0cf96e472567604985a2ddd5",
+            "exit_code": 0,
+            "compiled_bytes": 18845,
+            "compiled_sha256": "e12b14043bf11e2a44c56eae0c86b0ed8f14e97966773eda44a76038d27a9ea9"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_sighthoundtracks_event.nut",
+            "source_sha256": "e5f4221e3e8bddc7503b6767dcd5c7a91e0d9def75529e7fcc3ce19fa095e6eb",
+            "exit_code": 0,
+            "compiled_bytes": 20340,
+            "compiled_sha256": "d868cc805a48ffceee0f13436a4269e731b7ecacb8223a150526de8fa30270fa"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_warhoundowner_event.nut",
+            "source_sha256": "5c948a646038a7487cc4d687fa58b6b02f9a06c0bccad54bfa17899b2b3d65a2",
+            "exit_code": 0,
+            "compiled_bytes": 36615,
+            "compiled_sha256": "b92b53d124f07ea3e6a11bb320ef4ad4555511d8bc6f7aea5024537561dac072"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_wolfhunts_event.nut",
+            "source_sha256": "51e20c475b803938f4f6ca202ed5c82074e462f5d50c65a5a75f5222eb0c1bf8",
+            "exit_code": 0,
+            "compiled_bytes": 23619,
+            "compiled_sha256": "d24f44c24682a16ef35d8eec3dba97cbeb45598882bd1c1b3ea511851c51208a"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_clothing_merchant_event.nut",
+            "source_sha256": "3ef0bec7c7b8e23d376b5c990d6a7bddd41ae11ef719dfbfb95c395885a39daf",
+            "exit_code": 0,
+            "compiled_bytes": 16657,
+            "compiled_sha256": "82cc6df6558c8e256e9d56cb5e119bffdb094c48c931c40d2f1c48a7572d3f52"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_old_man_sells.nut",
+            "source_sha256": "4ac559953fe1b82e0a818197677775a475f85b7808fa0e408ea3fb886d4886c6",
+            "exit_code": 0,
+            "compiled_bytes": 16599,
+            "compiled_sha256": "8e4229b066f492f7c388a62b2481802b279b3dff87744d53b8a1d0acaf16e3e3"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_traveling_bard_event.nut",
+            "source_sha256": "c788346ca3aef17a36cfa0ddcabd1cfd2e4c3ff47e21be62b1191a37cd844091",
+            "exit_code": 0,
+            "compiled_bytes": 19680,
+            "compiled_sha256": "1ff4c4d859cb6d65fcad1a76abc53e63620093ac34fdfc999c9c50a8a1a6190a"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_golden_goose_superstitious_event.nut",
+            "source_sha256": "a547c51fffae2571cef1f56fe500695279035f336aadb2f59c14ae4a437ea520",
+            "exit_code": 0,
+            "compiled_bytes": 33022,
+            "compiled_sha256": "a56b122b9116199549e8b4c7ec1b89dbba6cdf9d0829fdd3a35bcb5fe1fd3b5c"
+          },
+          {
+            "path": "mod_legends/config/event_list.nut",
+            "source_sha256": "b0392d17b664fe5098a9895e332e005a2c5741e46e8c8270c42154e2ca3cfc6f",
+            "exit_code": 0,
+            "compiled_bytes": 21056,
+            "compiled_sha256": "81adfb8daab67d38782052c80f2f68503c55608c2eaf1927b1c9a98a59265bcb"
+          }
+        ],
+        "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+        "game_started": false,
+        "installed": false
+      },
+      "installation": {
+        "utc": "2026-12-11T17:53:37.500127+00:00",
+        "status": "INSTALLED_STATIC_VERIFIED",
+        "receipt_sha256": "e6e57ae71e8ba1c81f426b7b2b76b9a2c5ddb934fcc79aec202a454096aaf467",
+        "profile_id": "legends20",
+        "core_and_launcher_input_match": true,
+        "launcher_verify_passed": true,
+        "launcher_status_sha256": "e3dd7ca4e417a0ccb932c8aa6456a85de5645eff95efc31b9b08dc2752238590",
+        "protected_roots_unchanged": true,
+        "game_started": false,
+        "native_acceptance": false
+      }
+    },
+    {
+      "schema": "bbru-legends-camp-events-build-v1",
+      "status": "SOURCE_BUILD_VERIFIED",
+      "batch": "camp-events-r1",
+      "legends_version": "20.0.5",
+      "input_core_sha256": "be51343286471ebab7130a978e5282b0eec4ea878f8ea6836fb4fcd64759b3fe",
+      "input_companion_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
+      "dataset_sha256": "c72cb8b1bf2c110ec80e6c29c515cffe691596f4bdbc0c6a4e0353b7b5bc052d",
+      "builder_sha256": "ae2e407bce055c684d48ec14afb76178e0fd45cc92fac15c602be30e4819343c",
+      "output_core_sha256": "c0d86d74008370e26d16f1411f75c35e6333c7398dfbc646d6f028ad13a34c84",
+      "output_core_bytes": 8116894,
+      "changed_members": 19,
+      "unchanged_members": 4527,
+      "translated_literal_locations": 252,
+      "distinct_source_literals": 223,
+      "translated_source_expression_lines": 249,
+      "pronoun_keys": 20,
+      "companion_changed": false,
+      "native_game_started": false,
+      "installed": true,
+      "gameplay_branches_and_values_changed": false,
+      "squirrel_compilation": "PASS: 19 changed sources; exact pinned offline compiler",
+      "members": [
+        {
+          "path": "scripts/events/events/legends/legends_minstrel_and_juggler_event.nut",
+          "before_sha256": "5b46542503af22aebdeb5259b979485f69a900765494543b69f9e87fb0b0f76e",
+          "after_sha256": "c490828e9a9273f2ed979bc7073a2ab7ec0e5eec929280c4b4f30eeff33456cb",
+          "before_bytes": 3300,
+          "after_bytes": 3819,
+          "translated_literals": 3,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_minstrel_and_troubador_event.nut",
+          "before_sha256": "f473547b5d1af3e6034ed0e9640f56262a54c2cd7d03364863ed25e3974846e8",
+          "after_sha256": "79194e502ea79cd6e19bd7ad7d8c88380993ec345b588900ac0b0faa4ba54e9d",
+          "before_bytes": 3812,
+          "after_bytes": 4675,
+          "translated_literals": 4,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_troubadour_and_juggler_event.nut",
+          "before_sha256": "80201040a49aedac6d6b1a3d990ca75d20cb3e816b0b22c356cdbcb0681884a9",
+          "after_sha256": "e852307482a10eefc892241420257c1487d3bfa2a95f40e36e5db69600f32945",
+          "before_bytes": 4817,
+          "after_bytes": 5749,
+          "translated_literals": 3,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_alchemist_crafts_thing_event.nut",
+          "before_sha256": "0ff786ded70a9380dbbcd1bdd853e0aaeb5213090e9fb3111ff8e0567bcf8e69",
+          "after_sha256": "e14df575497b61741c4f7d1c0a1ced078796d41be4a0bd9c4f49475e56f788c7",
+          "before_bytes": 3088,
+          "after_bytes": 3713,
+          "translated_literals": 3,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_anatomist_surgeon_exchange_notes_event.nut",
+          "before_sha256": "431e02acd108853a7dcd7f8bd5d08457c27518467a6b32061c9475971b835b6a",
+          "after_sha256": "f7118536a5fec04e13ab95438a129d068caf7dfc0e76694abf11c9d0ec50a9bd",
+          "before_bytes": 3439,
+          "after_bytes": 4027,
+          "translated_literals": 5,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_anatomist_vs_alchemist_event.nut",
+          "before_sha256": "f16f176716dbbb04cc131a5ac84646ded989244758d91599d132c6bf8d9884d7",
+          "after_sha256": "ee1b3318bfbd1e567c9edf54f27e20d333d858da871d8a7fab13e96558c81ebb",
+          "before_bytes": 4244,
+          "after_bytes": 5948,
+          "translated_literals": 5,
+          "pronoun_keys": 1,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_butcher_vs_donkey.nut",
+          "before_sha256": "bb434ab61a0a3789dc05e400cfa545f706d67def2421d6cddb8fd6d9a57e51b2",
+          "after_sha256": "aa3e85cb9ac860d645dd0ed4154f7a9a466d5e97132813ff9250e2acaebac4ce",
+          "before_bytes": 2680,
+          "after_bytes": 3105,
+          "translated_literals": 5,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_adopt_warbear_event.nut",
+          "before_sha256": "d34050f96111eada7a184eb30da4b7e31d7b63bdc0b160892c9f627c28fd874a",
+          "after_sha256": "b92b63eb2db1c953552a5d590bd5bd181a2657d90b1e5d97fb4b6e57bbb44e9b",
+          "before_bytes": 5427,
+          "after_bytes": 7108,
+          "translated_literals": 13,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legends_fletcher_crafts_masterwork_event.nut",
+          "before_sha256": "968c092dffa9614d935aa29991182ddc0a7e7c412aa3b14a1d011f91bcd3bd66",
+          "after_sha256": "7e4ac759d3a95a75173d9c341a06533a404be81323c910d746bb8c0a397ae014",
+          "before_bytes": 5801,
+          "after_bytes": 7796,
+          "translated_literals": 16,
+          "pronoun_keys": 2,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_houndmaster_tames_white_wolf_event.nut",
+          "before_sha256": "4cd4dab86e9bd24e117510d6a6b24823efc370606875b4776c394f8635923b4f",
+          "after_sha256": "1c23d65a85f62114b4bfd36c4e807c55afe10fec910b93a0672c6316eeed89e6",
+          "before_bytes": 4291,
+          "after_bytes": 5331,
+          "translated_literals": 9,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_falconflies_event.nut",
+          "before_sha256": "3e8e3692b9c73f79d09060cbd031d66a9f63b6f64871c8bfc773b713dad28cab",
+          "after_sha256": "c25cc398a98868a7fb7f72deaeba6482f273d3fc0cf96e472567604985a2ddd5",
+          "before_bytes": 6433,
+          "after_bytes": 8713,
+          "translated_literals": 14,
+          "pronoun_keys": 2,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_sighthoundtracks_event.nut",
+          "before_sha256": "8cc91f846655b1c92f0222ca7129c9f472f5311f9f7ad354079a5406ede73ad3",
+          "after_sha256": "e5f4221e3e8bddc7503b6767dcd5c7a91e0d9def75529e7fcc3ce19fa095e6eb",
+          "before_bytes": 8329,
+          "after_bytes": 10673,
+          "translated_literals": 15,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_warhoundowner_event.nut",
+          "before_sha256": "dc7ba6e3be9815a0e53fd76390625929f57691e19d8693747b9d0cab57fe2c6a",
+          "after_sha256": "1a78bfa96df0864b201aa782bfd1dd76330a11e4942669af8853cf309ac76e65",
+          "before_bytes": 15306,
+          "after_bytes": 19188,
+          "translated_literals": 49,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_wolfhunts_event.nut",
+          "before_sha256": "537cf8cb6c7ac14cd2d347adde8796096d30dbc1da68869dfa873e6a7d2d8e1f",
+          "after_sha256": "51e20c475b803938f4f6ca202ed5c82074e462f5d50c65a5a75f5222eb0c1bf8",
+          "before_bytes": 9671,
+          "after_bytes": 13522,
+          "translated_literals": 15,
+          "pronoun_keys": 2,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_clothing_merchant_event.nut",
+          "before_sha256": "173a834fc8fa8dcda39e061879d6a6ddb2abada2df22ef3c231041a497e678b1",
+          "after_sha256": "3ef0bec7c7b8e23d376b5c990d6a7bddd41ae11ef719dfbfb95c395885a39daf",
+          "before_bytes": 7031,
+          "after_bytes": 8434,
+          "translated_literals": 13,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_old_man_sells.nut",
+          "before_sha256": "52f036f74d69cd5ce09f3b5543d6328e3b8a6698e393fbb0fc551898e24e8caa",
+          "after_sha256": "4ac559953fe1b82e0a818197677775a475f85b7808fa0e408ea3fb886d4886c6",
+          "before_bytes": 6886,
+          "after_bytes": 9040,
+          "translated_literals": 13,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_traveling_bard_event.nut",
+          "before_sha256": "9cd2bb7e957a9a1841dd246bad3e02027ec7633f6c60768fdfec6c97b17aa262",
+          "after_sha256": "c788346ca3aef17a36cfa0ddcabd1cfd2e4c3ff47e21be62b1191a37cd844091",
+          "before_bytes": 6778,
+          "after_bytes": 9408,
+          "translated_literals": 15,
+          "pronoun_keys": 3,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "scripts/events/events/legends/legend_golden_goose_superstitious_event.nut",
+          "before_sha256": "8f07e2038cffe2c8eaf29b1da7b558d3ef8df9ffbcd8fae543bafa843e18e527",
+          "after_sha256": "d84cf3da9edaa8a994200eb347db25f7622c59d181d2a36691e9bc79652610a4",
+          "before_bytes": 12166,
+          "after_bytes": 16663,
+          "translated_literals": 29,
+          "pronoun_keys": 10,
+          "executable_code_preserved_except_local_display_variables": true
+        },
+        {
+          "path": "mod_legends/config/event_list.nut",
+          "before_sha256": "fec1c4b513c97cd17ec5676480e14dd6bd07ea745128cf55635f22852d87577b",
+          "after_sha256": "8ad8fec4e2fd8844a1990e7afeb438826c9e0318abe225c7464138288d885478",
+          "before_bytes": 7524,
+          "after_bytes": 7881,
+          "translated_literals": 23,
+          "pronoun_keys": 0,
+          "executable_code_preserved_except_local_display_variables": true
+        }
+      ],
+      "independent_windows_build_exact": true,
+      "offline_compile_receipt_sha256": "b0177e3e563b0f4d1828ef278c21c177762edf84e8d385aea73295a1104c97db",
+      "offline_compile": {
+        "utc": "2026-12-11T17:38:56.461339+00:00",
+        "version": "20.0.5",
+        "source_builder_sha256": "ae2e407bce055c684d48ec14afb76178e0fd45cc92fac15c602be30e4819343c",
+        "dataset_sha256": "c72cb8b1bf2c110ec80e6c29c515cffe691596f4bdbc0c6a4e0353b7b5bc052d",
+        "output_core_sha256": "c0d86d74008370e26d16f1411f75c35e6333c7398dfbc646d6f028ad13a34c84",
+        "independent_build_exact": true,
+        "compiled_sources": [
+          {
+            "path": "scripts/events/events/legends/legends_minstrel_and_juggler_event.nut",
+            "source_sha256": "c490828e9a9273f2ed979bc7073a2ab7ec0e5eec929280c4b4f30eeff33456cb",
+            "exit_code": 0,
+            "compiled_bytes": 9414,
+            "compiled_sha256": "2a5cd220864b3603aa965333feff2f2b4eec221e28fdc8c45af711edb69b2ca5"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_minstrel_and_troubador_event.nut",
+            "source_sha256": "79194e502ea79cd6e19bd7ad7d8c88380993ec345b588900ac0b0faa4ba54e9d",
+            "exit_code": 0,
+            "compiled_bytes": 9293,
+            "compiled_sha256": "d5e13f9ee2911ddf12f299a404d15d087aa7f0ebb765893e8ac8e359626c5c09"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_troubadour_and_juggler_event.nut",
+            "source_sha256": "e852307482a10eefc892241420257c1487d3bfa2a95f40e36e5db69600f32945",
+            "exit_code": 0,
+            "compiled_bytes": 11007,
+            "compiled_sha256": "7112a808c5823f37a2d07408ac84c4087a349cfa817396f67d2e9e81ca134c8d"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_alchemist_crafts_thing_event.nut",
+            "source_sha256": "e14df575497b61741c4f7d1c0a1ced078796d41be4a0bd9c4f49475e56f788c7",
+            "exit_code": 0,
+            "compiled_bytes": 8552,
+            "compiled_sha256": "571593529d2e05b0eabc0c47888c7da2225d47c79d1776a9e14150ceb5b642e2"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_anatomist_surgeon_exchange_notes_event.nut",
+            "source_sha256": "f7118536a5fec04e13ab95438a129d068caf7dfc0e76694abf11c9d0ec50a9bd",
+            "exit_code": 0,
+            "compiled_bytes": 9304,
+            "compiled_sha256": "f274379052dff3af834c2e32463b78c3fe08481b651ee9bf408fe24f24f163fd"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_anatomist_vs_alchemist_event.nut",
+            "source_sha256": "ee1b3318bfbd1e567c9edf54f27e20d333d858da871d8a7fab13e96558c81ebb",
+            "exit_code": 0,
+            "compiled_bytes": 11087,
+            "compiled_sha256": "87d82847eb427605d7d729bc0bf7135eda354351465add5cf9d82224b3688bd5"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_butcher_vs_donkey.nut",
+            "source_sha256": "aa3e85cb9ac860d645dd0ed4154f7a9a466d5e97132813ff9250e2acaebac4ce",
+            "exit_code": 0,
+            "compiled_bytes": 8212,
+            "compiled_sha256": "750221be59f882a2068950a07544d5a2638b18ae3e0f25a68a390cf3b3447ed1"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_adopt_warbear_event.nut",
+            "source_sha256": "b92b63eb2db1c953552a5d590bd5bd181a2657d90b1e5d97fb4b6e57bbb44e9b",
+            "exit_code": 0,
+            "compiled_bytes": 15759,
+            "compiled_sha256": "e4fda0a5ae5e27dcba7e3165f5518cc28b5bfb93a9c5726c5c1e460a19243a8d"
+          },
+          {
+            "path": "scripts/events/events/legends/legends_fletcher_crafts_masterwork_event.nut",
+            "source_sha256": "7e4ac759d3a95a75173d9c341a06533a404be81323c910d746bb8c0a397ae014",
+            "exit_code": 0,
+            "compiled_bytes": 17116,
+            "compiled_sha256": "b8130d5df6576726ceed1dacf0c8dddbc244047978cc282c065dc107dd9f0e2e"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_houndmaster_tames_white_wolf_event.nut",
+            "source_sha256": "1c23d65a85f62114b4bfd36c4e807c55afe10fec910b93a0672c6316eeed89e6",
+            "exit_code": 0,
+            "compiled_bytes": 11614,
+            "compiled_sha256": "60351dc295bf5e694bfb540f80fe64c4181aace98a2623eaaa5e26200896da66"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_falconflies_event.nut",
+            "source_sha256": "c25cc398a98868a7fb7f72deaeba6482f273d3fc0cf96e472567604985a2ddd5",
+            "exit_code": 0,
+            "compiled_bytes": 18845,
+            "compiled_sha256": "35215d0d95dce7476e2abba62d692355805f1e5b12cb95ee1f7f5b6db54c7569"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_sighthoundtracks_event.nut",
+            "source_sha256": "e5f4221e3e8bddc7503b6767dcd5c7a91e0d9def75529e7fcc3ce19fa095e6eb",
+            "exit_code": 0,
+            "compiled_bytes": 20340,
+            "compiled_sha256": "83c27d92fee0cbe02815313beebdffdcb9323e98d4429273178310d94e02a8ed"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_warhoundowner_event.nut",
+            "source_sha256": "1a78bfa96df0864b201aa782bfd1dd76330a11e4942669af8853cf309ac76e65",
+            "exit_code": 0,
+            "compiled_bytes": 36615,
+            "compiled_sha256": "5cf322bc607a23b2292477ced9211e1e283c165d46d26bb9c6f6b50a48fa1e3f"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_wolfhunts_event.nut",
+            "source_sha256": "51e20c475b803938f4f6ca202ed5c82074e462f5d50c65a5a75f5222eb0c1bf8",
+            "exit_code": 0,
+            "compiled_bytes": 23619,
+            "compiled_sha256": "ad06090a24993f38582c9382f8b93606eba66546be6a2ddcd172277f41f1dc46"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_clothing_merchant_event.nut",
+            "source_sha256": "3ef0bec7c7b8e23d376b5c990d6a7bddd41ae11ef719dfbfb95c395885a39daf",
+            "exit_code": 0,
+            "compiled_bytes": 16657,
+            "compiled_sha256": "5a52c9f04fcfedbae933095b3fa1aaa36bed985fd579811466f043be4b5f8530"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_old_man_sells.nut",
+            "source_sha256": "4ac559953fe1b82e0a818197677775a475f85b7808fa0e408ea3fb886d4886c6",
+            "exit_code": 0,
+            "compiled_bytes": 16599,
+            "compiled_sha256": "b8b6f0eb169c5270e2d85b9238e8aeee581c30018fb015c1dc1d188d11e44255"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_traveling_bard_event.nut",
+            "source_sha256": "c788346ca3aef17a36cfa0ddcabd1cfd2e4c3ff47e21be62b1191a37cd844091",
+            "exit_code": 0,
+            "compiled_bytes": 19680,
+            "compiled_sha256": "6791f12c94937cdb68c84dec497620a0ba80355eb1d5a46fad37a1439284b307"
+          },
+          {
+            "path": "scripts/events/events/legends/legend_golden_goose_superstitious_event.nut",
+            "source_sha256": "d84cf3da9edaa8a994200eb347db25f7622c59d181d2a36691e9bc79652610a4",
+            "exit_code": 0,
+            "compiled_bytes": 33038,
+            "compiled_sha256": "aba72f043e1549a20fa465211a331888470b45b9a69ce5ff79ecb8a1aa5e5add"
+          },
+          {
+            "path": "mod_legends/config/event_list.nut",
+            "source_sha256": "8ad8fec4e2fd8844a1990e7afeb438826c9e0318abe225c7464138288d885478",
+            "exit_code": 0,
+            "compiled_bytes": 21197,
+            "compiled_sha256": "852c15d6eb06dac54fef18af94bf9ef20136da619af06d43ec69ae12cfacc59e"
+          }
+        ],
+        "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+        "game_started": false,
+        "installed": false
+      },
+      "installation": {
+        "utc": "2026-12-11T17:53:37.500127+00:00",
+        "status": "INSTALLED_STATIC_VERIFIED",
+        "receipt_sha256": "e6e57ae71e8ba1c81f426b7b2b76b9a2c5ddb934fcc79aec202a454096aaf467",
+        "profile_id": "legends205-qa",
+        "core_and_launcher_input_match": true,
+        "launcher_verify_passed": true,
+        "launcher_status_sha256": "74f66048d0bdc30d9ad967e76e912222203b0e7895309a92f08e6f04d9868748",
+        "protected_roots_unchanged": true,
+        "game_started": false,
+        "native_acceptance": false
+      }
+    }
+  ],
+  "installation_summary": {
+    "receipt_sha256": "e6e57ae71e8ba1c81f426b7b2b76b9a2c5ddb934fcc79aec202a454096aaf467",
+    "protected_roots_checked": 10,
+    "protected_roots_unchanged": true,
+    "scope": "Legends 20.0.4 main and separate 20.0.5 QA; no native run; no whole-translation claim"
+  }
+}

@@ -5,6 +5,7 @@
 | Документ | Назначение |
 | --- | --- |
 | [NEXT_ROUNDS.md](NEXT_ROUNDS.md) | Единственная текущая очередь. Верхний раздел описывает продолжение; старые планы обозначены историей. |
+| [LEGENDS_NATIVE_MAP_FONT.md](LEGENDS_NATIVE_MAP_FONT.md) | Условия точечной правки нативного растрового шрифта карты, сохранение имён и границы доказательств r7. |
 | [DELIVERY_ROUNDS.md](DELIVERY_ROUNDS.md) | Сборка, ревью, установка, откат, публикация и роли хранилищ. |
 | [VANILLA_PLUS_GAMEPLAY_PLAN.md](VANILLA_PLUS_GAMEPLAY_PLAN.md) | Текущий состав VP5, игровые возможности и границы приёмки. |
 | [VANILLA_PLUS_NEXT_GAMEPLAY.md](VANILLA_PLUS_NEXT_GAMEPLAY.md) | Следующие аддоны, закреплённые источники и сценарии включения. |

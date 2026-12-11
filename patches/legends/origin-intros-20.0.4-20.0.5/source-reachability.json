@@ -1,0 +1,175 @@
+{
+  "schema": "bbru-origin-resource-reachability-summary-v1",
+  "source_core_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+  "evidence_kind": "Resource IDs read from pinned input members; direct-reference facts retained from the earlier exact-core scan.",
+  "resource_count": 23,
+  "directly_referenced_distinct_event_ids": 21,
+  "resources_with_directly_referenced_id": 22,
+  "duplicate_id_note": "Seer and mage resources share event.legend_seer_scenario_intro. Which duplicate resource the loader chooses is not established.",
+  "unreferenced_note": "Druid resource has no direct scenario reference in the recorded scan.",
+  "resource_count_is_not_playable_scenario_count": true,
+  "scenario_scan_repeated_for_publication": false,
+  "resources": [
+    {
+      "path": "scripts/events/events/legends/scenario/legends_free_company_intro_event.nut",
+      "source_sha256": "138458a7d945b683ee0ca004a6bd48e07868d12fa9e38efb4b4ca40878ef518d",
+      "event_id": "event.legends_free_company_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legends_nomad_intro_event.nut",
+      "source_sha256": "cde0f9470bedf12eb568e00acd6d6dd6d7b34840aba60804744693dfbc75138c",
+      "event_id": "event.legends_nomad_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_assassin_intro_event.nut",
+      "source_sha256": "c4028c530492fef0a68eb3ec358203121eb2b977f03aac7bff5cfcd7fa893c9b",
+      "event_id": "event.legend_assassin_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_beggar_intro_event.nut",
+      "source_sha256": "a30071dc5135666bd6fc004324b706ec91a5799581ba51ce60b492d3875e9d01",
+      "event_id": "event.legend_beggar_scenario_intro",
+      "translated_literals": 8,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_berserker_intro_event.nut",
+      "source_sha256": "3e07eeb413683620e8322166822abca9b06c12805f912125563292dd717f14db",
+      "event_id": "event.legend_berserker_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_crusader_intro_event.nut",
+      "source_sha256": "7f5d856844c8d141659292854b02ad2712a4a184569eb2cb0c22679844366b18",
+      "event_id": "event.legend_crusader_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_druid_intro_event.nut",
+      "source_sha256": "3b4fdb9752c50fde8e9b0b1d4ce6700409cabe041a40bba0440fbf44282432a5",
+      "event_id": "event.legend_druid_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": false
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_escaped_slaves_intro_event.nut",
+      "source_sha256": "e4a490b1f2f4fab6d893ccf805d9b077d8a13f6b60937da6e1ff9544e22ee939",
+      "event_id": "event.legend_escaped_slaves_scenario_intro",
+      "translated_literals": 7,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_inquisition_intro_event.nut",
+      "source_sha256": "c28e3c9304eaa523d211cba73d3665e9a21d5399f2fbb5a0e86845a294bb3371",
+      "event_id": "event.legend_inquisition_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_necro_intro_event.nut",
+      "source_sha256": "4ad4ee98e05e7163a0fcc7840f4582676ece8e87457ddbcc4d4c5e3cde77c23e",
+      "event_id": "event.legend_necro_intro_event",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_noble_intro_event.nut",
+      "source_sha256": "4133c3a453e15fc2ade34fd54f207dbdd7791b5c324bf64bfbc4f4cfeec4b040",
+      "event_id": "event.legend_noble_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_party_intro_event.nut",
+      "source_sha256": "c40a2d08db2b702424c3f3e640e7d8a7849353d8fec7fefd7aa92707f0660034",
+      "event_id": "event.legend_party_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_random_3_intro_event.nut",
+      "source_sha256": "fa73da036705be7467aea6a229ded7401485807e623bbc0213fd2148efde5f99",
+      "event_id": "event.legend_random_3_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_random_party_intro_event.nut",
+      "source_sha256": "5ed85425e4e069744b3ffdb006eebb1cb8212e4f6a0f66e72c1cc99a5513bdf1",
+      "event_id": "event.legend_random_party_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_random_solo_intro_event.nut",
+      "source_sha256": "4684137b54f9243f59cf75bee226817c2eb004256d780d3f049d91e64622b0bf",
+      "event_id": "event.legend_random_solo_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_ranger_intro_event.nut",
+      "source_sha256": "fa090b5312499c1d67d0d25fabb6b64d6d8b70da37e288e8feb338824745be0d",
+      "event_id": "event.legend_ranger_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_risen_legion_intro_event.nut",
+      "source_sha256": "85c03c97917e1accf63baa4ac82d7b9e43a024ab7e9a21cdc33a9fb00d9e27e4",
+      "event_id": "event.legend_risen_legion_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_seer_intro_event.nut",
+      "source_sha256": "b04c1466f7f2a2ee28308870c190f2f75fe692a30739036d8c0a0a8b136bd625",
+      "event_id": "event.legend_seer_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_sisterhood_intro_event.nut",
+      "source_sha256": "5dcbff6858909128baf2b5d9c46a9dcf5c5667ce73623d5b1ca98009d495cc6d",
+      "event_id": "event.legend_sisterhood_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_solo_necro_intro_event.nut",
+      "source_sha256": "136fab22acada6d1fc9ac76f84f0cf39e7beb6b8256375291c90014cff15a0a1",
+      "event_id": "event.legend_solo_necro_intro_event",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_trader_intro_event.nut",
+      "source_sha256": "bd081814bfd0326e2a2cca6940c74f13a5985d265fcde4cb312b3a20e09035f9",
+      "event_id": "event.legend_trader_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/legend_troupe_intro_event.nut",
+      "source_sha256": "66c8630ff3ce6ff149809816ba0959060e71ade6716e4fcf098bb8e0b34a92dd",
+      "event_id": "event.legend_troupe_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    },
+    {
+      "path": "scripts/events/events/legends/scenario/mage_legend_mage_intro_event.nut",
+      "source_sha256": "e740cfab6d0996c1bfe5341947188067a6d004472ad750720adabb43ea1b03a1",
+      "event_id": "event.legend_seer_scenario_intro",
+      "translated_literals": 3,
+      "direct_scenario_reference_previously_observed": true
+    }
+  ]
+}

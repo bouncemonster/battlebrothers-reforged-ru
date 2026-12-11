@@ -461,12 +461,23 @@
       "verification_status": "installed_main_pins_and_labels_verified_no_new_native_claim",
       "build": {
         "module": "mod_bbru_legends_ru-20.0.4-0.2.11.zip",
-        "bytes": 630049,
-        "sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73"
+        "bytes": 647761,
+        "sha256": "8960fa6d2536712cd6ef444f60f370665392f40367271ce1a2d419803c8a4d8c"
       },
       "full_corpus_accepted": false,
       "game_acceptance_complete": false,
-      "public_download": null
+      "public_download": null,
+      "historical_build_before_evening_readback": {
+        "module": "mod_bbru_legends_ru-20.0.4-0.2.11.zip",
+        "bytes": 630049,
+        "sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73"
+      },
+      "build_readback": {
+        "receipt_sha256": "50775e8a7cd221087c908309b4c9c78212b609b19ff3ea06f0a2cdc672f57304",
+        "observed_at_utc": "2026-12-11T22:31:46.575980+00:00",
+        "evidence_kind": "root_verified_primary_receipt_summary",
+        "new_main_native_acceptance_claimed": false
+      }
     },
     "historical_private_candidate_025": {
       "revision": "025",
@@ -1713,8 +1724,8 @@
       "localization_release": "20.012",
       "module_version": "0.2.11",
       "installed": true,
-      "module_sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73",
-      "installed_patched_core_sha256": "ff73e4f320b24695a183b5c82cac1c45f520e847a62587c96e54524628a1e8fa",
+      "module_sha256": "8960fa6d2536712cd6ef444f60f370665392f40367271ce1a2d419803c8a4d8c",
+      "installed_patched_core_sha256": "21faca09f0961d3b2ca52a9b0342011de47a237cc49e56f36d68a2caf0d7e116",
       "public_localization_download": null,
       "ru_coverage": {
         "percent": null,
@@ -1743,7 +1754,18 @@
         "existing_profile_pins_unchanged": true,
         "existing_launch_commands_preserved": true,
         "desktop_validator_used": true,
-        "new_main_native_acceptance_claimed": false
+        "new_main_native_acceptance_claimed": false,
+        "historical_pins_before_evening_readback": {
+          "module_sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73",
+          "installed_patched_core_sha256": "ff73e4f320b24695a183b5c82cac1c45f520e847a62587c96e54524628a1e8fa"
+        },
+        "protected_snapshot_readback": {
+          "observed_at_utc": "2026-12-11T22:31:46.575980+00:00",
+          "receipt_sha256": "50775e8a7cd221087c908309b4c9c78212b609b19ff3ea06f0a2cdc672f57304",
+          "evidence_kind": "root_verified_primary_receipt_summary",
+          "main_files_unchanged_by_qa_install": true,
+          "new_main_native_acceptance_claimed": false
+        }
       }
     },
     "historical_current_deck_release_ru010": {
@@ -1816,10 +1838,10 @@
       "module_version": "0.2.11",
       "installed": true,
       "promoted_to_main": false,
-      "archive_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
-      "archive_bytes": 2379330,
-      "verification_receipt": "patches/legends/campaign-settings-20.0.5/verification-ui.json",
-      "installation_receipt_sha256": "96c7ada4fa251f473a756ba78f38c92dc416d461fd59f0bf1cc64f121e853ef4",
+      "archive_sha256": "52fc05c3916b39cb1bc2ffb528a221b5afceaa768cff11bbd626e32d385d89f3",
+      "archive_bytes": 2419410,
+      "verification_receipt": "patches/legends/origin-intros-20.0.4-20.0.5/verification-installation.json",
+      "installation_receipt_sha256": "50775e8a7cd221087c908309b4c9c78212b609b19ff3ea06f0a2cdc672f57304",
       "baseline_save_cold": {
         "accepted": true,
         "archive_sha256": "6b30d2d47ca8cc01671fc6d900fabb6a684acf48ebf6c44c7800f83edc601469",
@@ -1848,12 +1870,108 @@
         "protected_campaigns_unchanged": true,
         "changed_msu_setting_files": 2,
         "whole_ui_accepted": false,
-        "full_save_cold_on_current_ui_archive_claimed": false
+        "full_save_cold_on_current_ui_archive_claimed": false,
+        "archive_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
+        "acceptance_bound_to_recorded_scope": true
       },
       "full_corpus_accepted": false,
       "game_acceptance_complete": false,
       "fps_claimed": false,
-      "public_download": null
+      "public_download": null,
+      "archive_kind": "localization_companion",
+      "core_archive_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+      "core_archive_bytes": 8126969,
+      "updated_at_utc": "2026-12-11T22:31:46.575980+00:00",
+      "origin_intros_translation": {
+        "batch": "origin-intros-r1",
+        "core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+        "parent_core_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+        "origin_resources": 23,
+        "distinct_referenced_origin_event_ids": 21,
+        "origin_literal_locations": 78,
+        "pause_tooltip_literal_locations": 2,
+        "changed_members": 24,
+        "offline_compiled_resources": 24,
+        "offline_receipt_sha256": "f3b6d507285578b109100e66b1b763b3835d29ab83fb56bd3d3cbb61d251231e",
+        "builder_sha256": "c18ed94e09366f83dd429d4ed0d080ed0b894279589e9a855164f53fd6522b52",
+        "translations_sha256": "20caee8d6b149c9360382d088189f17985f1561a3f791c70df8219fbce0151c4",
+        "other_core_members_byte_identical": 4522,
+        "companion_font_camp_events_and_281_tips_preserved": true,
+        "native_acceptance": false,
+        "full_translation_claim": false
+      },
+      "loading_tips_translation": {
+        "batch": "complete-loading-tips-r1-qa",
+        "core_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+        "parent_camp_core_sha256": "c0d86d74008370e26d16f1411f75c35e6333c7398dfbc646d6f028ad13a34c84",
+        "literal_locations": 281,
+        "unique_source_texts": 281,
+        "russian_characters": 22376,
+        "changed_member": "mod_legends/hooks/config/tip_of_the_day.nut",
+        "changed_member_sha256": "1a053a46965f77d3df13f8ed1422fc986f6cb954bed4a279991524623fd4ad2f",
+        "unchanged_other_members": 4545,
+        "camp_event_resources_preserved": true,
+        "offline_squirrel_compilation": "passed_1_resource",
+        "offline_receipt_sha256": "7b457d87e052f91d1e8bb6765444dd2c2a44cad66c2d2e6be64243401108aef8",
+        "builder_sha256": "a10b83767c5cfce0bd6546d43a65ffddf8ed3a84f8ab25ad47d6c6f17cc061d7",
+        "recipe_sha256": "d387a91ebfbad5a0bfb28d69ad2a17127fa3039e666a2e1817e2b929c1c6e2ad",
+        "numbers_percent_placeholders_markup_keys_preserved": true,
+        "native_acceptance": false,
+        "full_translation_claim": false
+      },
+      "settlement_names_translation": {
+        "batch": "settlement-names-r7-qa",
+        "companion_sha256": "52fc05c3916b39cb1bc2ffb528a221b5afceaa768cff11bbd626e32d385d89f3",
+        "source_companion_sha256": "9f5811783af278a501467294f4b6156b8ec90bbd5c16396d41e9b4fbaa9595d7",
+        "source_input_sha256": "9f5811783af278a501467294f4b6156b8ec90bbd5c16396d41e9b4fbaa9595d7",
+        "unique_names": 1120,
+        "northern_names": 1058,
+        "southern_names": 62,
+        "settlement_classes": 63,
+        "transient_city_placeholders": 3,
+        "display_only": true,
+        "canonical_accessors_generator_flags_serialization_unchanged": true,
+        "offline_squirrel_compile_and_fixture": "passed_4_resources_3574_assertions",
+        "offline_receipt_sha256": "e4a3c47fd067c0768caf818d726a7b166a0bc6b7cdd5f243c2c71327eafe22f7",
+        "native_acceptance": false,
+        "previous_native_result": "R2 English label; R4 inherited receiver failure and rollback; R5 English label; R6 loaded save2 and quit normally but native map rendered UTF-8 bytes as Western glyphs; one Russian loading tip was observed",
+        "r5_finish_receipt_sha256": "35350b66331621d7481c0a99519acfdb97e9caff31016a025d24e7e7725f9f3d",
+        "new_game_class_slots": 0,
+        "original_map_wrapper_receiver_preserved": true,
+        "main_profile_promoted": false,
+        "dataset_sha256": "9218409ec194064b5d565fcc63c0068b20529ffac56c9e20976e49bb28ac4d41",
+        "runtime_sha256": "60f4266cd6d39fcfac8642e42cbf6f0479710783d553354606bb2be2d750f153",
+        "fixture_sha256": "8dda251f497bef8e5d5c473fcf3feffb9d3d0d90806f25a0294ac1ba6488ef43",
+        "built_from_parent_camp_core_sha256": "c0d86d74008370e26d16f1411f75c35e6333c7398dfbc646d6f028ad13a34c84",
+        "companion_rebuild_for_tip_core_not_needed": true,
+        "r6_finish_receipt_sha256": "40f18be2c22285da92d49aab82afb852dfb4816f8d448d7021fc3a714502ee2b",
+        "r6_failure_frame_sha256": "99b2a4ceb015eabe8c8cef3b7ecc9c0911555c247fef683952a760272199bb1b",
+        "builder_sha256": "2270883eed83d7180d990bb639666fffa30508682c26fc59c8a445a8c152ed41",
+        "native_bitmap_pair": {
+          "font": "gfx/fonts/cinzel_bold_20",
+          "fnt_sha256": "d436e5061fc209b6eafd6b64aad80e554d86899cf140e8402b4e075413beb74a",
+          "png_sha256": "2eeae9e1787206b2347ca87439773cc86cd17058c5f1f5a24ef5e3d878a4eb3d",
+          "source_export_sha256": "f78e92949b8c500ed5d2b6470a11aa2afbe748b51886f7ba15a1929b0b29d11a",
+          "lowercase_yo_only_derived_cell": 192,
+          "utf8_html_unchanged": true,
+          "existing_RU_font_changes_35_ascii_advances_from_English_base": true
+        },
+        "core_and_existing_281_tips_unchanged": true
+      },
+      "map_native": {
+        "verification_receipt": "patches/legends/origin-intros-20.0.4-20.0.5/verification-map-native.json",
+        "observed_names": [
+          "БЛАНКЕНШТАДТ"
+        ],
+        "frame_sha256": "37df79447d69981e6f3adca497c89e0ece4d6bb049d2219a17b3dfc83f11cdf4",
+        "core_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+        "companion_sha256": "52fc05c3916b39cb1bc2ffb528a221b5afceaa768cff11bbd626e32d385d89f3",
+        "launcher_proton_exit_code": 0,
+        "direct_pe_exit_code": null,
+        "new_80_literals_installed_at_observation": false,
+        "other_names_or_yo_or_card_accepted": false
+      },
+      "new_80_literals_native_observed": false
     }
   },
   "typography": {

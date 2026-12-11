@@ -1,0 +1,31 @@
+{
+  "schema": "bbru-r7-map-native-attestation-v1",
+  "evidence_kind": "root_verified_primary_receipt_summary_and_independent_frame_observation",
+  "primary_receipt_artifact": "vanilla-plus-quality-r9-20261210-178/recovery-20261212/legends-r7b-native-finish.json",
+  "primary_receipt_sha256": "8add5767f44bdbe58ace6ab3b425bf8ece8b0ac04b041c9ec366618368b316d8",
+  "primary_receipt_republished": false,
+  "utc": "2026-12-11T22:10:27.291592+00:00",
+  "core_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+  "companion_sha256": "52fc05c3916b39cb1bc2ffb528a221b5afceaa768cff11bbd626e32d385d89f3",
+  "frame_sha256": "37df79447d69981e6f3adca497c89e0ece4d6bb049d2219a17b3dfc83f11cdf4",
+  "frame_pixels": [
+    1920,
+    1080
+  ],
+  "observed_names": [
+    "БЛАНКЕНШТАДТ"
+  ],
+  "ordinary_exit_observed": true,
+  "launcher_proton_exit_code": 0,
+  "direct_pe_exit_code": null,
+  "direct_pe_exit_status": "not instrumented",
+  "protected_save_trees": 3,
+  "protected_save_trees_unchanged": true,
+  "main_profile_files_unchanged": true,
+  "new_80_literals_installed_at_observation": false,
+  "other_names_visually_accepted": false,
+  "lowercase_yo_visually_accepted": false,
+  "settlement_card_visually_accepted": false,
+  "new_world_generation_accepted": false,
+  "full_game_accepted": false
+}

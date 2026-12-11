@@ -1,0 +1,69 @@
+{
+  "schema": "bbru-recorded-origin-source-verification-v1",
+  "evidence_kind": "summary_of_previously_recorded_offline_verification",
+  "primary_receipts_republished": false,
+  "source_base_commit": "7dd4df3772ebd2a69076955ef2d137ee3f458e0c",
+  "builder_sha256": "c18ed94e09366f83dd429d4ed0d080ed0b894279589e9a855164f53fd6522b52",
+  "recipe_sha256": "20caee8d6b149c9360382d088189f17985f1561a3f791c70df8219fbce0151c4",
+  "coverage": {
+    "event_resources": 23,
+    "literal_locations": 78,
+    "by_kind": {
+      "story": 29,
+      "button": 25,
+      "title": 24
+    },
+    "additional_tooltip_locations": 2,
+    "total_literal_locations": 80,
+    "source_text_characters": 26353,
+    "translated_text_characters": 23971,
+    "cyrillic_characters": 18500
+  },
+  "versions": [
+    {
+      "version": "20.0.4",
+      "input_core_sha256": "3c51f17bec4a204b50440d240f55ab0dac6dee1ec0a5512f04a4a6bd0e69aef2",
+      "companion_sha256": "e399285aef8b9c1e2808bece12557ecf532aa8ffbc9d64331af9ba15f8b1883e",
+      "output_core_sha256": "655b5a38d6ab108e0d1a7630bb0ba4b06b553b4c93effcbbe19e8902ad5b6572",
+      "output_core_bytes": 8103183,
+      "changed_resources": 24,
+      "unchanged_members": 4515,
+      "compiled_resources": 24,
+      "offline_receipt_artifact": "legends-origin-intros-20261211-r1/build-20.0.4/offline-verification.json",
+      "offline_receipt_sha256": "774eb62cd0adc98062e5f8a2480c9e8e2e9cbfb5587c6aef9ef39d6d96d49a9a",
+      "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+      "compile_exit_codes_all_zero": true,
+      "compile_diagnostics_empty": true,
+      "new_compiled_outputs_nonempty": true,
+      "installation_status": "PREPARED_NOT_INSTALLED",
+      "native_observed": false
+    },
+    {
+      "version": "20.0.5",
+      "input_core_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+      "companion_sha256": "52fc05c3916b39cb1bc2ffb528a221b5afceaa768cff11bbd626e32d385d89f3",
+      "output_core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+      "output_core_bytes": 8126969,
+      "changed_resources": 24,
+      "unchanged_members": 4522,
+      "compiled_resources": 24,
+      "offline_receipt_artifact": "legends-origin-intros-20261211-r1/build-20.0.5/offline-verification.json",
+      "offline_receipt_sha256": "f3b6d507285578b109100e66b1b763b3835d29ab83fb56bd3d3cbb61d251231e",
+      "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+      "compile_exit_codes_all_zero": true,
+      "compile_diagnostics_empty": true,
+      "new_compiled_outputs_nonempty": true,
+      "installation_status": "INSTALLED_QA",
+      "native_observed": false
+    }
+  ],
+  "checks_recorded": {
+    "selected_literals_bound_to_source_hash_token_line": true,
+    "placeholders_numbers_markup_preserved": true,
+    "all_unselected_bytes_preserved": true,
+    "zip_metadata_and_order_preserved": true
+  },
+  "old_checks_repeated_for_publication": false,
+  "game_started_for_publication": false,
+  "full_translation_claim": false
+}

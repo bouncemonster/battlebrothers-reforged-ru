@@ -1,0 +1,74 @@
+{
+  "schema": "bbru-origin-intros-installation-attestation-v1",
+  "evidence_kind": "root_verified_primary_receipt_summary",
+  "primary_receipt_artifact": "legends-origin-intros-20261211-r1/installation-qa.json",
+  "primary_receipt_sha256": "50775e8a7cd221087c908309b4c9c78212b609b19ff3ea06f0a2cdc672f57304",
+  "primary_receipt_republished": false,
+  "status": "INSTALLED_STATIC_VERIFIED",
+  "utc": "2026-12-11T22:31:46.575980+00:00",
+  "profile": "legends205-qa",
+  "write_count": 4,
+  "changed_files": [
+    {
+      "profile_relative_path": "legends205-qa/upper/data/mod_legends-20.0.5-qa.zip",
+      "before_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+      "after_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e"
+    },
+    {
+      "profile_relative_path": "inputs/mod_legends-20.0.5-qa.zip",
+      "before_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+      "after_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e"
+    },
+    {
+      "profile_relative_path": "profiles.json",
+      "before_sha256": "1f893423b2916dfd0192e24182e720080315ab5a773f13d7438acac95bf3ad5d",
+      "after_sha256": "15d11c8ed35153caf4baa29da7eb1041ff2a27e8346915621f1460e937a0314c"
+    },
+    {
+      "profile_relative_path": "legends205-qa/ready.json",
+      "before_sha256": "eb559d6471612d977175d63c47401efe4bafadef3a06d4795f064a2821820791",
+      "after_sha256": "b13abf8fd20e12aad010e7e65f5f90bb2283ff0ff9e993e7bd6cf7ac0206019c"
+    }
+  ],
+  "core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+  "core_bytes": 8126969,
+  "companion_sha256": "52fc05c3916b39cb1bc2ffb528a221b5afceaa768cff11bbd626e32d385d89f3",
+  "companion_unchanged": true,
+  "protected_save_trees": 3,
+  "protected_save_trees_unchanged": true,
+  "main_profile_files": 6,
+  "main_profile_files_unchanged": true,
+  "main_profile_pins": {
+    "profiles.json": "e695431b9faf1b4126c282a38a9b47f37542b17e31c8fdecc89fbcff8d25f811",
+    "legends20/ready.json": "85858c06b71c9e38d08304fe55a1d3870e7871afb19a7c97e97c2d687cb1fc39",
+    "legends20/upper/data/mod_bbru_legends_ru-20.0.4-0.2.11.zip": "8960fa6d2536712cd6ef444f60f370665392f40367271ce1a2d419803c8a4d8c",
+    "inputs/mod_bbru_legends_ru-20.0.4-0.2.11.zip": "8960fa6d2536712cd6ef444f60f370665392f40367271ce1a2d419803c8a4d8c",
+    "legends20/upper/data/mod_legends-20.0.4.zip": "21faca09f0961d3b2ca52a9b0342011de47a237cc49e56f36d68a2caf0d7e116",
+    "inputs/mod_legends-20.0.4.zip": "21faca09f0961d3b2ca52a9b0342011de47a237cc49e56f36d68a2caf0d7e116"
+  },
+  "main_pins_source": "Pinned installer MAIN_PINS; primary receipt reviewed by root confirms all six remained unchanged.",
+  "launcher_profile_verified": true,
+  "main_profile_promoted": false,
+  "game_started_by_installation": false,
+  "new_80_literals_native_observed": false,
+  "native_acceptance": false,
+  "full_translation_claim": false,
+  "origin_intros_translation": {
+    "batch": "origin-intros-r1",
+    "core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+    "parent_core_sha256": "cbc7f7a7c4f0a6c52adbb762aa4d55ef3a2b466b49becd7927cb1600e9083e1c",
+    "origin_resources": 23,
+    "distinct_referenced_origin_event_ids": 21,
+    "origin_literal_locations": 78,
+    "pause_tooltip_literal_locations": 2,
+    "changed_members": 24,
+    "offline_compiled_resources": 24,
+    "offline_receipt_sha256": "f3b6d507285578b109100e66b1b763b3835d29ab83fb56bd3d3cbb61d251231e",
+    "builder_sha256": "c18ed94e09366f83dd429d4ed0d080ed0b894279589e9a855164f53fd6522b52",
+    "translations_sha256": "20caee8d6b149c9360382d088189f17985f1561a3f791c70df8219fbce0151c4",
+    "other_core_members_byte_identical": 4522,
+    "companion_font_camp_events_and_281_tips_preserved": true,
+    "native_acceptance": false,
+    "full_translation_claim": false
+  }
+}

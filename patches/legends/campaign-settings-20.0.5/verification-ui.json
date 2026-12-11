@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "component": "Legends20.0.5 QA compact UI and MSU footer labels",
+  "status": "installed_partial_ui_native_verified",
+  "scope": {
+    "profile": "Legends20.0.5 QA",
+    "stable_profile": "Legends20.0.4",
+    "stable_promotion": false,
+    "full_russian_translation_claimed": false,
+    "legends19423_campaign_migration_claimed": false
+  },
+  "recipe": {
+    "path": "build_ui_fix.py",
+    "bytes": 5873,
+    "sha256": "8ea44a19fcae477fc05a772e055732d74fcc2e079f99c81a963c5ebad0317b9d",
+    "patch": {
+      "path": "ui-compact-msu.patch",
+      "bytes": 4490,
+      "sha256": "6f403d30403516cc5146a837953caff979e3a27fbf5ab290b256b904b67ff181"
+    },
+    "private_input_sha256": "6b30d2d47ca8cc01671fc6d900fabb6a684acf48ebf6c44c7800f83edc601469",
+    "output_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
+    "output_bytes": 2379330,
+    "archive_members": 44,
+    "changed_members": 3,
+    "unchanged_members": 41
+  },
+  "source_pins": {
+    "ru_input_sha256": "6b30d2d47ca8cc01671fc6d900fabb6a684acf48ebf6c44c7800f83edc601469",
+    "msu_archive_sha256": "617af64bd4b354408b91f8b8618f94f664491edcd2cf4649b8ad52673c81b37b",
+    "msu_callback_source_sha256": "8b89dada92be3aced7e9ea473ede572615f4360e833ee5d06029dc1652b43f24",
+    "members": [
+      {
+        "member": "ui/mods/bbru/legends20_ui.js",
+        "before_sha256": "05e0502e5f8fc05d4427f47e512d9eb7d1cf7e5845bf6670d61d230137072f1b",
+        "after_sha256": "f75aa7b450c87fd66967e5f365b540d62bd07c90f0698f200e31f2f859ffed15"
+      },
+      {
+        "member": "ui/mods/bbru/legends20_ui_lifecycle.js",
+        "before_sha256": "b71d2e7fd2a8b7852ef97113cb55f6472a908406582fa8545204cfc81225ecdc",
+        "after_sha256": "0b656f35eb04710640a375eda75ea24d5831dfa0df84f9227bfb1cbd429204a1"
+      },
+      {
+        "member": "ui/mods/bbru/legends_ru_startup.js",
+        "before_sha256": "b6fea9f5002c8c5321fba1c7b5f482924ca1e2fd19b5a7264d9ac99eaf04943f",
+        "after_sha256": "0ff06b22b5f078f53a0a88f215333dc3839c2d019405de893e60e795429e68b4"
+      }
+    ]
+  },
+  "windows_build": {
+    "performed": true,
+    "exit_code": 0,
+    "receipt_sha256": "593121c76085711aaa3ee3764408f63a0689d399a611d7754467ccb84457e9ca",
+    "crc_pass": true,
+    "order_preserved": true,
+    "zipinfo_metadata_preserved": true,
+    "comments_preserved": true,
+    "unchanged_member_contents_preserved": true,
+    "build_alone_does_not_claim_installation_or_native": true,
+    "builder_sha256": "1441d2e61dcb68863a80a3c19cd2ee62ea13fa2b61d316e6ea0cd0dc80947e7f",
+    "patch_sha256": "1b784bd35d14406294d931d4a5a6b60f6ca5f9ba04af98eb37ad6794a8084763",
+    "recipe_revision": "previous_public_recipe_before_blank_context_removal"
+  },
+  "local_callback_fixture": {
+    "status": "PASS",
+    "receipt_sha256": "40e7c27b9cfe09a06c13e82eef633f5ea8f869a026099e3400a70356803aad4b",
+    "runtime": "Node VM with exact MSU source and DOM model",
+    "scope": [
+      "createDIV",
+      "show",
+      "switchToPage",
+      "original four footer callbacks and SQ payloads",
+      "existing view",
+      "return values and exceptions",
+      "original timer preserved"
+    ],
+    "native_rendering": false
+  },
+  "independent_text_review": {
+    "status": "PASS",
+    "receipt_sha256": "8e7aa4fdc7414a58dbde6be2edc3d4ac0a2058f27f4d4590c8d79d691fced45c",
+    "exact_changed_files": 3,
+    "literal_replacements": 7
+  },
+  "installation": {
+    "installed": true,
+    "profile": "Legends20.0.5 QA",
+    "receipt_sha256": "96c7ada4fa251f473a756ba78f38c92dc416d461fd59f0bf1cc64f121e853ef4",
+    "receipt_bytes": 19292,
+    "plan_sha256": "8f63a3f9a622549c7c44bc5037bd77093ac7c67c8a325babb407fa553a503e9d",
+    "installer_sha256": "9fbd60d0ea3f40b250af25314ec14b46e83cb5e6791cc9a40a8a628e90900cc2",
+    "exit_code": 0,
+    "failure_receipt_absent": true,
+    "installed_archive_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
+    "installed_archive_bytes": 2379330,
+    "profile_metadata_sha256": "1e692cea762d468aade13c8478a7b1c5b52aa6e9830c6c4398ec62f919342314",
+    "target_count": 3,
+    "roundtrip": [
+      {
+        "phase": "install",
+        "check_exit": 0,
+        "protected_and_qa_unchanged": true,
+        "all_inodes_preserved": true
+      },
+      {
+        "phase": "rollback",
+        "check_exit": 0,
+        "protected_and_qa_unchanged": true,
+        "all_inodes_preserved": true
+      },
+      {
+        "phase": "reinstall",
+        "check_exit": 0,
+        "protected_and_qa_unchanged": true,
+        "all_inodes_preserved": true
+      }
+    ],
+    "saved_data_unchanged": true,
+    "all_target_inodes_preserved": true,
+    "new_native_acceptance_claimed_by_installation": false
+  },
+  "native_baseline_before_ui": {
+    "accepted": true,
+    "archive_sha256": "6b30d2d47ca8cc01671fc6d900fabb6a684acf48ebf6c44c7800f83edc601469",
+    "scope": "QA resume from an existing campaign, new save, ordinary exit, and separate cold reload of that new save. Prior failures remain historical failures.",
+    "resume": {
+      "receipt_sha256": "4d57bbc28a4f256f7f927e153ba70692975ccf7b117f77d96be331c941e69767",
+      "ordinary_exit_observed": true,
+      "new_save_created": true,
+      "launcher_proton_exit_code": 0,
+      "direct_pe_exit_code": null,
+      "direct_pe_exit_status": "unknown"
+    },
+    "cold": {
+      "receipt_sha256": "b79c4718fa5ee237a17ab1ec59399631d631d4538e6430f31e03b798d430e483",
+      "loaded_visual_assertion": true,
+      "ordinary_exit_observed": true,
+      "launcher_proton_exit_code": 0,
+      "direct_pe_exit_code": null,
+      "direct_pe_exit_status": "unknown"
+    },
+    "acceptance_applies_to_new_ui_archive": false
+  },
+  "ui_native": {
+    "status": "partial_native_accepted",
+    "archive_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
+    "terminal_receipt_sha256": "31c582d998a2b95283f699a9f721a125064f6190aa621ceff970429974203c47",
+    "observed_at_utc": "2026-12-11T15:15:49.110587+00:00",
+    "accepted_scope": [
+      "main menu Load button renders «Загрузить»",
+      "MSU footer renders «Отмена», «Сбросить», «Применить», «Сохранить»",
+      "Cancel returns to main menu, then ordinary Quit"
+    ],
+    "evidence_basis": "Operator visual observation of exact primary frames and separate narrow terminal readback.",
+    "frames": [
+      {
+        "scope": "main_menu_load_label",
+        "png_sha256": "d463e0779280d3d827d608ac2ba865cb0d76b8b3ce5b08318553238a1d319baa",
+        "png_bytes": 2676115,
+        "dimensions": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "scope": "msu_footer_labels",
+        "png_sha256": "520a07502e3719d725b5cdaa373ec7efd0ef7626f72de11d32d47e20e93f7008",
+        "png_bytes": 2513167,
+        "dimensions": [
+          1920,
+          1080
+        ]
+      }
+    ],
+    "ordinary_exit_observed": true,
+    "launcher_proton_exit_code": 0,
+    "direct_pe_exit_code": null,
+    "direct_pe_exit_status": "unknown",
+    "owned_process_tree_empty": true,
+    "mounts_released": true,
+    "post_exit_launcher_check_exit_code": 0,
+    "protected_campaigns_unchanged": true,
+    "qa_campaigns_unchanged": true,
+    "qa_settings_byte_identity_claimed": false,
+    "campaign_loaded": false,
+    "new_save_created": false,
+    "f5_input_count": 0,
+    "pause_buttons_observed": false,
+    "whole_ui_accepted": false,
+    "remaining_native_checks": [
+      "compact Load label in the campaign pause menu",
+      "compact Save label in the campaign pause menu"
+    ],
+    "save_cold_on_ui_archive_claimed": false,
+    "unchanged_source": {
+      "full_load_save_dialog_headings": {
+        "source_changed": false,
+        "observed_in_this_session": false,
+        "native_follow_up_required_for_this_patch": false
+      }
+    }
+  },
+  "publication_scope": {
+    "authored_recipe_patch_and_sanitized_verification_only": true,
+    "private_game_archives_included": false,
+    "full_msu_source_included": false,
+    "save_files_included": false,
+    "private_logs_included": false
+  },
+  "final_recipe_build": {
+    "status": "verified_windows_build",
+    "performed": true,
+    "builder_sha256": "8ea44a19fcae477fc05a772e055732d74fcc2e079f99c81a963c5ebad0317b9d",
+    "patch_sha256": "6f403d30403516cc5146a837953caff979e3a27fbf5ab290b256b904b67ff181",
+    "expected_output_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
+    "expected_output_bytes": 2379330,
+    "criterion": "Final public recipe built once on Windows from the unchanged pinned private input; output is byte-identical to the prior Windows build, preserving its 44 members, 3 changed and 41 unchanged, ZipInfo metadata and comments.",
+    "receipt_sha256": "d55a1574bc99c16dbb1b2de1ba867d3104768c8aed9243a0c6a54d6dc381192d",
+    "observed_at_utc": "2026-12-11T15:24:39.808585+00:00",
+    "exit_code": 0,
+    "source_sha256": "6b30d2d47ca8cc01671fc6d900fabb6a684acf48ebf6c44c7800f83edc601469",
+    "output_sha256": "603c71e65167d7262974cc3de474fd2c6a3f857f2236a4bc82fb7febbe76af40",
+    "output_bytes": 2379330,
+    "archive_members": 44,
+    "changed_members": 3,
+    "unchanged_members": 41,
+    "byte_identical_to_prior_windows_build": true,
+    "source_unchanged": true,
+    "game_installed_or_launched_by_build": false
+  }
+}

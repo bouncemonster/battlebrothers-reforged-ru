@@ -1,0 +1,65 @@
+--- a/ru/ui/mods/bbru/legends20_ui.js
++++ b/ru/ui/mods/bbru/legends20_ui.js
+@@ -12,10 +12,10 @@
+         'Craft Forever': 'Повторять', 'Delete': 'Удалить', 'Dismiss': 'Уволить', 'Gameplay': 'Игра',
+         'Hire': 'Нанять', 'Intensive Care': 'Усиленное лечение', 'Intensive: Off': 'Усиленное: выкл.',
+         'Intensive: On': 'Усиленное: вкл.', 'Leave': 'Выйти', 'Load': 'Загрузить',
+-        'Load Campaign': 'Загрузить кампанию', 'Loot': 'Добыча', 'Next': 'Далее', 'No': 'Нет',
++        'Load Campaign': 'Загрузить', 'Loot': 'Добыча', 'Next': 'Далее', 'No': 'Нет',
+         'Ok': 'ОК', 'Options': 'Настройки', 'Perks': 'Способности', 'Previous': 'Назад',
+         'Professions': 'Профессии', 'Purchase': 'Купить', 'Save': 'Сохранить',
+-        'Save Campaign': 'Сохранить кампанию', 'Scenarios': 'Сценарии', 'Start': 'Начать',
++        'Save Campaign': 'Сохранить', 'Scenarios': 'Сценарии', 'Start': 'Начать',
+         'Start Battle': 'Начать бой', 'Stash': 'Запас', 'Ground': 'На земле',
+         'Statistics': 'Статистика', 'Try out': 'Испытать', 'Video': 'Видео', 'Yes': 'Да'
+     };
+--- a/ru/ui/mods/bbru/legends20_ui_lifecycle.js
++++ b/ru/ui/mods/bbru/legends20_ui_lifecycle.js
+@@ -19,7 +19,8 @@
+     };
+     var titles = { 'New Campaign': 'Новая кампания', 'Mod Settings': 'Настройки модов' };
+     var buttons = { 'Next': 'Далее', 'Previous': 'Назад', 'Start': 'Начать',
+-                    'Cancel': 'Отмена', 'Start Campaign': 'Начать кампанию', 'Save': 'Сохранить' };
++                    'Cancel': 'Отмена', 'Apply': 'Применить', 'Reset': 'Сбросить',
++                    'Start Campaign': 'Начать кампанию', 'Save': 'Сохранить' };
+     var periods = { Dawn: 'Рассвет', Morning: 'Утро', Midday: 'Полдень', Afternoon: 'День',
+                     Evening: 'Вечер', Dusk: 'Сумерки', Night: 'Ночь' };
+     var headings = { PAUSED: 'ПАУЗА', ENCAMPED: 'ЛАГЕРЬ', 'ENCAMPED\n(PAUSED)': 'ЛАГЕРЬ\n(ПАУЗА)' };
+@@ -74,7 +75,8 @@
+         var dialog = view.mDialogContainer;
+         if (!dialog) return;
+         if (typeof dialog.findDialogTitle === 'function') selection(dialog.findDialogTitle(), titles);
+-        if (typeof dialog.find === 'function') selection(dialog.find('.main-save-button > span.label'), buttons);
++        if (typeof dialog.find === 'function')
++            selection(dialog.find('.main-cancel-button > span.label, .main-reset-button > span.label, .main-apply-button > span.label, .main-save-button > span.label'), buttons);
+     }
+     function clockView(view) {
+         var clock = view.mDayTimeText && view.mDayTimeText[0];
+@@ -198,7 +200,7 @@
+         ['NewCampaignMenuModule', [['createDIV', campaignView], ['show', campaignView]]],
+         ['WorldScreenTopbarDayTimeModule', [['createDIV', watchClock], ['onTimeInformation', clockView], ['showMessage', pauseView]]],
+         ['MainMenuModule', [['createWorldMapMenuButtons', mapSeedView]]],
+-        ['ModSettingsScreen', [['switchToPage', settingsView]]]
++        ['ModSettingsScreen', [['createDIV', settingsView], ['show', settingsView], ['switchToPage', settingsView]]]
+     ];
+     function install(specification) {
+         var Constructor = root[specification[0]];
+--- a/ru/ui/mods/bbru/legends_ru_startup.js
++++ b/ru/ui/mods/bbru/legends_ru_startup.js
+@@ -5,6 +5,6 @@
+     var menuButtons = {
+         'New Campaign': 'Новая кампания',
+-        'Load Campaign': 'Загрузить кампанию',
++        'Load Campaign': 'Загрузить',
+         'Scenarios': 'Сценарии',
+         'Options': 'Настройки',
+         'Tutorial Videos': 'Обучающие видео',
+@@ -12,7 +12,7 @@
+         'Mod Options': 'Настройки модов',
+         'Quit': 'Выход',
+         'Resume': 'Продолжить',
+-        'Save Campaign': 'Сохранить кампанию',
++        'Save Campaign': 'Сохранить',
+         'Retire': 'Уйти в отставку',
+         'Save & Quit': 'Сохранить и выйти',
+         'Retreat': 'Отступить'

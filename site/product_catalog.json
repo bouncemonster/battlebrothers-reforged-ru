@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-12",
   "translation_order": [
     "original_dlc",
     "reforged",
@@ -642,21 +642,21 @@
         "content_dlc": "all",
         "upstream": {
           "name": "Legends",
-          "version": "20.0.4",
+          "version": "20.0.5",
           "assets_version": "20.0.0",
-          "tag": "20.0.4",
-          "commit": "9749c97aca86aeb11763f1e208dd67a0d5e6e65e",
-          "release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.4",
+          "tag": "20.0.5",
+          "commit": "5bb0ae712f2f4851968e7b7fd1df9b582b523528",
+          "release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.5",
           "assets_release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.0",
           "installation_guide_url": "https://github.com/Battle-Brothers-Legends/Legends-public/wiki/Installation-Guide",
-          "checked_on": "2026-12-11",
-          "release_archive_hash_basis": "private_source_pins; tag revision verified with git ls-remote",
+          "checked_on": "2026-12-12",
+          "release_archive_hash_basis": "author_release_digest_and_local_archive_for_core_20_0_5_existing_assets_pin_20_0_0",
           "required_release_archives": [
             {
-              "name": "mod_legends-20.0.4.zip",
-              "bytes": 8071217,
-              "sha256": "34006fb0c20b38ff65dfe439ca821270b16a6fb86e0a142b3f78e792c5e5232d",
-              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/20.0.4/mod_legends-20.0.4.zip"
+              "name": "mod_legends-20.0.5.zip",
+              "bytes": 8094597,
+              "sha256": "56a28e08d86ee7cd75147b07429ea6b814f2852eb20fd54a634c8388dcd0cd43",
+              "url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/download/20.0.5/mod_legends-20.0.5.zip"
             },
             {
               "name": "mod_legends-assets-20.0.0.zip",
@@ -671,7 +671,7 @@
         "type": "authored_partial_localization_and_selected_runtime_fixes",
         "legacy_russian_translation_required": false,
         "current_deck_module": "0.2.11",
-        "public_source_boundary": "Historical 19.x recipes remain available; the current local game/translation archives are not published by this documentation change."
+        "public_source_boundary": "Authored Russian text and a display-only recipe. The complete game and localization archives remain private."
       },
       "installation": {
         "separate_profile": true,
@@ -762,7 +762,13 @@
           "url": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/legends/item-tooltips",
           "install_archive_published": false
         },
-        "current_delivery_note": "/mods/legends/"
+        "current_delivery_note": "/mods/legends/",
+        "settlement_tooltips_r2": {
+          "kind": "authored_translation_and_build_recipe",
+          "repository_path": "patches/legends/settlement-tooltips-20.0.5/",
+          "install_archive_published": false,
+          "requires_private_inputs": true
+        }
       },
       "historical_coverage_ru011": {
         "scope": "Legends 20.0.2 / RU 20.011",
@@ -808,7 +814,7 @@
         ]
       },
       "coverage": {
-        "scope": "Legends 20.0.4 / RU 20.012; QA20.0.5 has separate scoped acceptance",
+        "scope": "Legends 20.0.5 / RU 20.012 / module 0.2.11. Only named subsets are measured.",
         "full_corpus_accepted": false,
         "whole_profile": {
           "percent": null,
@@ -855,31 +861,60 @@
       "runtime": {
         "game_accepted": false,
         "install_update_rollback_accepted": false,
-        "verification_status": "installed_main_pins_and_labels_verified_no_new_native_claim",
+        "verification_status": "installed_20_0_5_first_for_new_campaigns_isolated_tooltip_and_launcher_exit_verified",
         "private_candidate_installed_in_game": true,
         "installed_candidate": "20.012",
         "pending_candidate": null,
         "delivery": {
           "installed_candidate": "20.012",
           "installed_module_version": "0.2.11",
-          "installed_module_sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73",
+          "installed_module_sha256": "724a4b1d6d2450ebae9ed19205f7dba73f664b16bf61e6883cf3e010416d0bf9",
           "installed": true,
-          "observed_at_utc": "2026-12-11T04:34:28.917087+00:00",
+          "observed_at_utc": "2026-12-12T09:26:06.937757+00:00",
           "installed_profile_pins_verified": true,
-          "current_version_full_rollback_cycle_claimed": false
+          "current_version_full_rollback_cycle_claimed": false,
+          "installed_patched_core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e"
         },
         "current_evidence": {
-          "as_of_utc": "2026-12-11T07:37:03.616215+00:00",
-          "installed_profile_pins_receipt_sha256": "f16a0d5af49552dc0feba1cbebaa2e955cfce2dfcb71c7ba57768aca0d790d54",
-          "installed_profile_pins_observed_at_utc": "2026-12-11T04:34:28.917087+00:00",
-          "profile_configuration_sha256": "ae0cad8e2edc402382227c63ad0a20e9518e4be68102518f59396ea669285fd9",
-          "stable_ready_sha256": "bb543c8614a000555b933e484cc2a5d671df3fc875780c821f412c9489c97a21",
-          "desktop_versions_receipt_sha256": "bbd564e4bcecbe7167f151f1d7eff0ce451bbe86fc41bf98131cdb053a160f27",
-          "desktop_versions_receipt_bytes": 719,
-          "existing_profile_pins_unchanged": true,
+          "as_of_utc": "2026-12-12T09:28:03.315908+00:00",
+          "installed_profile_pins_receipt_sha256": "0c00fab0223e145800535177c288d1ba091a75404d0b58f9069a995bbbc281e8",
+          "installed_profile_pins_observed_at_utc": "2026-12-12T09:26:06.937757+00:00",
+          "profile_configuration_sha256": "d83677a02c2e1f1f1766f9a8fa953db31f0f91ea890e7b3eb3e1fe8376603aac",
+          "stable_ready_sha256": "2cf3aaac49cbead4daf7f206bcad70cf5a74b6fe02cb30a11db49b4c076d38e9",
+          "desktop_versions_receipt_sha256": "3a30328988e9fc7201fd8299aed5530ad80cac12e63384d242f8905f0e652420",
+          "desktop_readback_sha256": "b77d14765903e14356cd87201ae6d787a0239c03a25b6debd4aeb3d9ec0ca521",
           "existing_launch_commands_preserved": true,
-          "desktop_validator_used": true,
-          "new_main_native_acceptance_claimed": false
+          "protected_saves_unchanged": true,
+          "player_campaign_count_at_install": 0,
+          "new_main_native_acceptance_claimed": false,
+          "isolated_tooltip_test": {
+            "version": "20.0.5",
+            "revision": "R2",
+            "observed_at_utc": "2026-12-12T09:25:29.583938+00:00",
+            "scope": "isolated_test_copy_existing_test_save_after_fresh_launch",
+            "core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+            "companion_sha256": "724a4b1d6d2450ebae9ed19205f7dba73f664b16bf61e6883cf3e010416d0bf9",
+            "resolution": [
+              1920,
+              1080
+            ],
+            "settlement": "Blankenstadt",
+            "cyrillic_map_label_and_title": true,
+            "description_lines": 3,
+            "first_visit_text": true,
+            "neutral_relation_rows": 2,
+            "motto_fits": true,
+            "colored_traits_on_separate_lines": 2,
+            "launcher_proton_exit_code": 0,
+            "direct_pe_exit_code": null,
+            "protected_saves_unchanged": true,
+            "player_profile_native_session": false,
+            "new_save_cold_cycle_accepted": false,
+            "all_tooltips_accepted": false,
+            "frame_sha256": "bd0592943c5b79424ae8d7e08befa6d23db132c7192f36b7a5fd4ca8f93bfe59",
+            "terminal_receipt_sha256": "864bfe45af602cfd10def0a89db8d6ee3af269d4065dc69e1001918a7b9da14d",
+            "visual_receipt_sha256": "2656e2e7463e1cba628f1dc6be0a1a62d1c540e218e6e79a9120419dd51b303a"
+          }
         },
         "new_native_acceptance_claimed": false
       },
@@ -904,26 +939,26 @@
         "module_version": "0.2.11",
         "availability": "private",
         "installed": true,
-        "scope": "Installed main Legends20.0.4 with cumulative partial RU; Legends20.0.5 QA remains separate.",
-        "verification_status": "installed_main_pins_and_labels_verified_no_new_native_claim",
+        "scope": "Legends 20.0.5 player profile with partial Russian localization. Existing 20.0.4 and QA remain separate.",
+        "verification_status": "installed_20_0_5_first_for_new_campaigns_isolated_tooltip_and_launcher_exit_verified",
         "build": {
-          "module": "mod_bbru_legends_ru-20.0.4-0.2.11.zip",
-          "bytes": 647761,
-          "sha256": "8960fa6d2536712cd6ef444f60f370665392f40367271ce1a2d419803c8a4d8c"
+          "module": "mod_bbru_legends_ru-20.0.5.zip",
+          "bytes": 2429588,
+          "sha256": "724a4b1d6d2450ebae9ed19205f7dba73f664b16bf61e6883cf3e010416d0bf9"
         },
         "full_corpus_accepted": false,
         "game_acceptance_complete": false,
         "public_download": null,
-        "historical_build_before_evening_readback": {
+        "build_readback": {
+          "receipt_sha256": "0c00fab0223e145800535177c288d1ba091a75404d0b58f9069a995bbbc281e8",
+          "observed_at_utc": "2026-12-12T09:26:06.937757+00:00",
+          "game_started": false,
+          "installed_patched_core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e"
+        },
+        "historical_20_0_4_before_r2": {
           "module": "mod_bbru_legends_ru-20.0.4-0.2.11.zip",
           "bytes": 630049,
           "sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73"
-        },
-        "build_readback": {
-          "receipt_sha256": "50775e8a7cd221087c908309b4c9c78212b609b19ff3ea06f0a2cdc672f57304",
-          "observed_at_utc": "2026-12-11T22:31:46.575980+00:00",
-          "evidence_kind": "root_verified_primary_receipt_summary",
-          "new_main_native_acceptance_claimed": false
         }
       },
       "historical_private_candidate_364": {
@@ -2919,17 +2954,17 @@
         }
       },
       "current_deck_release": {
-        "as_of": "2026-12-11",
+        "as_of": "2026-12-12",
         "brand": "Battle Brothers · Vanilla+",
-        "profile": "Legends 20.0.4 · RU 20.012",
-        "desktop_action_label": "Legends · 20.0.4 · RU 20.012",
-        "upstream_core": "20.0.4",
+        "profile": "Legends 20.0.5 · RU 20.012",
+        "desktop_action_label": "Legends · 20.0.5 RU",
+        "upstream_core": "20.0.5",
         "upstream_assets": "20.0.0",
         "localization_release": "20.012",
         "module_version": "0.2.11",
         "installed": true,
-        "module_sha256": "8960fa6d2536712cd6ef444f60f370665392f40367271ce1a2d419803c8a4d8c",
-        "installed_patched_core_sha256": "21faca09f0961d3b2ca52a9b0342011de47a237cc49e56f36d68a2caf0d7e116",
+        "module_sha256": "724a4b1d6d2450ebae9ed19205f7dba73f664b16bf61e6883cf3e010416d0bf9",
+        "installed_patched_core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
         "public_localization_download": null,
         "ru_coverage": {
           "percent": null,
@@ -2938,38 +2973,68 @@
           "status": "not_measured_for_complete_current_profile",
           "complete": false
         },
-        "source_scopes_basis": "Previously measured RU20.011 subsets remain in historical_current_deck_release_ru011; no new whole-profile count.",
+        "source_scopes_basis": "Named source subsets and one observed tooltip. No total coverage measurement.",
         "limits": [
           "Часть событий и подписей остаётся английской.",
-          "Счётчики относятся только к указанным срезам, не ко всему тексту Legends.",
-          "Проверка всех 26 подписей карты в игровом интерфейсе этой сводкой не подтверждается.",
-          "Кампании 19.x сохраняются в отдельном профиле и не переносятся в 20.x.",
-          "Проверка состава и подписей основного профиля не означает новую нативную приёмку 20.0.4.",
-          "QA20.0.5 установлен отдельно и не заменяет основной профиль."
+          "В отдельной копии проверена одна карточка при 1920×1080.",
+          "Для основного профиля 20.0.5 новая кампания с сохранением и повторной загрузкой ещё не проверена.",
+          "Для старых кампаний используйте исходный профиль."
         ],
         "delivery_evidence": {
-          "as_of_utc": "2026-12-11T07:37:03.616215+00:00",
-          "installed_profile_pins_receipt_sha256": "f16a0d5af49552dc0feba1cbebaa2e955cfce2dfcb71c7ba57768aca0d790d54",
-          "installed_profile_pins_observed_at_utc": "2026-12-11T04:34:28.917087+00:00",
-          "profile_configuration_sha256": "ae0cad8e2edc402382227c63ad0a20e9518e4be68102518f59396ea669285fd9",
-          "stable_ready_sha256": "bb543c8614a000555b933e484cc2a5d671df3fc875780c821f412c9489c97a21",
-          "desktop_versions_receipt_sha256": "bbd564e4bcecbe7167f151f1d7eff0ce451bbe86fc41bf98131cdb053a160f27",
-          "desktop_versions_receipt_bytes": 719,
-          "existing_profile_pins_unchanged": true,
+          "as_of_utc": "2026-12-12T09:28:03.315908+00:00",
+          "installed_profile_pins_receipt_sha256": "0c00fab0223e145800535177c288d1ba091a75404d0b58f9069a995bbbc281e8",
+          "installed_profile_pins_observed_at_utc": "2026-12-12T09:26:06.937757+00:00",
+          "profile_configuration_sha256": "d83677a02c2e1f1f1766f9a8fa953db31f0f91ea890e7b3eb3e1fe8376603aac",
+          "stable_ready_sha256": "2cf3aaac49cbead4daf7f206bcad70cf5a74b6fe02cb30a11db49b4c076d38e9",
+          "desktop_versions_receipt_sha256": "3a30328988e9fc7201fd8299aed5530ad80cac12e63384d242f8905f0e652420",
+          "desktop_readback_sha256": "b77d14765903e14356cd87201ae6d787a0239c03a25b6debd4aeb3d9ec0ca521",
           "existing_launch_commands_preserved": true,
-          "desktop_validator_used": true,
+          "protected_saves_unchanged": true,
+          "player_campaign_count_at_install": 0,
           "new_main_native_acceptance_claimed": false,
-          "historical_pins_before_evening_readback": {
-            "module_sha256": "5c9736ea1f040b7918ca1be2d7e218e113718a6d5426b394b6a21ecfba77ba73",
-            "installed_patched_core_sha256": "ff73e4f320b24695a183b5c82cac1c45f520e847a62587c96e54524628a1e8fa"
-          },
-          "protected_snapshot_readback": {
-            "observed_at_utc": "2026-12-11T22:31:46.575980+00:00",
-            "receipt_sha256": "50775e8a7cd221087c908309b4c9c78212b609b19ff3ea06f0a2cdc672f57304",
-            "evidence_kind": "root_verified_primary_receipt_summary",
-            "main_files_unchanged_by_qa_install": true,
-            "new_main_native_acceptance_claimed": false
+          "isolated_tooltip_test": {
+            "version": "20.0.5",
+            "revision": "R2",
+            "observed_at_utc": "2026-12-12T09:25:29.583938+00:00",
+            "scope": "isolated_test_copy_existing_test_save_after_fresh_launch",
+            "core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+            "companion_sha256": "724a4b1d6d2450ebae9ed19205f7dba73f664b16bf61e6883cf3e010416d0bf9",
+            "resolution": [
+              1920,
+              1080
+            ],
+            "settlement": "Blankenstadt",
+            "cyrillic_map_label_and_title": true,
+            "description_lines": 3,
+            "first_visit_text": true,
+            "neutral_relation_rows": 2,
+            "motto_fits": true,
+            "colored_traits_on_separate_lines": 2,
+            "launcher_proton_exit_code": 0,
+            "direct_pe_exit_code": null,
+            "protected_saves_unchanged": true,
+            "player_profile_native_session": false,
+            "new_save_cold_cycle_accepted": false,
+            "all_tooltips_accepted": false,
+            "frame_sha256": "bd0592943c5b79424ae8d7e08befa6d23db132c7192f36b7a5fd4ca8f93bfe59",
+            "terminal_receipt_sha256": "864bfe45af602cfd10def0a89db8d6ee3af269d4065dc69e1001918a7b9da14d",
+            "visual_receipt_sha256": "2656e2e7463e1cba628f1dc6be0a1a62d1c540e218e6e79a9120419dd51b303a"
           }
+        },
+        "role": "first_for_new_campaigns",
+        "separate_saves": true,
+        "translated_subsets": {
+          "settlement_names": 1120,
+          "loading_tips": 281,
+          "camp_events": 18,
+          "origin_intro_literals": 78,
+          "pause_tooltip_literals": 2,
+          "settlement_descriptions": 48,
+          "ruins_descriptions": 2,
+          "relation_states": 9,
+          "noble_traits": 47,
+          "noble_mottos": 103,
+          "settlement_situations": 7
         }
       },
       "historical_runtime_ru010": {
@@ -3052,7 +3117,7 @@
       },
       "qa_profile": {
         "profile": "Legends 20.0.5 QA",
-        "desktop_action_label": "Тест · Legends 20.0.5 · RU 0.2.11",
+        "desktop_action_label": "Тестовый профиль · 20.0.5",
         "upstream_core": "20.0.5",
         "upstream_assets": "20.0.0",
         "module_version": "0.2.11",
@@ -3191,7 +3256,30 @@
           "new_80_literals_installed_at_observation": false,
           "other_names_or_yo_or_card_accepted": false
         },
-        "new_80_literals_native_observed": false
+        "new_80_literals_native_observed": false,
+        "role": "separate_legacy_test_profile"
+      },
+      "fallback_deck_release": {
+        "profile": "Legends 20.0.4 · RU 20.012",
+        "desktop_action_label": "Legends · 20.0.4 RU",
+        "role": "continue_existing_campaigns",
+        "upstream_core": "20.0.4",
+        "upstream_assets": "20.0.0",
+        "localization_release": "20.012",
+        "module_version": "0.2.11",
+        "installed": true,
+        "installed_patched_core_sha256": "655b5a38d6ab108e0d1a7630bb0ba4b06b553b4c93effcbbe19e8902ad5b6572",
+        "module_sha256": "e399285aef8b9c1e2808bece12557ecf532aa8ffbc9d64331af9ba15f8b1883e",
+        "upstream_commit": "9749c97aca86aeb11763f1e208dd67a0d5e6e65e",
+        "upstream_release_url": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.4",
+        "upstream_core_sha256": "34006fb0c20b38ff65dfe439ca821270b16a6fb86e0a142b3f78e792c5e5232d",
+        "profile_verified": true,
+        "separate_saves": true,
+        "protected_roots_unchanged": true,
+        "installation_receipt_sha256": "91eceff3d09612da87bd94ef844ef5c54517f33d389fa59cd02c6ea75f2d29a9",
+        "observed_at_utc": "2026-12-12T09:00:35.974354+00:00",
+        "public_localization_download": null,
+        "game_acceptance_complete": false
       }
     },
     "addon_fixes": {
@@ -3825,6 +3913,6 @@
       }
     }
   },
-  "site_revision": "legends-current-20261211",
+  "site_revision": "legends-settlement-tooltips-20261212",
   "current_player_brand": "Battle Brothers · Vanilla+"
 }

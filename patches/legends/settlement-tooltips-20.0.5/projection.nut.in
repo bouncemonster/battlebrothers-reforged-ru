@@ -1,0 +1,93 @@
+// Called only by the pinned R7 projection, after exact script, canonical name and title checks.
+local function tdFind(dict,key) { return raw.call(dict,key) ? dict[key] : key; }
+local function tdStarts(s,key) { return s.len()>=key.len() && s.slice(0,key.len())==key; }
+
+local function tdTraits(text)
+{
+    local result="", pos=0, count=0;
+    while (pos<text.len() && ++count<=48) {
+        local end=text.find(", ",pos);
+        if(end==null) end=text.len();
+        local part=text.slice(pos,end), out=part;
+        local open=part.find("]");
+        if(open!=null && tdStarts(part,"[color=") && part.len()>open+9 && part.slice(-8)=="[/color]") {
+            local name=part.slice(open+1,part.len()-8);
+            if(raw.call(td.traits,name)) {
+                local pair=td.traits[name], color=::Const.UI.Color[pair[1]];
+                if(part==::Const.UI.getColorized(name,color))
+                    out=part.slice(0,open+1)+pair[0]+"[/color]";
+            }
+        }
+        if(out==part) return text;
+        result+=(pos==0 ? "" : "\n")+out;
+        pos=end+2;
+    }
+    return pos>=text.len() ? result : text;
+}
+
+local function tdRelation(s)
+{
+    local cut=s.find("\n");
+    local first=cut==null ? s : s.slice(0,cut);
+    if(!raw.call(td.relations,first)) return s;
+    local text=td.relations[first];
+    if(cut==null) return text;
+    local tail=s.slice(cut+1);
+    if(tdStarts(tail,"[i]")) {
+        cut=tail.find("\n");
+        local motto=cut==null ? tail : tail.slice(0,cut);
+        text+="\n"+tdFind(td.mottos,motto);
+        if(cut==null) return text;
+        tail=tail.slice(cut+1);
+    }
+    if(tail.find("\n")!=null) return s;
+    return text+"\n"+tdTraits(tail);
+}
+
+local function tdNumber(s,start,ending,translated)
+{
+    if(!tdStarts(s,start) || s.len()<=start.len()+ending.len()) return s;
+    if(ending.len()>0 && s.slice(-ending.len())!=ending) return s;
+    local value=s.slice(start.len(),s.len()-ending.len());
+    if(value.len()>10) return s;
+    for(local j=0;j<value.len();++j) if(value[j]<48 || value[j]>57) return s;
+    return translated+value+ending;
+}
+
+local function tdText(row)
+{
+    local s=row.text, id=row.id, kind=row.type;
+    local icon=raw.call(row,"icon") ? row.icon : null;
+    if(typeof id!="integer" || typeof s!="string" || s.len()>4096) return s;
+    if(id==2 && kind=="description" && icon==null) return tdFind(td.description,s);
+    if(id==4 && kind=="text" && !raw.call(row,"icon") && s==@@VISIT@@) return "Вы здесь ещё не бывали.";
+    if(id==5 && kind=="hint" && typeof icon=="string" && icon.len()>0) return tdRelation(s);
+    if(id==3 && kind=="text" && icon=="ui/icons/special.png" && s==@@UPGRADE@@) return "Поселение расширяется";
+    if(id==6 && kind=="hint" && icon=="ui/icons/settlement_tier_icon.png") return tdNumber(s,@@TIER@@,"","Уровень — ");
+    if(id==6 && kind=="hint" && icon=="ui/icons/asset_money_small.png") return tdNumber(s,@@WEALTH@@," %","Богатство — ");
+    if(id==100 && kind=="text" && icon=="ui/icons/bag.png") return tdNumber(s,@@BUY@@,"%[/color]","Покупка — [color=%positive%]");
+    if(id==101 && kind=="text" && icon=="ui/icons/automation_sell_item.png") return tdNumber(s,@@SELL@@,"%[/color]","Продажа — [color=%negative%]");
+    if(id==6 && kind=="text" && !raw.call(row,"icon")) return tdFind(td.events,s);
+    if(id>=10 && kind=="text" && raw.call(td.situations,s) && td.situations[s][1]==icon)
+        return td.situations[s][0];
+    return s;
+}
+
+local function tdRows(translated)
+{
+    foreach (i,row in translated) {
+        if(typeof row!="table" || getDelegate.call(row)!=null || !raw.call(row,"text")
+           || !raw.call(row,"type") || !raw.call(row,"id")) continue;
+        try {
+            local nextText=tdText(row);
+            if(nextText!=row.text) {
+                local changed=clone row;
+                changed.text=nextText;
+                translated[i]=changed;
+            }
+        } catch (error) {
+            diagnostic("error:detail","skipped unsupported settlement tooltip row");
+        }
+    }
+    return translated;
+}

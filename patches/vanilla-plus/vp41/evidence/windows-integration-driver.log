@@ -1,0 +1,5 @@
+baseline14 PASS 60 checks 130 vendor members
+joint17 PASS 219 checks 147 vendor members
+joint18 PASS 226 checks 148 vendor members
+missing-msu PASS 1 checks 66 vendor members
+Receipt: J:\project\battlebrothers-reforged-ru\runtime-verification-043\audit_vp41_druid_necro_20261207_1a6d74\package\vm\runs\windows-raw18\receipt.json

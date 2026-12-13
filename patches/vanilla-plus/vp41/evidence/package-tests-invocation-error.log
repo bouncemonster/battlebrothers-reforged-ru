@@ -1,0 +1,7 @@
+First test invocation ran in /workspace/scratch/1a6d74ded98a instead of the recipe directory.
+Command: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest -v test_build.py
+Exit: 1
+ImportError: Failed to import test module: test_build
+ModuleNotFoundError: No module named test_build
+No test body executed and no output package was created.
+Corrected only the invocation working directory.

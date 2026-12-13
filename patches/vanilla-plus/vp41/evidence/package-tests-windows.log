@@ -1,0 +1,16 @@
+test_case_alias_between_archives_is_rejected (test_build.PackTests.test_case_alias_between_archives_is_rejected) ... ok
+test_case_alias_inside_archive_is_rejected (test_build.PackTests.test_case_alias_inside_archive_is_rejected) ... ok
+test_changed_input_is_rejected_before_output (test_build.PackTests.test_changed_input_is_rejected_before_output) ... ok
+test_different_members_at_same_game_path_are_rejected (test_build.PackTests.test_different_members_at_same_game_path_are_rejected) ... ok
+test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation (test_build.PackTests.test_exact_inputs_make_repeatable_pack_and_do_not_claim_installation) ... ok
+test_existing_deliverable_is_preserved (test_build.PackTests.test_existing_deliverable_is_preserved) ... ok
+test_input_name_cannot_escape_inputs_directory (test_build.PackTests.test_input_name_cannot_escape_inputs_directory) ... ok
+test_noncanonical_members_are_rejected_before_output (test_build.PackTests.test_noncanonical_members_are_rejected_before_output) ... ok
+test_validly_hashed_zip_with_traversal_is_rejected (test_build.PackTests.test_validly_hashed_zip_with_traversal_is_rejected) ... ok
+test_exact_published_eighteen_inputs_are_admitted (test_build.ProfileContractTests.test_exact_published_eighteen_inputs_are_admitted) ... ok
+test_incomplete_or_changed_profile_is_rejected_before_archive_access (test_build.ProfileContractTests.test_incomplete_or_changed_profile_is_rejected_before_archive_access) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.063s
+
+OK

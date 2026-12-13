@@ -1,0 +1,82 @@
+{
+  "scope": "standalone Squirrel bounded joint VP4.1 integration; synthetic engine boundaries",
+  "base_verification": {
+    "mode": "verified-script-export",
+    "export_sha256": "c3418f64b03cc79e9bc1807f4e7352765203195f0c2bdef35c995cbbad830ad0",
+    "raw_base_archives_verified_here": false
+  },
+  "source_package_provenance": {
+    "bytes": 6127713,
+    "sha256": "e9c503a1edc8133d7bec83dc0f53f392b1ce96700f78e6ffd7f1d8077dc29cb6"
+  },
+  "source_closure_count": 551,
+  "base_source_closure_sha256": "01e442b395a9705a4ca7b38c6c58fcff3039e6404ae32b1089bb1f8cd500eb09",
+  "source_closure_sha256": "af354d9c7b828f75a05aaf543c1e2d9576db763a8a31c878e26be37136f9eaf5",
+  "known_limitations": [
+    "Exact base Rosetta 0.5.0 translatePerk mutates shared perk definitions; switching RU to Off does not restore already translated perk objects. This existing behavior is explicitly characterized, not repaired."
+  ],
+  "not_covered": [
+    "Native game startup",
+    "Campaign and save compatibility",
+    "Rendered UI and art assets",
+    "Full MSU services",
+    "Reforged/DynamicPerks branches",
+    "Complete battle simulation",
+    "Raw VP4 ZIP validation in cloud export mode",
+    "Windows or Deck runtime reproduction",
+    "Full engine WeakTableRef semantics beyond modeled weak lifetime and forwarding"
+  ],
+  "expected_scenarios": [
+    "baseline14",
+    "joint17",
+    "joint18",
+    "missing-msu"
+  ],
+  "run_complete": true,
+  "harness_checks_pass": true,
+  "receipt": "runs/final-cloud-frozen/receipt.json",
+  "runner_sha256": "f2e515b6267721c1f4c8943d8c922c9083cd1d9c80a803d09351b42187683c56",
+  "scenarios": {
+    "baseline14": {
+      "checks_pass": true,
+      "check_count": 60,
+      "executed_member_count": 130,
+      "xbe_corpus_case_count": 0,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    "joint17": {
+      "checks_pass": true,
+      "check_count": 219,
+      "executed_member_count": 147,
+      "xbe_corpus_case_count": 65,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    "joint18": {
+      "checks_pass": true,
+      "check_count": 226,
+      "executed_member_count": 148,
+      "xbe_corpus_case_count": 65,
+      "exit_code": 0,
+      "stderr_empty": true
+    },
+    "missing-msu": {
+      "checks_pass": true,
+      "check_count": 1,
+      "executed_member_count": 66,
+      "xbe_corpus_case_count": 0,
+      "exit_code": 0,
+      "stderr_empty": true
+    }
+  },
+  "warning_lists_equal_base": true,
+  "warning_count_per_positive_scenario": 19,
+  "original_positive_assertion_count": 135,
+  "review_findings": {
+    "P2_missing_overlay_completion_gate": "resolved",
+    "P3_partial_receipt_positive": "resolved"
+  },
+  "receipt_sha256": "11fcbfbefa7bcd94db8898c3f1b48af95cb10fbc073b04eb63ac730c5d288550",
+  "status": "historical cloud implementation checkpoint; current combined result is ../verification.json"
+}

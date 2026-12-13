@@ -1,0 +1,8 @@
+{
+  "status": "pinned_sources_and_local_tools_ready",
+  "candidate_tags": [
+    "druid-0.5.2",
+    "necro-0.5.2"
+  ],
+  "squirrel": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (64 bits)"
+}

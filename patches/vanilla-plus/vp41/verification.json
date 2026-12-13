@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "profile": "VP4.1",
+  "date": "2026-12-07",
+  "state": "prepared_delivery_pending",
+  "source_branch": "candidate/vp41-druid-necro",
+  "parent_commit": "7a546ae237124f146efebff5d5f0232d60280d23",
+  "prepared": true,
+  "staged": false,
+  "installed": false,
+  "native_verified": false,
+  "save_compatibility_verified": false,
+  "locale_complete": false,
+  "round_complete": false,
+  "counts": {
+    "archive_count": 18,
+    "gameplay_mod_count": 9,
+    "framework_count": 5,
+    "own_module_count": 4,
+    "new_gameplay_mod_count": 2,
+    "new_own_translation_fields": 1,
+    "preserved_vp4_archives": 15
+  },
+  "package": {
+    "build_host": "Windows",
+    "full_build_count": 2,
+    "bytes": 6675108,
+    "sha256": "b526c936b446581c5fc0c3b7ebe661f00649d24f79533be7b78b236f0768fd2a",
+    "pair_byte_identical": true,
+    "embedded_checksums_verified": true,
+    "author_notices_verified": true
+  },
+  "author_builds": {
+    "host": "Linux",
+    "clean_builds_per_mod": 2,
+    "syntax_tests_gfx_rosetta_pass": true,
+    "canonical_zip_pairs_identical": true,
+    "payload_matches_pinned_git_blobs": true
+  },
+  "package_safety_tests": {
+    "Linux": 11,
+    "Windows": 11,
+    "source_cache_reuse_tests": 4
+  },
+  "script_integration": {
+    "Linux": {
+      "runtime_version": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (64 bits)",
+      "runtime_sha256": "a0380c59b28159b42b469cf9eeb8b1499c4e802e804395dcf666a9ccb20bb99a",
+      "runner_sha256": "9d915771331316dd63817f297b40de910b74f1d0c26263fbbeae8550e8bebe38",
+      "input_mode": {
+        "mode": "verified-script-export",
+        "export_sha256": "c3418f64b03cc79e9bc1807f4e7352765203195f0c2bdef35c995cbbad830ad0",
+        "raw_base_archives_verified_here": false
+      },
+      "receipt": "evidence/integration-linux.json",
+      "receipt_sha256": "916bbe16659edb86c28ec6e023b91c17b86b3e373917f7baeec741aae291d314",
+      "run_complete": true,
+      "scenarios": {
+        "baseline14": {
+          "check_count": 60,
+          "checks_pass": true,
+          "executed_member_count": 130,
+          "xbe_corpus_case_count": 0,
+          "exit_code": 0,
+          "stderr_empty": true
+        },
+        "joint17": {
+          "check_count": 219,
+          "checks_pass": true,
+          "executed_member_count": 147,
+          "xbe_corpus_case_count": 65,
+          "exit_code": 0,
+          "stderr_empty": true
+        },
+        "joint18": {
+          "check_count": 226,
+          "checks_pass": true,
+          "executed_member_count": 148,
+          "xbe_corpus_case_count": 65,
+          "exit_code": 0,
+          "stderr_empty": true
+        },
+        "missing-msu": {
+          "check_count": 1,
+          "checks_pass": true,
+          "executed_member_count": 66,
+          "xbe_corpus_case_count": 0,
+          "exit_code": 0,
+          "stderr_empty": true
+        }
+      }
+    },
+    "Windows": {
+      "runtime_version": "Squirrel 3.0.7 stable Copyright (C) 2003-2015 Alberto Demichelis (32 bits)",
+      "runtime_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+      "runner_sha256": "9d915771331316dd63817f297b40de910b74f1d0c26263fbbeae8550e8bebe38",
+      "input_mode": {
+        "mode": "verified-15-raw-archives",
+        "raw_base_archives_verified_here": true
+      },
+      "receipt": "evidence/integration-windows.json",
+      "receipt_sha256": "055cbc24edc8b3434381be8d404f81946d505101a4fbbf74f42c751e5f0d511c",
+      "run_complete": true,
+      "scenarios": {
+        "baseline14": {
+          "check_count": 60,
+          "checks_pass": true,
+          "executed_member_count": 130,
+          "xbe_corpus_case_count": 0,
+          "exit_code": 0,
+          "stderr_empty": true
+        },
+        "joint17": {
+          "check_count": 219,
+          "checks_pass": true,
+          "executed_member_count": 147,
+          "xbe_corpus_case_count": 65,
+          "exit_code": 0,
+          "stderr_empty": true
+        },
+        "joint18": {
+          "check_count": 226,
+          "checks_pass": true,
+          "executed_member_count": 148,
+          "xbe_corpus_case_count": 65,
+          "exit_code": 0,
+          "stderr_empty": true
+        },
+        "missing-msu": {
+          "check_count": 1,
+          "checks_pass": true,
+          "executed_member_count": 66,
+          "xbe_corpus_case_count": 0,
+          "exit_code": 0,
+          "stderr_empty": true
+        }
+      }
+    }
+  },
+  "cross_host_comparison": {
+    "assertion_lists_equal": true,
+    "warning_lists_equal": true,
+    "executed_source_maps_equal": true,
+    "source_closure_sha256": "af354d9c7b828f75a05aaf543c1e2d9576db763a8a31c878e26be37136f9eaf5",
+    "source_closure_count": 551,
+    "old_positive_assertions_retained": 135,
+    "xbe_cases_per_joint_scenario": 65,
+    "known_limit_characterization_assertions": 16,
+    "baseline_warnings_per_positive_scenario": 19
+  },
+  "known_limitations": [
+    "Exact base Rosetta 0.5.0 translatePerk mutates shared perk definitions; switching RU to Off does not restore already translated perk objects. This existing behavior is explicitly characterized, not repaired."
+  ],
+  "not_covered": [
+    "Native game startup",
+    "Campaign and save compatibility",
+    "Rendered UI and art assets",
+    "Full MSU services",
+    "Reforged/DynamicPerks branches",
+    "Complete battle simulation",
+    "Steam Deck runtime reproduction",
+    "Full engine WeakTableRef semantics beyond modeled weak lifetime and forwarding"
+  ],
+  "review": {
+    "packaging": "REVIEW.md",
+    "integration": "vm/REVIEW.md",
+    "platform_metadata": "vm/REVIEW_METADATA.md",
+    "open_material_findings": 0,
+    "claims": "FINAL_CLAIMS_REVIEW.md"
+  },
+  "ownership": {
+    "lane": "independent candidate",
+    "main_changed": false,
+    "stronghold_vp5_changed": false,
+    "production_pages_changed": false,
+    "deck_written": false,
+    "saves_written": false
+  },
+  "source_manifest_sha256": "4913435bd4213c07666afc310b66fd904946a7a0a6a64de00a09fc43027d3d79",
+  "artifact_inventory_rollback": {
+    "base": "VP4",
+    "base_package_sha256": "e9c503a1edc8133d7bec83dc0f53f392b1ce96700f78e6ffd7f1d8077dc29cb6",
+    "installed_profile_rollback_tested": false,
+    "new_archive_count": 3,
+    "old_archive_bytes_match": true
+  }
+}

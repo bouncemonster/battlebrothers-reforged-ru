@@ -1,0 +1,1301 @@
+{
+  "repository": "https://github.com/Suor/battle-brothers-mods.git",
+  "scope": "private local candidates only; no install and no public release",
+  "archive_normalization": "Sorted member names; pinned commit UTC timestamp rounded down to ZIP two-second resolution; Unix regular files 0644/directories 0755; no extra/comment fields; Python deflate level 9; payload bytes unchanged",
+  "results": [
+    {
+      "key": "druid",
+      "name": "Proper Druid",
+      "version": "0.5.2",
+      "tag": "druid-0.5.2",
+      "commit": "3b19f145c721e21de33740586cc2eeb8d13ed368",
+      "roots": [
+        "brushes",
+        "gfx",
+        "druid",
+        "scripts",
+        "ui"
+      ],
+      "includes": [],
+      "repetition": "build-a",
+      "source_date_epoch": 1785552724,
+      "worktree": "work/build-a/druid",
+      "author_command": [
+        "make",
+        "zip"
+      ],
+      "author_exit_code": 0,
+      "author_log": "logs/build-a-druid-author-make-zip.log",
+      "status": "author_build_passed",
+      "archive": {
+        "path": "dist/build-a/mod_druid_0.5.2.zip",
+        "sha256": "c8b43aa2716f7d7f9fd475ac3275588c42b8a2c0813fa44a3fc89dfd1a138e29",
+        "bytes": 381675,
+        "uncompressed_bytes": 452277,
+        "file_count": 52,
+        "entries": [
+          {
+            "path": "brushes/druid_beast.brush",
+            "bytes": 3353,
+            "sha256": "f410db8cbd9ce8a26d69be17d441998e62870ec9150b6681f292d1ee6da24df5",
+            "directory": false
+          },
+          {
+            "path": "brushes/druid_icons.brush",
+            "bytes": 331,
+            "sha256": "ca1d0fb1e96b4606093cb7cfcec566d457621d1c0a2f683271380c1eac009b84",
+            "directory": false
+          },
+          {
+            "path": "druid/helpers.nut",
+            "bytes": 3922,
+            "sha256": "6aa790e669fcf0ee097935fd4bb7f1a61fcbaa841ac76032314ad824b530d047",
+            "directory": false
+          },
+          {
+            "path": "druid/rosetta_ru.nut",
+            "bytes": 23217,
+            "sha256": "87f077ac1d202a28fde33a64f9327301a599ae0724298880dffd4a90b756b098",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_entangle.png",
+            "bytes": 8929,
+            "sha256": "77fe8a0d0276cf284ef11e5f19b23e84027ec26216ec073129e2a5384855038e",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_entangle_sw.png",
+            "bytes": 8998,
+            "sha256": "094f3aa01d117067bfaaae4caf01e4aa3a093ffdeb869259d7f648f3bad765e0",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_regrowth.png",
+            "bytes": 9130,
+            "sha256": "911fdcffb7f8ee0a3e9e3185adbdcacff54de66251ba1ee8f2c9d5f129621806",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_regrowth_sw.png",
+            "bytes": 8931,
+            "sha256": "e320d6ae6bb99d976bf9d471f012c5c7db31adaf0e3384457ac7d2b203db245b",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_summon.png",
+            "bytes": 9525,
+            "sha256": "7b7072fadec50e8dcc51bebceadaca36eec8af2b98a4902bfd3394a78877fa0b",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_summon_sw.png",
+            "bytes": 9120,
+            "sha256": "7d5c82da0a3ab9af2eb1ebe1ef4577cefe1cf7f98e95089666aa35f301d9b60d",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/background_druid.png",
+            "bytes": 4622,
+            "sha256": "151f9349ab663ce29c57d76151c1c90d252ca05cbde7a7b9064012eb57e19115",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/background_druid_sw.png",
+            "bytes": 4352,
+            "sha256": "4cc40d635c50f55b5d0c377fce52e58e4499e1fb8acb1095e7c7a312d551a559",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_apex.png",
+            "bytes": 8398,
+            "sha256": "5cd39911879690e690dc60ba1f6f6d44e5149454cc2673303f560f0ef9641f82",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_apex_sw.png",
+            "bytes": 7952,
+            "sha256": "eb1a94f640611b3670b5d54366fd751ab084c3fd0015dcf70bc90ee2d77b4a64",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_aura.png",
+            "bytes": 7923,
+            "sha256": "b548bec31878f5165090a34fab4e4389f9183a440c48dfd00c6ef4dc40c28ce2",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_aura_sw.png",
+            "bytes": 7528,
+            "sha256": "8778ba93c57ff87b07823b34e6f0502e70ea28a85958291854654707e6284945",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_rage.png",
+            "bytes": 8239,
+            "sha256": "7d0100c02d0625047fb8e7924898ede301e9bb5b5949ae187e2e28462957cc20",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_rage_sw.png",
+            "bytes": 7611,
+            "sha256": "6c070d5f05179228abc0bb053c6844d712b3251531f34e09b3e89c796d3a07d5",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beastform.png",
+            "bytes": 8005,
+            "sha256": "b709d5af643c47d2b5c9c328ab44efa76d83581f44bc4ce72dff6bb4a3fd5833",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beastform_sw.png",
+            "bytes": 7113,
+            "sha256": "55049c518469d03ab76759d23c2580700a058dac3de9eece8ec5ded701c87d1e",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_entangle.png",
+            "bytes": 8089,
+            "sha256": "148f7ed3547509164c2a32b126585c82df2a86f38f90f7c5930ce818eaf865fa",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_entangle_sw.png",
+            "bytes": 7747,
+            "sha256": "5340d69dcefc9006e28f9fdfc83c86aeb59ca51a645ed4595709681cfc089571",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_hatch.png",
+            "bytes": 7593,
+            "sha256": "54b37a2d203c1cdbb76c675fccc3763ad9ca8d40b507b17f1471e1757c413fca",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_hatch_sw.png",
+            "bytes": 7140,
+            "sha256": "3d0d1b8d7a4a9c55bf3a647542e088552adf4f43736eac5c90d416134a7080dd",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_regrowth.png",
+            "bytes": 7826,
+            "sha256": "2b3c43dd939cc5550fb63239974354ba3a71f2dc3edc7f9e4f8d817bab9476fa",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_regrowth_sw.png",
+            "bytes": 7425,
+            "sha256": "e612e8b62cbe3f9b6edc521662f2a1853b3d60bb836eb0e3fe5e9761cc3fd909",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_venom.png",
+            "bytes": 7740,
+            "sha256": "2ab1979d5369d8e2016198c6a94107fa1a65692318f8fa5661f776e2d2c55362",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_venom_sw.png",
+            "bytes": 7176,
+            "sha256": "9e024eed6148b30ec09764ffe7433a67b5f053c3cd6bd75bc52ad6d640846220",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid_beast.png",
+            "bytes": 146770,
+            "sha256": "517e4809eebfc792358540849b3b842ec6e136547caaf34559694ab7e7b339d8",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid_icons.png",
+            "bytes": 9205,
+            "sha256": "a5a5705c31a132e1e42f63cadfba830043bd40f5162a47222a2b5cdcc2596b77",
+            "directory": false
+          },
+          {
+            "path": "scripts/!mods_preload/mod_druid.nut",
+            "bytes": 14085,
+            "sha256": "bab5dfdb9b9db019eab1ecab672d1a5dd894fa6a8fd8a81166d92b58fa17d93e",
+            "directory": false
+          },
+          {
+            "path": "scripts/config/z_druid.nut",
+            "bytes": 12824,
+            "sha256": "f76686047dcaf9a8a3d147f0f82fd7c82a5d72fee10926b3636f249afe45a445",
+            "directory": false
+          },
+          {
+            "path": "scripts/druid_load.nut",
+            "bytes": 235,
+            "sha256": "5ba1dba693bfd47296ecb4711d59cfbf377156a0013e4075deffe411c754566b",
+            "directory": false
+          },
+          {
+            "path": "scripts/druid_pg.nut",
+            "bytes": 634,
+            "sha256": "ce29412644c49553083d4fa876436e1d90a965620b1680103424e0d41b3f3d09",
+            "directory": false
+          },
+          {
+            "path": "scripts/scenarios/world/druid_scenario.nut",
+            "bytes": 6633,
+            "sha256": "18688d1ca316b7b1c1c4fe6ee408c280f74bc09785b33c45eceec79e0cf0f30c",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/druid_entangle.nut",
+            "bytes": 2205,
+            "sha256": "44464aa8814a8011c96280b3db86357b1fccc95e944801182280206ae77fead6",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/druid_regrowth.nut",
+            "bytes": 3524,
+            "sha256": "0f12139499f9d3524c3cc431b45723a78b44c4620d57ff24690fd74faae310a2",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/druid_summon_beast.nut",
+            "bytes": 9349,
+            "sha256": "aefb0c341f949ab12e4e3f1aacea4b1db80bcc8616ae3c415e5a6d1a2264297e",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/backgrounds/druid_background.nut",
+            "bytes": 6223,
+            "sha256": "1f91279f8478cb025b197228302893434c2ef6eb278d8c317314908932a32873",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/effects/druid_beast_aura_effect.nut",
+            "bytes": 3141,
+            "sha256": "794669edc301454d4a9ffa0eb37b8f1ba0b0af16554c1a4bc647e8b19285a97e",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/effects/druid_regrowth_effect.nut",
+            "bytes": 2336,
+            "sha256": "6609a2577200bc688b6813eb74973c173e975691520964e27d68d1f37b77a308",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_apex.nut",
+            "bytes": 535,
+            "sha256": "488f080d0e9638a5c80dbceb2dbb705a98558d08e4da82465ffbe989a7165ca6",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_beast_aura.nut",
+            "bytes": 931,
+            "sha256": "334799725f9936c306e4f1a69d5e77bc726b3d41ae06562b1c0246505027d769",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_beast_rage.nut",
+            "bytes": 7209,
+            "sha256": "aeb92003872d7672e52fdfc1f8550735db341e637f1e9b6df54fcf82ce3a40a5",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_beastform.nut",
+            "bytes": 1477,
+            "sha256": "ec518f2f5743fbec737d3f1701e428e19534dd45d3bdd20ffb65379e6642f4b3",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_entangle.nut",
+            "bytes": 809,
+            "sha256": "75f24755aeda776a881538022d09feec95bf77d7082b1cc786e7b012eebeb8cc",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_hatch.nut",
+            "bytes": 598,
+            "sha256": "3d7567d418551ae28b4e2d64e058712b213565f3db9e72f7889b512e579fae63",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_regrowth.nut",
+            "bytes": 801,
+            "sha256": "70e2a957903f34d5f2fca57ff75062b540a59123c8caab794c2d765c03aea998",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_venom.nut",
+            "bytes": 1383,
+            "sha256": "803ce20f6538b0616dc4821f3d257f7efd56e103d52f8ce8db0ff906bcdc7229",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/racial/druid_venom.nut",
+            "bytes": 994,
+            "sha256": "ddfc7e51bb919081411dc3ae356c645d130f214926ae638a34d9b8c2e941bfb9",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/druid.css",
+            "bytes": 307,
+            "sha256": "6acca15aca061333c0a8c6f049348226ed752a91da1c212ce805f86d146d1029",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/druid.js",
+            "bytes": 2134,
+            "sha256": "1dfa2032c8504e476f1afcde1a51ae464844bbe1ef25358b2d14a1d9800276fe",
+            "directory": false
+          }
+        ]
+      },
+      "author_archive": {
+        "path": "work/build-a/druid/druid/mod_druid_0.5.2.zip",
+        "sha256": "a0e16f258a927fb10f1672f458abaf3779799d51d08769abf5529c00a09df873",
+        "bytes": 384306
+      },
+      "payload_audit": {
+        "file_count": 52,
+        "member_set_matches_pinned_git": true,
+        "all_payload_bytes_match_pinned_git": true
+      },
+      "tracked_diff_after_build": ""
+    },
+    {
+      "key": "necro",
+      "name": "Proper Necromancer",
+      "version": "0.5.2",
+      "tag": "necro-0.5.2",
+      "commit": "b1e3905b20d0376315d86cedc14fa73c5bbf3432",
+      "roots": [
+        "gfx",
+        "necro",
+        "scripts",
+        "ui"
+      ],
+      "includes": [],
+      "repetition": "build-a",
+      "source_date_epoch": 1783258745,
+      "worktree": "work/build-a/necro",
+      "author_command": [
+        "make",
+        "zip"
+      ],
+      "author_exit_code": 0,
+      "author_log": "logs/build-a-necro-author-make-zip.log",
+      "status": "author_build_passed",
+      "archive": {
+        "path": "dist/build-a/mod_necro_0.5.2.zip",
+        "sha256": "3761f05593604756b9290d59895d2c4ef256c1c51e5ec32dcabc5c0ea8811987",
+        "bytes": 167618,
+        "uncompressed_bytes": 210479,
+        "file_count": 40,
+        "entries": [
+          {
+            "path": "gfx/necro/perk_blood_sucking.png",
+            "bytes": 7271,
+            "sha256": "aadc6c1076affd1026e1ab13283719d6041b22bcab3475c0b649a3bb59fb97a3",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_blood_sucking_sw.png",
+            "bytes": 6872,
+            "sha256": "d92f83a1ae55db3fdbb323260588b94746e25b95a0b537bcea0fe070b3546481",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_flesh_of_iron.png",
+            "bytes": 8555,
+            "sha256": "26526d49df2e6ed05158bd658761649d2dac349982f54bf27fb2af55ca787c55",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_flesh_of_iron_sw.png",
+            "bytes": 5139,
+            "sha256": "e7a5aafac454b299774eb25dba292971e62f61f93356337806024a6d0de6e93d",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mastery.png",
+            "bytes": 7927,
+            "sha256": "006351a63f6cf98c2cf1dda80b08519c1957fe87c70e993fc47e7f7d24cb9113",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mastery_sw.png",
+            "bytes": 6754,
+            "sha256": "401ba5c9aca7ac022b04c2aa292b28d62ebe38164eeae9aed1ffbd459c3ffc21",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mind_meld.png",
+            "bytes": 6998,
+            "sha256": "b2015c74dfec2d6424d955a063053efc777d4e67f2ca026a2d7a89f5b5c82fa6",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mind_meld_sw.png",
+            "bytes": 5779,
+            "sha256": "6a0d77610eb40454654c23f916a9083958a26e2d115494eb997232136119968c",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_possess.png",
+            "bytes": 7976,
+            "sha256": "1f27edc188fced0cea940a2355db65e8f1797a1c01a590b1542e1b4491952575",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_possess_sw.png",
+            "bytes": 7345,
+            "sha256": "a3e2ff6510f557c328d048af96ac37d24028ab817db20183d81cab6a86deaca6",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_range.png",
+            "bytes": 7779,
+            "sha256": "51d176939a6b77245abdc0fdb95f102762d6c43d72cbdd68ecaf7c557de9b908",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_range_sw.png",
+            "bytes": 7485,
+            "sha256": "3aae59e7514671c18e0dfe3c3fd980ee07e80830e67284351a8fb9b5dacbfa43",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_regeneration.png",
+            "bytes": 7798,
+            "sha256": "9ed52e034185fc021edcd632040cbe7c32f552ca0db5d1b908bd16b8a0fb7440",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_regeneration_sw.png",
+            "bytes": 6623,
+            "sha256": "3f55d076bc8d303e5ad4b6f9d2a52e16183cf6b3d6dfca5648ee47e3bc7e3225",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_soul_link.png",
+            "bytes": 8009,
+            "sha256": "9589170d569eeda71a58c67aab9ebdfa76c4b73af02b96fe32ed272c1fec7288",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_soul_link_sw.png",
+            "bytes": 6819,
+            "sha256": "615a1057dbe8eab531289f61bf391b46a1dfb8f8feeb49436f0370c515cc4785",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_26.png",
+            "bytes": 7621,
+            "sha256": "f6c49e9b991e8052b13558871fe1eb5848cdf0eb64d922fbcdc66c7b389eaeb8",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_26_sw.png",
+            "bytes": 5455,
+            "sha256": "aec9636fed79069a7310e45b4d11a30afecb102efa4e7309cc50333d3919f8d7",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_99.png",
+            "bytes": 7817,
+            "sha256": "8812ba883d3e2a70f5db954173d669979765901a3fc207a9c5aeb9ffbb0312eb",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_99_sw.png",
+            "bytes": 5827,
+            "sha256": "b86fbfad62ab35db27f92cc11bd7fcb6ce4a7a98dc8841423b160fe28701cf36",
+            "directory": false
+          },
+          {
+            "path": "necro/rosetta_ru.nut",
+            "bytes": 16343,
+            "sha256": "3fb20ffd323e53ef58c2359e5490466ad69b135fc563e1b3299a58d1688ec7cb",
+            "directory": false
+          },
+          {
+            "path": "necro/tactical_state.nut",
+            "bytes": 1612,
+            "sha256": "3a24a5d5ff0b30f676fb09c902201fefb73b20babc85172220bb2244d4266081",
+            "directory": false
+          },
+          {
+            "path": "scripts/!mods_preload/mod_necro.nut",
+            "bytes": 11205,
+            "sha256": "c41a9ebb7ed178640cfa0f819ee48b7990ae349e74d69c9cf148215722cffd8f",
+            "directory": false
+          },
+          {
+            "path": "scripts/config/z_necro.nut",
+            "bytes": 3111,
+            "sha256": "0c095b2b00a3c55b00f4132e5cfe624bbc649e65cc1d4e0fbee6393a94ac34a9",
+            "directory": false
+          },
+          {
+            "path": "scripts/necro_load.nut",
+            "bytes": 235,
+            "sha256": "7a83e7a833778587b0b6d725c4c35ac42d034e99351f9f0fea7aec2739e61598",
+            "directory": false
+          },
+          {
+            "path": "scripts/necro_pg.nut",
+            "bytes": 636,
+            "sha256": "8759fa6d89fed4cf3493d6169b627f573af7bc38e2b4c57f5ad159bf1b46b58d",
+            "directory": false
+          },
+          {
+            "path": "scripts/scenarios/world/necro_scenario.nut",
+            "bytes": 8042,
+            "sha256": "b358abb94aca9bbd2533b88c9760e0327ff4e0d42896c7cc734116cbebf51d85",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/necro_raise_undead.nut",
+            "bytes": 2273,
+            "sha256": "c68fd776be7205fdc5745f016801d3cb434a78408f3f6a914c93e1f4b4f90b2f",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/backgrounds/necro_background.nut",
+            "bytes": 6849,
+            "sha256": "57b23f7c6ddc3ae76a1190a5b7efe5045f69ab82b7d252c1a2f99bf5a1f83a34",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_blood_sucking.nut",
+            "bytes": 754,
+            "sha256": "b347bc5a1f9aa432d9324190dac75fb827f654d864f375154f8d3114f9c2530b",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_flesh_of_iron.nut",
+            "bytes": 712,
+            "sha256": "21cba3904d783bd659ede6f2fc51e692f9f40ba52438d3292e9de14f25746b43",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_mastery.nut",
+            "bytes": 537,
+            "sha256": "b5884130cf0a18c31999f110d71d5c18b550294bb9b98a24f67343a4d169d2e1",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_mind_meld.nut",
+            "bytes": 2115,
+            "sha256": "219e98c8e1c411f94734ccaa0f5eb6c295452a35b771f75fc7854da421704752",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_possess.nut",
+            "bytes": 594,
+            "sha256": "bb07b7d6902e7463ae837341ac7cd925d0f2064f3fca5139e666f968b83acd1f",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_range.nut",
+            "bytes": 533,
+            "sha256": "fc681764c688b92e105bc8bfb956027e24619289d1bb6cbc4ff98190a40945b5",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_regeneration.nut",
+            "bytes": 803,
+            "sha256": "8170bf211f39c2e129d8eea5ddf285e37b0f807029cf203cf43b058ae28614cd",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_soul_link.nut",
+            "bytes": 8007,
+            "sha256": "2999f05b5d7b6eaf106fbc09c893582fe10f14bf0f152a3fcf3bd1b9b22cfb77",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/racial/necro_regeneration.nut",
+            "bytes": 2442,
+            "sha256": "73d6f7ae4971c7b1f326c7090def26070aa3d53dc75d8dc44449cb685378eddc",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/necro.css",
+            "bytes": 136,
+            "sha256": "4a6f410b7da1367c67328f76500e690290213e18f4e5a002017ece10219df225",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/necro.js",
+            "bytes": 1691,
+            "sha256": "07b0d5fe47806a38ab6d6035e075fbf44afddf82879d2005048fb0937cd1cddc",
+            "directory": false
+          }
+        ]
+      },
+      "author_archive": {
+        "path": "work/build-a/necro/necro/mod_necro_0.5.2.zip",
+        "sha256": "7485750fd1beba3d0526ad4f2bf62f55f082e42e55a4a50dd432c77105d32c56",
+        "bytes": 169711
+      },
+      "payload_audit": {
+        "file_count": 40,
+        "member_set_matches_pinned_git": true,
+        "all_payload_bytes_match_pinned_git": true
+      },
+      "tracked_diff_after_build": ""
+    },
+    {
+      "key": "druid",
+      "name": "Proper Druid",
+      "version": "0.5.2",
+      "tag": "druid-0.5.2",
+      "commit": "3b19f145c721e21de33740586cc2eeb8d13ed368",
+      "roots": [
+        "brushes",
+        "gfx",
+        "druid",
+        "scripts",
+        "ui"
+      ],
+      "includes": [],
+      "repetition": "build-b",
+      "source_date_epoch": 1785552724,
+      "worktree": "work/build-b/druid",
+      "author_command": [
+        "make",
+        "zip"
+      ],
+      "author_exit_code": 0,
+      "author_log": "logs/build-b-druid-author-make-zip.log",
+      "status": "author_build_passed",
+      "archive": {
+        "path": "dist/build-b/mod_druid_0.5.2.zip",
+        "sha256": "c8b43aa2716f7d7f9fd475ac3275588c42b8a2c0813fa44a3fc89dfd1a138e29",
+        "bytes": 381675,
+        "uncompressed_bytes": 452277,
+        "file_count": 52,
+        "entries": [
+          {
+            "path": "brushes/druid_beast.brush",
+            "bytes": 3353,
+            "sha256": "f410db8cbd9ce8a26d69be17d441998e62870ec9150b6681f292d1ee6da24df5",
+            "directory": false
+          },
+          {
+            "path": "brushes/druid_icons.brush",
+            "bytes": 331,
+            "sha256": "ca1d0fb1e96b4606093cb7cfcec566d457621d1c0a2f683271380c1eac009b84",
+            "directory": false
+          },
+          {
+            "path": "druid/helpers.nut",
+            "bytes": 3922,
+            "sha256": "6aa790e669fcf0ee097935fd4bb7f1a61fcbaa841ac76032314ad824b530d047",
+            "directory": false
+          },
+          {
+            "path": "druid/rosetta_ru.nut",
+            "bytes": 23217,
+            "sha256": "87f077ac1d202a28fde33a64f9327301a599ae0724298880dffd4a90b756b098",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_entangle.png",
+            "bytes": 8929,
+            "sha256": "77fe8a0d0276cf284ef11e5f19b23e84027ec26216ec073129e2a5384855038e",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_entangle_sw.png",
+            "bytes": 8998,
+            "sha256": "094f3aa01d117067bfaaae4caf01e4aa3a093ffdeb869259d7f648f3bad765e0",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_regrowth.png",
+            "bytes": 9130,
+            "sha256": "911fdcffb7f8ee0a3e9e3185adbdcacff54de66251ba1ee8f2c9d5f129621806",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_regrowth_sw.png",
+            "bytes": 8931,
+            "sha256": "e320d6ae6bb99d976bf9d471f012c5c7db31adaf0e3384457ac7d2b203db245b",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_summon.png",
+            "bytes": 9525,
+            "sha256": "7b7072fadec50e8dcc51bebceadaca36eec8af2b98a4902bfd3394a78877fa0b",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/active_summon_sw.png",
+            "bytes": 9120,
+            "sha256": "7d5c82da0a3ab9af2eb1ebe1ef4577cefe1cf7f98e95089666aa35f301d9b60d",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/background_druid.png",
+            "bytes": 4622,
+            "sha256": "151f9349ab663ce29c57d76151c1c90d252ca05cbde7a7b9064012eb57e19115",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/background_druid_sw.png",
+            "bytes": 4352,
+            "sha256": "4cc40d635c50f55b5d0c377fce52e58e4499e1fb8acb1095e7c7a312d551a559",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_apex.png",
+            "bytes": 8398,
+            "sha256": "5cd39911879690e690dc60ba1f6f6d44e5149454cc2673303f560f0ef9641f82",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_apex_sw.png",
+            "bytes": 7952,
+            "sha256": "eb1a94f640611b3670b5d54366fd751ab084c3fd0015dcf70bc90ee2d77b4a64",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_aura.png",
+            "bytes": 7923,
+            "sha256": "b548bec31878f5165090a34fab4e4389f9183a440c48dfd00c6ef4dc40c28ce2",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_aura_sw.png",
+            "bytes": 7528,
+            "sha256": "8778ba93c57ff87b07823b34e6f0502e70ea28a85958291854654707e6284945",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_rage.png",
+            "bytes": 8239,
+            "sha256": "7d0100c02d0625047fb8e7924898ede301e9bb5b5949ae187e2e28462957cc20",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beast_rage_sw.png",
+            "bytes": 7611,
+            "sha256": "6c070d5f05179228abc0bb053c6844d712b3251531f34e09b3e89c796d3a07d5",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beastform.png",
+            "bytes": 8005,
+            "sha256": "b709d5af643c47d2b5c9c328ab44efa76d83581f44bc4ce72dff6bb4a3fd5833",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_beastform_sw.png",
+            "bytes": 7113,
+            "sha256": "55049c518469d03ab76759d23c2580700a058dac3de9eece8ec5ded701c87d1e",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_entangle.png",
+            "bytes": 8089,
+            "sha256": "148f7ed3547509164c2a32b126585c82df2a86f38f90f7c5930ce818eaf865fa",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_entangle_sw.png",
+            "bytes": 7747,
+            "sha256": "5340d69dcefc9006e28f9fdfc83c86aeb59ca51a645ed4595709681cfc089571",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_hatch.png",
+            "bytes": 7593,
+            "sha256": "54b37a2d203c1cdbb76c675fccc3763ad9ca8d40b507b17f1471e1757c413fca",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_hatch_sw.png",
+            "bytes": 7140,
+            "sha256": "3d0d1b8d7a4a9c55bf3a647542e088552adf4f43736eac5c90d416134a7080dd",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_regrowth.png",
+            "bytes": 7826,
+            "sha256": "2b3c43dd939cc5550fb63239974354ba3a71f2dc3edc7f9e4f8d817bab9476fa",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_regrowth_sw.png",
+            "bytes": 7425,
+            "sha256": "e612e8b62cbe3f9b6edc521662f2a1853b3d60bb836eb0e3fe5e9761cc3fd909",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_venom.png",
+            "bytes": 7740,
+            "sha256": "2ab1979d5369d8e2016198c6a94107fa1a65692318f8fa5661f776e2d2c55362",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid/perk_venom_sw.png",
+            "bytes": 7176,
+            "sha256": "9e024eed6148b30ec09764ffe7433a67b5f053c3cd6bd75bc52ad6d640846220",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid_beast.png",
+            "bytes": 146770,
+            "sha256": "517e4809eebfc792358540849b3b842ec6e136547caaf34559694ab7e7b339d8",
+            "directory": false
+          },
+          {
+            "path": "gfx/druid_icons.png",
+            "bytes": 9205,
+            "sha256": "a5a5705c31a132e1e42f63cadfba830043bd40f5162a47222a2b5cdcc2596b77",
+            "directory": false
+          },
+          {
+            "path": "scripts/!mods_preload/mod_druid.nut",
+            "bytes": 14085,
+            "sha256": "bab5dfdb9b9db019eab1ecab672d1a5dd894fa6a8fd8a81166d92b58fa17d93e",
+            "directory": false
+          },
+          {
+            "path": "scripts/config/z_druid.nut",
+            "bytes": 12824,
+            "sha256": "f76686047dcaf9a8a3d147f0f82fd7c82a5d72fee10926b3636f249afe45a445",
+            "directory": false
+          },
+          {
+            "path": "scripts/druid_load.nut",
+            "bytes": 235,
+            "sha256": "5ba1dba693bfd47296ecb4711d59cfbf377156a0013e4075deffe411c754566b",
+            "directory": false
+          },
+          {
+            "path": "scripts/druid_pg.nut",
+            "bytes": 634,
+            "sha256": "ce29412644c49553083d4fa876436e1d90a965620b1680103424e0d41b3f3d09",
+            "directory": false
+          },
+          {
+            "path": "scripts/scenarios/world/druid_scenario.nut",
+            "bytes": 6633,
+            "sha256": "18688d1ca316b7b1c1c4fe6ee408c280f74bc09785b33c45eceec79e0cf0f30c",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/druid_entangle.nut",
+            "bytes": 2205,
+            "sha256": "44464aa8814a8011c96280b3db86357b1fccc95e944801182280206ae77fead6",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/druid_regrowth.nut",
+            "bytes": 3524,
+            "sha256": "0f12139499f9d3524c3cc431b45723a78b44c4620d57ff24690fd74faae310a2",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/druid_summon_beast.nut",
+            "bytes": 9349,
+            "sha256": "aefb0c341f949ab12e4e3f1aacea4b1db80bcc8616ae3c415e5a6d1a2264297e",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/backgrounds/druid_background.nut",
+            "bytes": 6223,
+            "sha256": "1f91279f8478cb025b197228302893434c2ef6eb278d8c317314908932a32873",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/effects/druid_beast_aura_effect.nut",
+            "bytes": 3141,
+            "sha256": "794669edc301454d4a9ffa0eb37b8f1ba0b0af16554c1a4bc647e8b19285a97e",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/effects/druid_regrowth_effect.nut",
+            "bytes": 2336,
+            "sha256": "6609a2577200bc688b6813eb74973c173e975691520964e27d68d1f37b77a308",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_apex.nut",
+            "bytes": 535,
+            "sha256": "488f080d0e9638a5c80dbceb2dbb705a98558d08e4da82465ffbe989a7165ca6",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_beast_aura.nut",
+            "bytes": 931,
+            "sha256": "334799725f9936c306e4f1a69d5e77bc726b3d41ae06562b1c0246505027d769",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_beast_rage.nut",
+            "bytes": 7209,
+            "sha256": "aeb92003872d7672e52fdfc1f8550735db341e637f1e9b6df54fcf82ce3a40a5",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_beastform.nut",
+            "bytes": 1477,
+            "sha256": "ec518f2f5743fbec737d3f1701e428e19534dd45d3bdd20ffb65379e6642f4b3",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_entangle.nut",
+            "bytes": 809,
+            "sha256": "75f24755aeda776a881538022d09feec95bf77d7082b1cc786e7b012eebeb8cc",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_hatch.nut",
+            "bytes": 598,
+            "sha256": "3d7567d418551ae28b4e2d64e058712b213565f3db9e72f7889b512e579fae63",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_regrowth.nut",
+            "bytes": 801,
+            "sha256": "70e2a957903f34d5f2fca57ff75062b540a59123c8caab794c2d765c03aea998",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_druid_venom.nut",
+            "bytes": 1383,
+            "sha256": "803ce20f6538b0616dc4821f3d257f7efd56e103d52f8ce8db0ff906bcdc7229",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/racial/druid_venom.nut",
+            "bytes": 994,
+            "sha256": "ddfc7e51bb919081411dc3ae356c645d130f214926ae638a34d9b8c2e941bfb9",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/druid.css",
+            "bytes": 307,
+            "sha256": "6acca15aca061333c0a8c6f049348226ed752a91da1c212ce805f86d146d1029",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/druid.js",
+            "bytes": 2134,
+            "sha256": "1dfa2032c8504e476f1afcde1a51ae464844bbe1ef25358b2d14a1d9800276fe",
+            "directory": false
+          }
+        ]
+      },
+      "author_archive": {
+        "path": "work/build-b/druid/druid/mod_druid_0.5.2.zip",
+        "sha256": "078d9c3aaa1b6716052d7c2d4eb5f89c23d12d3600a67f8052e4432fb166666d",
+        "bytes": 384306
+      },
+      "payload_audit": {
+        "file_count": 52,
+        "member_set_matches_pinned_git": true,
+        "all_payload_bytes_match_pinned_git": true
+      },
+      "tracked_diff_after_build": ""
+    },
+    {
+      "key": "necro",
+      "name": "Proper Necromancer",
+      "version": "0.5.2",
+      "tag": "necro-0.5.2",
+      "commit": "b1e3905b20d0376315d86cedc14fa73c5bbf3432",
+      "roots": [
+        "gfx",
+        "necro",
+        "scripts",
+        "ui"
+      ],
+      "includes": [],
+      "repetition": "build-b",
+      "source_date_epoch": 1783258745,
+      "worktree": "work/build-b/necro",
+      "author_command": [
+        "make",
+        "zip"
+      ],
+      "author_exit_code": 0,
+      "author_log": "logs/build-b-necro-author-make-zip.log",
+      "status": "author_build_passed",
+      "archive": {
+        "path": "dist/build-b/mod_necro_0.5.2.zip",
+        "sha256": "3761f05593604756b9290d59895d2c4ef256c1c51e5ec32dcabc5c0ea8811987",
+        "bytes": 167618,
+        "uncompressed_bytes": 210479,
+        "file_count": 40,
+        "entries": [
+          {
+            "path": "gfx/necro/perk_blood_sucking.png",
+            "bytes": 7271,
+            "sha256": "aadc6c1076affd1026e1ab13283719d6041b22bcab3475c0b649a3bb59fb97a3",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_blood_sucking_sw.png",
+            "bytes": 6872,
+            "sha256": "d92f83a1ae55db3fdbb323260588b94746e25b95a0b537bcea0fe070b3546481",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_flesh_of_iron.png",
+            "bytes": 8555,
+            "sha256": "26526d49df2e6ed05158bd658761649d2dac349982f54bf27fb2af55ca787c55",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_flesh_of_iron_sw.png",
+            "bytes": 5139,
+            "sha256": "e7a5aafac454b299774eb25dba292971e62f61f93356337806024a6d0de6e93d",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mastery.png",
+            "bytes": 7927,
+            "sha256": "006351a63f6cf98c2cf1dda80b08519c1957fe87c70e993fc47e7f7d24cb9113",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mastery_sw.png",
+            "bytes": 6754,
+            "sha256": "401ba5c9aca7ac022b04c2aa292b28d62ebe38164eeae9aed1ffbd459c3ffc21",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mind_meld.png",
+            "bytes": 6998,
+            "sha256": "b2015c74dfec2d6424d955a063053efc777d4e67f2ca026a2d7a89f5b5c82fa6",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_mind_meld_sw.png",
+            "bytes": 5779,
+            "sha256": "6a0d77610eb40454654c23f916a9083958a26e2d115494eb997232136119968c",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_possess.png",
+            "bytes": 7976,
+            "sha256": "1f27edc188fced0cea940a2355db65e8f1797a1c01a590b1542e1b4491952575",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_possess_sw.png",
+            "bytes": 7345,
+            "sha256": "a3e2ff6510f557c328d048af96ac37d24028ab817db20183d81cab6a86deaca6",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_range.png",
+            "bytes": 7779,
+            "sha256": "51d176939a6b77245abdc0fdb95f102762d6c43d72cbdd68ecaf7c557de9b908",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_range_sw.png",
+            "bytes": 7485,
+            "sha256": "3aae59e7514671c18e0dfe3c3fd980ee07e80830e67284351a8fb9b5dacbfa43",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_regeneration.png",
+            "bytes": 7798,
+            "sha256": "9ed52e034185fc021edcd632040cbe7c32f552ca0db5d1b908bd16b8a0fb7440",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_regeneration_sw.png",
+            "bytes": 6623,
+            "sha256": "3f55d076bc8d303e5ad4b6f9d2a52e16183cf6b3d6dfca5648ee47e3bc7e3225",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_soul_link.png",
+            "bytes": 8009,
+            "sha256": "9589170d569eeda71a58c67aab9ebdfa76c4b73af02b96fe32ed272c1fec7288",
+            "directory": false
+          },
+          {
+            "path": "gfx/necro/perk_soul_link_sw.png",
+            "bytes": 6819,
+            "sha256": "615a1057dbe8eab531289f61bf391b46a1dfb8f8feeb49436f0370c515cc4785",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_26.png",
+            "bytes": 7621,
+            "sha256": "f6c49e9b991e8052b13558871fe1eb5848cdf0eb64d922fbcdc66c7b389eaeb8",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_26_sw.png",
+            "bytes": 5455,
+            "sha256": "aec9636fed79069a7310e45b4d11a30afecb102efa4e7309cc50333d3919f8d7",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_99.png",
+            "bytes": 7817,
+            "sha256": "8812ba883d3e2a70f5db954173d669979765901a3fc207a9c5aeb9ffbb0312eb",
+            "directory": false
+          },
+          {
+            "path": "gfx/skills/active_99_sw.png",
+            "bytes": 5827,
+            "sha256": "b86fbfad62ab35db27f92cc11bd7fcb6ce4a7a98dc8841423b160fe28701cf36",
+            "directory": false
+          },
+          {
+            "path": "necro/rosetta_ru.nut",
+            "bytes": 16343,
+            "sha256": "3fb20ffd323e53ef58c2359e5490466ad69b135fc563e1b3299a58d1688ec7cb",
+            "directory": false
+          },
+          {
+            "path": "necro/tactical_state.nut",
+            "bytes": 1612,
+            "sha256": "3a24a5d5ff0b30f676fb09c902201fefb73b20babc85172220bb2244d4266081",
+            "directory": false
+          },
+          {
+            "path": "scripts/!mods_preload/mod_necro.nut",
+            "bytes": 11205,
+            "sha256": "c41a9ebb7ed178640cfa0f819ee48b7990ae349e74d69c9cf148215722cffd8f",
+            "directory": false
+          },
+          {
+            "path": "scripts/config/z_necro.nut",
+            "bytes": 3111,
+            "sha256": "0c095b2b00a3c55b00f4132e5cfe624bbc649e65cc1d4e0fbee6393a94ac34a9",
+            "directory": false
+          },
+          {
+            "path": "scripts/necro_load.nut",
+            "bytes": 235,
+            "sha256": "7a83e7a833778587b0b6d725c4c35ac42d034e99351f9f0fea7aec2739e61598",
+            "directory": false
+          },
+          {
+            "path": "scripts/necro_pg.nut",
+            "bytes": 636,
+            "sha256": "8759fa6d89fed4cf3493d6169b627f573af7bc38e2b4c57f5ad159bf1b46b58d",
+            "directory": false
+          },
+          {
+            "path": "scripts/scenarios/world/necro_scenario.nut",
+            "bytes": 8042,
+            "sha256": "b358abb94aca9bbd2533b88c9760e0327ff4e0d42896c7cc734116cbebf51d85",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/actives/necro_raise_undead.nut",
+            "bytes": 2273,
+            "sha256": "c68fd776be7205fdc5745f016801d3cb434a78408f3f6a914c93e1f4b4f90b2f",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/backgrounds/necro_background.nut",
+            "bytes": 6849,
+            "sha256": "57b23f7c6ddc3ae76a1190a5b7efe5045f69ab82b7d252c1a2f99bf5a1f83a34",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_blood_sucking.nut",
+            "bytes": 754,
+            "sha256": "b347bc5a1f9aa432d9324190dac75fb827f654d864f375154f8d3114f9c2530b",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_flesh_of_iron.nut",
+            "bytes": 712,
+            "sha256": "21cba3904d783bd659ede6f2fc51e692f9f40ba52438d3292e9de14f25746b43",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_mastery.nut",
+            "bytes": 537,
+            "sha256": "b5884130cf0a18c31999f110d71d5c18b550294bb9b98a24f67343a4d169d2e1",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_mind_meld.nut",
+            "bytes": 2115,
+            "sha256": "219e98c8e1c411f94734ccaa0f5eb6c295452a35b771f75fc7854da421704752",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_possess.nut",
+            "bytes": 594,
+            "sha256": "bb07b7d6902e7463ae837341ac7cd925d0f2064f3fca5139e666f968b83acd1f",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_range.nut",
+            "bytes": 533,
+            "sha256": "fc681764c688b92e105bc8bfb956027e24619289d1bb6cbc4ff98190a40945b5",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_regeneration.nut",
+            "bytes": 803,
+            "sha256": "8170bf211f39c2e129d8eea5ddf285e37b0f807029cf203cf43b058ae28614cd",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/perks/perk_necro_soul_link.nut",
+            "bytes": 8007,
+            "sha256": "2999f05b5d7b6eaf106fbc09c893582fe10f14bf0f152a3fcf3bd1b9b22cfb77",
+            "directory": false
+          },
+          {
+            "path": "scripts/skills/racial/necro_regeneration.nut",
+            "bytes": 2442,
+            "sha256": "73d6f7ae4971c7b1f326c7090def26070aa3d53dc75d8dc44449cb685378eddc",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/necro.css",
+            "bytes": 136,
+            "sha256": "4a6f410b7da1367c67328f76500e690290213e18f4e5a002017ece10219df225",
+            "directory": false
+          },
+          {
+            "path": "ui/mods/necro.js",
+            "bytes": 1691,
+            "sha256": "07b0d5fe47806a38ab6d6035e075fbf44afddf82879d2005048fb0937cd1cddc",
+            "directory": false
+          }
+        ]
+      },
+      "author_archive": {
+        "path": "work/build-b/necro/necro/mod_necro_0.5.2.zip",
+        "sha256": "c6394406f931085281cf4cf7f9dfb2a3b4aa5d2a8f64e9217a7e18f5e358e637",
+        "bytes": 169711
+      },
+      "payload_audit": {
+        "file_count": 40,
+        "member_set_matches_pinned_git": true,
+        "all_payload_bytes_match_pinned_git": true
+      },
+      "tracked_diff_after_build": ""
+    }
+  ],
+  "reproducibility": [
+    {
+      "key": "druid",
+      "two_clean_author_builds_passed": true,
+      "normalized_archive_sha256_equal": true
+    },
+    {
+      "key": "necro",
+      "two_clean_author_builds_passed": true,
+      "normalized_archive_sha256_equal": true
+    }
+  ]
+}

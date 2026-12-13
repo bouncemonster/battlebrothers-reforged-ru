@@ -1,0 +1,2181 @@
+{
+  "archives": [
+    {
+      "bytes": 9936,
+      "file": "mod_hooks.zip",
+      "role": "framework",
+      "sha256": "0461ea3f457a798e6af2082ecbe6e058f5917e70f4487a1298160161b0a8d38c",
+      "source": "https://github.com/jcsato/modding_script_hooks/releases/tag/v21.1",
+      "version": "21.1"
+    },
+    {
+      "bytes": 28565,
+      "file": "mod_modern_hooks-0.7.0.zip",
+      "notes": "Pinned private RF472 archive; public release ZIP metadata may differ.",
+      "role": "framework",
+      "sha256": "65a64f9b8a8a3b868a3ec6cebe8d190923fb1aa072279514c52d77aa227891c1",
+      "source": "https://github.com/MSUTeam/Modern-Hooks",
+      "version": "0.7.0"
+    },
+    {
+      "bytes": 2448977,
+      "file": "mod_msu-1.9.0.zip",
+      "notes": "Pinned private RF472 archive; public release ZIP metadata may differ.",
+      "role": "framework",
+      "sha256": "1ba9c3e1131c308c1eef41711a134a49ce2d7d04c55df0e32b7e05a5230fe291",
+      "source": "https://github.com/MSUTeam/MSU",
+      "version": "1.9.0"
+    },
+    {
+      "bytes": 22828,
+      "file": "mod_stdlib_2.6.zip",
+      "role": "framework",
+      "sha256": "9063c5661f5f0b57f92283a5320288035001eb5793505c5e1e4c570018b3a437",
+      "source": "https://github.com/Suor/battle-brothers-stdlib",
+      "version": "2.6"
+    },
+    {
+      "bytes": 12419,
+      "file": "mod_rosetta_0.5.0.zip",
+      "role": "framework",
+      "sha256": "110bf86cc3a276d7ca79267273755163d6650cf11c7a7ae34dca0a7d7c3ec092",
+      "source": "https://github.com/Suor/battle-brothers-rosetta",
+      "version": "0.5.0"
+    },
+    {
+      "bytes": 258811,
+      "file": "mod_camps_and_artifacts_3.6.1.zip",
+      "role": "gameplay",
+      "sha256": "07d53de4782cd268b4439d05ad3dcca5306a4bb02e79d457c68973cbdf1e1afa",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/ae4900d8402310fc8a512bec96ff34cefe9af400/camps_and_artifacts",
+      "version": "3.6.1"
+    },
+    {
+      "bytes": 1148760,
+      "file": "mod_backgrounds_and_events_0.9.zip",
+      "notes": "Unmodified private author source build; RU incomplete, see coverage audit. No redistribution permission asserted.",
+      "role": "gameplay",
+      "sha256": "36ab8d2e58e9d513d67457631b2902cf8c138f11f794e27072e3c778eb3c9229",
+      "source": "https://github.com/Suor/battle-brothers-xbe/tree/6cdb2ff5cf23f02aa64e1030c62a44dc1dc3b532",
+      "version": "0.9"
+    },
+    {
+      "bytes": 6455,
+      "file": "mod_background_perks_2.6.2.zip",
+      "role": "gameplay",
+      "sha256": "a7a539b9615f45e11cb1c58ab1be1bce10901229cf199a5e1ad3a5cac2c2db9b",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/c55672f8813543a75ecfbed1a7a37c3466c57f56/background_perks",
+      "version": "2.6.2"
+    },
+    {
+      "bytes": 462088,
+      "file": "mod_hackflows_perks_1.6.3.zip",
+      "role": "gameplay",
+      "sha256": "7ede354e91313ebd1abd50fb33f72c16ffdee5bdf910edda0d02a2df4e6d9229",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/f1362065e587ba973f0166be339c8df1413c38fe/hackflows_perks",
+      "version": "1.6.3"
+    },
+    {
+      "bytes": 1113,
+      "file": "mod_bbru_camps_ice_ru_1.0.0.zip",
+      "role": "localization",
+      "sha256": "4967ec4994404960e250ff1dddd8460253138060956f5ae8fc8c9cc3df455ba2",
+      "source": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/camps-ice-ru",
+      "version": "1.0.0"
+    },
+    {
+      "bytes": 18266,
+      "file": "mod_standout_enemies_1.4.1.zip",
+      "notes": "Random enemy quirks and stronger variants; scaling by day and difficulty with moderately higher XP.",
+      "role": "gameplay",
+      "sha256": "092794a61bffb02d76b09af665bcd324663d6d138553edbe5cf41e707ce66121",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/586a455ae52df5ca7c450dee0fa791afe3e64dd5/standout_enemies",
+      "upstream_commit": "586a455ae52df5ca7c450dee0fa791afe3e64dd5",
+      "version": "1.4.1"
+    },
+    {
+      "bytes": 342942,
+      "file": "mod_retinue_ups_1.3.0.zip",
+      "notes": "One-time paid promotions for eight baseline followers without consuming another retinue slot; optional Guide promotion only with Sato Balance.",
+      "role": "gameplay",
+      "sha256": "6d1eb332a532d5d76b4858a3db709a45e94ba68d25dbf2824c32f58cfa994737",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/44c341f2ad7d9c72a16bf8eed68cbc34a3ca1b5c/retinue_ups",
+      "upstream_commit": "44c341f2ad7d9c72a16bf8eed68cbc34a3ca1b5c",
+      "version": "1.3.0"
+    },
+    {
+      "bytes": 1591732,
+      "file": "mod_AC_2.1.zip",
+      "notes": "Taming, beast progression and quirks, beast wounds/healing, Beastmaster recruits and Tome of Reanimation; XBE druid adapter.",
+      "role": "gameplay",
+      "sha256": "9dca6f3b185c7995cbe0ec80d280233d697c4a787b06beee41fcbc0b3fc97360",
+      "source": "https://github.com/Suor/battle-brothers-mods/tree/46d214cf3f375df56d791fa7cbb45a0dadbd4912/AC",
+      "upstream_commit": "46d214cf3f375df56d791fa7cbb45a0dadbd4912",
+      "version": "2.1"
+    },
+    {
+      "bytes": 12202,
+      "file": "mod_bbru_xbe_ru_1.0.0.zip",
+      "role": "localization",
+      "sha256": "ee29b847240628fc5cc408531b008a209f05b0ddca6fbdab8dde6e5ceed7bf50",
+      "source": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/vp4/xbe-ru",
+      "version": "1.0.0"
+    },
+    {
+      "bytes": 2571,
+      "file": "mod_bbru_vp4_fixes_1.0.0.zip",
+      "role": "fix",
+      "sha256": "fee1073e97331d052cb0c19400e938477f399492e33c3023f9994f41bfda3a55",
+      "source": "https://github.com/bouncemonster/battlebrothers-reforged-ru/tree/main/patches/vanilla-plus/vp4/standout-fixes",
+      "version": "1.0.0"
+    }
+  ],
+  "schema": 1,
+  "scope": "Exact script members only; original complete archives remain on canonical host",
+  "source_package": {
+    "bytes": 6127713,
+    "sha256": "e9c503a1edc8133d7bec83dc0f53f392b1ce96700f78e6ffd7f1d8077dc29cb6"
+  },
+  "members": {
+    "background_perks/chances.nut": {
+      "archive": "mod_background_perks_2.6.2.zip",
+      "sha256": "363a4600a6e8b2ced9881b42bb90e69265d9ea4da3465ef6ce63c350ed7a752e"
+    },
+    "background_perks/fallbacks.nut": {
+      "archive": "mod_background_perks_2.6.2.zip",
+      "sha256": "d1616e5d1185cb4a950d60b01bc269e41df60df72ad8767f745ce095ad0f4af0"
+    },
+    "camps_and_artifacts/config/faction_traits.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "38b0f94dc8c60b671db9236ccad8cc034a54d2514bbc5faceb65c27825f788e8"
+    },
+    "camps_and_artifacts/config/item_names.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "c7de98b1772c7aa0ffc49bab272649bea1d051a7651069fc4b0ab9a0caed71a3"
+    },
+    "camps_and_artifacts/config/items.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "accd36da53c63618933556147edc1e18a0d62f2f2e03a3606ee795c5532e8a46"
+    },
+    "camps_and_artifacts/config/spawnlist_bandits.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "52f05cbdcc8f414f58f91efdc5ed23dc574ac3957aa211b72fecf18a2b20eb04"
+    },
+    "camps_and_artifacts/config/spawnlist_barbarians.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "d5536cc787e1b74aab7161cddd393ff9a533b58812686ca09e5c52ac7e9fb1a4"
+    },
+    "camps_and_artifacts/config/spawnlist_goblins.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "59858a65f6f300ba834ee9b8d1a6def45aa13bc001696d89693c24e5feeebae6"
+    },
+    "camps_and_artifacts/config/spawnlist_nobles.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "e2079765a3f45616a19be3f8af61d2a77bdbb3f371bb63ecfc361349db939732"
+    },
+    "camps_and_artifacts/config/spawnlist_nomads.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "4a623780080c5bbd2f659a90349e890dc68624a7ce8f7f4caaf6d7f422acf890"
+    },
+    "camps_and_artifacts/config/spawnlist_orc.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "4c24d7e0223d092f6402739d9ef2874e15cd2ee64e054ea74a2d86c7b8cb3199"
+    },
+    "camps_and_artifacts/config/spawnlist_southern.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "3d4bc2e53a66bf879055794319dee0d088b6258bc102410f92fc5e11590d3895"
+    },
+    "camps_and_artifacts/config/spawnlist_undead.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "f111242acf36519be0ae3ff998b5fe1f0444cb9cbec7d7b0d8f0d0bf0134d54d"
+    },
+    "camps_and_artifacts/entity/world/locations/orc_fortress_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7ab05e39d2b15c0831e2117a88da0a84b0653aa5a04023e98645839659d50537"
+    },
+    "camps_and_artifacts/factions/actions/build_bandit_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "248633687e0bbd0fa3a071dcd6585bf4d3a2f527bdf6f9a6a3d7973ef783a9c3"
+    },
+    "camps_and_artifacts/factions/actions/build_barbarian_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "c20943b62ae237671dd579547786ab54e5d2b9cfb1f0720905a1c0537a08255d"
+    },
+    "camps_and_artifacts/factions/actions/build_goblin_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "10f0741d346bf39c7129304694bebc1cc1970d794c7fdca01fe58e36d05a9961"
+    },
+    "camps_and_artifacts/factions/actions/build_nomad_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "656888ffefcd49d524c98093917bc60434fc325724afcf28693acd97b7925cda"
+    },
+    "camps_and_artifacts/factions/actions/build_orc_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "f96de64d6a0f57013c2811498c0a8e03cc89cc5d2e6711ab4860022304885141"
+    },
+    "camps_and_artifacts/factions/actions/build_undead_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "b7edbfbc806da6b71f26a1d0a92a28785712f575d06ff51772b5746898a1ea63"
+    },
+    "camps_and_artifacts/factions/faction.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "92b7801cab2662778a430fb974ec50a47cef1dc9e2f32b7e48741002a6130b31"
+    },
+    "camps_and_artifacts/rosetta_ru.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "8d26d25c5f809499a86cdfcaed09bc3d7961fa21bd4fc9dcb1fafefd1b19c0aa"
+    },
+    "hackflows/background_perks.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "de8faa841c116bf8bb2b79df5f9751c76c49c25ddbfa7d1e2710571e848ffbd9"
+    },
+    "hackflows/const/character_backgrounds.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e6ab80309f429e403c67b15540a3940a5775a6d0129cadd73744a519195ca76b"
+    },
+    "hackflows/hack_msu.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "c9f9a62a280fde86846634ac2d451df780709057c9647ba2b99af5c2497034c9"
+    },
+    "hackflows/hooks/archery_contest_situation.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d3d3dc83a1d0eb1f7000f3fa5d5e2f1de968fb5e6fc1e574e2586c334bb93862"
+    },
+    "hackflows/hooks/release_falcon_skill.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "c5b3c63ba9e1284baaecc9527ff0f1df9031bebcf18dd74006ac731902d49b4e"
+    },
+    "hackflows/rosetta_ru.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d5a65503a1dbea043b973cece4e3d81e08552f69606b1886daab0e3ffea49899"
+    },
+    "hackflows/world/attached_locations.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "385d950ad655670bd7b09e2c058c18a9640f812f0b5bf7b0e2382bc9364b69c0"
+    },
+    "hackflows/world/buildings.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0cc6bcd1056489ee415b1893e8800dfef2560b91862835c87d260825306405cc"
+    },
+    "hackflows/world/settlements.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "f8876e1e45325597a12df2b05e7d221425f2b116b966e680914d0a779d27134e"
+    },
+    "hackflows_perks/potential.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "9da1bb38253fb8642b91f5390f2cfe6f745e80725d563bc9daa5692f4df1d92d"
+    },
+    "hackflows_perks/rosetta_ru.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "cf86e79579ee7dc46cb5cb7a38eb8626c4247296e1a22e3f30510cb61821cc77"
+    },
+    "modern_hooks/enums.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "6b280c75e90114bfba7157ec5f31ef03fcdafca27435162db71ebed28367bd0d"
+    },
+    "modern_hooks/hooks/last/main_menu_module.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "1a337bb61590fe7d7c1baab5a1c51da8c2762215dd493e83e5260c728d5578e6"
+    },
+    "modern_hooks/hooks/last/main_menu_state.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "3fb19fd033fa89075616192a28d30a75325d99fd5b26ec6c2dc29c002f826bd5"
+    },
+    "modern_hooks/hooks/last/root_state.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "f8b037a06a545a00b88ab9a3eddde75a1c209b967f02b14f8432785e5e537727"
+    },
+    "modern_hooks/hooks/last/world_state.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "c3abb9482f09506e99c94b2934d7d95f833d2f05e0b843945738904bb729bfb3"
+    },
+    "modern_hooks/private_globals.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "be8b23c1373d48f025f0b5e4899c362238562b002f70c5f503ae9106bf69b887"
+    },
+    "modern_hooks/public_globals.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "8c700bfe4991712127c7c6fc1a1d6b6b28eb370dbdd9976b71ae4ff3a782e52c"
+    },
+    "modern_hooks/q_object.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "72dce2f161e321a7d5ae2ecc3a62321842c0d168fea73c4fe88630fcdb8adb23"
+    },
+    "modern_hooks/queue/compatibility_data.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "a27ba90b8f72aaabc74581430049ad5a484c8598063604489dc664560f4c4929"
+    },
+    "modern_hooks/queue/mod.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "6b6272ab4f9bebd08f53bb89a4163027588631452724527b05caf375a380aba7"
+    },
+    "modern_hooks/queue/mod_hooks_queue_graph.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "02740ecba2a33c0200ccd559a6a544961068583475b0bc70e25cbbd5ebb0e9e8"
+    },
+    "modern_hooks/queue/mod_version.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "938b5fba224f6e4008a6a8481f96da8f55c46240485c4334acd68ff0b92c557d"
+    },
+    "modern_hooks/queue/queued_function.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "a285f4c4be3745399c1dca9f6703b667c963dc09abf181e0422a7bfe2ebe2210"
+    },
+    "modern_hooks/squirrel_hooks.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "c6e932fce04af1a3f193ca5203d013970fa7a40f0ea2c1171e695d51ad1d9862"
+    },
+    "msu/classes/enum.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "33bc35d1b3241e0dde0925e70d337f07950cfbdda935bbb813958e19ff538778"
+    },
+    "msu/classes/ordered_map.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e77a8af36ae43b02f4586ea739fdefdd333959e5d4879aac08b5195095a06b38"
+    },
+    "msu/classes/timer.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "113e92b8479aa5ba70beee86b79d3d1848bac642fffb36d508982ab09d8a988f"
+    },
+    "msu/classes/weighted_container.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "eb1ff68aa40f05aad27f109516440fc695c25869448da9e8a18c0bda32b252ec"
+    },
+    "msu/classes/weighted_container_damage_type.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "9081e85d65cd5e996beefccff1e9b29f1201fb3514f37192d369352b1e8f59a1"
+    },
+    "msu/hooks/ai/tactical/agent.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0bc68a0a51dd11a9da936591d36e5ddc433754f703e86077cbb4091423518fdb"
+    },
+    "msu/hooks/ai/tactical/behaviors/ai_pickup_weapon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "7a4e9ce3585f1922e952d8a60b958972d7d742eac2d1ec80f8e5dc48cff53709"
+    },
+    "msu/hooks/ai/tactical/behaviors/ai_switchto_melee.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "f221c7b0d4296825f9d54f08569dd992b1fb469ad562c2c6facd76d16bb3cf2f"
+    },
+    "msu/hooks/ai/tactical/behaviors/ai_switchto_ranged.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "8f7539849610697ba38610db46e1faec8d210cb1560e3ee2007785886619dfb4"
+    },
+    "msu/hooks/ai/tactical/behaviors/ai_throw_bomb.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "2f66e52f60275b416c532c6970d7b8e7e8d95c703491042fdc57c47c1db27d74"
+    },
+    "msu/hooks/config/character.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "a06a0052d39eb6c5b51f62628f81e3561422abc04b1c83f13830dfb9d5dd54c3"
+    },
+    "msu/hooks/config/character_injuries.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "a864f639cb83cf6e8662d2bf2c318ddc1e1e7ae121ee8782d695a6fc7ebff5ec"
+    },
+    "msu/hooks/config/items.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "53f6f2773b9e617ad93397a9c3dc3c3233224755737145a010049d97a036147b"
+    },
+    "msu/hooks/config/tactical.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "81389900f2b2cee5ed2e06b0e3c9e255d4d6bb03593c6848e79e2375ec006ff1"
+    },
+    "msu/hooks/config/world.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "4618133b3c79138ac1922b0a2586122d0aab0e04b9b4af9827fb9383a2f8b9e0"
+    },
+    "msu/hooks/entity/tactical/actor.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "d6ae54722a57b78114a77bed8b0078b521d497b3d5942b86d2408e23848c4aeb"
+    },
+    "msu/hooks/entity/tactical/entity.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "4094a134d5fe880838591cb52056d5c25446675455bea534ec11eec3d506c659"
+    },
+    "msu/hooks/entity/tactical/humans/standard_bearer.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "ee573da0513af223a5e5aee0f20428277ead26386883acc14a1ab5366177a858"
+    },
+    "msu/hooks/entity/tactical/player.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "779340dd6fa683742e1b22e1ec59e74d8ae6cb1afc97144a412ad516cd07bd70"
+    },
+    "msu/hooks/entity/tactical/tactical_entity_manager.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "db0afd6bd8e8d51323eb542ada34417608e051fe3305e3ad7259ea83ae8a6ff3"
+    },
+    "msu/hooks/entity/world/combat_manager.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e602f375c99d1028e2ddebaa561ceae5162607dcaf366118505edd70be710eb8"
+    },
+    "msu/hooks/entity/world/party.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "8fa64235f033feba1789a28cbb5d19ceb7172a3493d2011b56ae43f889cff1fd"
+    },
+    "msu/hooks/entity/world/player_party.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "83c3a022c417537841794b899ab9ec2f95fa3f0a8f3a1cfdd5647cb76da7d38b"
+    },
+    "msu/hooks/entity/world/settlement.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "ecf6023b231377683af9cb1da1d88ce6a4c8837f6d955a3c2913dcf4f0705715"
+    },
+    "msu/hooks/items/helmets/barbute_helmet.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "6cfb96a54e4a5a0f8b4eb95752b339e327d78d0418a60a4cda3cd7128860cf70"
+    },
+    "msu/hooks/items/helmets/sallet_helmet.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0070605dccdec4ffa85d4a651a07d10ec7934b948e3374a8b4091e22b161e0ad"
+    },
+    "msu/hooks/items/item.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "839c6e04fca425b8cbff3ad81052c442993d5b1798b94f56d892d469ee1427f7"
+    },
+    "msu/hooks/items/item_container.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e1db168d1799f61ee1edfbad63606ebeaf03bbe88f786d2a47a99319b04c7efa"
+    },
+    "msu/hooks/items/shields/shield.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "84c67a085526e9075e3d64c496fe86af0339fece9e4de9a0530d0d4f43636d1f"
+    },
+    "msu/hooks/items/tools/faction_banner.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "38e1288577f38c575ae7c6fc0efef4186c2798979d6b69c20c64b4f9fa640ef2"
+    },
+    "msu/hooks/items/weapons/barbarians/drum_item.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "572c275031780eeeeade47e989990e016e7c9470101deae1d043f04931858173"
+    },
+    "msu/hooks/items/weapons/weapon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "d26b960b1bedbd35bc8466d7e6de437bec4440c02565d11fe116c563df28182a"
+    },
+    "msu/hooks/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "ee137632256853e3053aa1a9d744c8f96877f8889193f9b4ced1f57cb91adcb4"
+    },
+    "msu/hooks/retinue/followers/follower.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "1e43c72a0fd0c65ab959fc0e3d041d20da94568d67b83c3aa5de870235d0b52b"
+    },
+    "msu/hooks/root_state.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c8acca0ef8e3a4838fcb4d0fd1fc3cd10d142fd83c3ade828de46fd16638c293"
+    },
+    "msu/hooks/scenarios/world/rangers_scenario.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "cf437d9ff1484561b0291ebb88f7afecdad8a12409e44f7f55f1ef990d20fe69"
+    },
+    "msu/hooks/scenarios/world/starting_scenario.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "357515c0425ae74be0fabe53bb26f553c82570daf1f9e553045a4f0450bcbb2b"
+    },
+    "msu/hooks/skills/items/generic_item.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "748ea880cfc03c8c0d459fe2298038349d2c610e58a982043b7f6b1ccdc10cd3"
+    },
+    "msu/hooks/skills/perks/perk_quick_hands.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "64d8ed896e18860cde4d402b2355b5b09440c3d83cff7335bc12adb081f7bf47"
+    },
+    "msu/hooks/skills/skill.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c6055f0c0ef7e8730d6ecbe1265d00f55826fcc4f4ce148924fd4ee08b259927"
+    },
+    "msu/hooks/skills/skill_container.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "f6419d13452a7e28275b107947b5eeb6bd061290e55b7aae439df27002acf2ba"
+    },
+    "msu/hooks/states/main_menu_state.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "d5fedd3378e6552de7aaef3aecc00d1525bfb2f726ebb76697b8cce12287d7a2"
+    },
+    "msu/hooks/states/state.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "b371f0c1f73fc5a9f958d3014aafc45312087cf2d28ebb4b60910318e780f059"
+    },
+    "msu/hooks/states/tactical_state.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "f610035ae969d934235a5602bc1b95e0233267fdc48bde3d6775552262de1300"
+    },
+    "msu/hooks/states/world/asset_manager.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "93ac27574f22c213e09d97a4cdb114b8186027c690f4330ff86a76b2f316d8fa"
+    },
+    "msu/hooks/states/world_state.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "6fc3622bbcecf4215dc9de8413454cccbaa93b15a2da75898ed96249e41e90f5"
+    },
+    "msu/hooks/ui/global/data_helper.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c4598ae481b8d4e41ee613fcb9b747656066d408db1462ba0ee19ff74cff7bf7"
+    },
+    "msu/hooks/ui/screens/menu/main_menu_screen.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "3f5b7e718c8cd5dd2ab5372b08272923a6ecded34ba030b8e7d2362566b73724"
+    },
+    "msu/hooks/ui/screens/menu/modules/main_menu_module.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "d4308d598c4fb5ac6e778dcd13c56ed023161d8ba5337c2446ab7499b58a57cd"
+    },
+    "msu/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e8367ae46231ee916a18efd1530238da5a77be068a9a42a4d01671c65edd39ee"
+    },
+    "msu/hooks/ui/screens/tooltip/modules/tooltip.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c1f475532398aacec9310dddebf76631024fd2090be09b9d5374b527e98273c7"
+    },
+    "msu/hooks/ui/screens/tooltip/tooltip_events.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "66cc0b931d8560120614b1d0c511f7f31526b617a97734d8fffbd2b07301997d"
+    },
+    "msu/hooks/ui/screens/world/modules/world_town_screen/town_travel_dialog_module.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "a479a98918127517aaf3ca8f5f746afcf5da79852cbd6eedb082a4d14af451ae"
+    },
+    "msu/hooks_helper/hooks_helper.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "7381def199fe32317da26bd7f7fe8b479fe3ec41de845e0fd8203e64ae8738dc"
+    },
+    "msu/hooks_helper/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "fdbcaf675522b49a7ecc3d423a7f67c95715305301d7405bb06c60c6c292e352"
+    },
+    "msu/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "5bb14367c680fb0b2abf06d99901b085d2b6f719c133713267de1fd51073afd5"
+    },
+    "msu/msu_mod/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "1383abb4d7a72fd31ad1a6c7547b7f552e756aeae973779799763bd8265f7723"
+    },
+    "msu/msu_mod/msu_keybinds.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0a032297c70986b9b0e21e85d08c488b06fbe9c2790652f8cbd2cca2524fd854"
+    },
+    "msu/msu_mod/msu_mod_debug.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "13a27a901610da72e2ec4efc3f2a4bfd0fb8b3e75b1fcaa08a3e05d34fc84fca"
+    },
+    "msu/msu_mod/msu_mod_modsettings.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "16f651a051e70c6528206f2a7782794a089f85ede0593caa7ac0468af8a7e0da"
+    },
+    "msu/msu_mod/msu_registry.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "7416164e628321ba6bb97052f728ad29fb9eb6ab16f5af8fd1e1b76eccdf5b3e"
+    },
+    "msu/msu_mod/msu_tooltips.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "1c7fc2268f8260ad52ef117546ef67df4377582e29d63a2f32b8dbb57f9a1f37"
+    },
+    "msu/msu_mod/setup_msu_mod.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "53df896012ffd71f8d7a64afc983d9e8afb949e309190f6e7f00b0fd6ee43c5d"
+    },
+    "msu/systems/debug/debug_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "366a754e679d4baecf5c86f2a4d23357c5467e15aad926292bfa5cf1c0c1439d"
+    },
+    "msu/systems/debug/debug_system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "fd5938ebd8968e3fc4f1a17dcce0f5054efd7bf7c9eee813f57ea0e665693fdc"
+    },
+    "msu/systems/debug/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "fc482d0cfaf4c3cc13ee8b9125fc944fb501d64b5f5d2078a98cb1c691aaf865"
+    },
+    "msu/systems/keybinds/abstract_keybind.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "3f1f0687966761bd8fc68915106777c6b6a990d93e518d79e45374cb861bb7b1"
+    },
+    "msu/systems/keybinds/key_static.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "1848995352614a75c663c0f596bd60e80f9792ea951f92a58d18d5661bc59c02"
+    },
+    "msu/systems/keybinds/keybind_js.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e4398f999969289fa85fe66cbe18e1527648890098a8fff5fef5c7ddf4d96a6f"
+    },
+    "msu/systems/keybinds/keybind_sq.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "47cbcf6cd0e64094e5e4f9ac2d0a38c7e330a1cca944f33507d49ca855fcc4ce"
+    },
+    "msu/systems/keybinds/keybind_sq_passive.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "caf016c897726d2295e8236f47830e28b6c74fa3d86d87130f433f5d7a532b7b"
+    },
+    "msu/systems/keybinds/keybinds_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e8fb32aac38cf50fba389394e7ef542860f72211207fd141c5cd12010a0a38d2"
+    },
+    "msu/systems/keybinds/keybinds_system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "eb7927d199b6ab144819c30ef7c98e40a567c61650f8ba9fc36a8906fb5a1c36"
+    },
+    "msu/systems/keybinds/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "71909730abdc44337e50128139f9badad20c0a5bc90cbacb345a0abe7415f86f"
+    },
+    "msu/systems/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "f039e538a57e8cf99665b26346891e561885573c467238942de01a28fb4a7cae"
+    },
+    "msu/systems/mod.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e8d8ecfc27fe6ca2f76094848374a0921842e2611a47a283b5a4e11df8ac9d6b"
+    },
+    "msu/systems/mod_settings/abstract_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c8f1027d33e09717b5b344ab613e445abc7b5ad12ac0b83b0af3025168e18174"
+    },
+    "msu/systems/mod_settings/elements/array_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "4954f90332b1d8e8a6c24e20604202e2f7168b463c6bd686d0a601f58bc4239d"
+    },
+    "msu/systems/mod_settings/elements/boolean_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "886100de88b688f15324a6eda7ad0470a1f0af3f6a41647fbf1b3f53da251af2"
+    },
+    "msu/systems/mod_settings/elements/button_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0c365791d84d532cfc0277330e9408e0c0c741a8221c1787d9ce107555e1f97f"
+    },
+    "msu/systems/mod_settings/elements/color_picker_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0549e4bb0ba978831e4d58d59e9ec5477bb4abb7e06ade70cd44fe52a8e40dce"
+    },
+    "msu/systems/mod_settings/elements/enum_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "221cd30917eb9df3c946d30c2230e9ded1608c75ae68c18b4c70903536b121b1"
+    },
+    "msu/systems/mod_settings/elements/keybind_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "5820e2923a7fa9bafcb9da14a804628d8460bc9530e50fd440a86f2fca52e55e"
+    },
+    "msu/systems/mod_settings/elements/range_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "34633dc5c69f0ae38113018e19e12f13ac7f16e635e81dc5cffb3c26b518da6d"
+    },
+    "msu/systems/mod_settings/elements/settings_divider.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "148c2286b20ea39922bbfbacf3a8e7aed06ea710dbaaef7c3a79896e87cf4661"
+    },
+    "msu/systems/mod_settings/elements/settings_spacer.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "84fd8c93e1087b532aa448d281fac3b6b6b19ab1025e0cc0f752b28570ff46fc"
+    },
+    "msu/systems/mod_settings/elements/settings_title.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "6bcffb36bab4466d91c5ddce634e434f7bb2c6a65945bdd4ad296f0f117a94ac"
+    },
+    "msu/systems/mod_settings/elements/slider_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c13aa4e8e6dfddbda788af06b57213a8bb61e2cd2d4a6a3b4176904e5f1db357"
+    },
+    "msu/systems/mod_settings/elements/string_setting.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0f3f5c198f86a15b662a5775c94431b9a213431b4217aa0b79a9fb2ed6c4fdf6"
+    },
+    "msu/systems/mod_settings/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "270ca3f0e11bf1cbfd32267de46ae99e0efa89148370dd5d5363d5f48ce59b79"
+    },
+    "msu/systems/mod_settings/mod_settings_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "4d900d35f0c9ee592585ad2ca6f91813b0988a14e690b59633ae87b03ef63469"
+    },
+    "msu/systems/mod_settings/mod_settings_system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "a10e45ecab50c7707bc8d2c9cbdb289050dfb4bcd3da7a12f5e2d55578ab4421"
+    },
+    "msu/systems/mod_settings/settings_element.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "ed20187f1bfea733228fff918aa0743e0fc90fe14eaa11b8a0290646f7f90be0"
+    },
+    "msu/systems/mod_settings/settings_page.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c87f803ee65118f833a0d73cd308c7cbe3112e738f4cdbbd46321decd138097e"
+    },
+    "msu/systems/mod_settings/settings_panel.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c69248df58e9c069c591d01ca46ba91cb1deea771d78cfd9a1bc69041c0329f0"
+    },
+    "msu/systems/persistent_data/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "d701e6e75f31ed806ac3ee912925268397d0cd2b19f9e60a8a94c72bb51d1932"
+    },
+    "msu/systems/persistent_data/persistent_data_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "028d23fc3a5ad948b4c485f88b95536b304194815e02244f65fa1f4b713e15a6"
+    },
+    "msu/systems/persistent_data/persistent_data_system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "7bb1e3e0137a89e663f98628e6786742b817ecd3e0c8e87105db244f4c9332c2"
+    },
+    "msu/systems/registry/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "df9c0cd482d9adcd9eeb8fb521839db36144e8511a07cd6ce89c159d8fddace4"
+    },
+    "msu/systems/registry/mod_sources/mod_source.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "ef87a86c60cff1d655b175786bb7ab31e6f9e2d8e294e3c8be6d6abb9c7f8f8f"
+    },
+    "msu/systems/registry/mod_sources/mod_source_github.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "328273445f41b653857557e89c57bd0de6b8ed773d0de051801a4e3872a2adbf"
+    },
+    "msu/systems/registry/mod_sources/mod_source_githubtags.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0588bbc6bf8f4d35374f85a34dedd24931c86a835c563ad7d3714c941272e1a7"
+    },
+    "msu/systems/registry/mod_sources/mod_source_nexusmods.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "3aee3ed5d8be42b1250086882e7e2d9197503f65a4e1977ed0373f8cd533172b"
+    },
+    "msu/systems/registry/registry_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "80d0ad6203c6c820395303d80ebdee4de243c143f71f8e1accb28086d9a02d79"
+    },
+    "msu/systems/registry/registry_system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "1f64e9f19c83adb7562386ac279638cbef4f66a07e9b31f9818036ef4599f154"
+    },
+    "msu/systems/serialization/deserialization_emulator.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "b3db11a329effa08398740ae2d9f413bf8610f6cf1a2b40aa7a0450f8543e323"
+    },
+    "msu/systems/serialization/flag_deserialization_emulator.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "5871efc31c5f4cbda3a0091aa314c69100420999dfdb47ccba29d90d6d56cec8"
+    },
+    "msu/systems/serialization/flag_serde_emulator.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "376426778572106b9375e00bb4cd52a535c7e0d95a2e766da4dc9fb84239c0f7"
+    },
+    "msu/systems/serialization/flag_serialization_emulator.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "23c6fd84024236ff20845f771ecb9840fa288702094d426db2b51fd66527cb1e"
+    },
+    "msu/systems/serialization/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "db174290a01e2496005070ebb3644f76abb6897f0e3b5113c8b430817b252edc"
+    },
+    "msu/systems/serialization/metadata_emulator.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c1f9f800da8af75da5d67bd4e302054523ecbe6f70307b08149b4da9f349f074"
+    },
+    "msu/systems/serialization/serde_emulator.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "62a16eb8cf64ffdcc0d8239f06b8a15f67eea7afb6579f5ddada532f187b9fa7"
+    },
+    "msu/systems/serialization/serialization_emulator.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "22ed7966e5127d3905c8d6e7768af6b3bfe989480fcddda28547b6e4acdd352b"
+    },
+    "msu/systems/serialization/serialization_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "2ae02e9e0aec6f602813f9132a933367fb329c3371cdd27d33ffb9c18ceafbd6"
+    },
+    "msu/systems/serialization/serialization_system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "bb1a253cfdd84651590491b476af67469ff9a413c402bf594ab938aa12f6a7ae"
+    },
+    "msu/systems/serialization/serialization_types/abstract_data.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c364ff7773a676d725551230ba948ad99f92d1aaf808052223f6168d7ecfc4ad"
+    },
+    "msu/systems/serialization/serialization_types/array_data.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c3d309106747551c72b9cab7ccfef62580224d1570eadb22af962bcec9be1c7e"
+    },
+    "msu/systems/serialization/serialization_types/primitive_data.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "96ee1584eb55145ab47afae0f6b222713532291240a9fa4679291d9aed7a3d54"
+    },
+    "msu/systems/serialization/serialization_types/serialization_data.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c03436fab79c0bae5d447da158ed9e2260f1cb6d716123da39222dad0a7b641e"
+    },
+    "msu/systems/serialization/serialization_types/table_data.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "68756632c72ef2250b1ffef916d0ecdaeff4671b578e6e219c6fb27ba984719a"
+    },
+    "msu/systems/system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "16aa8fb2f763749dff79d4ae039e34cc0a01c6c584003559914cfd68cb2c22ac"
+    },
+    "msu/systems/system_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "dbd9e1a2df744e7afd1b4359b75dd15e4becf1b6b3f83557d5e897d1741e8440"
+    },
+    "msu/systems/tooltips/abstract_tooltip.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0d5f321917f1581d154d7b4264191aba2a451209667b11ee9f209e4ba434bed4"
+    },
+    "msu/systems/tooltips/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e14978eb628154cb1f8c67eac80a9c955963a36a705bd36fd7edc7568e0ef0a1"
+    },
+    "msu/systems/tooltips/tooltips/basic_tooltip.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "7dfe4d9074debcccd334acbeb73115fefc19b4569fee7ce47f62f50e183181fd"
+    },
+    "msu/systems/tooltips/tooltips/custom_tooltip.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "96ab0f6d9bb100bde5fa501f026cf1f9ec7a34bcbc24fb1c47efd81c16a2ec50"
+    },
+    "msu/systems/tooltips/tooltips_mod_addon.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "953eae1c2d80c2fe1e73731f9cef2f80db125b2d2b3dd735f1176593cabcaa20"
+    },
+    "msu/systems/tooltips/tooltips_system.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "b8f59a9d449e8be7e7150cb9cf3a7e4374f6990f5ebc61e93cdd5c27a8cca39c"
+    },
+    "msu/test/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c0ab36efbb8520b94d14ce2e1a8781d6a10115eace3086a63aa807f62b6740f7"
+    },
+    "msu/test/mod_settings_system_test.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "95fb7c8b79e93f0cf25299e1c3a46aca38217cf9db14be7b937ab5b168a7bfa2"
+    },
+    "msu/test/mod_updates_test.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "7dbb419451f8f378cd9c6285171b4693404293d6133c2718a04d9b2c617f8a08"
+    },
+    "msu/ui/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "0637e388ab24f60aff3c452c4be4d5c09d42998c8411f46b7fae358bd095cdb5"
+    },
+    "msu/ui/ui.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "3e75aff8c4663a9e7cfced033c7a8df22ef4c81f7f0f8322993c575dea17ff25"
+    },
+    "msu/utils/ai.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "33221e908ccf56d0cfe0f60afac785e9882cbb0915aab8f7655f883d2c546b4b"
+    },
+    "msu/utils/array.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "453c23c5d362011bdd63846aaf1e61a2aa0b0c82b4f27ce049c7360e596d55ad"
+    },
+    "msu/utils/exceptions.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "c18e7b940cc90ae2ad1c573da8ed53e46abd2e424ebff78d801ae538fa951b47"
+    },
+    "msu/utils/globals.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "b15f5cfe5f2420d8462a1b7aa1abd5a938ab7302892a1042f532aeca6707fbd0"
+    },
+    "msu/utils/log.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "b500808473b83a326ba974c519014fe53d06ef0795192a1198f6c83e9eacad1b"
+    },
+    "msu/utils/math.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "236f26cb83211a8280a35090f2d8c59d4b87bdfc102d0ed64af7b59635895cd8"
+    },
+    "msu/utils/semver.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "aa235dd99dffd405688df7859b48051863f73dbf11a037921d26573c1e6a69cb"
+    },
+    "msu/utils/serialization.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "291786829d5e0c70d4deba79e37106b931e8818b978860e79b451bca4b0eaf97"
+    },
+    "msu/utils/skills.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "00a67bb3aa4eef4fd3247e11d0bb3bf7b1e1695f1c2fe5702d4c33f35884af04"
+    },
+    "msu/utils/string.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "3a115b0e8190bb3d815228faf1b87200c9d9e862b97a92eea1a3b49012b55899"
+    },
+    "msu/utils/table.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "4141767c4cee3ead2afb4e0865dfbb0511169e36c5cfd98fc9d02cb1931782ba"
+    },
+    "msu/utils/text.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "38a2b8a52432ec0b3b263e49910ca7f3a4d593c0cc5070640bb7518f5c2e07ea"
+    },
+    "msu/utils/tile.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "9f000d855f9d51df3f5e39bb98ed50fb6d9ff4baa70a297ee8e937eae76ddf04"
+    },
+    "msu/utils/type_checkers.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "dbf8b276b0113da834f10fb2241937fafd09336d0ea8e0e7b56ba69954e6274c"
+    },
+    "msu/utils/utils.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "b90a3d671909d9dd41598848006b5e9569491e435cfafbfe76111ee64f8e1a17"
+    },
+    "msu/vanilla_mod/load.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "18d14f80e6ab70dc3b907389ba4262b6d96a830e15d9bb579d8d13943560b94d"
+    },
+    "msu/vanilla_mod/setup_vanilla_mod.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "2de67b6fb9173e7a94cc8bd6ef3a363823ec3adcf78a1a4225e11d0928ba5e21"
+    },
+    "msu/vanilla_mod/vanilla_keybinds.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "4395495c735dca11cb27e9e592cdc3899c029e256f4a781e26b0e20cf7537739"
+    },
+    "retinue_ups/rosetta_ru.nut": {
+      "archive": "mod_retinue_ups_1.3.0.zip",
+      "sha256": "723759f25d563ed943c20b814c5b947928c2b23012339bb7b032f77dd131fcca"
+    },
+    "rosetta/hooks.nut": {
+      "archive": "mod_rosetta_0.5.0.zip",
+      "sha256": "823aaa5c0df55a513e363cbd705d5d5df58a66de27419b6c0b471cf89311abc9"
+    },
+    "rosetta/pack_ru.nut": {
+      "archive": "mod_rosetta_0.5.0.zip",
+      "sha256": "72ae2b8801b4d2f058de4a08fea0463c7ee6e0835e3fe44a5e9d9fe42a778bfd"
+    },
+    "scripts/!mods_preload/!!redirect.nut": {
+      "archive": "mod_hooks.zip",
+      "sha256": "4879f18dc75e74ec637c67750c64a91764c7f66ed9465f45fd8e719d9dc1f2ce"
+    },
+    "scripts/!mods_preload/!!z_msu_preload.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "e5d44b7541e84d5d91adab65f6a3c247d6e8b82f143285aeb1e113212c86e4b6"
+    },
+    "scripts/!mods_preload/!!zz_modern_hooks_patch_mod_hooks.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "666e9fac546973ee6fad78a3c6be48db24e42a26f819536216bcdaba11ce8c15"
+    },
+    "scripts/!mods_preload/!rosetta.nut": {
+      "archive": "mod_rosetta_0.5.0.zip",
+      "sha256": "5c2a71894969c9a1e1ac23f3b1bc9aae9f9d8ef14f3a95b08c8db5ed8de87a14"
+    },
+    "scripts/!mods_preload/!stdlib.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "35e174942ad148fcdb1786174730a90c762c7e9679f073267be47ba89ac5a3e4"
+    },
+    "scripts/!mods_preload/mod_AC.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "0abe51f499a1992c9bf0333909ebf1d070cb1b0bd4d205ce28c13d6fcb11b269"
+    },
+    "scripts/!mods_preload/mod_background_perks.nut": {
+      "archive": "mod_background_perks_2.6.2.zip",
+      "sha256": "a36ce1b52da88f41594eafc01221cf2dd251f546815e22d6cef835efc5ee6421"
+    },
+    "scripts/!mods_preload/mod_backgrounds_and_events.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0847eb18c1e6cce15447016a9f847713c235bbee6f48d2100c3bf8c4c63d742b"
+    },
+    "scripts/!mods_preload/mod_bbru_camps_ice_ru.nut": {
+      "archive": "mod_bbru_camps_ice_ru_1.0.0.zip",
+      "sha256": "2500386c8319752153800411d3ebdbcf3fbe01f73938699be115c93a6e856aff"
+    },
+    "scripts/!mods_preload/mod_bbru_vp4_fixes.nut": {
+      "archive": "mod_bbru_vp4_fixes_1.0.0.zip",
+      "sha256": "162e7523bf10dc83cbbacd82087888cb4fb9f8dac521485ce5500871049bc73f"
+    },
+    "scripts/!mods_preload/mod_bbru_xbe_ru.nut": {
+      "archive": "mod_bbru_xbe_ru_1.0.0.zip",
+      "sha256": "2a61d360124c6ce4950d0afd7c0222cad9abc41e017490ce4edcad3c76572364"
+    },
+    "scripts/!mods_preload/mod_camps_and_artifacts.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "ee5071200a3b91f088433df54d3fdf95c0fe70744d6611f9769895ada924084c"
+    },
+    "scripts/!mods_preload/mod_hackflows_perks.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "382dcb16186a9e32410be5525901b1363a76f3786ab093264667df258783e8a0"
+    },
+    "scripts/!mods_preload/mod_modern_hooks.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "20f0559c37eeb4a646665a988cc708df31a35c8e652204de957b84aa6d511787"
+    },
+    "scripts/!mods_preload/mod_retinue_ups.nut": {
+      "archive": "mod_retinue_ups_1.3.0.zip",
+      "sha256": "0f52f0cf329404c2a6fe2c750965b672e0ce396c4dcb379bda2c9a8c4ddae974"
+    },
+    "scripts/!mods_preload/mod_standout_enemies.nut": {
+      "archive": "mod_standout_enemies_1.4.1.zip",
+      "sha256": "a69c100ed3cd1dbeeaea088067fe11f473ca955b124da14fba2ad8ba74fd814d"
+    },
+    "scripts/!mods_preload/msu.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "df885b40f89130a60b26202b9fe6a19a1a6b1fcecdcd7f1a356d7b8d210e814e"
+    },
+    "scripts/!mods_preload/test_mod_standout_enemies.nut": {
+      "archive": "mod_standout_enemies_1.4.1.zip",
+      "sha256": "dac4b59f3908b1708b98a9288ed9d90ac8b441761716eefd5d8e557693b30622"
+    },
+    "scripts/!mods_preload/~~finalize.nut": {
+      "archive": "mod_hooks.zip",
+      "sha256": "e8cb22b55c46866259f8e78f149efb91a1af0e9d41e6db201dc240c9cd44f2e4"
+    },
+    "scripts/!mods_preload/~~modern_hooks.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "75f31c06981826f4809f5b5dac2147f7ec28676b1bea5c7d3792133dfc7c2cdc"
+    },
+    "scripts/!mods_preload/~~~msu_connect_screens.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "91814881123ad3d7fc22f086b6b3f5ade3e56569aad7332100166dd2da10d7c5"
+    },
+    "scripts/bbru/xbe_ru_data.nut": {
+      "archive": "mod_bbru_xbe_ru_1.0.0.zip",
+      "sha256": "6cbd9a6945275b3df375e311c82c84eff3143e29408fed9094841b1ad1ea79d2"
+    },
+    "scripts/companions/behaviors/companions_recover.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "9eef9f492d39dfeb14a3166accb72ad62005de2e107a64274be3774163a90c63"
+    },
+    "scripts/companions/companions_library.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "11802b8d444a5e754a1ef9fa038248dc4604c4fe067d43c699f1970b161759ad"
+    },
+    "scripts/companions/companions_names.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "b828420dac203823a358956fb9ac22f851185d295659cf164b39b50325f491a9"
+    },
+    "scripts/companions/companions_quirks.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "f380d518c68f64fe5d665b96c9822ebe20e7bc6d5e36fafe9135acd0597356ed"
+    },
+    "scripts/companions/onequip/companions_blank.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "4cb9167f038d329d5b5b843d09c063d4f9864090cf17fe1725ee1ebd77094c24"
+    },
+    "scripts/companions/onequip/companions_leash.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "06e6190b0c35a8a749d69d71b3e66279c7686d79f697b31c82f698d523183d28"
+    },
+    "scripts/companions/onequip/companions_raise.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "e496c5110936cdb441cd660d3e001e5c34875fe57c82c5cd404392b6574caa2b"
+    },
+    "scripts/companions/onequip/companions_unleash.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "8f0c972abffe4b999fc0d1f8cb92b15f28457d358f83364996a57896a0ab3027"
+    },
+    "scripts/companions/player/companions_tame.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "122279cc5ec9500aee6a31053bc7f2266dc4dce5557090ef06530b3275705c45"
+    },
+    "scripts/companions/player/companions_taming_protection.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "252200b41650d301f4c8827cb5d83c11be70ec008a47a9e4db743b4ca8af1234"
+    },
+    "scripts/companions/quirks/companions_berserker_rage.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "1a60fbf61eae3ee7721950b38fb3cc9e13fe0bcbc1a42318d71edf59380c329c"
+    },
+    "scripts/companions/quirks/companions_good_boy.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "74df7f7b0cba5f09cc92f9a50b47bda8a97ec928b1b7860c45dd4ee953b0456d"
+    },
+    "scripts/companions/quirks/companions_healthy.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "1aac80e2bf4c2c56a298c97c0813a80468403a513aa46a0696ec03237162a6d5"
+    },
+    "scripts/companions/quirks/companions_poisonous.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "f171c9553768a33a9f9959804c4dcbe16a942add986f41c482ed59237b225910"
+    },
+    "scripts/companions/quirks/companions_regenerative.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "a502dccab97d15067921f455a2bfe972c6a87b075141a0fa93011f79ba93037d"
+    },
+    "scripts/companions/quirks/companions_soften_blows.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "06b492153d321bdf47f849ac4e1359d5fd2a91881dc72f6ab8b516adaf8acfa0"
+    },
+    "scripts/companions/rosetta_ru.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "55502f0eaef62e46601ef299b8c3e16aaf690b8b8fd713f205ccd0b242578ffc"
+    },
+    "scripts/companions/skills/companions_nightmare_skill.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "6c18ed90d47af9f96a9afa5ba0dfec922fae1393083e85f086266f9627adf442"
+    },
+    "scripts/companions/skills/companions_swallow_whole.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "67c93c7021181f40c157b4378f81453c8a739a1639a9d413bbc7b6071e90abac"
+    },
+    "scripts/companions/types/companions_alp.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "d1a1c6c765fa44a3abd50474a4f4b0e58760072608e103cef174c35176f0f481"
+    },
+    "scripts/companions/types/companions_alp_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "c60ad91763cc27e84b97a57ce671647b76d4255c74e55dbd8c3e5e9514500bee"
+    },
+    "scripts/companions/types/companions_direwolf.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "cd4d63ad28851bf2e1b83cf02146be5a90293f5164c80f020d493ab7f445b2b2"
+    },
+    "scripts/companions/types/companions_direwolf_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "dcbce8d74dada610e73bb7397d4712d4c66193583c87c3d85f2c2bd31774147a"
+    },
+    "scripts/companions/types/companions_direwolf_frenzied.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "ee8ddeab2c8cd5feb5ad4973d9eb6f178615319d0d308dbbe38e1241c464900d"
+    },
+    "scripts/companions/types/companions_hyena.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "11d982cd1b66b5493a509583475d807a1d0a8990a66aeab2bbfac1dd8314f832"
+    },
+    "scripts/companions/types/companions_hyena_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "d7d8dadd435efc801d3bae15b3c9fefd7083c8c4d4ebe8afcacf157c5b458d5d"
+    },
+    "scripts/companions/types/companions_hyena_frenzied.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "8993160fd7947334caa4dfb05e39e4f77cf9d10a36c30e039420864292a684f2"
+    },
+    "scripts/companions/types/companions_nacho.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "03f1388fbfa1cbdabb6903661da5f7345d0d561a446244848804f23362dd58fa"
+    },
+    "scripts/companions/types/companions_nacho_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "19ce17b99603d9c6fdca1c44b0cfb712e637cf7c497bea049261c4ac07d4f028"
+    },
+    "scripts/companions/types/companions_noodle.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "09b8656e9deb0a4e578f6c3606f92fc46ab414e2f16b3821c77aaea394737312"
+    },
+    "scripts/companions/types/companions_noodle_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "8b48e6bedcd8b4f39373153788d6d89dd727622ebdc2342e5c61e47bb44312e9"
+    },
+    "scripts/companions/types/companions_noodle_tail.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "85bb779bc198cce8c40f1c2760b1a8f5418caf8e20d3fecd636d34cd164b760b"
+    },
+    "scripts/companions/types/companions_noodle_tail_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "7cbfea5848799a1537890eb6e0a687bcfddf82806521ab35d9cae732a5d8aad9"
+    },
+    "scripts/companions/types/companions_schrat.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "c99d7ebe2d2d5d71b6db97231b7f7b6c6d140f1a5e53114a80754b08b6c9f98c"
+    },
+    "scripts/companions/types/companions_schrat_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "ab080a5f4b2e8ad6bee04915f456512979aa54e7dc9b50ce3943bb091c992476"
+    },
+    "scripts/companions/types/companions_snake.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "d6d4da451ae99279f96a69bd0887fd2f72a7e5f458fbc9d871fd7848fece5aa8"
+    },
+    "scripts/companions/types/companions_snake_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "f776733707816002d0e33c8071692f8f4a51725ebdc75632d3328b0dc283eade"
+    },
+    "scripts/companions/types/companions_spider.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "78898ec28dce20f8e5a8c80ca81ca178d19f218d154951fa8eb4b7911bb16231"
+    },
+    "scripts/companions/types/companions_spider_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "35649f2b4556dd789ec9533c9f1640d7225ab6a66dbc827c16defde29c197eb4"
+    },
+    "scripts/companions/types/companions_unhold.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "1c6107d61e7c9a40b00c2d6a810cb509fe0505bace323f905a89db23f5a8aef8"
+    },
+    "scripts/companions/types/companions_unhold_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "e1902497b53b6f30a18f5380fc467004ce62ed2ea9d1080fba4190458752d29d"
+    },
+    "scripts/companions/types/companions_wardog.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "04152d56a87f681ec85ea41b863ce10fe8dec711166632d10dc8c2d0b0a6df34"
+    },
+    "scripts/companions/types/companions_wardog_agent.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "396963e5a30b006a0325ec95ad78dcabb1abd872d75783f7b92086edb9490f33"
+    },
+    "scripts/companions/types/companions_warhound.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "1622b812548b5bb4f763ae2640aebff583c624fe1e50df7ba4e82fdacc0ce949"
+    },
+    "scripts/companions/types/companions_warwolf.nut": {
+      "archive": "mod_AC_2.1.zip",
+      "sha256": "0f57af368012d4307c11db5767f1746ef1b1bcaa81e13ef5ef3b16695c8bcbf1"
+    },
+    "scripts/config/!msu.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "313edda74796fc3d9d4854b70368d3bc5ec206b210303f031bb385607fa0050a"
+    },
+    "scripts/config/!stdlib.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "187a43270627cf1767b2c0510dd2d510157fa59d9ef4d36e90180b926a8d2406"
+    },
+    "scripts/config/modern_hooks.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "8ed4501fe52fa62cdc522126157be782acd09320da271321bbe1660e0eea2ce1"
+    },
+    "scripts/config/z_hackflows_perks.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "971355d6b60292ad8bff0debfb0d625a2ee2c8095ae8df5074040092e2b9321b"
+    },
+    "scripts/entity/world/locations/bandit_usurper_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "a9428fd9d4f8f37ae3ebcde554d320ba4c2e299d3c52fe1d14723ce9fa0bf545"
+    },
+    "scripts/entity/world/locations/barbarian_sacred_grove_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "ca06a751c07f781ad98cfefd7cc0806e35bcffa8c085c8e5c4e264310ae0d9be"
+    },
+    "scripts/entity/world/locations/citystate_barracks_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "9c9ba8ba313c5552d8bf4c0d44fc2b559653f6901b3f3e6cc4406778f479cb5c"
+    },
+    "scripts/entity/world/locations/citystate_stronghold_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "932021ca7293dbc4a69929c9f4ae826e6134ca64b48255615013c5af26ebbde7"
+    },
+    "scripts/entity/world/locations/citystate_tower_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "3741f50d47544297566e3a89e7b3b6c5cc0a8bb166a5127b2d4a0efbb3a70bed"
+    },
+    "scripts/entity/world/locations/goblin_warrens_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "44cc533b98c97eff9c49f30f46369e627e5c7c16c6824c643b48ab7297c3e908"
+    },
+    "scripts/entity/world/locations/noble_barracks_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "b068910918bff13fd1fc07e91ad509e75435fca54319d4c2d4ff3b039b08509f"
+    },
+    "scripts/entity/world/locations/noble_stronghold_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "d2c7d66fef72bc0447e37f17797bbf7e2ec8a15ccc60bf0f1fffc975b69fcf8f"
+    },
+    "scripts/entity/world/locations/noble_tower_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "60ea16944336957ead44c7135719490abe49876ced7b5daf697d587c6ae2e3f6"
+    },
+    "scripts/entity/world/locations/nomad_heretic_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7ec88f80a087e2342359fb7a62ade3b30338e237b363ac8754addc398ac8b628"
+    },
+    "scripts/entity/world/locations/undead_damned_city_location.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "007973e89d14466f2d493adfabb9586b5ffdbd50493c91423461cec23a0b18bf"
+    },
+    "scripts/events/events/hackflows/_add_item3_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "2b82c0520f24680fdd985141fa963e75d6165d9c149c337436d4c38d6c321f54"
+    },
+    "scripts/events/events/hackflows/_template_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "46b7006177fd88f768ec6ced600b77af79201cea957058bb6d44b93bbca801b1"
+    },
+    "scripts/events/events/hackflows/aging_master_archer_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "a425b39ea8f92f14b351e1008fcff9f94864762bf24b7a436c83652bb5bfd309"
+    },
+    "scripts/events/events/hackflows/aging_master_archer_preview_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "2745e45e7f83fc70f06e8665f46ec9e6d1c3fd67945c2cd858784ebdb76d2344"
+    },
+    "scripts/events/events/hackflows/arbalester_vs_hunter_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e98b31883b68b568b2cbb0ed115623555b224ac0a86a0d4d59b536df65a67d03"
+    },
+    "scripts/events/events/hackflows/atilliator_crafts_masterwork_crossbow_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0a08d53169538eff92dc52dd19ab54a8434fee6127672d7541957a44b3957b10"
+    },
+    "scripts/events/events/hackflows/atilliator_upgrades_crossbow_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "af43af120453f7792d2506ae9d94352f1a965c1f4f9ce46d73d42c1744e377a1"
+    },
+    "scripts/events/events/hackflows/atilliator_upgrades_light_crossbow_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "5998e92e41205b26a670db3a8a8e6284fe2547d81a433e0b170b30ed6ec085ff"
+    },
+    "scripts/events/events/hackflows/barkeep_cures_drunkard_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "186441339817bdf2923edd1b3e9dae4a68d5f530ab8cedb9824a793ca684d057"
+    },
+    "scripts/events/events/hackflows/barkeep_provides_alcohol_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "1d6ac446294cc6ec65b78beb49d689509ed710bfbe30c238b10d1697b31c663c"
+    },
+    "scripts/events/events/hackflows/barkeep_provides_rounds_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "8a9db55b2c6eefba01b14933aa0dc0d921522c26e7d49c066e65f73001fc007f"
+    },
+    "scripts/events/events/hackflows/blacksmith_crafts_masterwork_armor_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "1a7972af68c0890fe58515b28bf785ea179c04579f311e787a508f61c27475da"
+    },
+    "scripts/events/events/hackflows/blacksmith_crafts_masterwork_weapon_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d0195bb8d771cd14fee3664d540f56cdf990b0211bfe7531dc15602a49f90c16"
+    },
+    "scripts/events/events/hackflows/blacksmith_repairs_armor_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e2544bce74f483539d0c67b86999abe07ea294695029e1799717cca6dba0fa6f"
+    },
+    "scripts/events/events/hackflows/blacksmith_repairs_weapons_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "f5b99a1d4d0e2b3624e3eea07fa488e57095482ef5e59bad21371e40f81a4d80"
+    },
+    "scripts/events/events/hackflows/bounty_hunter_joins_company_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e2f810884055c7526263fff2a5ddad8df4ad0815df4c9abca86b21ba30532514"
+    },
+    "scripts/events/events/hackflows/carpenter_aids_construction_effort_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "bdf7b3a5749af8fe5c25244baeb2abd0df40744c28103cb84065d437711e3138"
+    },
+    "scripts/events/events/hackflows/carpenter_lumberjack_quality_wood_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "dfbaaa6e803b2c72ef77929671d02e037b125d07ec0252de93e99fc240c08d7c"
+    },
+    "scripts/events/events/hackflows/carpenter_upgrades_cart_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "22a7e252f3c0bdeaa0d974fef85bef81871e80f04431d3988a5942e35f2c5e72"
+    },
+    "scripts/events/events/hackflows/cartographer_discovers_location_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "cbd2bff40f819fddeba2609bc322d5f9f167b96960af45f37b1585d4d36e104c"
+    },
+    "scripts/events/events/hackflows/cobbler_creates_boots_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "9805eeaece075e0c910d7be79ba4372b2b1ae24ad16dd713997a9793de5908d0"
+    },
+    "scripts/events/events/hackflows/cobbler_cures_clubfooted_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "5ecdb26a811528f567325b6ad220239b217b59bed0118e2e994bc37004258c99"
+    },
+    "scripts/events/events/hackflows/con_artist_scams_townsfolk_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "912c2252f88a44263f75eb91baf2aed857c53515d472198014f22db0b13e0c01"
+    },
+    "scripts/events/events/hackflows/cook_cures_fat_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "bf9fc5e3d2694e90335c691d1b418687d2c41583bb003dd4f52066f8259f7f6e"
+    },
+    "scripts/events/events/hackflows/cook_prepares_delicious_meals_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "7d53e4382a04cd55cc4a16744d8f9575b346a454a54c01e5a60b1f31e4e413df"
+    },
+    "scripts/events/events/hackflows/cook_vs_ratcatcher_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "df015d1f96d38e7b28e0924504d2d54998617abada37027a2b34c34674fc94e9"
+    },
+    "scripts/events/events/hackflows/cultist_requests_nose_removal_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "db94f45a473078b7c1e575f893d71f035da1ebf3ae66f474e2e6bc9543de37ce"
+    },
+    "scripts/events/events/hackflows/dissenter_challenges_player_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "c9ad0e1f1f3222cc92639c4aa9634a00355efc99881e977f49fca60dd35b9918"
+    },
+    "scripts/events/events/hackflows/drifter_joins_company_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "a6a68b49338c34e5d396f9884b260489492d53a04b96219a2623fd66465a5560"
+    },
+    "scripts/events/events/hackflows/fletcher_recovers_arrows_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "eecbe018d516f291c5d3a9bfb4cebca398610759b07422fa12b8c6061f55d4bf"
+    },
+    "scripts/events/events/hackflows/fletcher_upgrades_large_quiver_of_arrows_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "72ad384b33848419957b693711deaa5dee9258472de37b842db54f7e9d3427e9"
+    },
+    "scripts/events/events/hackflows/fletcher_upgrades_large_quiver_of_bolts_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "5be3aa31e621838aa2dbaf8b3edf2f748f69d37ced88343c3f6a3ff11822493b"
+    },
+    "scripts/events/events/hackflows/gardener_provides_mysterious_herbs_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0ea6b511d42718cba94d002f06c9c0645631f591f2c7fed04fd08efedaac7c30"
+    },
+    "scripts/events/events/hackflows/hangman_hangs_wiederganger_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "24a1dc8c1003aa607b57374d732d7ea8dd23366b8e2f1f5df96159a3f7c3b405"
+    },
+    "scripts/events/events/hackflows/hangman_vs_criminal_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "5ef72b79789174a09a018b95c4543d4b51748aada51605b1c36eed741405e290"
+    },
+    "scripts/events/events/hackflows/herbalist_cures_ailing_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "92f1253298413d5c0333512b4ad84a88de1150dcf3af87948b3c2ba553ecb357"
+    },
+    "scripts/events/events/hackflows/herbalist_cures_asthma_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "8847c46bdbd377fe54bd9dd0d1b449420c2e3a76a59bbbb91efe0c66325a465f"
+    },
+    "scripts/events/events/hackflows/herbalist_cures_sickness_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "96e6c8f7196ec4635c5fb0c72f0d444449a3faf804d62254113ef15b0a40f06c"
+    },
+    "scripts/events/events/hackflows/historian_and_cartographer_pinpoint_famed_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "da9f1ccf6e969701dfc423e87b1929ebb6d9d423362ee30bb59eea363af0e565"
+    },
+    "scripts/events/events/hackflows/lancer_gae_buidhe_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "3e7231caadb5081dd33050461a3a39da3b6cacef900e849ffc44885dc0b71e40"
+    },
+    "scripts/events/events/hackflows/leper_becomes_famous_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "b4f40108da55b49e0248f80886c56e82e9242ee5e283acea99788d5ba3178cec"
+    },
+    "scripts/events/events/hackflows/leper_gets_sick_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "57255169e42893c06f65e824779f8a087e1195932e603b5267481890ab897cb3"
+    },
+    "scripts/events/events/hackflows/locksmith_unlocks_vault_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "6644fded217c65e1acb7e19665f2c94db802c27c728436905c33a514cc5273b2"
+    },
+    "scripts/events/events/hackflows/painter_and_herbalist_make_dyes_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "1820a1e485ab85fb5ecab0b50d6283659fb2be67bfba930fcaf013b0e8005456"
+    },
+    "scripts/events/events/hackflows/painter_paints_masterpiece_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e45f87f8e43c7d20a713d24c149e95bc3fcb6266b65729f5f085a209953bb337"
+    },
+    "scripts/events/events/hackflows/painter_provides_paint_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "9aece461bf628420a782f892705bf82bc70fde634a3f364df0ad844d2d1875c9"
+    },
+    "scripts/events/events/hackflows/roofer_aids_construction_effort_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "bf7acaa519c36b799d6e560f1f483aac84cb1600c1c6c4f95af0e9da5d671727"
+    },
+    "scripts/events/events/hackflows/scenario/paladin_commander_intro_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "dafd6a4514536754196f48620abda1a1a89dd40885e3a4ca9b75c451931d6fcc"
+    },
+    "scripts/events/events/hackflows/scenario/random_four_intro_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "887a93cda125e893d8b06a99f8f870994384027bc70d4b617180732859b1adc1"
+    },
+    "scripts/events/events/hackflows/scenario/treasure_hunters_intro_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "f66ad60247772850f44c97a1610dd5914045daaa2cfb055262b507b322693647"
+    },
+    "scripts/events/events/hackflows/skirmisher_trains_stealth_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0d951d3777e693955bd3325f23320153264fe11af2fa9ce2e99ca7d5038d7fec"
+    },
+    "scripts/events/events/hackflows/surgeon_cures_temporary_injury_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "9ef3bcc4709da2d9a03af6388d111b750f4d70cc9c384b0f0126300bd99d89ce"
+    },
+    "scripts/events/events/hackflows/tailor_crafts_masterwork_armor_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "ef0d9b599d7e31462924d56c32501db06ca3c59023f05d9e20aa5e4d6fcd1e04"
+    },
+    "scripts/events/events/hackflows/tailor_cures_clumsy_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "3469eeb0faa5c441e9aa898304e4f3728632dc214bc8273f9ed4e0cc13834d24"
+    },
+    "scripts/events/events/hackflows/torturer_bestows_bloodthirsty_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "ea63fdb7aeb5b32fd12e554a48b3d7f39d72f838d3b2d1d75e9af4a7eaf43581"
+    },
+    "scripts/events/events/hackflows/torturer_removes_craven_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "1f3eb8a126bf60169ff6d068ed0fc8e70991c740924339bbaf3fd5e80e0cb525"
+    },
+    "scripts/events/events/hackflows/torturer_removes_fainthearted_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "bcab3b53f0e91bf1d8e8bb21d3a35290833c12f2140e736c5c1e08677f096385"
+    },
+    "scripts/events/events/hackflows/town_watchman_improves_scouting_event.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "dc93641875187b883cb159786c6c09ef2f6333d6d6d5be44509753059c87c601"
+    },
+    "scripts/factions/actions/build_citystate_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "8e706ca6dee2c26ad89ddf6aaac71045a732e157ef3b06f4b72748533a14b65f"
+    },
+    "scripts/factions/actions/build_noble_camp_action.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "21fba466635afe017e8b1302557791af4df3ea171e4abe335f9e95b5ecbdcfbf"
+    },
+    "scripts/i_hackflows_perks_levelup_changes.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "631bb697fd40379883933cb5ffe9c966ed0a2715ac31560f5c49ab16b6442500"
+    },
+    "scripts/i_retinue_ups_levelup_changes.nut": {
+      "archive": "mod_retinue_ups_1.3.0.zip",
+      "sha256": "d56938e567179968506ae4682ad69749ecf2fe6e910d99f1a22fa48d12b007d2"
+    },
+    "scripts/items/ammo/artifact_ammo.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "3283bb0e13fcac8062e2faf6cbcd6efe8f2f3ffc58ea27910d6dc390d9bc866f"
+    },
+    "scripts/items/ammo/artifact_imbued_arrows.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "77081c864ea57da15635370bf0442c6c84a0923877eac67f75b2905386da212a"
+    },
+    "scripts/items/ammo/artifact_imbued_bolts.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "35a1ac7703dd8641c746ade709046f3d8560909b808234b1f09d81be153e82e4"
+    },
+    "scripts/items/ammo/artifact_powder_bag.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "f0507a51b7e359d79ee67038832348247d0aeb7dc952b81d7eb0acae7fbe6dc7"
+    },
+    "scripts/items/ammo/artifact_quiver_of_arrows.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "931db14314d690981762fc334454e62d7c4576e825819ef1243b9abf50f65da9"
+    },
+    "scripts/items/ammo/artifact_quiver_of_bolts.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "3694599eae596aeb5e5f4d07035cbfe8414ea89984ebcc00bfc73e3794274644"
+    },
+    "scripts/items/ammo/hackflows/huge_quiver_of_arrows.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0d340a62555c05eb95bfb07e0bf2f851c7f0c74ab3a6a901ef440488e261f9b1"
+    },
+    "scripts/items/ammo/hackflows/huge_quiver_of_bolts.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "a4bf376c99522374113f999fea0853e5a261fd43f6dfbb2f6db1128250d0d05d"
+    },
+    "scripts/items/armor/artifact/artifact_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "f2579aa00c565b7080283dedffaef393379f56307037986c8fd71a665c272fe1"
+    },
+    "scripts/items/armor/artifact/artifact_black_leather_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "8a9a333d9da65a42bbabd1cd913cf0405915cfb5f422e327dab7ee99729a8d6c"
+    },
+    "scripts/items/armor/artifact/artifact_blue_studded_mail_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "34ea004533f765af67796ad6c319604fee32e45a7c06ef911acce5d7416fbe2c"
+    },
+    "scripts/items/armor/artifact/artifact_brown_coat_of_plates_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "42a6c7ef662ee7a88580c7a67f9dfe7768430ea21259f67c2bae5fbe4079c700"
+    },
+    "scripts/items/armor/artifact/artifact_golden_scale_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "e70d2ec252a5f65dbe20ccfc55e21af78a1f4388f967cb39d6c8e759dbbb25f5"
+    },
+    "scripts/items/armor/artifact/artifact_green_coat_of_plates_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "0bd7bdee011363eafbcee323068d6442a504d256097e9dc4813a77fe2bc2b7d1"
+    },
+    "scripts/items/armor/artifact/artifact_leopard_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "a5de019179195162b4f6122a75c86a593af2dcd5076ffd6ff2581a02f5582c8f"
+    },
+    "scripts/items/armor/artifact/artifact_lindwurm_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "eaf7eb67bec7df2959c5e9141569b35049105aa4f3e9210d1f1d4bfe14759293"
+    },
+    "scripts/items/armor/artifact/artifact_noble_mail_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7e72b4e4ac804d557b2753ac1928bcbb5f0462a5b02face2b85b01289c7c0e92"
+    },
+    "scripts/items/armor/artifact/artifact_sellswords_armor.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "b7a9672027f43e14f88d5ecd2d89c00c4eda82125fb7d21d0038526d9978b3f3"
+    },
+    "scripts/items/armor/hackflows/paladin_chestplate.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "7ebf8cae3e870c7f6299cf3ab53ad865b2b8e2c822d08cc50d08a4767b24debb"
+    },
+    "scripts/items/helmets/artifact/artifact_golden_feathers_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "1e185ef77a2a2ffda15fe1741fe0495ba4d31454f68faa8e3878892f5e3e2292"
+    },
+    "scripts/items/helmets/artifact/artifact_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "c007d422f210bb817e2b6b7d12ebc643ef0b966e163a1692dcd45318ad9eb071"
+    },
+    "scripts/items/helmets/artifact/artifact_heraldic_mail_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "0f4e4df37f84827fc593003330dc9088c76efca2540efaa97e2d752b4f16a4d3"
+    },
+    "scripts/items/helmets/artifact/artifact_lindwurm_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "0bd4c0abb05edd1e0ed6a6b9b3b0de11fdb5ead118596fd076644d4dfddaf169"
+    },
+    "scripts/items/helmets/artifact/artifact_metal_bull_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "0d8f3bc4b40e4a753f7de2242cb68e0770926f43e25518197d0e88189e4cc6d6"
+    },
+    "scripts/items/helmets/artifact/artifact_metal_nose_horn_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "18598434351c9d845700bf5440835b5655c7878a6d73e9927d18bff241b51f5a"
+    },
+    "scripts/items/helmets/artifact/artifact_metal_skull_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "8962b8d2a08ea0338f42a331972f641aa9353ae16ff1cbc84b07dcefa9389e29"
+    },
+    "scripts/items/helmets/artifact/artifact_norse_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "4002d3d54fbe17e528bb0bda2d6782051d7b1946d234a61602b247eb059f8903"
+    },
+    "scripts/items/helmets/artifact/artifact_sallet_green_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "42807667db8a01c8e01f5e6e0dda645874cb4c94f725d0c879b581eeb64e55a4"
+    },
+    "scripts/items/helmets/artifact/artifact_wolf_helmet.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "5760c362fa0a4cdce5792d5566bcba1a9a16af0e4ed1c5a91a878741f4a4d114"
+    },
+    "scripts/items/helmets/hackflows/paladin_helmet.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "83ba959ef080622281ccf5617b387766c88709525b0fd6a04c91311cd5235883"
+    },
+    "scripts/items/shields/artifact/artifact_golden_round_shield.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "2e8dad9026f1c11f681e951df78d1a2106a8ae5bc98b42d7593983b51967cec6"
+    },
+    "scripts/items/shields/artifact/artifact_orc_heavy_shield.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "f05d19520b3fbeb384819e3f8249988196ab9eac442f620027bc20a39734bd45"
+    },
+    "scripts/items/shields/artifact/artifact_schract_shield.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "e17352961e849ad24d5768889f24f29b7c11943b89bebbe87cda4654b19143ae"
+    },
+    "scripts/items/shields/artifact/artifact_shield.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "617520498cf7d289be70f80be9cff72c8a5d03401f3cf40d32817e8a0aa17c85"
+    },
+    "scripts/items/shields/artifact/artifact_sipar_shield.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "96c23ccbca7f87853e15a851b7e4281f0d51bb66cd43fadaf261fb2a96846907"
+    },
+    "scripts/items/weapons/artifact/artifact_axe.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "1a285676059721e6b5643b5b11b1fca9413b7feda0395a010ae8129e9a353f31"
+    },
+    "scripts/items/weapons/artifact/artifact_bardiche.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "484f9d89aa1429dbb9ad23f3703665edc7f62d02920c6c9140196a5045ca68e5"
+    },
+    "scripts/items/weapons/artifact/artifact_battle_whip.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "f8b0afe19e1cfab7e02fb5971b6033801bdcf2e966b549a67e7da7036b710803"
+    },
+    "scripts/items/weapons/artifact/artifact_billhook.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7273f2f661d2d075dcc117511a64d04f8f7d481e9f6cf091587744db70814807"
+    },
+    "scripts/items/weapons/artifact/artifact_bladed_pike.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "0233282000d688595a32697fb0c1e64090d26d20ab789c4e03584164fd590852"
+    },
+    "scripts/items/weapons/artifact/artifact_cleaver.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "71aa2eae27bdb31bb56779ca2bd32a8ddf4ea8b2a9a76305d63f748e9d26d454"
+    },
+    "scripts/items/weapons/artifact/artifact_crossbow.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "973c760d44565bf6f8999bc951207e9e366bec517b2d8e0a1dba0fa3e68a571e"
+    },
+    "scripts/items/weapons/artifact/artifact_crypt_cleaver.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "ee06721c099a713e3b3197004c7b3898f8a92405487ae4adaaf9ffb0ed445f33"
+    },
+    "scripts/items/weapons/artifact/artifact_dagger.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "33a507ac808f4ebabbb9647e940421710bec906b8b902d9ba39273a962ab8aef"
+    },
+    "scripts/items/weapons/artifact/artifact_fencing_sword.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7c32eafbdfa29f648f81868d6fef1b73302bd59508775bbe30ed6e05ea9c209a"
+    },
+    "scripts/items/weapons/artifact/artifact_flail.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "42ae234aa009591039afe5bfa46c2a6ff65c12dbe3b7877b699f86ba3b71b6ca"
+    },
+    "scripts/items/weapons/artifact/artifact_greataxe.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "54f7fd4ea085a320384187023274e32cd123710742b7d481f8d29c12600c630a"
+    },
+    "scripts/items/weapons/artifact/artifact_greatsword.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "fd77c0e96d3e8c09c8293cac5c47880e1d0bd4f4409c8aff382452535b53b34e"
+    },
+    "scripts/items/weapons/artifact/artifact_handgonne.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "67f3db23e69164f2ea821112ce225ccb5e36ab716acb9d17ecbbfa96882c957f"
+    },
+    "scripts/items/weapons/artifact/artifact_javelin.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "52efe66bf5374ef53596b3a95374fabb79f662f7946d4a77a6036729e9ca4de5"
+    },
+    "scripts/items/weapons/artifact/artifact_longaxe.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "2a1756151a328f8ad874ff27628faf4351dc0a2cf71612779fc2a10893d96143"
+    },
+    "scripts/items/weapons/artifact/artifact_mace.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "5f5d9b1a4d135349f6512a1390e9c3cdb2fc5147537a0f4dd0d81d23bba04fd1"
+    },
+    "scripts/items/weapons/artifact/artifact_orc_axe.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "1327647041dfe7930fce9762e58cb631739550d28e4e8bb0541bbdea6804bed2"
+    },
+    "scripts/items/weapons/artifact/artifact_orc_cleaver.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "4dc40cecee06b7cb1974afab921fe5faa761406490b2150fd535146014c45d24"
+    },
+    "scripts/items/weapons/artifact/artifact_pike.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "ea14e6be068a523af166b0469bb0f58676a600e9a9713efefa470ec01df6af30"
+    },
+    "scripts/items/weapons/artifact/artifact_polehammer.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "368aacee7db94e043b80ac5a9a3a8cd006a0f9cbf7f38a2070a8b3f678860ef9"
+    },
+    "scripts/items/weapons/artifact/artifact_qatal_dagger.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "cac6290bc1ef0c0e668d2e368b12f7b062a4296c61f39baee47cfea7f921c451"
+    },
+    "scripts/items/weapons/artifact/artifact_rusty_warblade.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "a088d1ebf9630e18999005827c746426db5fa6e4d35e4f2b31dfbf61f212edd5"
+    },
+    "scripts/items/weapons/artifact/artifact_shamshir.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "51a2e059c616c4ad4cc6fbef84515a5fb7c731c0f5f1e1359fe5394670226030"
+    },
+    "scripts/items/weapons/artifact/artifact_spear.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "079a485ffdc106195f32720f90b4bcb0c95c89e05d092aa9dcd323ecd50278aa"
+    },
+    "scripts/items/weapons/artifact/artifact_sword.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "de40c0bb46cdf255386a4e88813f39466c2621887ca8032baca9ea14f9c5ab15"
+    },
+    "scripts/items/weapons/artifact/artifact_swordlance.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7253dd01b3a0fb6e8ac72fecd17e408d23f420e9f4b5ac08e53ac8c69ff1d785"
+    },
+    "scripts/items/weapons/artifact/artifact_three_headed_flail.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7a66485d9e23670bc4e7a3fd4bb5f5e0eb7f8b75a44f43ffa8ce02cc36092ee9"
+    },
+    "scripts/items/weapons/artifact/artifact_throwing_axe.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "d31d17a69443bcea41ac787ba683a4a741f29611bd22b4c494eb15b064ead3d5"
+    },
+    "scripts/items/weapons/artifact/artifact_two_handed_flail.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "b1ee2d9953bea541c26bd98be896a8e0a2d6da6551150ac080a9e8f60c7ddaac"
+    },
+    "scripts/items/weapons/artifact/artifact_two_handed_hammer.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "7dd1c9eaf9ece9ec01a1b31d0ef84653749510617e8e4bc3058f6666d975169c"
+    },
+    "scripts/items/weapons/artifact/artifact_two_handed_mace.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "42fda535ec1a699d9b06ce6f266c56bf4c0f4f9af5ee4ec9bf744f46f2b49711"
+    },
+    "scripts/items/weapons/artifact/artifact_two_handed_scimitar.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "91c379553589f8e4fa40db15304425f49e212a8e8a89a5dbabca1e3770ff3830"
+    },
+    "scripts/items/weapons/artifact/artifact_warbow.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "15fd4968ebe5476b9ed4ebb33813fc28ad58aab25cefd1ff5a6b0a7b0c27e106"
+    },
+    "scripts/items/weapons/artifact/artifact_warhammer.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "b90673a58b834a5c210e9d237b0c8d887d04c1649e61dc352cac42ff9c55622e"
+    },
+    "scripts/items/weapons/artifact/artifact_warscythe.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "69bf4cf137705a588e331f61d2771bf5edadb0443e2cae5578e305dc29201950"
+    },
+    "scripts/items/weapons/artifact/artifact_weapon.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "f9fd9e92d9db3eea34b96d1f8a5f209d05f0bb362efe7bcc1d5d73316d8f0623"
+    },
+    "scripts/items/weapons/hackflows/excalibur.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "a84835e3e9704272ed72a457c87ac67c94ddc83cdd538f148ca8ef207f1e9050"
+    },
+    "scripts/items/weapons/hackflows/gae_buidhe.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0cfd1657baff941fd2c89db3950fd9fac1b7d53e80e14c5b11825f10abdc9145"
+    },
+    "scripts/items/weapons/hackflows/masterwork_crossbow.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d3423973292bad4e629f01c88ad543fb12d8e355bffa09198f7dda2f5d3e4356"
+    },
+    "scripts/items/weapons/hackflows/masterwork_greatsword.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "a2eb35792e8040b0b42f186fde9620e3a74e463f4efbb524ce75131b83bec35a"
+    },
+    "scripts/mods/modern_hooks/js_connection.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "a6040a64a666a6ee199877aad4ffad255c09a0b02996fc992d6a43713ddb62ca"
+    },
+    "scripts/mods/msu/empty_bb_class.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "44fb83facef0d22d23c2094622c34bf0010c4f01e4f01cc9366a12d1097436c8"
+    },
+    "scripts/mods/msu/js_connection.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "314fe72ec983a51e03b11a3f784bc51d9e683cb177afcdf50d9cf7fe902d3e1a"
+    },
+    "scripts/mods/msu/msu_connection.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "45026eae234244ecc0a451bc66386e17a280af55aeff5bc4f06617e8dc5a6c5c"
+    },
+    "scripts/mods/msu/popup.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "cc690d08f332355c4fd12f8209c33ee6ce9b7fc01fcc84236bf9004873134ab9"
+    },
+    "scripts/mods/msu/settings_screen.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "33771800e71732b848512dacdc8c311deff9079d9f8da6c32c1a106dd9652ca1"
+    },
+    "scripts/mods/msu/ui_screen.nut": {
+      "archive": "mod_msu-1.9.0.zip",
+      "sha256": "b3f7ee807e900c1c8067b650a71570d5e97ff7f5203229fb5c1be3228c7b1666"
+    },
+    "scripts/scenarios/world/hackflows/fearsome_foursome_scenario.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "939f0b7aecefd2e4472ab14748ebba76d33f6227b9a4e9ed0df99d0bfff1f2ad"
+    },
+    "scripts/scenarios/world/hackflows/paladin_commander_scenario.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "c601409319c4b9738f8b1a7e917cc783e2cdd1d978aeae9ab84caa6f61645dff"
+    },
+    "scripts/scenarios/world/hackflows/random_four_scenario.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "a717397ebcc0e838d9309d65da024f520c4764cc41a75f5447981c66f0245af2"
+    },
+    "scripts/scenarios/world/hackflows/treasure_hunters_scenario.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "df5de3bc11782955b58436e8b33be5225ccf3c10e54273294dc544af326f2f22"
+    },
+    "scripts/skills/actives/excalibur_split.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "520cb570ec9f86f1c7a53f84561629635f983c68fb1294f97a0e4b9d629658d8"
+    },
+    "scripts/skills/actives/gae_buidhe_thrust.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "703ca59a95d9023f83c5b3e92c7caa8a146bd603a98f080bb17e65d44a8b81f5"
+    },
+    "scripts/skills/actives/gae_dearg_thrust.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d70af55ed31a4abd63785be9dde37b0b40aa6ee3a9c97aca5093192f0e1dc9a2"
+    },
+    "scripts/skills/backgrounds/hackflows/arbalester_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "aac8c658a2fddc5383389c6355178139a2845152a52ac9f84a69eb0046d19262"
+    },
+    "scripts/skills/backgrounds/hackflows/atilliator_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d7d1f0b28c5b73fff46637240eb8a6112e5d1bd8277834bd15fa68ba792ffc5c"
+    },
+    "scripts/skills/backgrounds/hackflows/barkeep_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "4b81774ed13aeea925b209d2efc8ab6b3c404c88fe304c14e3608394a2c41da0"
+    },
+    "scripts/skills/backgrounds/hackflows/berserker_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "6db77acf91f775c47e593959a9367ff3a9326e876a960780817a8b6249f982ac"
+    },
+    "scripts/skills/backgrounds/hackflows/blacksmith_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "8407c44fea4bc769f0561c79dc3555b3454b80a36af531cb6785f094c5e811ce"
+    },
+    "scripts/skills/backgrounds/hackflows/bodyguard_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "0ede500b84a50c54d781c6279a43100312bc87fa1e4af7fdce155ee1d0cbfc74"
+    },
+    "scripts/skills/backgrounds/hackflows/bounty_hunter_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "3107c3e6f3a43c39dac1da18e860472305c9d068c1145f2f34c0399b85c5bb6e"
+    },
+    "scripts/skills/backgrounds/hackflows/carpenter_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "c6d9fc973dfa5149b0723fa59291ca28c9f022b2ff18b182569050118b858a47"
+    },
+    "scripts/skills/backgrounds/hackflows/cartographer_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "5e8a8e5ab9c09ec04c0b9485e96e71925378f3446a4beeb2d1a1ed9c9c27f89c"
+    },
+    "scripts/skills/backgrounds/hackflows/champion_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "a30e1c0c443572e8859895461072d9d48c5fbfc7045789a749b42d59559dd87c"
+    },
+    "scripts/skills/backgrounds/hackflows/cobbler_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d0fce98a12f1ea36953ffff590bf1131185d59f31d789a861eb441b1f213ab2b"
+    },
+    "scripts/skills/backgrounds/hackflows/con_artist_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "5d722518fa8043c4403837b6cecff660390e2be291eaf8375a395b9653cabe03"
+    },
+    "scripts/skills/backgrounds/hackflows/cook_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "c126637423a2c49e4ee062f2f59d5879ffa5b77280b3471e11928c41a5a4ee64"
+    },
+    "scripts/skills/backgrounds/hackflows/dissenter_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "860907734a564874eb8d9d513c5be46d7e0228c8f38a079cb4f60096d916308d"
+    },
+    "scripts/skills/backgrounds/hackflows/drifter_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "f312a1b9b082a1fa5252540498e6cbf0d46de74ac58fffd7a4a0d2fd8c6c6f62"
+    },
+    "scripts/skills/backgrounds/hackflows/druid_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "802c61594c54c4344ebd6392f8bc3d2549b837b1eacc2682c7ee33b5bf6a5262"
+    },
+    "scripts/skills/backgrounds/hackflows/falconer_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e4b682bb7130f22ae1bc4e575f8b5a8afa796d938fc68ba8f9f35af64defb561"
+    },
+    "scripts/skills/backgrounds/hackflows/fletcher_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "dd99e8c74d780313f4c7afd4ca96e1f71ccef2e65891fcf996f9a84026811b5f"
+    },
+    "scripts/skills/backgrounds/hackflows/folk_hero_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "f359469b61ac230f1c5324208ee2b1df34dcf25d63b8e64d1a4fd8fc50c1740f"
+    },
+    "scripts/skills/backgrounds/hackflows/gardener_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "9478ee045d1c9a5304eba6116d3f6345c557c2d9c6781b264270cc85cc5db8e8"
+    },
+    "scripts/skills/backgrounds/hackflows/hangman_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "ad258e629c031144fc2cd56e3825891877d5d58de720a918332825816fa72262"
+    },
+    "scripts/skills/backgrounds/hackflows/herbalist_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "d7b9bc205a7ebe8a0e466415bf2cf07504f5e9a3c73e18ddbf4ba435a600abbf"
+    },
+    "scripts/skills/backgrounds/hackflows/lancer_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "b6d0f09cf044250c5430e1b85247f2fe01a65a57e9f868a97a732784f7bfa382"
+    },
+    "scripts/skills/backgrounds/hackflows/leper_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "8e57af6e81802c8f92e48e3db6a90847b74ad0eabdb3b85d4f94b039a6300b24"
+    },
+    "scripts/skills/backgrounds/hackflows/locksmith_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "2130d92a97345554ccbfc41738d2336b5f2dba4d68b4dc8aa5cdd06aba71a13e"
+    },
+    "scripts/skills/backgrounds/hackflows/master_archer_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "867193ce765906f7ba90276ade64c65a8f2478cd6f44b9e9b5114f4b89fd2e94"
+    },
+    "scripts/skills/backgrounds/hackflows/myrmidon_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "cbd3081925168aac66836950d811c882b8107efd8c27ae2baed61c2f4a88c9da"
+    },
+    "scripts/skills/backgrounds/hackflows/outlander_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "4d3ae482f8059e1695fb8d8a866172f312da55b2526d8afb9f510de3c836212c"
+    },
+    "scripts/skills/backgrounds/hackflows/painter_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "000f0458c35ef4828430923122501926184f3d2ea1901b49859d9ae1ffd592bd"
+    },
+    "scripts/skills/backgrounds/hackflows/paladin_commander_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "773ba3378a37e39d6ccd2bf49b94ac9db38d18f52025bf423f5aa01d5c0f47ba"
+    },
+    "scripts/skills/backgrounds/hackflows/pirate_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "4e5832df4a601032dc919a79961c85ffc93f473aa199c76296325e3a17cde6d5"
+    },
+    "scripts/skills/backgrounds/hackflows/roofer_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e33fa1a354d1ba56accf53062520f4c9fe330646363fbf819a84f7e4a0294a66"
+    },
+    "scripts/skills/backgrounds/hackflows/skirmisher_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "b31f506a7c7c0ec6c109633ced0fd44a09625184cb2ace9753ba1bb06c623f4c"
+    },
+    "scripts/skills/backgrounds/hackflows/surgeon_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "cb073e74a280571fa6ee438a117cab46c291870deea0dd9e1ec40b0bd75e7ae3"
+    },
+    "scripts/skills/backgrounds/hackflows/torturer_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "afcf1ce822887878f1f15244eb7c9fd1cdf870c2ea24055a7a8d6d8b5c0339fe"
+    },
+    "scripts/skills/backgrounds/hackflows/town_watchman_background.nut": {
+      "archive": "mod_backgrounds_and_events_0.9.zip",
+      "sha256": "e0279d8df8252172d5f522d39be9dc8ff16bf076b5bd7c4aa700d4de9cc76cf5"
+    },
+    "scripts/skills/cursed_effect.nut": {
+      "archive": "mod_standout_enemies_1.4.1.zip",
+      "sha256": "dee5b564a48001f86f9e7042cb96d6130b2ea84a138ca2982b1309ac868877e4"
+    },
+    "scripts/skills/cursed_skill.nut": {
+      "archive": "mod_standout_enemies_1.4.1.zip",
+      "sha256": "e82c53e8c4bf8dc228e7825b012721afed6ca82269d47c9ef85dbbb115a7fb88"
+    },
+    "scripts/skills/perks/perk_hackflows_balance.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "34f2007c58384aac1546d1c2f7b96ca3bc04dc0ec06b2d8388b8e5ee62b787c9"
+    },
+    "scripts/skills/perks/perk_hackflows_battle_flow.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "275e3936d7f57e096c9753062ccfd61e3f43be6ea715aecf1d9fec281fe9cb77"
+    },
+    "scripts/skills/perks/perk_hackflows_bloody_harvest.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "f92b7089a1b81012c3d2a1db3b29eeefd74a774a09b83e6ec067e2845040eede"
+    },
+    "scripts/skills/perks/perk_hackflows_flesh_on_the_bones.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "89f0edb2b8ad2b9f0f15a6ada05dca37f6d131167e9c86d94469e913a5984e4c"
+    },
+    "scripts/skills/perks/perk_hackflows_full_force.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "023554b0dcdd5e8fe0373902c3e80c200c5143d76c80464836e4e366ed6c4e26"
+    },
+    "scripts/skills/perks/perk_hackflows_potential.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "ca3ea8828d26059884c3b991c2c92d809bd7c0cc0f2f796a52e42a9cef1164b5"
+    },
+    "scripts/skills/perks/perk_hackflows_stabilized.nut": {
+      "archive": "mod_hackflows_perks_1.6.3.zip",
+      "sha256": "c0a2769df263ea3726c8536f86e7ee04e4aff022eac8c8d5b9df612315f4338b"
+    },
+    "scripts/skills/special/campart_bleeding_ammo.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "0b414b7584c070222829334af3401cf618aa4043349c75e2eb0694aa48178c06"
+    },
+    "scripts/skills/special/campart_fire_ammo.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "514441bc4c70779b203ccecae8a375f1dd0f5477380ce6b60b83156c75e40287"
+    },
+    "scripts/skills/special/campart_ice_ammo.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "87a749b203ab63e44bfe0ed3bd4aafae9427c72acd9cc7e42f48fa3c0e6987f0"
+    },
+    "scripts/skills/special/campart_poison_ammo.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "30fd705c7a7244bb4128bc2598f8e576a38b2623600317822afc04e41aa10c0e"
+    },
+    "scripts/skills/special/campart_shock_ammo.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "89c2abe6e87c998e26c5a8fbefb0f8159038fb8d374be9c7d8f61e9ca82f9750"
+    },
+    "scripts/skills/traits/bonus_ap_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "fa86d0363c2117ffa503b466ac81b02d3d58ef5e651c0951cade717615249a66"
+    },
+    "scripts/skills/traits/bonus_stam_regen_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "602f790db4ca82d7e61e9818e09a19e43a10a1ae60e787377a1a490bdfb2720d"
+    },
+    "scripts/skills/traits/grab_immune_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "51f351a2ad233b6cbe8d0e5a6669b74482d567e4fb695cefc60c8723c821a689"
+    },
+    "scripts/skills/traits/grant_linebreaker_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "a36503b1155346705e61dc722a26fe1e7a2dda99ced0adada744eb844f7c0f82"
+    },
+    "scripts/skills/traits/mind_immune_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "83aaa53f4794cd620b6a9cec8a9d118a21cd22abeec73573813a9793d2188e0e"
+    },
+    "scripts/skills/traits/night_vision_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "e9480a970c902fd328d4db9e998767e0909c57bf1ba0a542f5598f0443cdf4a8"
+    },
+    "scripts/skills/traits/preternatural_dodge_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "e7951060ef24f0e5b07ceddbaf8a8f7d47133db6803c965dbc5247b333104d50"
+    },
+    "scripts/skills/traits/regenerate_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "cb66388bc07ad07bf35f9f3e6969da0572ac5f972d58713f4f638ca0e2a15d13"
+    },
+    "scripts/skills/traits/repair_armor_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "afe6972c3f786986818893c83d03875d256730c770c060decf23ee2793e621c7"
+    },
+    "scripts/skills/traits/repair_helmet_trait.nut": {
+      "archive": "mod_camps_and_artifacts_3.6.1.zip",
+      "sha256": "ff48135c8a73417142f4f2a81a2adb91a706813f8cb61dcc67bab1b3e0dd9f29"
+    },
+    "scripts/standout_enemies_rosetta_ru.nut": {
+      "archive": "mod_standout_enemies_1.4.1.zip",
+      "sha256": "49cd97fbd019d1027fa8f9e16ffc568810d26b12f1e2539bfcf49923573ef799"
+    },
+    "scripts/~~modern_hooks.nut": {
+      "archive": "mod_modern_hooks-0.7.0.zip",
+      "sha256": "f54543c9f8eb5704a485418e21133817cb60ce7811dad3c8d763262842692459"
+    },
+    "stdlib/actor.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "fb30780fab3cbf9cae3c43188604f11df7e17293964ac058c98e3d3cc5ae8030"
+    },
+    "stdlib/array.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "0e32746227fbf7cb41e3fc91bb3cee8a0a6b694af9fc57e5c0e72994c6013be3"
+    },
+    "stdlib/debug.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "872847e7aa62d4fa5783d8944df93cc7cb83384186878068d8d9a7d163bea214"
+    },
+    "stdlib/dev.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "4b3dd4f94c54f83decd546136bceab68e5d6e484bdf8d279192311da5bd518eb"
+    },
+    "stdlib/flags.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "dae6ccf700061dd1ea9887d5f4da548670eee6533c9f783e2f0cc866d59e9d1b"
+    },
+    "stdlib/packer.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "6c03f01a7c755746e4104053fa2df24b1121ce095d014cf2468ebacfb45de5dc"
+    },
+    "stdlib/player.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "4ac26ea116dc749da01ab63f700bd5587569763196ca9c25256ff3969f241081"
+    },
+    "stdlib/rand.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "6b7593ad5a0f9203a8f210bf13803e43e8cdbe8ce476cdcd2e0a9e426c80085d"
+    },
+    "stdlib/re.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "1a6add0a8f7698e3da27c954524f061785515bc4d70eded8614f0d36a46fd6c9"
+    },
+    "stdlib/str.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "b7ba192cd30a393fe91fe45f1b2ad6270b980cd791f4bbd23c4c246b0e5b8b4e"
+    },
+    "stdlib/table.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "2736da3d5c13a837be34d893236684d1e6c813cc5f4bb092692de5fd2f95a607"
+    },
+    "stdlib/tile.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "6ac354a280e87cc01a32a60466a7b62a40a5a93bce1e90e15ea22529e9fffbad"
+    },
+    "stdlib/util.nut": {
+      "archive": "mod_stdlib_2.6.zip",
+      "sha256": "ed62adce85d8d91a8376171141ed720b952c5d4b6aebce3eea7416c209c76b1a"
+    }
+  }
+}

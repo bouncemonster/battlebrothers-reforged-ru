@@ -1,0 +1,70 @@
+{
+  "schema": "simundis-legends-release-port-verification-v1",
+  "utc": "2026-12-13T13:00:31.696600+00:00",
+  "status": "BUILT_READBACK_AND_THREE_COMPILES_PASS",
+  "release": "20.0.6",
+  "author_release": "https://github.com/Battle-Brothers-Legends/Legends-public/releases/tag/20.0.6",
+  "build_py_sha256": "75852d74b308e2b295b086f9d9b72c90786e5ebe1085a549c60a06db1276dc70",
+  "manifest_sha256": "e533b47a28f5c1b1991fc28e28c5b0d560a792550228eb294a82edfff747b648",
+  "outputs": {
+    "mod_legends-20.0.6-bbru-r1.zip": {
+      "bytes": 5567478,
+      "sha256": "80ba3499b76205401ef5532d230bc4d520ecc60ba5f79be3efc926d63ced1b54"
+    },
+    "mod_bbru_legends_ru-20.0.6-r1.zip": {
+      "bytes": 2429588,
+      "sha256": "35af6961ba07d618091974e56fbaa3021fc743ab3e469a1cf828f33e64956f3e"
+    }
+  },
+  "counts": {
+    "core_changed": 78,
+    "core_unchanged": 4466,
+    "companion_changed": 1,
+    "companion_unchanged": 48
+  },
+  "assets": {
+    "unchanged": true,
+    "file": "mod_legends-assets-20.0.6.zip",
+    "sha256": "1f89369a9884333393a024adb17a7dad7dce43bd7cb5c26b0179d2df2f4d1fdf"
+  },
+  "input_hashes_unchanged_after": true,
+  "squirrel_compilation": {
+    "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+    "results": [
+      {
+        "member": "core/scripts/events/events/legends/scenario/escaped_slaves/legend_slave_finds_company_event.nut",
+        "source_sha256": "2b8275b858a658b0f4992d5087fe0556719c6e954c68e05251777dac17e23d61",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "compiled_sha256": "d092ca9ac8006c66a5cb76c32e5c4f5ac7a674427ebc76f934f0c641dafacab7",
+        "compiled_bytes": 7999
+      },
+      {
+        "member": "core/scripts/events/events/legends/scenario/escaped_slaves/legend_slave_recovers_event.nut",
+        "source_sha256": "c892918e5c104f4b48d2188d6ba37e8cef4298f704ecc5ef0e467103848ecb79",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "compiled_sha256": "23ecea5e044d37e1b1de62068db5535327e379e8b0c59fca16f4fa6a3cf61957",
+        "compiled_bytes": 12900
+      },
+      {
+        "member": "companion/scripts/!mods_preload/zzz_bbru_legends20_ru.nut",
+        "source_sha256": "c53ca0b919fd496f737ac17169fbcfb44e96c46d39a2b5bcf1028d4a686a6ce3",
+        "returncode": 0,
+        "stdout": "",
+        "stderr": "",
+        "compiled_sha256": "f6f6260ec8bda83a1ea03499b8dfd7376c28d28a1bacf276736b615fdba503bf",
+        "compiled_bytes": 10283
+      }
+    ],
+    "scope": "2 new event translations + 1 versioned preload; 76 exact previous RU members not recompiled",
+    "installed": false,
+    "native_verified": false
+  },
+  "compile_receipt_sha256": "ba4d0b9e8f75872bf4cbfc88a646a4d6a59d4e04c97ed906dbc1cf30e2b43a4d",
+  "installed": false,
+  "native_verified": false,
+  "existing_player_profile": "20.0.5 unchanged"
+}

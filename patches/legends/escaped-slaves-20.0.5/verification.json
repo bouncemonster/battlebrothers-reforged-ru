@@ -1,0 +1,47 @@
+{
+  "schema": "bbru-legends-escaped-slaves-verification-v1",
+  "checked_at": "2026-12-13T12:26:48.407678+00:00",
+  "status": "SOURCE_AND_COMPILATION_VERIFIED",
+  "legends_version": "20.0.5",
+  "batch": "escaped-slaves-r1",
+  "input_core_sha256": "953160029e34c3947057d580f8275c21e90207dcdea1ae33422d809977b7b37e",
+  "input_companion_sha256": "724a4b1d6d2450ebae9ed19205f7dba73f664b16bf61e6883cf3e010416d0bf9",
+  "translations_sha256": "de695cdbb8961770a9094cfe44dd8f95e6cd8e7d9391b1a12210503d3facd646",
+  "recipe_sha256": "5ffa39d8f6d18123f8fb99984216565d814171de9f004728d240ab6f3ba5eea7",
+  "pipeline_sha256": "ae2e407bce055c684d48ec14afb76178e0fd45cc92fac15c602be30e4819343c",
+  "output_core_sha256": "66c079f369923581951aa50eaf25be273db25474234bea6d00a5724fabd33be1",
+  "output_core_bytes": 8127673,
+  "changed_members": 2,
+  "unchanged_members": 4544,
+  "translated_literals": 13,
+  "random_alternatives": 17,
+  "player_choices": 3,
+  "speech_pairs": 7,
+  "gameplay_code_unchanged": true,
+  "zip_crc_and_member_readback": "PASS",
+  "independent_translation_and_recipe_review": "PASS",
+  "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+  "compilations": [
+    {
+      "source": "scripts/events/events/legends/scenario/escaped_slaves/legend_slave_finds_company_event.nut",
+      "source_sha256": "2b8275b858a658b0f4992d5087fe0556719c6e954c68e05251777dac17e23d61",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "output_bytes": 7846,
+      "output_sha256": "b53feb5481b4326661ffb52e3c4b2c33e735e4bef259ebdde18bb61935e15079"
+    },
+    {
+      "source": "scripts/events/events/legends/scenario/escaped_slaves/legend_slave_recovers_event.nut",
+      "source_sha256": "c892918e5c104f4b48d2188d6ba37e8cef4298f704ecc5ef0e467103848ecb79",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "",
+      "output_bytes": 12764,
+      "output_sha256": "e2879dbf429fe5400de234b19e7b30fe4df3251fa9111df59aa27740edd179a3"
+    }
+  ],
+  "installed": false,
+  "native_acceptance": false
+}
+

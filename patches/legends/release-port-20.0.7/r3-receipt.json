@@ -1,0 +1,16 @@
+{
+  "input": "fc3b959e1531f88692e43114bb8786f0e280f2798bcaaa659460ffd5e60cd078",
+  "member": "ui/screens/menu/modules/campaign_menu/save_campaign_menu_module.js",
+  "lines": [
+    107,
+    322,
+    510,
+    547
+  ],
+  "changed": 1,
+  "unchanged": 4544,
+  "output": "3309267f05626b027ddfee7399f575e21e0f207a48e3f0833ccf5ea4e5499c76",
+  "size": 5573224,
+  "js_syntax": true,
+  "native": false
+}

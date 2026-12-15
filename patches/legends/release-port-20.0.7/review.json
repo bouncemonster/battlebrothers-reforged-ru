@@ -1,0 +1,63 @@
+{
+  "status": "CORE_COMPANION_REVIEW_ONLY",
+  "base_revision": "4e7bdb3e3ba20890ce684e06d575614fb7652aee",
+  "core": {
+    "name": "mod_legends-20.0.7.zip",
+    "size": 5539978,
+    "entries": 4545,
+    "sha256": "6270e593041efcae007e71f6b13cf6d7003742cbd294e39e92ef6cf420c4aaa4"
+  },
+  "assets_required": {
+    "name": "mod_legends-assets-20.0.7.zip",
+    "size": 399451235,
+    "entries": 9978,
+    "sha256": "013773a4891870c38cdeb25d0d63af8ad732e0d42adb144df69f6782dbf42b64"
+  },
+  "assets_full_verified": false,
+  "installed": false,
+  "native_verified": false,
+  "author_edits": 452,
+  "author_additions": 1,
+  "author_delta_sha256": "5deb3e87fd540ca0bb4207420f28925084609a0dac1d9d5571505b086e4ba2f6",
+  "transferred_unchanged": 77,
+  "merged": [
+    "scripts/contracts/contracts/legend_preemptive_beasts_contract.nut"
+  ],
+  "core_author_unchanged": 4467,
+  "companion_unchanged": 48,
+  "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+  "compiled": {
+    "scripts/contracts/contracts/legend_preemptive_beasts_contract.nut": {
+      "source_sha256": "043ec681b8f7ad0573b3e7f713171ccb761f65a89cda8fc903ae70c031b49408",
+      "compiled_sha256": "6b0687db6e9fd68d53161d0e4091b7d6cd225d8f4ac6f79835a13d758de76b60",
+      "returncode": 0
+    },
+    "scripts/events/events/legends/scenario/escaped_slaves/legend_slave_finds_company_event.nut": {
+      "source_sha256": "2b8275b858a658b0f4992d5087fe0556719c6e954c68e05251777dac17e23d61",
+      "compiled_sha256": "52c55e9ffc1be68fd7914fb142a2974e88f3b90133f94ba8202eb7853877b560",
+      "returncode": 0
+    },
+    "scripts/events/events/legends/scenario/escaped_slaves/legend_slave_recovers_event.nut": {
+      "source_sha256": "c892918e5c104f4b48d2188d6ba37e8cef4298f704ecc5ef0e467103848ecb79",
+      "compiled_sha256": "75b665b7e632ba23d89609912286aec211d91ad1a5b31129454d72a6e29e71dc",
+      "returncode": 0
+    },
+    "scripts/!mods_preload/zzz_bbru_legends20_ru.nut": {
+      "source_sha256": "0708af08380dc819ac2559e421d7e90cd333084e28b70be37c2a49e8416fed16",
+      "compiled_sha256": "b334af38bd68cbc180c152ed1af308ba65325b9fe8957664cf200c093b9549fe",
+      "returncode": 0
+    }
+  },
+  "outputs": {
+    "mod_legends-20.0.7-bbru-r1.zip": {
+      "sha256": "0c056f7639717bad29e9a00c80bf4615227082794a73870f4ec190e354aff87a",
+      "bytes": 5573055
+    },
+    "mod_bbru_legends_ru-20.0.7-r1.zip": {
+      "sha256": "8ab29b5f9570182845ed0130caa23735625eb48f58b843beed8267ae81b263c8",
+      "bytes": 2429588
+    }
+  },
+  "zlib": "1.3.1",
+  "recipe_sha256": "fa0131ffd7eae5a9f7405ca6378ccd9080cb76c9af27a9d747dec41e2fe54559"
+}

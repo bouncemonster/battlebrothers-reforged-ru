@@ -1,0 +1,4 @@
+*.py text eol=lf
+*.json text eol=lf
+camp-r2/compiled.json -text whitespace=cr-at-eol
+camp-r2/camp.py -text whitespace=cr-at-eol

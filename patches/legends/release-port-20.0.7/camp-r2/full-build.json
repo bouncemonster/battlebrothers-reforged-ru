@@ -1,0 +1,22 @@
+{
+  "input": "0c056f7639717bad29e9a00c80bf4615227082794a73870f4ec190e354aff87a",
+  "member": "scripts/states/world/camp_manager.nut",
+  "before": "77dded1902e021cca3bbdd35b238b95e34b236321eeaea798d6be24b8d715c06",
+  "after": "4b0ff7f5d891f51aef2a1eaedd99645537d93db0fc731f440963b662ccdd9430",
+  "edited_lines": [
+    549,
+    550
+  ],
+  "compile": {
+    "source_sha256": "4b0ff7f5d891f51aef2a1eaedd99645537d93db0fc731f440963b662ccdd9430",
+    "compiled_sha256": "82c3b96743792fecfc96d67b177826dd3e0a0393f1bae19e30881c915c9c96d0",
+    "returncode": 0
+  },
+  "compiler_sha256": "9c56f6d0961bd602fcf2cfaec045e8ad5bb1fda4eba774c8f119bc50ab42fc57",
+  "fresh_compile": false,
+  "installed": false,
+  "native_verified": false,
+  "output_sha256": "fc3b959e1531f88692e43114bb8786f0e280f2798bcaaa659460ffd5e60cd078",
+  "output_size": 5573151,
+  "unchanged": 4544
+}
